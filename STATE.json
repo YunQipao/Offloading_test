@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
   "status": "ACTIVE_EXPLORING",
-  "stage": "B2_B2_E1_PHYSICAL_TIMING_APPROVED",
+  "stage": "E1_24_INDEPENDENTLY_ANALYZED_PREPARING_A_ONLINE_E2",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -29,30 +29,30 @@
     "resource_wait_hours_limit": 24
   },
   "usage": {
-    "experiment_runs": 46,
-    "cpu_seconds": 2.3719660000000005,
+    "experiment_runs": 58,
+    "cpu_seconds": 3.2107590000000004,
     "gpu_seconds": 0,
     "batches_generated": 2,
     "candidate_revisions": {
       "I0-A": 1,
       "B2-B2": 1
     },
-    "launch_count": 22,
-    "experiment_run_units": 46,
+    "launch_count": 34,
+    "experiment_run_units": 58,
     "peak_experiment_rss_bytes": 19693568,
     "experiment_wall_seconds": 1.9805681146681309,
     "failed_pre_runner_attempts": 1,
     "unmeasured_cpu_reservation_seconds": 69248,
-    "cpu_budget_accounted_seconds": 69250.330248,
+    "cpu_budget_accounted_seconds": 69251.18893499997,
     "cpu_measurement_caveat": "PREP actualCPU remains null;69248s is conservative single-host541s capacity envelope, replaces10s provisional; firstprobe0.056230s included, not double-charged",
-    "recorded_analysis_cpu_seconds": 0.014512,
-    "cpu_budget_accounting_scope": "single-remote-host541s/128logicalCPU capacity-envelope69248s (not measured), plus controlled measuredCPU outside covered firstprobe, plus0.014512s separately recorded analysis; other unmetered overhead not claimed measured",
+    "recorded_analysis_cpu_seconds": 0.034406,
+    "cpu_budget_accounting_scope": "single-host541s/128logicalCPU capacity-envelope69248s (not measured), plus controlled measuredCPU outside covered firstprobe, plus separately recorded0.034406s analysis; other unmetered overhead not claimed measured",
     "capacity_envelope_cpu_seconds": 69248
   },
-  "experiments_allowed": true,
+  "experiments_allowed": false,
   "gates": {
     "literature_review": "2 batches independently screened;30 core sources with read tiers",
-    "problem_validation": "E1 planned, no resumed scientific results yet",
+    "problem_validation": "A conditional known-batch coupling supported; fullasync untested. B naive heuristic loses, broadhypothesis unresolved",
     "simulator_review": "GO limited C01 raw24 evaluations; broader coverage INCONCLUSIVE",
     "baseline_review": "FCFS/EDF+CPU-reference correctness only; no official algorithm reproduction",
     "correctness_C01": "GO: runtime passed and independently raw-verified",
@@ -60,7 +60,9 @@
     "scale": "CLOSED",
     "submission": "not evaluated atGate1",
     "I0-A_E1": "GO-EXPLORE exact12 A; known-batch subproblem only",
-    "B2-B2_E1": "GO-EXPLORE exact12 physical-timing subset only; singleton degeneration disclosed"
+    "B2-B2_E1": "GO-EXPLORE exact12 physical-timing subset only; singleton degeneration disclosed",
+    "I0_A": "GO-EXPLORE next online E2 proposal; noGate2",
+    "B2_B2": "REVISE currentone_step; rev2 proposal pending, not approved"
   },
   "agents": [
     {
@@ -128,10 +130,10 @@
   "github_visibility": "public",
   "github_push_permitted": true,
   "resume_next": [
-    "Finalize representative10-paper TMC calibration",
-    "Independently Gate1-screen19 existing candidates and specific rev1 proposals",
-    "Implement approved per-ID CPU capacity-envelope accounting; keep actual PREP CPU null",
-    "Approve exact code/config only after scientific model/review; no repeated C01 or infrastructure probes"
+    "Read research/recovery_A_e2_proposal.md and staged engineering; independent novelty/model/code review before any newrun",
+    "Freeze exact8E1 and24online E2 configs, source and positive control cost; holdout remains unseen",
+    "Preserve failedB naivepolicy; evaluate finalrev2 technicalbasis separately, no automatic launch",
+    "Original deadline and cumulative58units retained; localhold closed until exactwhitelist"
   ],
   "continuation_guarantee": false,
   "infrastructure_validation": "GO v3 for reviewed nonforking stdlib synthetic tasks only; four v3 regression probes verified",
@@ -143,26 +145,14 @@
   },
   "worktree_tool_status": "created and registered; source commit1d76df7",
   "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research",
-  "approved_config_hashes": [
-    "b2791cab719231cc78f90ac8b62548d134ed10e5492a56afa31bb3358ccc8e3a",
-    "be44fca92b9688ca757ffc6bb0f6e3584cf45f7406d59ef8c0ea9f65008e88c1",
-    "8fece162b04528835f0ac4461cadae8df0a2f1c507552ee90a674b37c9ccdf48",
-    "af7f80652e2bd7451d0971a92e2073ecb25ba12eb3779b19be98154eb1e89ae4",
-    "a4008d9fc837f2f47387453da73949787e63184224707c855c951b6fbcb69153",
-    "a604d526a3acbb5336b4b1d4d079c695a29095724c95543b834c57df0778a602",
-    "494f951a99af7b5a12d76ff9e4c8c237b891b52e54177dc9980965638c67b1e1",
-    "d0d71619ee9e49674272a8a8bf0d77cc9ebe88ff6813e5b5abf3708e63d26fb7",
-    "93025222be55953dc638ff03d6ca12a5dc42ad2a41bee2d203615a5b53762adb",
-    "495011a94da38ab17f99075872cf8e6ef6d4c5787b311197d338cc94856e0945",
-    "756effaa156a7d23a029cf5e684b2e282ad6f2cb52ce7aa85a074edc2ac774a7",
-    "611ba5514731cb1160335e92daa3ce6936d17a4a81adb191587a7722e5fe15dd"
+  "approved_config_hashes": [],
+  "agents_active": [
+    "recovery_a_engineer",
+    "recovery_gate2_novelty"
   ],
-  "agents_active": [],
   "batch2_status": "COMPLETE:8 independently screened,0 GO for validation/mainline/submission",
-  "approved_code_hashes": [
-    "3823428ead0dad5421ae39b364f759b264c11b85f2e1485e75e1a2e8fcb19a0e"
-  ],
-  "last_run_id": "20261203T134356-f6dbe1f0",
+  "approved_code_hashes": [],
+  "last_run_id": "20261203T145246-9333a521",
   "last_run_status": "SUCCEEDED",
   "stopped_at_utc": "2026-12-03T13:52:32.671874+00:00",
   "elapsed_wall_seconds": 2716.671874,
@@ -172,7 +162,7 @@
   "implementation_worktree_status": "ARCHIVED and registered; implementation commits preserved in main and recoverable archive",
   "cpu_reconciliation_approved": true,
   "archive_consistency_review": "CLOSED by fresh final Reviewer B; caveats retained",
-  "last_verified_at_utc": "2026-12-03T13:56:15.479534+00:00",
+  "last_verified_at_utc": "2026-12-03T15:04:30.879804+00:00",
   "delivery_prepared_at_utc": "2026-12-03T14:04:08.621384+00:00",
   "total_session_wall_seconds_at_archive": 3412.621384,
   "active_experiment_tasks": 0,
@@ -182,7 +172,7 @@
     "explicit_user_confirmation": "确认将项目推送到github",
     "recorded_at_utc": "2026-12-03T14:10:18.190478+00:00"
   },
-  "execution_hold": false,
+  "execution_hold": true,
   "recovery_authorization": {
     "at_utc": "2026-12-03T14:33:18.022482+00:00",
     "prior_status": "STOPPED_NO_RELIABLE_NOVELTY_AFTER_TWO_BATCHES",
@@ -190,15 +180,15 @@
     "history": "research/history/recovery_20261203",
     "batch3_authorized_only_if_existing_exhausted": true
   },
-  "accounting_extra_cpu_seconds": 0.014512,
+  "accounting_extra_cpu_seconds": 0.034406,
   "accounting_summary": {
-    "registered_attempts": 23,
-    "controlled_launches": 22,
-    "experiment_run_units": 46,
-    "measured_cpu_seconds": 2.3719660000000005,
+    "registered_attempts": 35,
+    "controlled_launches": 34,
+    "experiment_run_units": 58,
+    "measured_cpu_seconds": 3.2107590000000004,
     "capacity_envelope_cpu_seconds": 69248,
-    "accounted_cpu_seconds": 69250.330248,
-    "extra_recorded_analysis_cpu_seconds": 0.014512,
+    "accounted_cpu_seconds": 69251.18893499997,
+    "extra_recorded_analysis_cpu_seconds": 0.034406,
     "unknown_actual_cpu_ids": [
       "PREP-0001-missing-runner"
     ],
@@ -233,18 +223,6 @@
       "scope": "candidate not denied by lack of real data"
     }
   ],
-  "pending_configs": [
-    "configs/recovery/A_D1-arrival_greedy.json",
-    "configs/recovery/A_D1-batch_exact.json",
-    "configs/recovery/A_D1-calendar_route.json",
-    "configs/recovery/A_D1-scalar_history.json",
-    "configs/recovery/A_D2-arrival_greedy.json",
-    "configs/recovery/A_D2-batch_exact.json",
-    "configs/recovery/A_D2-calendar_route.json",
-    "configs/recovery/A_D2-scalar_history.json",
-    "configs/recovery/A_N0-arrival_greedy.json",
-    "configs/recovery/A_N0-batch_exact.json",
-    "configs/recovery/A_N0-calendar_route.json",
-    "configs/recovery/A_N0-scalar_history.json"
-  ]
+  "pending_configs": [],
+  "current_stop_reason": null
 }

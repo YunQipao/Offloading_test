@@ -11,3 +11,7 @@ I0-A采用engineering spec所列全已提交batch、整对象共享上行、FCFS
 资源：继承34/200单位，CPU暂扣69249.495351秒（含容量包络，非实测），剩约76.764核时；仍原期限12-06 13:07:16Z。每次1逻辑核、128–1024MiB AS、独立venv，精确state/config/code白名单、flock、fresh资源检查、CPU/wall限制、single-process和线程上限保留；无GPU/付费API/系统修改。所有失败、超时、未知状态照记，不扩预算。
 
 B首次执行前修正：原instant receipt版本从未执行B；正时长source22ea4209已独立B重审GO，发送[t,t+1)后收齐，ACK+2，实际app start/finish+2。3场景保持首次冻结不变，4方法中last-block因singleton与criticality相同，明确仅3不同规则、不当独立复现。固定2等权隐藏情景、不同history的belief可不同，reference优化先验期望不保证逐realization最优。
+
+
+## 已执行与下一轮待审（不回改旧判据）
+首24已完成并独立分析，累计58units。A下一作者稿research/recovery_A_e2_proposal.md申请32units（8新契约E1检查+6onlineepisode×4policy）。先源码/配置/hand预期审查，未开Gate不执行；没有重复C01。B rev2、quota提案均未批准运行。运行上限/截止/资源锁/测量/append-only不变。

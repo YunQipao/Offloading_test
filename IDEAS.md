@@ -16,3 +16,7 @@ I0-A在途承诺REVISE；I0-B宽泛上传进度复用NO-GO，窄问题INCONCLUSI
 
 ## 用户校准后复核（2026-12-03，替代旧早期准入裁决，不抹去旧证据）
 19项科学家当前/潜力矩阵见research/reassessment_scientist.md；独立A六字段/六维分见reviews/recovery_gate1_a.md。I0-A rev1与B2-B2 rev1为GO-EXPLORE，各登记1/2实质修订，先有限E1；B2-B3第三候补可E1，I0-C REVISE保留。两题仍无Gate2/3结论。旧宽泛首创否定有效，旧真实数据/投稿级证明前置不再适用。恢复不启动第三批。
+
+
+## 恢复后实际证据更新
+I0-A rev1仍1/2修订：24首轮中的12A支持有限batch耦合，独立GO-EXPLORE；真正在线/迟延公共反馈的32单位方案为待审，未到Gate2。B2-B2 rev1仍1/2：12B当前one_step负面，REVISE；作者提出多块、单次完成计费的rev2，但未审批、未执行，不占用已批准修订。B2-B3有明确周期供给条件E1稿，预期成熟规则即精确最优，非新复杂算法；I0-C仍REVISE候补。19项总复核及分数保持research/reassessment_scientist.md和reviews/recovery_gate1_a.md。

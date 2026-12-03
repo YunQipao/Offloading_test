@@ -1,0 +1,38 @@
+{
+  "budget_run_units": 1,
+  "cpu_limit_seconds": 30,
+  "data_files": [],
+  "data_version": "none",
+  "entry": "prototypes/recovery_e1.py",
+  "gpu": false,
+  "hypothesis_id": "B_D2",
+  "idea_id": "B2-B2",
+  "kind": "experiment",
+  "label": "B_D2-last_block_first",
+  "memory_mib": 256,
+  "payload": {
+    "case": "B_D2",
+    "cpu": [
+      1,
+      4,
+      3,
+      1
+    ],
+    "deadlines": [
+      16,
+      16
+    ],
+    "idea": "B2-B2",
+    "loss_scenarios": [
+      [],
+      [
+        0
+      ]
+    ],
+    "policy": "last_block_first",
+    "realized_scenario": 1
+  },
+  "seed": 0,
+  "single_process_reviewed": true,
+  "wall_limit_seconds": 45
+}

@@ -1,0 +1,1 @@
+{"entry": "recovery_E1_independent_analysis", "A_cpu_seconds": 0.004423, "B_cpu_seconds": 0.015471, "evidence": ["reviews/recovery_A_analysis.md", "reviews/recovery_B_analysis.md"], "scope": "timed code portions only; no new environment evaluations", "new_experiment_units": 0}

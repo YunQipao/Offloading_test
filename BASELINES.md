@@ -8,3 +8,8 @@ Any later offloading mechanism would need3–5 relevant strong comparators, incl
 
 ## 恢复后的分层基线
 Gate1不要求全论文复现，但必须有辨别力：I0-A保留同信息arrival-aware rolling greedy与标量预约；当前batch精确联合参考仅对已提交任务，不能知道未知未来。B2-B2保留动态criticality/正常重传与缺最后块简单规则；2610.29337已有动态workflow/criticality，不许只比RR或未发送字节弱基线；适配版需标为自行实现而非原作者数值复现。B2-B3需standard periodic-supply/经验分位数/简单阈值。Gate2再纳入3–5竞争方法，Gate3补最接近论文/新强基线/消融；成熟方法名称相同不自动否定具体差别。
+
+
+## 恢复E1实际分层对照
+A的arrival_greedy为同信息简单个体贪心，calendar_route仅固定EDF上传下选route，batch_exact只对已知当前batch联合最优、并非未知未来oracle。D2简单calendar已最优；接下来必须加入同信息两步到达日历/晚绑定与成熟场景MPC，不能只保留标量史账。
+B的criticality_recovery与last_block在singleton确实同规则，只算一个正常对手；causal_reference优化共同prior，使用已公开历史的belief，不按真实隐藏场景挑动作。one_step失败，不删普通强对手或改其优先级。尚无原论文官方代码数值复现。

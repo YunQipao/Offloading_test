@@ -1,0 +1,621 @@
+{
+  "actual_evaluation_calls": 1,
+  "case": "B_D2",
+  "code_sha256": "22ea4209c095b857372acc21c05f3d8d745d52893fb7673236fd4035f5110a52",
+  "completion": [
+    8,
+    12
+  ],
+  "config_sha256": "951fa0582c6c7ab0526645a920eb5c5d6b42a3b789c2fd3b9b1c14e12eaa25b5",
+  "control_bytes": 0,
+  "cpu_idle": 5,
+  "cpu_service": 9,
+  "data_bytes": 5,
+  "evaluation_identity": "2063cc0aa4d10d7bd93733a6e90f37ad53179b5711865e709ded7d20d7293db0",
+  "events": [
+    {
+      "action": 0,
+      "kind": "decision",
+      "observation": [
+        0,
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior_scenarios": [
+        0,
+        1
+      ],
+      "tick": 0
+    },
+    {
+      "byte_units": 1,
+      "finish": 1,
+      "kind": "packet",
+      "lost": true,
+      "packet": 0,
+      "receiver_receipt_at": null,
+      "recovery": false,
+      "start": 0,
+      "tick": 0
+    },
+    {
+      "action": 1,
+      "kind": "decision",
+      "observation": [
+        1,
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior_scenarios": [
+        0,
+        1
+      ],
+      "tick": 1
+    },
+    {
+      "byte_units": 1,
+      "finish": 2,
+      "kind": "packet",
+      "lost": false,
+      "packet": 1,
+      "receiver_receipt_at": 2,
+      "recovery": false,
+      "start": 1,
+      "tick": 1
+    },
+    {
+      "kind": "receiver_object_ready",
+      "object": 1,
+      "tick": 2
+    },
+    {
+      "kind": "loss",
+      "packet": 0,
+      "tick": 2
+    },
+    {
+      "action": 0,
+      "kind": "decision",
+      "observation": [
+        2,
+        [
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior_scenarios": [
+        1
+      ],
+      "tick": 2
+    },
+    {
+      "byte_units": 1,
+      "finish": 3,
+      "kind": "packet",
+      "lost": false,
+      "packet": 0,
+      "receiver_receipt_at": 3,
+      "recovery": true,
+      "start": 2,
+      "tick": 2
+    },
+    {
+      "kind": "receiver_object_ready",
+      "object": 0,
+      "tick": 3
+    },
+    {
+      "kind": "ack",
+      "packet": 1,
+      "tick": 3
+    },
+    {
+      "kind": "receiver_stage_ready",
+      "stage": 0,
+      "tick": 3
+    },
+    {
+      "finish": 4,
+      "kind": "cpu_start",
+      "stage": 0,
+      "tick": 3
+    },
+    {
+      "action": 2,
+      "kind": "decision",
+      "observation": [
+        3,
+        [
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior_scenarios": [
+        1
+      ],
+      "tick": 3
+    },
+    {
+      "byte_units": 1,
+      "finish": 4,
+      "kind": "packet",
+      "lost": false,
+      "packet": 2,
+      "receiver_receipt_at": 4,
+      "recovery": false,
+      "start": 3,
+      "tick": 3
+    },
+    {
+      "kind": "cpu_finish",
+      "stage": 0,
+      "tick": 4
+    },
+    {
+      "kind": "receiver_object_ready",
+      "object": 2,
+      "tick": 4
+    },
+    {
+      "kind": "ack",
+      "packet": 0,
+      "tick": 4
+    },
+    {
+      "kind": "receiver_stage_ready",
+      "stage": 1,
+      "tick": 4
+    },
+    {
+      "kind": "receiver_stage_ready",
+      "stage": 2,
+      "tick": 4
+    },
+    {
+      "finish": 8,
+      "kind": "cpu_start",
+      "stage": 1,
+      "tick": 4
+    },
+    {
+      "action": 3,
+      "kind": "decision",
+      "observation": [
+        4,
+        [
+          2,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior_scenarios": [
+        1
+      ],
+      "tick": 4
+    },
+    {
+      "byte_units": 1,
+      "finish": 5,
+      "kind": "packet",
+      "lost": false,
+      "packet": 3,
+      "receiver_receipt_at": 5,
+      "recovery": false,
+      "start": 4,
+      "tick": 4
+    },
+    {
+      "kind": "receiver_object_ready",
+      "object": 3,
+      "tick": 5
+    },
+    {
+      "kind": "ack",
+      "packet": 2,
+      "tick": 5
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 0,
+      "status": 1,
+      "tick": 5
+    },
+    {
+      "action": -1,
+      "kind": "decision",
+      "observation": [
+        5,
+        [
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior_scenarios": [
+        1
+      ],
+      "tick": 5
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 5
+    },
+    {
+      "kind": "ack",
+      "packet": 3,
+      "tick": 6
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 0,
+      "status": 2,
+      "tick": 6
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 1,
+      "status": 1,
+      "tick": 6
+    },
+    {
+      "action": -1,
+      "kind": "decision",
+      "observation": [
+        6,
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "posterior_scenarios": [
+        1
+      ],
+      "tick": 6
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 6
+    },
+    {
+      "action": -1,
+      "kind": "decision",
+      "observation": [
+        7,
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "posterior_scenarios": [
+        1
+      ],
+      "tick": 7
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 7
+    },
+    {
+      "kind": "cpu_finish",
+      "stage": 1,
+      "tick": 8
+    },
+    {
+      "finish": 11,
+      "kind": "cpu_start",
+      "stage": 2,
+      "tick": 8
+    },
+    {
+      "action": -1,
+      "kind": "decision",
+      "observation": [
+        8,
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "posterior_scenarios": [
+        1
+      ],
+      "tick": 8
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 8
+    },
+    {
+      "action": -1,
+      "kind": "decision",
+      "observation": [
+        9,
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "posterior_scenarios": [
+        1
+      ],
+      "tick": 9
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 9
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 1,
+      "status": 2,
+      "tick": 10
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 2,
+      "status": 1,
+      "tick": 10
+    },
+    {
+      "action": -1,
+      "kind": "decision",
+      "observation": [
+        10,
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          1,
+          0
+        ]
+      ],
+      "posterior_scenarios": [
+        1
+      ],
+      "tick": 10
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 10
+    },
+    {
+      "kind": "cpu_finish",
+      "stage": 2,
+      "tick": 11
+    },
+    {
+      "kind": "receiver_stage_ready",
+      "stage": 3,
+      "tick": 11
+    },
+    {
+      "finish": 12,
+      "kind": "cpu_start",
+      "stage": 3,
+      "tick": 11
+    },
+    {
+      "action": -1,
+      "kind": "decision",
+      "observation": [
+        11,
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          1,
+          0
+        ]
+      ],
+      "posterior_scenarios": [
+        1
+      ],
+      "tick": 11
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 11
+    },
+    {
+      "kind": "cpu_finish",
+      "stage": 3,
+      "tick": 12
+    },
+    {
+      "action": -1,
+      "kind": "decision",
+      "observation": [
+        12,
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          1,
+          0
+        ]
+      ],
+      "posterior_scenarios": [
+        1
+      ],
+      "tick": 12
+    },
+    {
+      "kind": "drain_tick",
+      "tick": 12
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 2,
+      "status": 2,
+      "tick": 13
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 3,
+      "status": 1,
+      "tick": 13
+    },
+    {
+      "action": -1,
+      "kind": "decision",
+      "observation": [
+        13,
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          1
+        ]
+      ],
+      "posterior_scenarios": [
+        1
+      ],
+      "tick": 13
+    },
+    {
+      "kind": "drain_tick",
+      "tick": 13
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 3,
+      "status": 2,
+      "tick": 14
+    }
+  ],
+  "evidence_level": "dimensionless deterministic E1; no deployment claim",
+  "final_received": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "final_sender_transport": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "horizon": 14,
+  "idea": "B2-B2",
+  "input_sha256": "54077d52b12ec1a0531f7c11ac1ad35899d6c52eb1a7ca62f263a2ad7d83f62e",
+  "miss": 0,
+  "opportunities_idle": 7,
+  "opportunities_used": 5,
+  "opportunity_capacity": 12,
+  "planner": {
+    "belief_states": 0,
+    "physical_evaluation_calls": 1,
+    "transition_calculations": 16
+  },
+  "policy": "last_block_first",
+  "process_cpu_seconds": 0.00013429700000000544,
+  "retransmission_bytes": 1,
+  "schema": "recovery-e1-v0",
+  "status": "COMPLETE",
+  "sum_completion": 20,
+  "unique_delivered_bytes": 4
+}

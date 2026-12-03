@@ -16,3 +16,9 @@ Director决定：STOPPED_NO_RELIABLE_NOVELTY_AFTER_TWO_BATCHES。两批均未形
 
 ## 恢复后分阶段裁决
 用户新指令明确校准并恢复。TMC_RESEARCH_STANDARD的10篇代表作支持实质增量与分阶段证据，不能把TMC最终证据倒灌Gate1。独立A报告reviews/recovery_gate1_a.md覆盖19项，I0-A/B2-B2 rev1 GO-EXPLORE，B3第三候补，I0-C REVISE；这不构成GO-RESEARCH/SCALE/SUBMISSION。独立资源B当前单包络/统一计费恢复GO，科学代码与精确配置仍待独立B；旧审查原文/结果保留。
+
+
+## 恢复E1独立结果裁决
+- A Analyst：raw/源码先读、独立解析最优性与资源核对；GO-EXPLORE下一轮有界在线验证，暂不GO-RESEARCH。确定族差不能外推异步区间；成熟两步/晚绑定是必要对手。
+- B Analyst：raw/源码先读、正时长/因果belief/全hash核验；当前one_step REVISE，D2/N0负面证据成立。普通方法在此族足够，不晋级E2方法性能或主线；整个多块问题INCONCLUSIVE。
+Director采纳两份否定与条件性证据。A下一轮24在线E2+8专属E1只为作者设计，尚需独立A查新与B代码/fixture准入。B最后rev2为待审实质修订提案，未使用第2修订机会、未开跑，不以改loss换正值。
