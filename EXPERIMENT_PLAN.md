@@ -9,3 +9,5 @@ I0-A采用engineering spec所列全已提交batch、整对象共享上行、FCFS
 主指标及停止分流见HYPOTHESES.md；少量合成fixture不报置信区间、p值或现实发生率。完整参数/政策选择、schema/代码hash将在launch前冻结于configs，任何变化在结果前备案；旧15/20%门槛不倒灌Gate1，新标准也不回写旧结果。
 
 资源：继承34/200单位，CPU暂扣69249.495351秒（含容量包络，非实测），剩约76.764核时；仍原期限12-06 13:07:16Z。每次1逻辑核、128–1024MiB AS、独立venv，精确state/config/code白名单、flock、fresh资源检查、CPU/wall限制、single-process和线程上限保留；无GPU/付费API/系统修改。所有失败、超时、未知状态照记，不扩预算。
+
+B首次执行前修正：原instant receipt版本从未执行B；正时长source22ea4209已独立B重审GO，发送[t,t+1)后收齐，ACK+2，实际app start/finish+2。3场景保持首次冻结不变，4方法中last-block因singleton与criticality相同，明确仅3不同规则、不当独立复现。固定2等权隐藏情景、不同history的belief可不同，reference优化先验期望不保证逐realization最优。

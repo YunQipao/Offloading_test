@@ -1,0 +1,126 @@
+{
+  "actual_evaluation_calls": 1,
+  "background_service": [
+    8,
+    0,
+    3
+  ],
+  "case": "A_D1",
+  "code_sha256": "3f103e477ca4bab6fa72f84f3083ed3f330dec1a9be4b13421bf2e384adad2dc",
+  "completion": [
+    6,
+    10,
+    3
+  ],
+  "config_sha256": "d773fc0e67bef94521a121b061be99c7403eb847bc2e9f48dd3caf4c91f5409b",
+  "control_bytes": 0,
+  "cpu_idle": [
+    2,
+    3,
+    7
+  ],
+  "cpu_service": [
+    0,
+    7,
+    0
+  ],
+  "data_bytes": 6,
+  "evaluation_identity": "2a1c6a2a86f124291927d2ad6a88b7a0f803c3f618bd05bf68f43fd6adc95c70",
+  "events": [
+    {
+      "finish": 8,
+      "kind": "background_cpu",
+      "resource": 0,
+      "start": 0
+    },
+    {
+      "finish": 3,
+      "kind": "background_cpu",
+      "resource": 2,
+      "start": 0
+    },
+    {
+      "bytes": 1,
+      "destination": 1,
+      "kind": "packet_object",
+      "receiver_ready": 1,
+      "resource": "uplink",
+      "start": 0,
+      "task": "c"
+    },
+    {
+      "arrival": 1,
+      "finish": 3,
+      "kind": "cpu",
+      "resource": 1,
+      "service": 2,
+      "start": 1,
+      "task": "c"
+    },
+    {
+      "bytes": 4,
+      "destination": 1,
+      "kind": "packet_object",
+      "receiver_ready": 5,
+      "resource": "uplink",
+      "start": 1,
+      "task": "a"
+    },
+    {
+      "arrival": 5,
+      "finish": 6,
+      "kind": "cpu",
+      "resource": 1,
+      "service": 1,
+      "start": 5,
+      "task": "a"
+    },
+    {
+      "bytes": 1,
+      "destination": 1,
+      "kind": "packet_object",
+      "receiver_ready": 6,
+      "resource": "uplink",
+      "start": 5,
+      "task": "b"
+    },
+    {
+      "arrival": 6,
+      "finish": 10,
+      "kind": "cpu",
+      "resource": 1,
+      "service": 4,
+      "start": 6,
+      "task": "b"
+    }
+  ],
+  "evidence_level": "dimensionless deterministic E1; no deployment claim",
+  "horizon": 10,
+  "idea": "I0-A",
+  "input_sha256": "94546ff392a84cea52d9311da176d98d8b34c13f9c907116827eac538bfe9f3e",
+  "miss": 1,
+  "plan": {
+    "routes": [
+      1,
+      1,
+      1
+    ],
+    "upload_order": [
+      2,
+      0,
+      1
+    ]
+  },
+  "planner": {
+    "candidate_costs": 15,
+    "physical_evaluation_calls": 1
+  },
+  "policy": "arrival_greedy",
+  "process_cpu_seconds": 0.00015925499999999704,
+  "schema": "recovery-e1-v0",
+  "status": "COMPLETE",
+  "sum_completion": 19,
+  "unique_delivered_bytes": 6,
+  "uplink_busy": 6,
+  "uplink_idle": 4
+}

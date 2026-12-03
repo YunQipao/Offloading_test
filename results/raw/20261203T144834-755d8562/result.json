@@ -1,0 +1,116 @@
+{
+  "actual_evaluation_calls": 1,
+  "background_service": [
+    8,
+    0,
+    3
+  ],
+  "case": "A_D1",
+  "code_sha256": "3f103e477ca4bab6fa72f84f3083ed3f330dec1a9be4b13421bf2e384adad2dc",
+  "completion": [
+    9,
+    5,
+    5
+  ],
+  "config_sha256": "0567a182500812ae8891e89fa794feefdb76dee97062205e007fd84ec8bf56c7",
+  "control_bytes": 0,
+  "cpu_idle": [
+    0,
+    5,
+    4
+  ],
+  "cpu_service": [
+    1,
+    4,
+    2
+  ],
+  "data_bytes": 2,
+  "evaluation_identity": "378ea943d4fd5e9b1fdd86c0a61d24a84fb582ecc262959932a7ca36a5762885",
+  "events": [
+    {
+      "finish": 8,
+      "kind": "background_cpu",
+      "resource": 0,
+      "start": 0
+    },
+    {
+      "finish": 3,
+      "kind": "background_cpu",
+      "resource": 2,
+      "start": 0
+    },
+    {
+      "arrival": 0,
+      "finish": 9,
+      "kind": "cpu",
+      "resource": 0,
+      "service": 1,
+      "start": 8,
+      "task": "a"
+    },
+    {
+      "bytes": 1,
+      "destination": 1,
+      "kind": "packet_object",
+      "receiver_ready": 1,
+      "resource": "uplink",
+      "start": 0,
+      "task": "b"
+    },
+    {
+      "arrival": 1,
+      "finish": 5,
+      "kind": "cpu",
+      "resource": 1,
+      "service": 4,
+      "start": 1,
+      "task": "b"
+    },
+    {
+      "bytes": 1,
+      "destination": 2,
+      "kind": "packet_object",
+      "receiver_ready": 2,
+      "resource": "uplink",
+      "start": 1,
+      "task": "c"
+    },
+    {
+      "arrival": 2,
+      "finish": 5,
+      "kind": "cpu",
+      "resource": 2,
+      "service": 2,
+      "start": 3,
+      "task": "c"
+    }
+  ],
+  "evidence_level": "dimensionless deterministic E1; no deployment claim",
+  "horizon": 9,
+  "idea": "I0-A",
+  "input_sha256": "aaa21952eed3d5aab2bb6446ed56d7f85e2c1551e12bb82b5dc1491ed96dd6ba",
+  "miss": 1,
+  "plan": {
+    "routes": [
+      0,
+      1,
+      2
+    ],
+    "upload_order": [
+      1,
+      2
+    ]
+  },
+  "planner": {
+    "candidate_costs": 27,
+    "physical_evaluation_calls": 1
+  },
+  "policy": "calendar_route",
+  "process_cpu_seconds": 0.00012904300000000923,
+  "schema": "recovery-e1-v0",
+  "status": "COMPLETE",
+  "sum_completion": 19,
+  "unique_delivered_bytes": 2,
+  "uplink_busy": 2,
+  "uplink_idle": 7
+}

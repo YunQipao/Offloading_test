@@ -1,0 +1,24 @@
+A_D1-arrival_greedy.json
+{"run_id": "20261203T144833-e181c14f", "status": "SUCCEEDED", "raw_path": "results/raw/20261203T144833-e181c14f", "resources": {"wall_seconds": 0.10862871818244457, "cpu_seconds": 0.062998, "cpu_core_hours": 1.7499444444444443e-05, "peak_rss_bytes": 20463616, "disk_bytes": 74263, "gpu_seconds": 0, "disk_scope": "raw payload before final_record.json and shared registry"}}
+A_D1-batch_exact.json
+{"run_id": "20261203T144833-867264f8", "status": "SUCCEEDED", "raw_path": "results/raw/20261203T144833-867264f8", "resources": {"wall_seconds": 0.10809885151684284, "cpu_seconds": 0.07103999999999999, "cpu_core_hours": 1.973333333333333e-05, "peak_rss_bytes": 20369408, "disk_bytes": 74251, "gpu_seconds": 0, "disk_scope": "raw payload before final_record.json and shared registry"}}
+A_D1-calendar_route.json
+{"run_id": "20261203T144834-755d8562", "status": "SUCCEEDED", "raw_path": "results/raw/20261203T144834-755d8562", "resources": {"wall_seconds": 0.11016226280480623, "cpu_seconds": 0.071142, "cpu_core_hours": 1.9761666666666667e-05, "peak_rss_bytes": 20176896, "disk_bytes": 74074, "gpu_seconds": 0, "disk_scope": "raw payload before final_record.json and shared registry"}}
+A_D1-scalar_history.json
+{"run_id": "20261203T144834-10c2b2dd", "status": "SUCCEEDED", "raw_path": "results/raw/20261203T144834-10c2b2dd", "resources": {"wall_seconds": 0.10940350033342838, "cpu_seconds": 0.070867, "cpu_core_hours": 1.9685277777777778e-05, "peak_rss_bytes": 20172800, "disk_bytes": 74259, "gpu_seconds": 0, "disk_scope": "raw payload before final_record.json and shared registry"}}
+A_D2-arrival_greedy.json
+{"run_id": "20261203T144834-1c3d5700", "status": "SUCCEEDED", "raw_path": "results/raw/20261203T144834-1c3d5700", "resources": {"wall_seconds": 0.108345459215343, "cpu_seconds": 0.070444, "cpu_core_hours": 1.9567777777777778e-05, "peak_rss_bytes": 20439040, "disk_bytes": 74074, "gpu_seconds": 0, "disk_scope": "raw payload before final_record.json and shared registry"}}
+A_D2-batch_exact.json
+{"run_id": "20261203T144835-3f6ae24e", "status": "SUCCEEDED", "raw_path": "results/raw/20261203T144835-3f6ae24e", "resources": {"wall_seconds": 0.11024593468755484, "cpu_seconds": 0.072818, "cpu_core_hours": 2.022722222222222e-05, "peak_rss_bytes": 20127744, "disk_bytes": 74065, "gpu_seconds": 0, "disk_scope": "raw payload before final_record.json and shared registry"}}
+A_D2-calendar_route.json
+{"run_id": "20261203T144835-a754b516", "status": "SUCCEEDED", "raw_path": "results/raw/20261203T144835-a754b516", "resources": {"wall_seconds": 0.10853524692356586, "cpu_seconds": 0.067343, "cpu_core_hours": 1.870638888888889e-05, "peak_rss_bytes": 20246528, "disk_bytes": 74074, "gpu_seconds": 0, "disk_scope": "raw payload before final_record.json and shared registry"}}
+A_D2-scalar_history.json
+{"run_id": "20261203T144835-a8de754b", "status": "SUCCEEDED", "raw_path": "results/raw/20261203T144835-a8de754b", "resources": {"wall_seconds": 0.10426357015967369, "cpu_seconds": 0.067021, "cpu_core_hours": 1.8616944444444444e-05, "peak_rss_bytes": 20381696, "disk_bytes": 74259, "gpu_seconds": 0, "disk_scope": "raw payload before final_record.json and shared registry"}}
+A_N0-arrival_greedy.json
+{"run_id": "20261203T144836-d896e16d", "status": "SUCCEEDED", "raw_path": "results/raw/20261203T144836-d896e16d", "resources": {"wall_seconds": 0.10899900086224079, "cpu_seconds": 0.070245, "cpu_core_hours": 1.95125e-05, "peak_rss_bytes": 20197376, "disk_bytes": 73717, "gpu_seconds": 0, "disk_scope": "raw payload before final_record.json and shared registry"}}
+A_N0-batch_exact.json
+{"run_id": "20261203T144836-fa9a8a97", "status": "SUCCEEDED", "raw_path": "results/raw/20261203T144836-fa9a8a97", "resources": {"wall_seconds": 0.10919442027807236, "cpu_seconds": 0.071337, "cpu_core_hours": 1.9815833333333334e-05, "peak_rss_bytes": 20369408, "disk_bytes": 73709, "gpu_seconds": 0, "disk_scope": "raw payload before final_record.json and shared registry"}}
+A_N0-calendar_route.json
+{"run_id": "20261203T144836-01c7e97c", "status": "SUCCEEDED", "raw_path": "results/raw/20261203T144836-01c7e97c", "resources": {"wall_seconds": 0.10859687067568302, "cpu_seconds": 0.06930599999999999, "cpu_core_hours": 1.9251666666666664e-05, "peak_rss_bytes": 20275200, "disk_bytes": 73717, "gpu_seconds": 0, "disk_scope": "raw payload before final_record.json and shared registry"}}
+A_N0-scalar_history.json
+{"run_id": "20261203T144837-93d47752", "status": "SUCCEEDED", "raw_path": "results/raw/20261203T144837-93d47752", "resources": {"wall_seconds": 0.10865619592368603, "cpu_seconds": 0.070336, "cpu_core_hours": 1.9537777777777777e-05, "peak_rss_bytes": 20496384, "disk_bytes": 73717, "gpu_seconds": 0, "disk_scope": "raw payload before final_record.json and shared registry"}}

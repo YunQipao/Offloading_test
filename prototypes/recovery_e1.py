@@ -131,14 +131,22 @@ def b_actions(s):
 
 
 def b_advance(s, action, loss_ticks, durations, record=None):
+    """One unit-duration upload interval, then normalized boundary events.
+
+    State at t has processed all arrivals/CPU finishes/feedback through t,
+    and any newly ready CPU stage has already started at t. Sending now
+    occupies [t,t+1); receipt first occurs at t+1, never at send start.
+    """
     t, transport, received, stages, running, end, pending, app_pending, public = s
     tr, rx, st, pub = list(transport), list(received), list(stages), list(public)
     pending, app_pending = list(pending), list(app_pending)
     def emit(kind, **kw):
         if record is not None:
             record.append(dict(kind=kind, tick=t, **kw))
-    # The input state is already normalized at this tick. Legal action uses
-    # precisely the normalized sender observation, never private rx/stages.
+    # Policy acts on the normalized public observation at t. The evaluator
+    # alone resolves this interval's loss. Neither receiver bits nor CPU
+    # readiness change until the positive-duration upload finishes at t+1.
+    incoming = -1
     if action != -1:
         if tr[action] not in (0, 3) or t >= 12:
             raise ValueError('illegal send')
@@ -146,60 +154,61 @@ def b_advance(s, action, loss_ticks, durations, record=None):
         lost = (not recovery) and t in loss_ticks
         tr[action] = 1
         pending.append((t+2, action, 3 if lost else 2))
-        if not lost:
-            rx[action] = 1
-        emit('packet', packet=action, recovery=recovery, lost=lost, receiver_received=not lost)
-        if not lost:
-            emit('receiver_object_ready', object=action)
+        incoming = -1 if lost else action
+        emit('packet', packet=action, recovery=recovery, lost=lost,
+             start=t, finish=t+1, byte_units=1,
+             receiver_receipt_at=None if lost else t+1)
     else:
         emit('opportunity_idle' if t < 12 else 'drain_tick')
-    # New receipt may unlock a CPU stage immediately. FCFS tie at this
-    # boundary is task/stage ID. This E1 uses fixed stage-ID CPU priority.
-    if record is not None:
-        for stage in range(4):
-            if st[stage] == 0 and rx[stage] and (stage % 2 == 0 or st[stage-1] == 2):
-                if not any(e['kind'] == 'receiver_stage_ready' and e['stage'] == stage for e in record):
-                    emit('receiver_stage_ready', stage=stage)
-    if running == -1:
-        ready = [i for i in range(4) if st[i] == 0 and rx[i] and (i % 2 == 0 or st[i-1] == 2)]
-        if ready:
-            running = min(ready)
-            st[running] = 1
-            end = t + durations[running]
-            app_pending.append((t+2, running, 1))
-            emit('cpu_start', stage=running, finish=end)
+
+    # Existing CPU work runs across [t,t+1). At the next boundary it may
+    # finish, and the just-sent successful input may then arrive. Both
+    # events precede selecting the next CPU stage, so there is no extra
+    # artificial CPU gap and no use of a byte before upload completion.
     t += 1
     reward = 0
     if running != -1 and end == t:
         st[running] = 2
         app_pending.append((t+2, running, 2))
-        if record is not None:
-            record.append({'kind': 'cpu_finish', 'tick': t, 'stage': running})
+        emit('cpu_finish', stage=running)
         if running % 2:
             reward += t
         running, end = -1, -1
-        if record is not None:
-            for stage in range(4):
-                if st[stage] == 0 and rx[stage] and (stage % 2 == 0 or st[stage-1] == 2):
-                    if not any(e['kind'] == 'receiver_stage_ready' and e['stage'] == stage for e in record):
-                        record.append({'kind': 'receiver_stage_ready', 'tick': t, 'stage': stage})
+    if incoming != -1:
+        rx[incoming] = 1
+        emit('receiver_object_ready', object=incoming)
+
+    # Transport ACK/loss is still send-start+2. Application notifications
+    # always refer to the actual receiver CPU start/finish plus two ticks.
     remain = []
     for when, packet, status in pending:
         if when == t:
             tr[packet] = status
-            if record is not None:
-                record.append({'kind': 'loss' if status == 3 else 'ack', 'tick': t, 'packet': packet})
+            emit('loss' if status == 3 else 'ack', packet=packet)
         else:
             remain.append((when, packet, status))
     apps = []
     for when, stage, status in app_pending:
         if when == t:
             pub[stage] = max(pub[stage], status)
-            if record is not None:
-                record.append({'kind': 'application_feedback', 'tick': t, 'stage': stage, 'status': status})
+            emit('application_feedback', stage=stage, status=status)
         else:
             apps.append((when, stage, status))
-    return (t, tuple(tr), tuple(rx), tuple(st), running, end, tuple(sorted(remain)), tuple(sorted(apps)), tuple(pub)), reward
+
+    ready = [i for i in range(4) if st[i] == 0 and rx[i]
+             and (i % 2 == 0 or st[i-1] == 2)]
+    if record is not None:
+        for stage in ready:
+            if not any(e['kind'] == 'receiver_stage_ready' and e['stage'] == stage for e in record):
+                emit('receiver_stage_ready', stage=stage)
+    if running == -1 and ready:
+        running = min(ready)
+        st[running] = 1
+        end = t + durations[running]
+        apps.append((t+2, running, 1))
+        emit('cpu_start', stage=running, finish=end)
+    return (t, tuple(tr), tuple(rx), tuple(st), running, end,
+            tuple(sorted(remain)), tuple(sorted(apps)), tuple(pub)), reward
 
 
 def b_terminal(s):

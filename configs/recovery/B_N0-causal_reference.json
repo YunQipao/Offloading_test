@@ -1,0 +1,35 @@
+{
+  "budget_run_units": 1,
+  "cpu_limit_seconds": 30,
+  "data_files": [],
+  "data_version": "none",
+  "entry": "prototypes/recovery_e1.py",
+  "gpu": false,
+  "hypothesis_id": "B_N0",
+  "idea_id": "B2-B2",
+  "kind": "experiment",
+  "label": "B_N0-causal_reference",
+  "memory_mib": 256,
+  "payload": {
+    "case": "B_N0",
+    "cpu": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "deadlines": [
+      20,
+      20
+    ],
+    "idea": "B2-B2",
+    "loss_scenarios": [
+      []
+    ],
+    "policy": "causal_reference",
+    "realized_scenario": 0
+  },
+  "seed": 0,
+  "single_process_reviewed": true,
+  "wall_limit_seconds": 45
+}

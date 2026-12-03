@@ -100,3 +100,14 @@ Director指出的时序问题成立。我先前接受了spec的instant-receipt�
 4. **解决证据**：应先冻结并实现正时长契约：t选择发送，服务区间[t,t+1)，成功输入最早t+1可收齐和ready；CPU不能在t依赖该包执行。ACK/loss仍t+2可合法理解为交付后额外1tick反馈；应用反馈仍从实际start/finish起延迟2。同边界的完工/交付/ready/CPU选择/反馈/发送决策顺序须唯一确定；所有方法、belief transition与物理执行使用同一时序。修后source/spec/hash应重新独立静态核查，不能只改日志。
 5. **最廉价验证**：无需增加环境或seed，沿用3×4；先手算B_N0正时长应为：criticality_recovery和last_block_first发包0,1,2,3，CPU[1,2)、[2,3)、[3,4)、[4,5)，任务C=(3,5)、ΣC=8。无loss单情景reference亦应ΣC=8：首任务完成不早于3，最终任务不早于5，且该顺序达到下界。若one-step评分与app反馈规则不变，发包0,2,1,3，CPU stage0[1,2)、stage2[2,3)、stage1[3,4)、stage3[4,5)，C=(4,5)、ΣC=9。旧6/7不得用于正时长新版本验收。以上为手算条件期望，不是运行结果；修后须按最终确切事件契约再复核。
 6. **当前阶段决定**：**B：GO-EXPLORE方向保持；exact launch改为REVISE/HOLD，等待正传输时长源码/spec重审。A：原12evaluation exact launch GO保持（另受Director资源/白名单门约束）。** 这是可修复正确性缺陷，不是科学假设NO-GO；未发生运行，不增加已耗evaluation单位。仅追加本报告，未改方法、配置或raw。
+
+## 正时长修正版B精确重审——恢复有限子模型launch GO
+
+已重新逐源读取更新b_advance及其全部B调用链，并读spec正时长契约/手算段；只以AST作旧新函数比较，无实验源码import、无规划/转移调用、无测试运行。当前source SHA256 **22ea4209c095b857372acc21c05f3d8d745d52893fb7673236fd4035f5110a52**；旧版 **3f103e477ca4bab6fa72f84f3083ed3f330dec1a9be4b13421bf2e384adad2dc**。独立AST比较确认唯一变化函数是b_advance。A原批准与其已执行结果不在本次重新评价范围；本次没有读取A结果以调整B。
+
+1. **覆盖主张**：修正版允许验证正时长单包上传与有限CPU阶段/迟延反馈的联合排序子命题。限定仍为4singleton、两情景等权先验、work-conserving、固定stage-ID CPU、合法声明后选择重传、重传必成功；不能扩大到多块last-block机制、真实QUIC权限、完整rev1或现实损失分布。
+2. **剩余空间**：在同信息下比较正常恢复/criticality、one-step与精确有限belief参考。当前last_block_first与criticality_recovery的key完全相同（恢复、-criticality、ID），是singleton退化下的同一策略；四方法是4次evaluation但只有3条不同决策规则，必须直接披露，不能当两份独立机制证据或性能样本。相等结果不是新发现，也不应促使临时调方法制造差异。
+3. **技术/模型缺陷**：前述未完成上传先CPU的问题已修复。send动作只设transport in-flight并暂存incoming，不改变rx；时间先从t推进t+1，再处理旧CPU完工和成功包receipt、到期反馈，最后在t+1按实际ready选择CPU。因而依赖该包的CPU不可能早于t+1启动；已具备输入的CPU在前驱完工边界可立即续接，无额外空闲tick。ACK/loss仍t+2，start/finish app通知分别实际事件+2。没有发现新增数学/信息隔离阻断。
+4. **解决证据**：b_advance中receive日志、CPU起止、reward与状态均用边界后时间；reward仅奇数stage完成加tick，仍累计实际ΣC。receipt仅在私有rx；发送策略仍收到sanitize public tuple且不含realized_scenario；belief仍从共同先验/自身历史推演，按observations分组后共享action。具体反泄漏检查：D2 send@0后t=1，无loss与loss分支分别可有receiver CPU已启动/未启动，但transport都in-flight且app消息都未到；该时刻必须同动作，当前grouping满足。D1 send@1后t=2也仍须共享动作，直到t=3 transport ACK/loss区分才可分叉。旧版信息隔离论证保留，正时长改动不读取future真实状态。
+5. **最廉价验证**：独立重推B_N0：criticality及其singleton相同last-block按0,1,2,3发送，收包1,2,3,4，stage CPU依次[1,2)、[2,3)、[3,4)、[4,5)，C=(3,5)、ΣC=8；reference的任何可行解首任务≥3、末任务≥5，下界8且该顺序达到，prior expected与realized均应8。one-step在t=1尚无前驱完工反馈，优先新的stage2对象；t=2选择packet1，顺序0,2,1,3，C=(4,5)、ΣC=9。全部miss0；public completion horizon7、CPU service4、idle3、4成功唯一byte、4attempt、0retransmission，12slot=4sent+8unused。以上皆独立手算，无执行。维持原12evaluation、state/transition/CPU实报，cap/timeout失败照记PARTIAL，不增seed重试。
+6. **当前阶段决定**：**B：GO-EXPLORE / exact launch GO恢复，仅限22ea4209…源码与已冻结payload的正时长子模型。** 它取代上一节B REVISE/HOLD，不能授权任何旧instant-receipt源码执行B。Director仍须核实staged exact hash、wrapper attestation/最终config hashes、资源preflight/queue/预算后启动；本报告不替代工程执行许可。若实际输出不满足8/9或容量/观测手算，先工程REVISE暂停效果解释，不判假设失败。
