@@ -1,0 +1,33 @@
+{
+  "run_id": "PREP-0001-missing-runner",
+  "kind": "infrastructure_preparation",
+  "idea_id": "INFRA",
+  "hypothesis_id": "INFRA-GUARDS-1",
+  "status": "PREPARATION_FAILED",
+  "budget_run_units": 1,
+  "seed": null,
+  "data_version": "none",
+  "code_hash": null,
+  "git_commit": "not_applicable_runner_not_deployed",
+  "config_hash": null,
+  "command": ".venv/bin/python scripts/run_experiment.py configs/infra_smoke.json",
+  "occurred_at_utc": null,
+  "time_bound_utc": [
+    "2026-12-03T13:07:16Z",
+    "2026-12-03T13:16:15Z"
+  ],
+  "exit_code": 2,
+  "failure_reason": "runner script not yet deployed after initial rsync transfer failed",
+  "observed_tool_session": 96861,
+  "observed_output": ".venv/bin/python: can't open file '/luot/luotao/Offloading_TMC_Research/scripts/run_experiment.py': [Errno 2] No such file or directory",
+  "resources": {
+    "cpu_seconds": null,
+    "cpu_budget_reservation_seconds": 10,
+    "cpu_measurement": "UNAVAILABLE; 10 seconds is conservative budget reservation, not actual CPU or a proved upper bound",
+    "wall_seconds": null,
+    "peak_rss_bytes": null,
+    "gpu_seconds": 0
+  },
+  "raw_path": "logs/preparation_failure_0001.json",
+  "accounting_note": "No experiment child or simulation executed; count one failed intended invocation conservatively. Ten controlled experiment launches remain unchanged."
+}

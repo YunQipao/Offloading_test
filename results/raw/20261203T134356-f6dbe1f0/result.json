@@ -1,0 +1,7268 @@
+{
+  "checks": [
+    {
+      "index": 0,
+      "name": "single_pipeline",
+      "passed": true
+    },
+    {
+      "index": 1,
+      "name": "<lambda>",
+      "passed": true
+    },
+    {
+      "index": 2,
+      "name": "<lambda>",
+      "passed": true
+    },
+    {
+      "index": 3,
+      "name": "packet_nonpreemption",
+      "passed": true
+    },
+    {
+      "index": 4,
+      "name": "natural_completion_tie",
+      "passed": true
+    },
+    {
+      "index": 5,
+      "name": "local_queue_orders",
+      "passed": true
+    },
+    {
+      "index": 6,
+      "name": "two_finite_workers",
+      "passed": true
+    },
+    {
+      "index": 7,
+      "name": "same_time_supersession",
+      "passed": true
+    },
+    {
+      "index": 8,
+      "name": "frozen_model_cases",
+      "passed": true
+    },
+    {
+      "index": 9,
+      "name": "propagation_and_queued_cancel",
+      "passed": true
+    },
+    {
+      "index": 10,
+      "name": "reverse_id_tie",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    {
+      "check": 0,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 4,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 1,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 1,
+        "result_bytes": 1,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 7,
+            "id": "a",
+            "node": 0,
+            "stream": "a",
+            "upload_bytes": 2,
+            "work": 2
+          }
+        ],
+        "up_propagation": 1,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 4,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 1,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 1,
+          "result_bytes": 1,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 7,
+              "id": "a",
+              "node": 0,
+              "stream": "a",
+              "upload_bytes": 2,
+              "work": 2
+            }
+          ],
+          "up_propagation": 1,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 7,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 0,
+            "stale_before_notice": 0,
+            "useful_running": 2
+          },
+          "cpu_idle": 5,
+          "cpu_residual": 0,
+          "horizon": 7,
+          "link_sent_bytes": {
+            "down": 1,
+            "up": 2
+          },
+          "link_service_bytes": {
+            "down": 1,
+            "up": 2
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "bytes": 1,
+            "event": "packet_start",
+            "kind": "data",
+            "link": "up",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "bytes": 1,
+            "event": "packet_done",
+            "kind": "data",
+            "link": "up",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "bytes": 1,
+            "event": "packet_start",
+            "kind": "data",
+            "link": "up",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "bytes": 1,
+            "event": "packet_done",
+            "kind": "data",
+            "link": "up",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 3
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 3
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "a",
+            "time": 5
+          },
+          {
+            "event": "cpu_done",
+            "task": "a",
+            "time": 5
+          },
+          {
+            "bytes": 1,
+            "event": "packet_start",
+            "kind": "result",
+            "link": "down",
+            "task": "a",
+            "time": 5
+          },
+          {
+            "bytes": 1,
+            "event": "packet_done",
+            "kind": "result",
+            "link": "down",
+            "task": "a",
+            "time": 6
+          },
+          {
+            "event": "delivery",
+            "task": "a",
+            "time": 7,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [],
+            "end": 1,
+            "links": {
+              "up": {
+                "kind": "data",
+                "message": 0,
+                "task": "a"
+              }
+            },
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 2,
+            "links": {
+              "up": {
+                "kind": "data",
+                "message": 0,
+                "task": "a"
+              }
+            },
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 3,
+            "links": {},
+            "start": 2,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 5,
+            "links": {},
+            "start": 3,
+            "storage": {
+              "input_bytes": 2,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 6,
+            "links": {
+              "down": {
+                "kind": "result",
+                "message": 1,
+                "task": "a"
+              }
+            },
+            "start": 5,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 1
+            }
+          },
+          {
+            "cpu": [],
+            "end": 7,
+            "links": {},
+            "start": 6,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 1
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 2,
+            "task": "a",
+            "total": 2
+          },
+          {
+            "index": 1,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 1,
+            "task": "a",
+            "total": 1
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 7,
+            "delivered_at": 7,
+            "downloaded": 1,
+            "executed": 2,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 3,
+            "released_at": 5,
+            "start_at": 3,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "a",
+            "upload_bytes": 2,
+            "uploaded": 2,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 2
+          }
+        ],
+        "totals": {
+          "cpu_busy": 2,
+          "cpu_cleanup": 0,
+          "cpu_execution": 2,
+          "downlink_bytes": 1,
+          "generated": 1,
+          "uplink_bytes": 2,
+          "useful_deliveries": 1
+        }
+      }
+    },
+    {
+      "check": 1,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 4,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "a",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 10
+          },
+          {
+            "arrival": 1,
+            "deadline": 100,
+            "id": "b",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 4,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "a",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 10
+            },
+            {
+              "arrival": 1,
+              "deadline": 100,
+              "id": "b",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 100,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 2,
+            "known_stale_drain": 3,
+            "stale_before_notice": 0,
+            "useful_running": 2
+          },
+          "cpu_idle": 93,
+          "cpu_residual": 0,
+          "horizon": 100,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "by": "b",
+            "event": "superseded",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "cancel_known",
+            "reason": "message",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "safe_stop",
+            "task": "a",
+            "time": 4
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "cancelled",
+            "task": "a",
+            "time": 6
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "b",
+            "time": 6
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "b",
+            "time": 7
+          },
+          {
+            "event": "cpu_done",
+            "task": "b",
+            "time": 7
+          },
+          {
+            "event": "delivery",
+            "task": "b",
+            "time": 7,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 1,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "known_stale_drain",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 4,
+            "links": {},
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "cleanup",
+                "node": 0,
+                "phase": "cleanup",
+                "task": "a"
+              }
+            ],
+            "end": 6,
+            "links": {},
+            "start": 4,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "b"
+              }
+            ],
+            "end": 7,
+            "links": {},
+            "start": 6,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 100,
+            "links": {},
+            "start": 7,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "cancel",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 2,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": true,
+            "cleanup": 2,
+            "deadline": 100,
+            "delivered_at": null,
+            "downloaded": 0,
+            "executed": 4,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 6,
+            "start_at": 0,
+            "state": "cancelled",
+            "stop_at": 4,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": false,
+            "valid": false,
+            "work": 10
+          },
+          {
+            "arrival": 1,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 7,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 1,
+            "released_at": 7,
+            "start_at": 6,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 7,
+          "cpu_cleanup": 2,
+          "cpu_execution": 5,
+          "downlink_bytes": 0,
+          "generated": 2,
+          "uplink_bytes": 0,
+          "useful_deliveries": 1
+        }
+      }
+    },
+    {
+      "check": 1,
+      "implementation": "independent_integer_cpu",
+      "options": {
+        "instant": false
+      },
+      "passed_execution": true,
+      "result": {
+        "a": {
+          "cancel": [
+            1
+          ],
+          "cleaned": 2,
+          "deadline": 100,
+          "executed": 4,
+          "id": "a",
+          "index": 0,
+          "known_cancel": true,
+          "node": 0,
+          "ready": 0,
+          "release": 6,
+          "start": 0,
+          "state": "cancelled",
+          "tick_intervals": [
+            {
+              "end": 1,
+              "phase": "running",
+              "start": 0
+            },
+            {
+              "end": 2,
+              "phase": "running",
+              "start": 1
+            },
+            {
+              "end": 3,
+              "phase": "running",
+              "start": 2
+            },
+            {
+              "end": 4,
+              "phase": "running",
+              "start": 3
+            },
+            {
+              "end": 5,
+              "phase": "cleanup",
+              "start": 4
+            },
+            {
+              "end": 6,
+              "phase": "cleanup",
+              "start": 5
+            }
+          ],
+          "work": 10
+        },
+        "b": {
+          "cleaned": 0,
+          "deadline": 100,
+          "executed": 1,
+          "id": "b",
+          "index": 1,
+          "known_cancel": false,
+          "node": 0,
+          "ready": 1,
+          "release": 7,
+          "start": 6,
+          "state": "complete",
+          "tick_intervals": [
+            {
+              "end": 7,
+              "phase": "running",
+              "start": 6
+            }
+          ],
+          "work": 1
+        }
+      },
+      "tasks": [
+        {
+          "cancel": [
+            1
+          ],
+          "deadline": 100,
+          "id": "a",
+          "node": 0,
+          "ready": 0,
+          "work": 10
+        },
+        {
+          "deadline": 100,
+          "id": "b",
+          "node": 0,
+          "ready": 1,
+          "work": 1
+        }
+      ]
+    },
+    {
+      "check": 2,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 4,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "instant_release",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "a",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 10
+          },
+          {
+            "arrival": 1,
+            "deadline": 100,
+            "id": "b",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 4,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "instant_release",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "a",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 10
+            },
+            {
+              "arrival": 1,
+              "deadline": 100,
+              "id": "b",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 100,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 0,
+            "stale_before_notice": 0,
+            "useful_running": 2
+          },
+          "cpu_idle": 98,
+          "cpu_residual": 0,
+          "horizon": 100,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "by": "b",
+            "event": "superseded",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "cancel_known",
+            "reason": "message",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "safe_stop",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "cancelled",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "cpu_done",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "delivery",
+            "task": "b",
+            "time": 2,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 1,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "b"
+              }
+            ],
+            "end": 2,
+            "links": {},
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 100,
+            "links": {},
+            "start": 2,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "cancel",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 2,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": true,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": null,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 1,
+            "start_at": 0,
+            "state": "cancelled",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": false,
+            "valid": false,
+            "work": 10
+          },
+          {
+            "arrival": 1,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 2,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 1,
+            "released_at": 2,
+            "start_at": 1,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 2,
+          "cpu_cleanup": 0,
+          "cpu_execution": 2,
+          "downlink_bytes": 0,
+          "generated": 2,
+          "uplink_bytes": 0,
+          "useful_deliveries": 1
+        }
+      }
+    },
+    {
+      "check": 2,
+      "implementation": "independent_integer_cpu",
+      "options": {
+        "instant": true
+      },
+      "passed_execution": true,
+      "result": {
+        "a": {
+          "cancel": [
+            1
+          ],
+          "cleaned": 0,
+          "deadline": 100,
+          "executed": 1,
+          "id": "a",
+          "index": 0,
+          "known_cancel": true,
+          "node": 0,
+          "ready": 0,
+          "release": 1,
+          "start": 0,
+          "state": "cancelled",
+          "tick_intervals": [
+            {
+              "end": 1,
+              "phase": "running",
+              "start": 0
+            }
+          ],
+          "work": 10
+        },
+        "b": {
+          "cleaned": 0,
+          "deadline": 100,
+          "executed": 1,
+          "id": "b",
+          "index": 1,
+          "known_cancel": false,
+          "node": 0,
+          "ready": 1,
+          "release": 2,
+          "start": 1,
+          "state": "complete",
+          "tick_intervals": [
+            {
+              "end": 2,
+              "phase": "running",
+              "start": 1
+            }
+          ],
+          "work": 1
+        }
+      },
+      "tasks": [
+        {
+          "cancel": [
+            1
+          ],
+          "deadline": 100,
+          "id": "a",
+          "node": 0,
+          "ready": 0,
+          "work": 10
+        },
+        {
+          "deadline": 100,
+          "id": "b",
+          "node": 0,
+          "ready": 1,
+          "work": 1
+        }
+      ]
+    },
+    {
+      "check": 3,
+      "config": {
+        "cancel_bytes": 1,
+        "checkpoint_period": 4,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 4,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "a",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 4,
+            "work": 10
+          },
+          {
+            "arrival": 1,
+            "deadline": 100,
+            "id": "b",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 1,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 1,
+          "checkpoint_period": 4,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 4,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "a",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 4,
+              "work": 10
+            },
+            {
+              "arrival": 1,
+              "deadline": 100,
+              "id": "b",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 1,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 100,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 2,
+            "known_stale_drain": 3,
+            "stale_before_notice": 1,
+            "useful_running": 1
+          },
+          "cpu_idle": 93,
+          "cpu_residual": 0,
+          "horizon": 100,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 6
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 6
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "bytes": 4,
+            "event": "packet_start",
+            "kind": "data",
+            "link": "up",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "by": "b",
+            "event": "superseded",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "bytes": 4,
+            "event": "packet_done",
+            "kind": "data",
+            "link": "up",
+            "task": "a",
+            "time": 4
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 4
+          },
+          {
+            "bytes": 1,
+            "event": "packet_start",
+            "kind": "cancel",
+            "link": "up",
+            "task": "a",
+            "time": 4
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 4
+          },
+          {
+            "bytes": 1,
+            "event": "packet_done",
+            "kind": "cancel",
+            "link": "up",
+            "task": "a",
+            "time": 5
+          },
+          {
+            "event": "cancel_known",
+            "reason": "message",
+            "task": "a",
+            "time": 5
+          },
+          {
+            "bytes": 1,
+            "event": "packet_start",
+            "kind": "data",
+            "link": "up",
+            "task": "b",
+            "time": 5
+          },
+          {
+            "bytes": 1,
+            "event": "packet_done",
+            "kind": "data",
+            "link": "up",
+            "task": "b",
+            "time": 6
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 6
+          },
+          {
+            "event": "safe_stop",
+            "task": "a",
+            "time": 8
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "cancelled",
+            "task": "a",
+            "time": 10
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "b",
+            "time": 10
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "b",
+            "time": 11
+          },
+          {
+            "event": "cpu_done",
+            "task": "b",
+            "time": 11
+          },
+          {
+            "event": "delivery",
+            "task": "b",
+            "time": 11,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [],
+            "end": 1,
+            "links": {
+              "up": {
+                "kind": "data",
+                "message": 0,
+                "task": "a"
+              }
+            },
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 4,
+            "links": {
+              "up": {
+                "kind": "data",
+                "message": 0,
+                "task": "a"
+              }
+            },
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "stale_before_notice",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 5,
+            "links": {
+              "up": {
+                "kind": "cancel",
+                "message": 1,
+                "task": "a"
+              }
+            },
+            "start": 4,
+            "storage": {
+              "input_bytes": 4,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "known_stale_drain",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 6,
+            "links": {
+              "up": {
+                "kind": "data",
+                "message": 2,
+                "task": "b"
+              }
+            },
+            "start": 5,
+            "storage": {
+              "input_bytes": 4,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "known_stale_drain",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 8,
+            "links": {},
+            "start": 6,
+            "storage": {
+              "input_bytes": 5,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "cleanup",
+                "node": 0,
+                "phase": "cleanup",
+                "task": "a"
+              }
+            ],
+            "end": 10,
+            "links": {},
+            "start": 8,
+            "storage": {
+              "input_bytes": 5,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "b"
+              }
+            ],
+            "end": 11,
+            "links": {},
+            "start": 10,
+            "storage": {
+              "input_bytes": 1,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 100,
+            "links": {},
+            "start": 11,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 4,
+            "task": "a",
+            "total": 4
+          },
+          {
+            "index": 1,
+            "kind": "cancel",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 1,
+            "task": "a",
+            "total": 1
+          },
+          {
+            "index": 2,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 1,
+            "task": "b",
+            "total": 1
+          },
+          {
+            "index": 3,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": true,
+            "cleanup": 2,
+            "deadline": 100,
+            "delivered_at": null,
+            "downloaded": 0,
+            "executed": 4,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 4,
+            "released_at": 10,
+            "start_at": 4,
+            "state": "cancelled",
+            "stop_at": 8,
+            "stream": "s",
+            "upload_bytes": 4,
+            "uploaded": 4,
+            "useful_delivery": false,
+            "valid": false,
+            "work": 10
+          },
+          {
+            "arrival": 1,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 11,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 6,
+            "released_at": 11,
+            "start_at": 10,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 1,
+            "uploaded": 1,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 7,
+          "cpu_cleanup": 2,
+          "cpu_execution": 5,
+          "downlink_bytes": 0,
+          "generated": 2,
+          "uplink_bytes": 6,
+          "useful_deliveries": 1
+        }
+      }
+    },
+    {
+      "check": 4,
+      "config": {
+        "cancel_bytes": 1,
+        "checkpoint_period": 4,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "a",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 2
+          },
+          {
+            "arrival": 1,
+            "deadline": 100,
+            "id": "b",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 1,
+          "checkpoint_period": 4,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "a",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 2
+            },
+            {
+              "arrival": 1,
+              "deadline": 100,
+              "id": "b",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 100,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 0,
+            "stale_before_notice": 1,
+            "useful_running": 2
+          },
+          "cpu_idle": 97,
+          "cpu_residual": 0,
+          "horizon": 100,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 1
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 1
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "by": "b",
+            "event": "superseded",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "bytes": 1,
+            "event": "packet_start",
+            "kind": "cancel",
+            "link": "up",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "cpu_done",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "bytes": 1,
+            "event": "packet_done",
+            "kind": "cancel",
+            "link": "up",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "cancel_known",
+            "reason": "message",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "result_discard",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "b",
+            "time": 3
+          },
+          {
+            "event": "cpu_done",
+            "task": "b",
+            "time": 3
+          },
+          {
+            "event": "delivery",
+            "task": "b",
+            "time": 3,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 1,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "stale_before_notice",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 2,
+            "links": {
+              "up": {
+                "kind": "cancel",
+                "message": 1,
+                "task": "a"
+              }
+            },
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "b"
+              }
+            ],
+            "end": 3,
+            "links": {},
+            "start": 2,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 100,
+            "links": {},
+            "start": 3,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "cancel",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 1,
+            "task": "a",
+            "total": 1
+          },
+          {
+            "index": 2,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 4,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": true,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": null,
+            "downloaded": 0,
+            "executed": 2,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 2,
+            "start_at": 0,
+            "state": "discarded",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": false,
+            "valid": false,
+            "work": 2
+          },
+          {
+            "arrival": 1,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 3,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 1,
+            "released_at": 3,
+            "start_at": 2,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 3,
+          "cpu_cleanup": 0,
+          "cpu_execution": 3,
+          "downlink_bytes": 0,
+          "generated": 2,
+          "uplink_bytes": 1,
+          "useful_deliveries": 1
+        }
+      }
+    },
+    {
+      "check": 5,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 4,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "a",
+            "node": 0,
+            "stream": "a",
+            "upload_bytes": 0,
+            "work": 5
+          },
+          {
+            "arrival": 1,
+            "deadline": 30,
+            "id": "b",
+            "node": 0,
+            "stream": "b",
+            "upload_bytes": 0,
+            "work": 2
+          },
+          {
+            "arrival": 2,
+            "deadline": 20,
+            "id": "c",
+            "node": 0,
+            "stream": "c",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 4,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "a",
+              "node": 0,
+              "stream": "a",
+              "upload_bytes": 0,
+              "work": 5
+            },
+            {
+              "arrival": 1,
+              "deadline": 30,
+              "id": "b",
+              "node": 0,
+              "stream": "b",
+              "upload_bytes": 0,
+              "work": 2
+            },
+            {
+              "arrival": 2,
+              "deadline": 20,
+              "id": "c",
+              "node": 0,
+              "stream": "c",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 100,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 0,
+            "stale_before_notice": 0,
+            "useful_running": 8
+          },
+          "cpu_idle": 92,
+          "cpu_residual": 0,
+          "horizon": 100,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "source",
+            "task": "c",
+            "time": 2
+          },
+          {
+            "event": "upload_arrive",
+            "task": "c",
+            "time": 2
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "a",
+            "time": 5
+          },
+          {
+            "event": "cpu_done",
+            "task": "a",
+            "time": 5
+          },
+          {
+            "event": "delivery",
+            "task": "a",
+            "time": 5,
+            "useful": true
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "b",
+            "time": 5
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "b",
+            "time": 7
+          },
+          {
+            "event": "cpu_done",
+            "task": "b",
+            "time": 7
+          },
+          {
+            "event": "delivery",
+            "task": "b",
+            "time": 7,
+            "useful": true
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "c",
+            "time": 7
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "c",
+            "time": 8
+          },
+          {
+            "event": "cpu_done",
+            "task": "c",
+            "time": 8
+          },
+          {
+            "event": "delivery",
+            "task": "c",
+            "time": 8,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 1,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 2,
+            "links": {},
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 5,
+            "links": {},
+            "start": 2,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "b"
+              }
+            ],
+            "end": 7,
+            "links": {},
+            "start": 5,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "c"
+              }
+            ],
+            "end": 8,
+            "links": {},
+            "start": 7,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 20,
+            "links": {},
+            "start": 8,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 30,
+            "links": {},
+            "start": 20,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 100,
+            "links": {},
+            "start": 30,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 2,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "c",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 4,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 5,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "c",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 5,
+            "downloaded": 0,
+            "executed": 5,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 5,
+            "start_at": 0,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "a",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 5
+          },
+          {
+            "arrival": 1,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 30,
+            "delivered_at": 7,
+            "downloaded": 0,
+            "executed": 2,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 1,
+            "released_at": 7,
+            "start_at": 5,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "b",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 2
+          },
+          {
+            "arrival": 2,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 20,
+            "delivered_at": 8,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "c",
+            "index": 2,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 2,
+            "released_at": 8,
+            "start_at": 7,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "c",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 8,
+          "cpu_cleanup": 0,
+          "cpu_execution": 8,
+          "downlink_bytes": 0,
+          "generated": 3,
+          "uplink_bytes": 0,
+          "useful_deliveries": 3
+        }
+      }
+    },
+    {
+      "check": 5,
+      "implementation": "independent_integer_cpu",
+      "options": {
+        "discipline": "fcfs"
+      },
+      "passed_execution": true,
+      "result": {
+        "a": {
+          "cleaned": 0,
+          "deadline": 100,
+          "executed": 5,
+          "id": "a",
+          "index": 0,
+          "known_cancel": false,
+          "node": 0,
+          "ready": 0,
+          "release": 5,
+          "start": 0,
+          "state": "complete",
+          "tick_intervals": [
+            {
+              "end": 1,
+              "phase": "running",
+              "start": 0
+            },
+            {
+              "end": 2,
+              "phase": "running",
+              "start": 1
+            },
+            {
+              "end": 3,
+              "phase": "running",
+              "start": 2
+            },
+            {
+              "end": 4,
+              "phase": "running",
+              "start": 3
+            },
+            {
+              "end": 5,
+              "phase": "running",
+              "start": 4
+            }
+          ],
+          "work": 5
+        },
+        "b": {
+          "cleaned": 0,
+          "deadline": 30,
+          "executed": 2,
+          "id": "b",
+          "index": 1,
+          "known_cancel": false,
+          "node": 0,
+          "ready": 1,
+          "release": 7,
+          "start": 5,
+          "state": "complete",
+          "tick_intervals": [
+            {
+              "end": 6,
+              "phase": "running",
+              "start": 5
+            },
+            {
+              "end": 7,
+              "phase": "running",
+              "start": 6
+            }
+          ],
+          "work": 2
+        },
+        "c": {
+          "cleaned": 0,
+          "deadline": 20,
+          "executed": 1,
+          "id": "c",
+          "index": 2,
+          "known_cancel": false,
+          "node": 0,
+          "ready": 2,
+          "release": 8,
+          "start": 7,
+          "state": "complete",
+          "tick_intervals": [
+            {
+              "end": 8,
+              "phase": "running",
+              "start": 7
+            }
+          ],
+          "work": 1
+        }
+      },
+      "tasks": [
+        {
+          "deadline": 100,
+          "id": "a",
+          "node": 0,
+          "ready": 0,
+          "work": 5
+        },
+        {
+          "deadline": 30,
+          "id": "b",
+          "node": 0,
+          "ready": 1,
+          "work": 2
+        },
+        {
+          "deadline": 20,
+          "id": "c",
+          "node": 0,
+          "ready": 2,
+          "work": 1
+        }
+      ]
+    },
+    {
+      "check": 5,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 4,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "edf",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "a",
+            "node": 0,
+            "stream": "a",
+            "upload_bytes": 0,
+            "work": 5
+          },
+          {
+            "arrival": 1,
+            "deadline": 30,
+            "id": "b",
+            "node": 0,
+            "stream": "b",
+            "upload_bytes": 0,
+            "work": 2
+          },
+          {
+            "arrival": 2,
+            "deadline": 20,
+            "id": "c",
+            "node": 0,
+            "stream": "c",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 4,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "edf",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "a",
+              "node": 0,
+              "stream": "a",
+              "upload_bytes": 0,
+              "work": 5
+            },
+            {
+              "arrival": 1,
+              "deadline": 30,
+              "id": "b",
+              "node": 0,
+              "stream": "b",
+              "upload_bytes": 0,
+              "work": 2
+            },
+            {
+              "arrival": 2,
+              "deadline": 20,
+              "id": "c",
+              "node": 0,
+              "stream": "c",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 100,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 0,
+            "stale_before_notice": 0,
+            "useful_running": 8
+          },
+          "cpu_idle": 92,
+          "cpu_residual": 0,
+          "horizon": 100,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "source",
+            "task": "c",
+            "time": 2
+          },
+          {
+            "event": "upload_arrive",
+            "task": "c",
+            "time": 2
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "a",
+            "time": 5
+          },
+          {
+            "event": "cpu_done",
+            "task": "a",
+            "time": 5
+          },
+          {
+            "event": "delivery",
+            "task": "a",
+            "time": 5,
+            "useful": true
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "c",
+            "time": 5
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "c",
+            "time": 6
+          },
+          {
+            "event": "cpu_done",
+            "task": "c",
+            "time": 6
+          },
+          {
+            "event": "delivery",
+            "task": "c",
+            "time": 6,
+            "useful": true
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "b",
+            "time": 6
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "b",
+            "time": 8
+          },
+          {
+            "event": "cpu_done",
+            "task": "b",
+            "time": 8
+          },
+          {
+            "event": "delivery",
+            "task": "b",
+            "time": 8,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 1,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 2,
+            "links": {},
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 5,
+            "links": {},
+            "start": 2,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "c"
+              }
+            ],
+            "end": 6,
+            "links": {},
+            "start": 5,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "b"
+              }
+            ],
+            "end": 8,
+            "links": {},
+            "start": 6,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 20,
+            "links": {},
+            "start": 8,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 30,
+            "links": {},
+            "start": 20,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 100,
+            "links": {},
+            "start": 30,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 2,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "c",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 4,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "c",
+            "total": 0
+          },
+          {
+            "index": 5,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 5,
+            "downloaded": 0,
+            "executed": 5,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 5,
+            "start_at": 0,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "a",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 5
+          },
+          {
+            "arrival": 1,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 30,
+            "delivered_at": 8,
+            "downloaded": 0,
+            "executed": 2,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 1,
+            "released_at": 8,
+            "start_at": 6,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "b",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 2
+          },
+          {
+            "arrival": 2,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 20,
+            "delivered_at": 6,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "c",
+            "index": 2,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 2,
+            "released_at": 6,
+            "start_at": 5,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "c",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 8,
+          "cpu_cleanup": 0,
+          "cpu_execution": 8,
+          "downlink_bytes": 0,
+          "generated": 3,
+          "uplink_bytes": 0,
+          "useful_deliveries": 3
+        }
+      }
+    },
+    {
+      "check": 5,
+      "implementation": "independent_integer_cpu",
+      "options": {
+        "discipline": "edf"
+      },
+      "passed_execution": true,
+      "result": {
+        "a": {
+          "cleaned": 0,
+          "deadline": 100,
+          "executed": 5,
+          "id": "a",
+          "index": 0,
+          "known_cancel": false,
+          "node": 0,
+          "ready": 0,
+          "release": 5,
+          "start": 0,
+          "state": "complete",
+          "tick_intervals": [
+            {
+              "end": 1,
+              "phase": "running",
+              "start": 0
+            },
+            {
+              "end": 2,
+              "phase": "running",
+              "start": 1
+            },
+            {
+              "end": 3,
+              "phase": "running",
+              "start": 2
+            },
+            {
+              "end": 4,
+              "phase": "running",
+              "start": 3
+            },
+            {
+              "end": 5,
+              "phase": "running",
+              "start": 4
+            }
+          ],
+          "work": 5
+        },
+        "b": {
+          "cleaned": 0,
+          "deadline": 30,
+          "executed": 2,
+          "id": "b",
+          "index": 1,
+          "known_cancel": false,
+          "node": 0,
+          "ready": 1,
+          "release": 8,
+          "start": 6,
+          "state": "complete",
+          "tick_intervals": [
+            {
+              "end": 7,
+              "phase": "running",
+              "start": 6
+            },
+            {
+              "end": 8,
+              "phase": "running",
+              "start": 7
+            }
+          ],
+          "work": 2
+        },
+        "c": {
+          "cleaned": 0,
+          "deadline": 20,
+          "executed": 1,
+          "id": "c",
+          "index": 2,
+          "known_cancel": false,
+          "node": 0,
+          "ready": 2,
+          "release": 6,
+          "start": 5,
+          "state": "complete",
+          "tick_intervals": [
+            {
+              "end": 6,
+              "phase": "running",
+              "start": 5
+            }
+          ],
+          "work": 1
+        }
+      },
+      "tasks": [
+        {
+          "deadline": 100,
+          "id": "a",
+          "node": 0,
+          "ready": 0,
+          "work": 5
+        },
+        {
+          "deadline": 30,
+          "id": "b",
+          "node": 0,
+          "ready": 1,
+          "work": 2
+        },
+        {
+          "deadline": 20,
+          "id": "c",
+          "node": 0,
+          "ready": 2,
+          "work": 1
+        }
+      ]
+    },
+    {
+      "check": 6,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 4,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 2,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "a",
+            "node": 0,
+            "stream": "a",
+            "upload_bytes": 0,
+            "work": 3
+          },
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "b",
+            "node": 1,
+            "stream": "b",
+            "upload_bytes": 0,
+            "work": 4
+          },
+          {
+            "arrival": 1,
+            "deadline": 100,
+            "id": "c",
+            "node": 0,
+            "stream": "c",
+            "upload_bytes": 0,
+            "work": 2
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 4,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 2,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "a",
+              "node": 0,
+              "stream": "a",
+              "upload_bytes": 0,
+              "work": 3
+            },
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "b",
+              "node": 1,
+              "stream": "b",
+              "upload_bytes": 0,
+              "work": 4
+            },
+            {
+              "arrival": 1,
+              "deadline": 100,
+              "id": "c",
+              "node": 0,
+              "stream": "c",
+              "upload_bytes": 0,
+              "work": 2
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 200,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 0,
+            "stale_before_notice": 0,
+            "useful_running": 9
+          },
+          "cpu_idle": 191,
+          "cpu_residual": 0,
+          "horizon": 100,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 1,
+            "task": "b",
+            "time": 0
+          },
+          {
+            "event": "source",
+            "task": "c",
+            "time": 1
+          },
+          {
+            "event": "upload_arrive",
+            "task": "c",
+            "time": 1
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "a",
+            "time": 3
+          },
+          {
+            "event": "cpu_done",
+            "task": "a",
+            "time": 3
+          },
+          {
+            "event": "delivery",
+            "task": "a",
+            "time": 3,
+            "useful": true
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "c",
+            "time": 3
+          },
+          {
+            "event": "release",
+            "node": 1,
+            "reason": "result",
+            "task": "b",
+            "time": 4
+          },
+          {
+            "event": "cpu_done",
+            "task": "b",
+            "time": 4
+          },
+          {
+            "event": "delivery",
+            "task": "b",
+            "time": 4,
+            "useful": true
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "c",
+            "time": 5
+          },
+          {
+            "event": "cpu_done",
+            "task": "c",
+            "time": 5
+          },
+          {
+            "event": "delivery",
+            "task": "c",
+            "time": 5,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              },
+              {
+                "category": "useful_running",
+                "node": 1,
+                "phase": "running",
+                "task": "b"
+              }
+            ],
+            "end": 1,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              },
+              {
+                "category": "useful_running",
+                "node": 1,
+                "phase": "running",
+                "task": "b"
+              }
+            ],
+            "end": 3,
+            "links": {},
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "c"
+              },
+              {
+                "category": "useful_running",
+                "node": 1,
+                "phase": "running",
+                "task": "b"
+              }
+            ],
+            "end": 4,
+            "links": {},
+            "start": 3,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "c"
+              }
+            ],
+            "end": 5,
+            "links": {},
+            "start": 4,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 100,
+            "links": {},
+            "start": 5,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 2,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "c",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 4,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 5,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "c",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 3,
+            "downloaded": 0,
+            "executed": 3,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 3,
+            "start_at": 0,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "a",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 3
+          },
+          {
+            "arrival": 0,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 4,
+            "downloaded": 0,
+            "executed": 4,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 1,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 4,
+            "start_at": 0,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "b",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 4
+          },
+          {
+            "arrival": 1,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 5,
+            "downloaded": 0,
+            "executed": 2,
+            "id": "c",
+            "index": 2,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 1,
+            "released_at": 5,
+            "start_at": 3,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "c",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 2
+          }
+        ],
+        "totals": {
+          "cpu_busy": 9,
+          "cpu_cleanup": 0,
+          "cpu_execution": 9,
+          "downlink_bytes": 0,
+          "generated": 3,
+          "uplink_bytes": 0,
+          "useful_deliveries": 3
+        }
+      }
+    },
+    {
+      "check": 7,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 4,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 2,
+            "id": "a",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 2
+          },
+          {
+            "arrival": 2,
+            "deadline": 100,
+            "id": "b",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 4,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 2,
+              "id": "a",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 2
+            },
+            {
+              "arrival": 2,
+              "deadline": 100,
+              "id": "b",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 100,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 0,
+            "stale_before_notice": 0,
+            "useful_running": 3
+          },
+          "cpu_idle": 97,
+          "cpu_residual": 0,
+          "horizon": 100,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "by": "b",
+            "event": "superseded",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "cpu_done",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "cancel_known",
+            "reason": "message",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "result_discard",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "b",
+            "time": 3
+          },
+          {
+            "event": "cpu_done",
+            "task": "b",
+            "time": 3
+          },
+          {
+            "event": "delivery",
+            "task": "b",
+            "time": 3,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 2,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "b"
+              }
+            ],
+            "end": 3,
+            "links": {},
+            "start": 2,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 100,
+            "links": {},
+            "start": 3,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "cancel",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 2,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 4,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": true,
+            "cleanup": 0,
+            "deadline": 2,
+            "delivered_at": null,
+            "downloaded": 0,
+            "executed": 2,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 2,
+            "start_at": 0,
+            "state": "discarded",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": false,
+            "valid": false,
+            "work": 2
+          },
+          {
+            "arrival": 2,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 3,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 2,
+            "released_at": 3,
+            "start_at": 2,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 3,
+          "cpu_cleanup": 0,
+          "cpu_execution": 3,
+          "downlink_bytes": 0,
+          "generated": 2,
+          "uplink_bytes": 0,
+          "useful_deliveries": 1
+        }
+      }
+    },
+    {
+      "check": 8,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 3,
+        "cleanup_time": 0,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 10,
+            "id": "a",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 4
+          },
+          {
+            "arrival": 1,
+            "deadline": 3,
+            "id": "b",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 3,
+          "cleanup_time": 0,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 10,
+              "id": "a",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 4
+            },
+            {
+              "arrival": 1,
+              "deadline": 3,
+              "id": "b",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 10,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 2,
+            "stale_before_notice": 0,
+            "useful_running": 1
+          },
+          "cpu_idle": 7,
+          "cpu_residual": 0,
+          "horizon": 10,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "by": "b",
+            "event": "superseded",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "cancel_known",
+            "reason": "message",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "safe_stop",
+            "task": "a",
+            "time": 3
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "cancelled",
+            "task": "a",
+            "time": 3
+          },
+          {
+            "event": "cancel_known",
+            "reason": "deadline",
+            "task": "b",
+            "time": 3
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "cancelled",
+            "task": "b",
+            "time": 3
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 1,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "known_stale_drain",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 3,
+            "links": {},
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 10,
+            "links": {},
+            "start": 3,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "cancel",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 2,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": true,
+            "cleanup": 0,
+            "deadline": 10,
+            "delivered_at": null,
+            "downloaded": 0,
+            "executed": 3,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 3,
+            "start_at": 0,
+            "state": "cancelled",
+            "stop_at": 3,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": false,
+            "valid": false,
+            "work": 4
+          },
+          {
+            "arrival": 1,
+            "cancel_seen": true,
+            "cleanup": 0,
+            "deadline": 3,
+            "delivered_at": null,
+            "downloaded": 0,
+            "executed": 0,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 1,
+            "released_at": 3,
+            "start_at": null,
+            "state": "cancelled",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": false,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 3,
+          "cpu_cleanup": 0,
+          "cpu_execution": 3,
+          "downlink_bytes": 0,
+          "generated": 2,
+          "uplink_bytes": 0,
+          "useful_deliveries": 0
+        }
+      }
+    },
+    {
+      "check": 8,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 3,
+        "cleanup_time": 0,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "instant_release",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 10,
+            "id": "a",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 4
+          },
+          {
+            "arrival": 1,
+            "deadline": 3,
+            "id": "b",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 3,
+          "cleanup_time": 0,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "instant_release",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 10,
+              "id": "a",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 4
+            },
+            {
+              "arrival": 1,
+              "deadline": 3,
+              "id": "b",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 10,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 0,
+            "stale_before_notice": 0,
+            "useful_running": 2
+          },
+          "cpu_idle": 8,
+          "cpu_residual": 0,
+          "horizon": 10,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "by": "b",
+            "event": "superseded",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "cancel_known",
+            "reason": "message",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "safe_stop",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "cancelled",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "cpu_done",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "delivery",
+            "task": "b",
+            "time": 2,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 1,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "b"
+              }
+            ],
+            "end": 2,
+            "links": {},
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 3,
+            "links": {},
+            "start": 2,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 10,
+            "links": {},
+            "start": 3,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "cancel",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 2,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": true,
+            "cleanup": 0,
+            "deadline": 10,
+            "delivered_at": null,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 1,
+            "start_at": 0,
+            "state": "cancelled",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": false,
+            "valid": false,
+            "work": 4
+          },
+          {
+            "arrival": 1,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 3,
+            "delivered_at": 2,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 1,
+            "released_at": 2,
+            "start_at": 1,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 2,
+          "cpu_cleanup": 0,
+          "cpu_execution": 2,
+          "downlink_bytes": 0,
+          "generated": 2,
+          "uplink_bytes": 0,
+          "useful_deliveries": 1
+        }
+      }
+    },
+    {
+      "check": 8,
+      "implementation": "independent_integer_cpu",
+      "options": {
+        "cleanup": 0,
+        "quantum": 3
+      },
+      "passed_execution": true,
+      "result": {
+        "a": {
+          "cancel": [
+            1
+          ],
+          "cleaned": 0,
+          "deadline": 10,
+          "executed": 3,
+          "id": "a",
+          "index": 0,
+          "known_cancel": true,
+          "node": 0,
+          "ready": 0,
+          "release": 3,
+          "start": 0,
+          "state": "cancelled",
+          "tick_intervals": [
+            {
+              "end": 1,
+              "phase": "running",
+              "start": 0
+            },
+            {
+              "end": 2,
+              "phase": "running",
+              "start": 1
+            },
+            {
+              "end": 3,
+              "phase": "running",
+              "start": 2
+            }
+          ],
+          "work": 4
+        },
+        "b": {
+          "cleaned": 0,
+          "deadline": 3,
+          "executed": 0,
+          "id": "b",
+          "index": 1,
+          "known_cancel": true,
+          "node": 0,
+          "ready": 1,
+          "release": 3,
+          "start": null,
+          "state": "cancelled",
+          "tick_intervals": [],
+          "work": 1
+        }
+      },
+      "tasks": [
+        {
+          "cancel": [
+            1
+          ],
+          "deadline": 10,
+          "id": "a",
+          "node": 0,
+          "ready": 0,
+          "work": 4
+        },
+        {
+          "deadline": 3,
+          "id": "b",
+          "node": 0,
+          "ready": 1,
+          "work": 1
+        }
+      ]
+    },
+    {
+      "check": 8,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 3,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 10,
+            "id": "a",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 2
+          },
+          {
+            "arrival": 1,
+            "deadline": 3,
+            "id": "b",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 3,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 10,
+              "id": "a",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 2
+            },
+            {
+              "arrival": 1,
+              "deadline": 3,
+              "id": "b",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 10,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 1,
+            "stale_before_notice": 0,
+            "useful_running": 2
+          },
+          "cpu_idle": 7,
+          "cpu_residual": 0,
+          "horizon": 10,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "by": "b",
+            "event": "superseded",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "cancel_known",
+            "reason": "message",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "discarded",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "cpu_done",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "b",
+            "time": 3
+          },
+          {
+            "event": "cpu_done",
+            "task": "b",
+            "time": 3
+          },
+          {
+            "event": "delivery",
+            "task": "b",
+            "time": 3,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 1,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "known_stale_drain",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 2,
+            "links": {},
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "b"
+              }
+            ],
+            "end": 3,
+            "links": {},
+            "start": 2,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 10,
+            "links": {},
+            "start": 3,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "cancel",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 2,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": true,
+            "cleanup": 0,
+            "deadline": 10,
+            "delivered_at": null,
+            "downloaded": 0,
+            "executed": 2,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 2,
+            "start_at": 0,
+            "state": "discarded",
+            "stop_at": 3,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": false,
+            "valid": false,
+            "work": 2
+          },
+          {
+            "arrival": 1,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 3,
+            "delivered_at": 3,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 1,
+            "released_at": 3,
+            "start_at": 2,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 3,
+          "cpu_cleanup": 0,
+          "cpu_execution": 3,
+          "downlink_bytes": 0,
+          "generated": 2,
+          "uplink_bytes": 0,
+          "useful_deliveries": 1
+        }
+      }
+    },
+    {
+      "check": 9,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 1,
+        "cleanup_time": 0,
+        "control_propagation": 1,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "a",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 4
+          },
+          {
+            "arrival": 1,
+            "deadline": 3,
+            "id": "b",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 1,
+          "cleanup_time": 0,
+          "control_propagation": 1,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "a",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 4
+            },
+            {
+              "arrival": 1,
+              "deadline": 3,
+              "id": "b",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 100,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 0,
+            "stale_before_notice": 1,
+            "useful_running": 2
+          },
+          "cpu_idle": 97,
+          "cpu_residual": 0,
+          "horizon": 100,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "by": "b",
+            "event": "superseded",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "cancel_known",
+            "reason": "message",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "safe_stop",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "cancelled",
+            "task": "a",
+            "time": 2
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "b",
+            "time": 3
+          },
+          {
+            "event": "cpu_done",
+            "task": "b",
+            "time": 3
+          },
+          {
+            "event": "delivery",
+            "task": "b",
+            "time": 3,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 1,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "stale_before_notice",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 2,
+            "links": {},
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "b"
+              }
+            ],
+            "end": 3,
+            "links": {},
+            "start": 2,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 100,
+            "links": {},
+            "start": 3,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "cancel",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 2,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": true,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": null,
+            "downloaded": 0,
+            "executed": 2,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 2,
+            "start_at": 0,
+            "state": "cancelled",
+            "stop_at": 2,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": false,
+            "valid": false,
+            "work": 4
+          },
+          {
+            "arrival": 1,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 3,
+            "delivered_at": 3,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 1,
+            "released_at": 3,
+            "start_at": 2,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 3,
+          "cpu_cleanup": 0,
+          "cpu_execution": 3,
+          "downlink_bytes": 0,
+          "generated": 2,
+          "uplink_bytes": 0,
+          "useful_deliveries": 1
+        }
+      }
+    },
+    {
+      "check": 9,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 4,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 2,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "a",
+            "node": 0,
+            "stream": "a",
+            "upload_bytes": 0,
+            "work": 3
+          },
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "b",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 1,
+            "work": 1
+          },
+          {
+            "arrival": 2,
+            "deadline": 100,
+            "id": "c",
+            "node": 1,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 4,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 2,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "a",
+              "node": 0,
+              "stream": "a",
+              "upload_bytes": 0,
+              "work": 3
+            },
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "b",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 1,
+              "work": 1
+            },
+            {
+              "arrival": 2,
+              "deadline": 100,
+              "id": "c",
+              "node": 1,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 200,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 0,
+            "stale_before_notice": 0,
+            "useful_running": 4
+          },
+          "cpu_idle": 196,
+          "cpu_residual": 0,
+          "horizon": 100,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 1
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 1
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "bytes": 1,
+            "event": "packet_start",
+            "kind": "data",
+            "link": "up",
+            "task": "b",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "bytes": 1,
+            "event": "packet_done",
+            "kind": "data",
+            "link": "up",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "by": "c",
+            "event": "superseded",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "source",
+            "task": "c",
+            "time": 2
+          },
+          {
+            "event": "upload_arrive",
+            "task": "c",
+            "time": 2
+          },
+          {
+            "event": "cancel_known",
+            "reason": "message",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "cancelled",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "cpu_start",
+            "node": 1,
+            "task": "c",
+            "time": 2
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "a",
+            "time": 3
+          },
+          {
+            "event": "cpu_done",
+            "task": "a",
+            "time": 3
+          },
+          {
+            "event": "release",
+            "node": 1,
+            "reason": "result",
+            "task": "c",
+            "time": 3
+          },
+          {
+            "event": "cpu_done",
+            "task": "c",
+            "time": 3
+          },
+          {
+            "event": "delivery",
+            "task": "a",
+            "time": 3,
+            "useful": true
+          },
+          {
+            "event": "delivery",
+            "task": "c",
+            "time": 3,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 1,
+            "links": {
+              "up": {
+                "kind": "data",
+                "message": 1,
+                "task": "b"
+              }
+            },
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 2,
+            "links": {},
+            "start": 1,
+            "storage": {
+              "input_bytes": 1,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              },
+              {
+                "category": "useful_running",
+                "node": 1,
+                "phase": "running",
+                "task": "c"
+              }
+            ],
+            "end": 3,
+            "links": {},
+            "start": 2,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 100,
+            "links": {},
+            "start": 3,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 1,
+            "task": "b",
+            "total": 1
+          },
+          {
+            "index": 2,
+            "kind": "cancel",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "c",
+            "total": 0
+          },
+          {
+            "index": 4,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 5,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "c",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 3,
+            "downloaded": 0,
+            "executed": 3,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 3,
+            "start_at": 0,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "a",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 3
+          },
+          {
+            "arrival": 0,
+            "cancel_seen": true,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": null,
+            "downloaded": 0,
+            "executed": 0,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 1,
+            "released_at": 2,
+            "start_at": null,
+            "state": "cancelled",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 1,
+            "uploaded": 1,
+            "useful_delivery": false,
+            "valid": false,
+            "work": 1
+          },
+          {
+            "arrival": 2,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 3,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "c",
+            "index": 2,
+            "input_resident": false,
+            "node": 1,
+            "output_resident": false,
+            "ready_at": 2,
+            "released_at": 3,
+            "start_at": 2,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 4,
+          "cpu_cleanup": 0,
+          "cpu_execution": 4,
+          "downlink_bytes": 0,
+          "generated": 3,
+          "uplink_bytes": 1,
+          "useful_deliveries": 2
+        }
+      }
+    },
+    {
+      "check": 9,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 4,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 2,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "a",
+            "node": 0,
+            "stream": "a",
+            "upload_bytes": 0,
+            "work": 3
+          },
+          {
+            "arrival": 1,
+            "deadline": 100,
+            "id": "b",
+            "node": 0,
+            "stream": "s",
+            "upload_bytes": 1,
+            "work": 1
+          },
+          {
+            "arrival": 2,
+            "deadline": 100,
+            "id": "c",
+            "node": 1,
+            "stream": "s",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 4,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 2,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "a",
+              "node": 0,
+              "stream": "a",
+              "upload_bytes": 0,
+              "work": 3
+            },
+            {
+              "arrival": 1,
+              "deadline": 100,
+              "id": "b",
+              "node": 0,
+              "stream": "s",
+              "upload_bytes": 1,
+              "work": 1
+            },
+            {
+              "arrival": 2,
+              "deadline": 100,
+              "id": "c",
+              "node": 1,
+              "stream": "s",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 200,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 0,
+            "stale_before_notice": 0,
+            "useful_running": 4
+          },
+          "cpu_idle": 196,
+          "cpu_residual": 0,
+          "horizon": 100,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 1
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 1
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "source",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "bytes": 1,
+            "event": "packet_start",
+            "kind": "data",
+            "link": "up",
+            "task": "b",
+            "time": 1
+          },
+          {
+            "by": "c",
+            "event": "superseded",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "source",
+            "task": "c",
+            "time": 2
+          },
+          {
+            "bytes": 1,
+            "event": "packet_done",
+            "kind": "data",
+            "link": "up",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "upload_arrive",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "upload_arrive",
+            "task": "c",
+            "time": 2
+          },
+          {
+            "event": "cancel_known",
+            "reason": "message",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "cancelled",
+            "task": "b",
+            "time": 2
+          },
+          {
+            "event": "cpu_start",
+            "node": 1,
+            "task": "c",
+            "time": 2
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "a",
+            "time": 3
+          },
+          {
+            "event": "cpu_done",
+            "task": "a",
+            "time": 3
+          },
+          {
+            "event": "release",
+            "node": 1,
+            "reason": "result",
+            "task": "c",
+            "time": 3
+          },
+          {
+            "event": "cpu_done",
+            "task": "c",
+            "time": 3
+          },
+          {
+            "event": "delivery",
+            "task": "a",
+            "time": 3,
+            "useful": true
+          },
+          {
+            "event": "delivery",
+            "task": "c",
+            "time": 3,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 1,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 2,
+            "links": {
+              "up": {
+                "kind": "data",
+                "message": 1,
+                "task": "b"
+              }
+            },
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              },
+              {
+                "category": "useful_running",
+                "node": 1,
+                "phase": "running",
+                "task": "c"
+              }
+            ],
+            "end": 3,
+            "links": {},
+            "start": 2,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 100,
+            "links": {},
+            "start": 3,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 1,
+            "task": "b",
+            "total": 1
+          },
+          {
+            "index": 2,
+            "kind": "cancel",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "b",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "c",
+            "total": 0
+          },
+          {
+            "index": 4,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 5,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "c",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 3,
+            "downloaded": 0,
+            "executed": 3,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 3,
+            "start_at": 0,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "a",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 3
+          },
+          {
+            "arrival": 1,
+            "cancel_seen": true,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": null,
+            "downloaded": 0,
+            "executed": 0,
+            "id": "b",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 2,
+            "released_at": 2,
+            "start_at": null,
+            "state": "cancelled",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 1,
+            "uploaded": 1,
+            "useful_delivery": false,
+            "valid": false,
+            "work": 1
+          },
+          {
+            "arrival": 2,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 3,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "c",
+            "index": 2,
+            "input_resident": false,
+            "node": 1,
+            "output_resident": false,
+            "ready_at": 2,
+            "released_at": 3,
+            "start_at": 2,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "s",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 4,
+          "cpu_cleanup": 0,
+          "cpu_execution": 4,
+          "downlink_bytes": 0,
+          "generated": 3,
+          "uplink_bytes": 1,
+          "useful_deliveries": 2
+        }
+      }
+    },
+    {
+      "check": 10,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 4,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "fcfs",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "z",
+            "node": 0,
+            "stream": "z",
+            "upload_bytes": 0,
+            "work": 1
+          },
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "a",
+            "node": 0,
+            "stream": "a",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 4,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "fcfs",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "z",
+              "node": 0,
+              "stream": "z",
+              "upload_bytes": 0,
+              "work": 1
+            },
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "a",
+              "node": 0,
+              "stream": "a",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 100,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 0,
+            "stale_before_notice": 0,
+            "useful_running": 2
+          },
+          "cpu_idle": 98,
+          "cpu_residual": 0,
+          "horizon": 100,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "source",
+            "task": "z",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "z",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "cpu_done",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "delivery",
+            "task": "a",
+            "time": 1,
+            "useful": true
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "z",
+            "time": 1
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "z",
+            "time": 2
+          },
+          {
+            "event": "cpu_done",
+            "task": "z",
+            "time": 2
+          },
+          {
+            "event": "delivery",
+            "task": "z",
+            "time": 2,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 1,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "z"
+              }
+            ],
+            "end": 2,
+            "links": {},
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 100,
+            "links": {},
+            "start": 2,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "z",
+            "total": 0
+          },
+          {
+            "index": 2,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "z",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 1,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 1,
+            "start_at": 0,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "a",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          },
+          {
+            "arrival": 0,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 2,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "z",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 2,
+            "start_at": 1,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "z",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 2,
+          "cpu_cleanup": 0,
+          "cpu_execution": 2,
+          "downlink_bytes": 0,
+          "generated": 2,
+          "uplink_bytes": 0,
+          "useful_deliveries": 2
+        }
+      }
+    },
+    {
+      "check": 10,
+      "implementation": "independent_integer_cpu",
+      "options": {
+        "discipline": "fcfs"
+      },
+      "passed_execution": true,
+      "result": {
+        "a": {
+          "cleaned": 0,
+          "deadline": 100,
+          "executed": 1,
+          "id": "a",
+          "index": 0,
+          "known_cancel": false,
+          "node": 0,
+          "ready": 0,
+          "release": 1,
+          "start": 0,
+          "state": "complete",
+          "tick_intervals": [
+            {
+              "end": 1,
+              "phase": "running",
+              "start": 0
+            }
+          ],
+          "work": 1
+        },
+        "z": {
+          "cleaned": 0,
+          "deadline": 100,
+          "executed": 1,
+          "id": "z",
+          "index": 1,
+          "known_cancel": false,
+          "node": 0,
+          "ready": 0,
+          "release": 2,
+          "start": 1,
+          "state": "complete",
+          "tick_intervals": [
+            {
+              "end": 2,
+              "phase": "running",
+              "start": 1
+            }
+          ],
+          "work": 1
+        }
+      },
+      "tasks": [
+        {
+          "deadline": 100,
+          "id": "z",
+          "node": 0,
+          "ready": 0,
+          "work": 1
+        },
+        {
+          "deadline": 100,
+          "id": "a",
+          "node": 0,
+          "ready": 0,
+          "work": 1
+        }
+      ]
+    },
+    {
+      "check": 10,
+      "config": {
+        "cancel_bytes": 0,
+        "checkpoint_period": 4,
+        "cleanup_time": 2,
+        "control_propagation": 0,
+        "discipline": "edf",
+        "down_propagation": 0,
+        "downlink_rate": 1,
+        "drain_deadline": 1000,
+        "nodes": 1,
+        "packet_bytes": 1,
+        "result_bytes": 0,
+        "schema_version": 1,
+        "seed": 0,
+        "semantics": "physical",
+        "tasks": [
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "z",
+            "node": 0,
+            "stream": "z",
+            "upload_bytes": 0,
+            "work": 1
+          },
+          {
+            "arrival": 0,
+            "deadline": 100,
+            "id": "a",
+            "node": 0,
+            "stream": "a",
+            "upload_bytes": 0,
+            "work": 1
+          }
+        ],
+        "up_propagation": 0,
+        "uplink_rate": 1
+      },
+      "implementation": "event",
+      "passed_execution": true,
+      "result": {
+        "arithmetic": "exact rational; noninteger JSON values use numerator/denominator objects",
+        "config": {
+          "cancel_bytes": 0,
+          "checkpoint_period": 4,
+          "cleanup_time": 2,
+          "control_propagation": 0,
+          "discipline": "edf",
+          "down_propagation": 0,
+          "downlink_rate": 1,
+          "drain_deadline": 1000,
+          "nodes": 1,
+          "packet_bytes": 1,
+          "result_bytes": 0,
+          "schema_version": 1,
+          "seed": 0,
+          "semantics": "physical",
+          "tasks": [
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "z",
+              "node": 0,
+              "stream": "z",
+              "upload_bytes": 0,
+              "work": 1
+            },
+            {
+              "arrival": 0,
+              "deadline": 100,
+              "id": "a",
+              "node": 0,
+              "stream": "a",
+              "upload_bytes": 0,
+              "work": 1
+            }
+          ],
+          "up_propagation": 0,
+          "uplink_rate": 1
+        },
+        "conservation": {
+          "all_messages_arrived": true,
+          "all_resources_idle": true,
+          "capacity": 100,
+          "causal_upload_before_cpu": true,
+          "cpu_categories": {
+            "cleanup": 0,
+            "known_stale_drain": 0,
+            "stale_before_notice": 0,
+            "useful_running": 2
+          },
+          "cpu_idle": 98,
+          "cpu_residual": 0,
+          "horizon": 100,
+          "link_sent_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "link_service_bytes": {
+            "down": 0,
+            "up": 0
+          },
+          "storage_empty": true
+        },
+        "events": [
+          {
+            "event": "source",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "source",
+            "task": "z",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "upload_arrive",
+            "task": "z",
+            "time": 0
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "a",
+            "time": 0
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "cpu_done",
+            "task": "a",
+            "time": 1
+          },
+          {
+            "event": "delivery",
+            "task": "a",
+            "time": 1,
+            "useful": true
+          },
+          {
+            "event": "cpu_start",
+            "node": 0,
+            "task": "z",
+            "time": 1
+          },
+          {
+            "event": "release",
+            "node": 0,
+            "reason": "result",
+            "task": "z",
+            "time": 2
+          },
+          {
+            "event": "cpu_done",
+            "task": "z",
+            "time": 2
+          },
+          {
+            "event": "delivery",
+            "task": "z",
+            "time": 2,
+            "useful": true
+          }
+        ],
+        "intervals": [
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "a"
+              }
+            ],
+            "end": 1,
+            "links": {},
+            "start": 0,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [
+              {
+                "category": "useful_running",
+                "node": 0,
+                "phase": "running",
+                "task": "z"
+              }
+            ],
+            "end": 2,
+            "links": {},
+            "start": 1,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          },
+          {
+            "cpu": [],
+            "end": 100,
+            "links": {},
+            "start": 2,
+            "storage": {
+              "input_bytes": 0,
+              "output_bytes": 0
+            }
+          }
+        ],
+        "messages": [
+          {
+            "index": 0,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 1,
+            "kind": "data",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "z",
+            "total": 0
+          },
+          {
+            "index": 2,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "a",
+            "total": 0
+          },
+          {
+            "index": 3,
+            "kind": "result",
+            "phase": "arrived",
+            "remaining": 0,
+            "sent": 0,
+            "task": "z",
+            "total": 0
+          }
+        ],
+        "schema_version": 1,
+        "tasks": [
+          {
+            "arrival": 0,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 1,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "a",
+            "index": 0,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 1,
+            "start_at": 0,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "a",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          },
+          {
+            "arrival": 0,
+            "cancel_seen": false,
+            "cleanup": 0,
+            "deadline": 100,
+            "delivered_at": 2,
+            "downloaded": 0,
+            "executed": 1,
+            "id": "z",
+            "index": 1,
+            "input_resident": false,
+            "node": 0,
+            "output_resident": false,
+            "ready_at": 0,
+            "released_at": 2,
+            "start_at": 1,
+            "state": "delivered",
+            "stop_at": null,
+            "stream": "z",
+            "upload_bytes": 0,
+            "uploaded": 0,
+            "useful_delivery": true,
+            "valid": false,
+            "work": 1
+          }
+        ],
+        "totals": {
+          "cpu_busy": 2,
+          "cpu_cleanup": 0,
+          "cpu_execution": 2,
+          "downlink_bytes": 0,
+          "generated": 2,
+          "uplink_bytes": 0,
+          "useful_deliveries": 2
+        }
+      }
+    },
+    {
+      "check": 10,
+      "implementation": "independent_integer_cpu",
+      "options": {
+        "discipline": "edf"
+      },
+      "passed_execution": true,
+      "result": {
+        "a": {
+          "cleaned": 0,
+          "deadline": 100,
+          "executed": 1,
+          "id": "a",
+          "index": 0,
+          "known_cancel": false,
+          "node": 0,
+          "ready": 0,
+          "release": 1,
+          "start": 0,
+          "state": "complete",
+          "tick_intervals": [
+            {
+              "end": 1,
+              "phase": "running",
+              "start": 0
+            }
+          ],
+          "work": 1
+        },
+        "z": {
+          "cleaned": 0,
+          "deadline": 100,
+          "executed": 1,
+          "id": "z",
+          "index": 1,
+          "known_cancel": false,
+          "node": 0,
+          "ready": 0,
+          "release": 2,
+          "start": 1,
+          "state": "complete",
+          "tick_intervals": [
+            {
+              "end": 2,
+              "phase": "running",
+              "start": 1
+            }
+          ],
+          "work": 1
+        }
+      },
+      "tasks": [
+        {
+          "deadline": 100,
+          "id": "z",
+          "node": 0,
+          "ready": 0,
+          "work": 1
+        },
+        {
+          "deadline": 100,
+          "id": "a",
+          "node": 0,
+          "ready": 0,
+          "work": 1
+        }
+      ]
+    }
+  ],
+  "limitation": "CPU integer-grid reference plus hand-derived network cases; not scientific validation",
+  "passed": true,
+  "schema_version": 1,
+  "suite": "deterministic_v1"
+}

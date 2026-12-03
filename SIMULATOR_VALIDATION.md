@@ -1,7 +1,11 @@
-# Fixed correctness fixture review status
+# 有限核查状态：已执行、局部GO
 
-Independent B reviewed source commitfdbe576 and hand-checked expected values before execution; exact same implementation bytes integrated into main13cbfd5. Local GO is limited to deterministic_v1:11 check entries,17 event evaluations and7 CPU-reference evaluations. They consume24 conservative run units in one process, with CPU counted once. Code author did not execute or approve the hypothesis.
+2026-12-03，C01 raw ID20261203T134356-f6dbe1f0。冻结源码fdbe576（集成main13cbfd5），17event+7CPU-reference=24子评估，11检查入口全部通过。配置hash1c30bddea3a2ab5765f0033057e55bce60fdd2d59895197065a9607a9c8f7a15；实际code manifest174ae068531026435a75a6d52fa07e0c4327e0805c91a3bfa4e7215073613139。完整源码副本、配置、rusage、失败日志和每个子ID在raw/registry中。
 
-Static review resolved same-time result/cancel expectations, distinct control/data propagation, input-order tie defects, exact comparison, mutable result config aliasing, raw evidence retention, and runner-payload compatibility. These changes were made before the first evaluation and did not tune any scientific effect threshold.
+执行前独立model B逐fixture手算检查；执行后全新Analyst和Reviewer B再次raw-first核查。局部GO仅指声明的固定病例与CPU参考/容量检查。代码作者没有运行后自行认定科学假设成立。CPU参考由同一Engineer编写、算法结构不同；独立作者级参考实现尚无，网络主要由独立手算对账。
 
-NOT YET EXECUTED. Runtime pass/fail and raw IDs will be appended after C01. CPU reference is an independent algorithmic structure by the same author, not a second author implementation. Independent model/reviewer reasoning checks the hand cases. Network has only fixed hand-derived cases. No128 microgrid, two-worker simultaneous release, full byte utility labels, full partial-buffer proof, empirical trace, policy performance or real deployment coverage is claimed.
+静态审查在首次执行前修复了传播字段、同刻取消/交付预期、ID tie、严格相等、配置deepcopy、失败trace保存和runner payload接口。没有根据性能结果调整门槛。ordinary失败保留部分轨迹；强杀/突然断电的完整恢复未动态验证。
+
+E019/E020有t3双worker自然释放轨迹，但未覆盖双槽同刻释放后两个等待队列的dispatch及其独立CPU参考。R03/R04的128集合、完整byte效用标签、partial-storage守恒、所有异常路径、真实无线/移动负载、源端在途信用和策略性能仍UNRUN/INCONCLUSIVE。无“整个仿真器已证明正确”的结论。
+
+独立最终审稿要求修正的过期状态已在当前STATE/DASHBOARD/DATASETS/本文件更新；原历史快照及审稿原文保持不变，便于追溯。

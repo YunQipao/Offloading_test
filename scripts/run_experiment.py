@@ -52,14 +52,20 @@ def main():
   fcntl.flock(lock,fcntl.LOCK_EX)
   state=json.loads((ROOT/'STATE.json').read_text());b=state['budgets']
   rows=ledger();runs=current(rows)
-  spent=sum(x.get('resources',{}).get('cpu_seconds',0) for x in runs.values())
+  measured_cpu=sum((x.get('resources',{}).get('cpu_seconds') or 0) for x in runs.values())
+  reserved_cpu=sum(x.get('resources',{}).get('cpu_budget_reservation_seconds',0) for x in runs.values())
+  spent=measured_cpu+reserved_cpu
   active=[x for x in runs.values() if x['status']=='STARTED']
   charged_units=sum(x.get('budget_run_units',1) for x in runs.values())
   units=int(cfg.get('budget_run_units',1))
   if not 1<=units<=24:raise RuntimeError('Unapproved subevaluation budget')
   if cfg['kind']=='infrastructure' and units!=1:raise RuntimeError('Infrastructure requires one run unit')
   if args.inspect:
-   print(json.dumps({'launches':len(runs),'experiment_run_units':charged_units,'cpu_seconds':spent,'unreconciled_started':active},indent=2));return
+   print(json.dumps({'registered_attempts':len(runs),'controlled_launches':sum(x.get('kind')!='infrastructure_preparation' for x in runs.values()),'experiment_run_units':charged_units,'measured_cpu_seconds':measured_cpu,'reserved_unmeasured_cpu_seconds':reserved_cpu,'accounted_cpu_seconds':spent,'unreconciled_started':active},indent=2));return
+  if state.get('status','').startswith('STOPPED'):
+   raise RuntimeError('PROJECT_STOPPED: no new launches; inspect saved state and independent stop review')
+  if any(x.get('resources',{}).get('cpu_seconds') is None for x in runs.values()) and not state.get('cpu_reconciliation_approved',False):
+   raise RuntimeError('RECOVERY_REQUIRED: unmeasured CPU ledger must be reviewed before any launch')
   if cfg['kind']!='infrastructure':
    config_key=digest({k:v for k,v in cfg.items() if k!='label'})
    if not state.get('experiments_allowed',False) or config_key not in state.get('approved_config_hashes',[]):

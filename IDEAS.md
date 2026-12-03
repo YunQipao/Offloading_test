@@ -1,12 +1,15 @@
-# Ideas and screening
+# 候选与筛选结果
 
-## Inherited hypotheses (not counted as generated batches)
-I0-A REVISE; I0-B broad claim NO-GO; I0-C REVISE. No inherited positive result. See reviews/inherited_a.md.
+## 继承课题（不计入新生成批次）
+I0-A在途承诺REVISE；I0-B宽泛上传进度复用NO-GO，窄问题INCONCLUSIVE；I0-C版本撤销/复用REVISE。未继承正实验或原创性证明。详见reviews/inherited_a.md。
 
-## Batch1 — 8 independently generated candidates
-Two fresh initial contexts generated L1–L4 and M1–M4; each has14 fields and>=3 nearest sources. Full proposals in research/ideas_lifecycle.md and research/ideas_mobility.md. Independent weighted scoring and five risk dimensions in reviews/batch1_a.md. All8 NO-GO for submission. L1/L2/L3/M1/M4 REVISE for missing semantics/evidence; M2/M3 NO-GO current independent mainline. OnlyL4 GO for fixed deterministic resource-conservation/analytic-reference validation. This is NOT permission for a full simulator, random parameter search, new-method performance claims or scale experiments.
+## 第一批：8项
+两位科学家首轮独立生成L1–L4、M1–M4，每项14字段、至少3近邻。完整提案research/ideas_lifecycle.md与ideas_mobility.md；用户六维权重与五风险评分见reviews/batch1_a.md。0科研主线/投稿GO。仅L4获固定守恒/解析参考核查局部GO，C01已实际通过11检查/24子评估；没有因此提高创新分或开启规模实验。M2/M3当前独立主线NO-GO；其他REVISE/INCONCLUSIVE。
 
-No new mechanism has passed problem-existence validation. Pending ideas are not called disproved. Substantive revisions used0/2 for each idea; repairing infrastructure bugs does not revise a scientific hypothesis.
+## 第二批：8项，已完成独立筛选
+独立上下文A/B提出数值契约、派生撤回、输入计划、无线感知、Android完成可用性、CPU解锁输入传输、quota时间结构、effect恢复边界。完整14字段提案research/ideas_batch2a.md与ideas_batch2b.md；评分/五风险/5项近邻深查见reviews/batch2_a.md。0/8验证GO、0科研主线GO、0投稿GO；未决问题保留REVISE/INCONCLUSIVE，不宣称实验证伪。
 
-## Batch2 — generation started
-Based on failed novelty/evidence checks in batch1, independently seek genuinely different problems. Max8–12 candidates, max3 minimum validations; no automatic algorithm implementation. Second-batch scientist first rounds must not read one another. No third batch opened.
+## 停止与未决
+当前新候选共16、生成批次2/3，无科研主线存活到机制验证；未开第三批。连续两批无可靠原创证据，依用户停止条件停止选题生成/实现循环。值得未来先补证据的是B2-B2/B2-B1/B2-B3，但未获实验许可。不得以制造小反例或算法换名继续。
+
+各创意实质性科学修订0/2；基础设施/测试bug修复独立记录，不等于修订或验证核心科学假设。没有基于科研性能结果调参数或修改成功门槛。

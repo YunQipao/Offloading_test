@@ -16,3 +16,9 @@
 - Director visually verified DGOLB p8 proof text: general finite-game existence does not justify pure-NE convergence/social optimality; independent mathematical review pending. No claim that DGOLB specific game/algorithm has been disproved.
 
 - Before first C01 run: independent source/model B and v4b resource B both GO limited fixed suite. Exact config+code hash whitelist frozen. Conservative charge24 subevaluations (17event+7CPU-reference) in1process, on top of9 infra units; full128 and random gates closed.
+
+- Accounting addendum after tool-log audit: initial server Python invocation failed before runner deployment (observed session96861, exit2), so no child experiment/measurement record existed. Conservatively append1 failed preparation unit (34 total), retain unmeasured CPU as null and reserve10CPU s separately. This is not a measurement or proven bound; measured controlled child CPU stays1.537069s. Original10 controlled-run records unchanged. All scientific gates closed.
+
+- 21:52:32 C01 runtime11checks/24evaluations全部通过，独立Analyst与全新B完成raw-first复核。未形成新机制/真实问题重要性证据。
+- 第二批全新A给0/8验证GO，建议补证据而非继续泛化生成。Director按连续两批无可靠主线原创证据停止本轮；不启动第三批/随机或规模实验，预算未耗尽。
+- 最终归档消除过期stage0/UNRUN文字，细化E019/E020同刻释放coverage；历史review/snapshot不改。

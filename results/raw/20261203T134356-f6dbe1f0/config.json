@@ -1,0 +1,17 @@
+{
+  "budget_run_units": 24,
+  "cpu_limit_seconds": 10,
+  "data_version": "none",
+  "entry": "tests/check_correctness.py",
+  "hypothesis_id": "H-CON-1",
+  "idea_id": "B1-L4",
+  "kind": "correctness",
+  "memory_mib": 128,
+  "payload": {
+    "schema_version": 1,
+    "suite": "deterministic_v1"
+  },
+  "seed": null,
+  "single_process_reviewed": true,
+  "wall_limit_seconds": 20
+}

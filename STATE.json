@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "ACTIVE",
-  "stage": "2_C01_APPROVED_FIXED_CORRECTNESS_ONLY",
+  "status": "STOPPED_NO_RELIABLE_NOVELTY_AFTER_TWO_BATCHES",
+  "stage": "EXPLORATION_STOPPED_WITH_AUDITED_FINITE_ARTIFACT",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -29,47 +29,105 @@
     "resource_wait_hours_limit": 24
   },
   "usage": {
-    "experiment_runs": 9,
-    "cpu_seconds": 1.441646,
+    "experiment_runs": 34,
+    "cpu_seconds": 1.537069,
     "gpu_seconds": 0,
     "batches_generated": 2,
     "candidate_revisions": {},
-    "launch_count": 9,
-    "experiment_run_units": 9
+    "launch_count": 10,
+    "experiment_run_units": 34,
+    "peak_experiment_rss_bytes": 19693568,
+    "experiment_wall_seconds": 1.9805681146681309,
+    "failed_pre_runner_attempts": 1,
+    "unmeasured_cpu_reservation_seconds": 10,
+    "cpu_budget_accounted_seconds": 11.551581,
+    "cpu_measurement_caveat": "1 earlier missing-script preparation failure unmetered; reserved10s, not measured and not proved upper bound; no continued experiments approved",
+    "recorded_analysis_cpu_seconds": 0.014512,
+    "cpu_budget_accounting_scope": "measured controlled experiment child CPU1.537069s + recorded analyst parsingCPU0.014512s +10s provisional unmeasured preparation reserve; provider inference and literature-tool overhead not measured"
   },
-  "experiments_allowed": true,
+  "experiments_allowed": false,
   "gates": {
-    "literature_review": "BATCH1_REVIEWED; BATCH2_RUNNING",
-    "problem_validation": "CLOSED for novel mechanism/performance",
-    "simulator_review": "LOCAL_GO fixed deterministic_v1; runtime unexecuted",
-    "baseline_review": "CPU reference/FCFS/EDF correctness only; research baseline gate CLOSED",
-    "correctness_C01": "GO A+B; exact config and source hash only"
+    "literature_review": "2 batches independently screened;30 core sources with read tiers",
+    "problem_validation": "INCONCLUSIVE for novel real-world problem; not approved",
+    "simulator_review": "GO limited C01 raw24 evaluations; broader coverage INCONCLUSIVE",
+    "baseline_review": "FCFS/EDF+CPU-reference correctness only; no official algorithm reproduction",
+    "correctness_C01": "GO: runtime passed and independently raw-verified",
+    "novelty": "NO-GO current TMC mainline; unresolved ideas remain REVISE/INCONCLUSIVE",
+    "scale": "CLOSED",
+    "submission": "NO-GO"
   },
   "agents": [
     {
       "task": "literature_lifecycle",
-      "context": "fresh",
-      "output": "work/agents/literature_lifecycle.md"
+      "status": "completed",
+      "report": "research/literature_lifecycle.md"
     },
     {
       "task": "literature_mobility",
-      "context": "fresh",
-      "output": "work/agents/literature_mobility.md"
+      "status": "completed",
+      "report": "research/literature_mobility.md"
     },
     {
       "task": "tmc_audit",
-      "context": "fresh",
-      "output": "work/agents/tmc_audit.md"
+      "status": "completed",
+      "report": "research/tmc_audit.md"
+    },
+    {
+      "task": "review_inherited",
+      "status": "completed",
+      "report": "reviews/inherited_a.md"
+    },
+    {
+      "task": "review_infra_b",
+      "status": "completed",
+      "report": "reviews/infrastructure_b.md"
+    },
+    {
+      "task": "model_design",
+      "status": "completed",
+      "report": "research/model_and_prereg.md"
+    },
+    {
+      "task": "experiment_engineer",
+      "status": "completed",
+      "report": "agents/engineer_handoff.md"
+    },
+    {
+      "task": "science_batch2a",
+      "status": "completed",
+      "report": "research/ideas_batch2a.md"
+    },
+    {
+      "task": "science_batch2b",
+      "status": "completed",
+      "report": "research/ideas_batch2b.md"
+    },
+    {
+      "task": "review_batch2_a",
+      "status": "completed",
+      "report": "reviews/batch2_a.md"
+    },
+    {
+      "task": "result_analyst",
+      "status": "completed",
+      "report": "research/result_analysis.md"
+    },
+    {
+      "task": "final_reliability_b",
+      "status": "completed",
+      "report": "reviews/final_reliability_b.md"
     }
   ],
   "remote_used_for_experiments": true,
   "github_visibility": "public",
   "github_push_permitted": false,
   "resume_next": [
-    "Read STATE.json and EXPERIMENT_REGISTRY.jsonl; never rerun completed configuration/seed",
-    "Collect independent literature reports",
-    "Decide on inherited I0-A/I0-B/I0-C before new batch",
-    "Review preregistration and simulator before performance runs"
+    "Read STOP reason and reviews before any new proposal or execution",
+    "Preserve existing deadline2026-12-06T13:07:16Z and34 run-unit charges; no budget reset",
+    "Do not rerun C01 or openR03/R04/seed lists automatically",
+    "If new authentic application/platform evidence is supplied, reassess a single specific question with fresh reviewers",
+    "Unmetered preparationCPU remains unknown; provisional10s is not a proved upper bound, reconcile conservatively before further execution",
+    "All experiments and code/config whitelists remain closed; no background continuation claimed"
   ],
   "continuation_guarantee": false,
   "infrastructure_validation": "GO v3 for reviewed nonforking stdlib synthetic tasks only; four v3 regression probes verified",
@@ -81,16 +139,19 @@
   },
   "worktree_tool_status": "created and registered; source commit1d76df7",
   "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research",
-  "approved_config_hashes": [
-    "1c30bddea3a2ab5765f0033057e55bce60fdd2d59895197065a9607a9c8f7a15"
-  ],
-  "agents_active": [
-    "science_batch2b",
-    "review_batch2_a",
-    "review_infra_b"
-  ],
-  "batch2_status": "8 candidates, independent novelty review running",
-  "approved_code_hashes": [
-    "174ae068531026435a75a6d52fa07e0c4327e0805c91a3bfa4e7215073613139"
-  ]
+  "approved_config_hashes": [],
+  "agents_active": [],
+  "batch2_status": "COMPLETE:8 independently screened,0 GO for validation/mainline/submission",
+  "approved_code_hashes": [],
+  "last_run_id": "20261203T134356-f6dbe1f0",
+  "last_run_status": "SUCCEEDED",
+  "stopped_at_utc": "2026-12-03T13:52:32.671874+00:00",
+  "elapsed_wall_seconds": 2716.671874,
+  "stop_reason": "Two independently screened batches produced no defensible original TMC research mainline; L4 only reproduced known lifecycle accounting; do not generate third batch or scale without new problem evidence.",
+  "scientific_mainlines_approved": 0,
+  "submission_ready": false,
+  "implementation_worktree_status": "archive queued; code preserved in main and snapshots",
+  "cpu_reconciliation_approved": false,
+  "archive_consistency_review": "CLOSED by fresh final Reviewer B; caveats retained",
+  "last_verified_at_utc": "2026-12-03T13:56:15.479534+00:00"
 }
