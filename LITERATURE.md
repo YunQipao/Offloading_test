@@ -53,3 +53,7 @@ S1的公开正文明确讨论商业MEC测量及RAN/CPU竞争，并有自己的5G
 ## 恢复后独立近邻查新纠正
 独立A实际取得Konovalov/Razumchik2025全文，核刊页35–37：reservation为SITA按大小划分服务器，结合最后报告任务数+本地分派史；不是任务CPU时间槽预约。一阶段是无限并行个体延迟，未在所读模型表达共享有限上传排序。旧宽泛预约已存在仍成立，具体等价解释修正，见reviews/recovery_online_novelty_a.md。
 Tahir等POL/TC2023（arXiv2109.08548v2）已用迟延ACK的POMDP/POSMDP、粒子belief和MCTS在线树规划，不能主张首次belief/lookahead。读取范围§III/IV-A–C/IV-F/G及Algorithm1；未核全文证明。A的可能区别仅有限共享上传—FCFS接收执行的具体信息压缩/开销边界。Cang2024已联合通信计算，RJSQ已有travel-delay羊群修复，均保留为强挑战。独立A未发现已读模型完整重合并给有界GO-EXPLORE，不是证明文献空白。
+
+
+## 恢复最终检查点（2026-12-04）
+最终A实际复核He2026/SDTS/RFC9218/RFC1693等最近问题/机制信息，给有条件研究空间而非穷尽排重；PLANNED_WINDOW_CONTEXT补官方RFC7554/8180/9033与ETSI已知MAC日历，但未核app API。成熟priority/rollout/共同belief不作为新贡献。

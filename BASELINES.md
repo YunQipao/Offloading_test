@@ -26,3 +26,7 @@ P/G用公开Markov当前速率的孤立传输条件平均 hitting time，插入�
 ## 强简单挑战后的收缩与待确认
 6项新对手已执行且独立核验：D1期望15.5与候选追平，N0totalwork10追平；D2最强简单27、候选24，来自无损21>19而loss27<35的tradeoff。不能继续宣称一般密集场景都胜简单方法。D2 APP-arrival/absence在tick3可提前识别hidden scenario，纠正旧baseline文字的隐含0.5假定，代码本身按合法public history正确过滤。
 目前GO-EXPLORE限D2窄差，Gate2仍未获得。独立Designer未看任何结果，四个新E1条件与24评价封存待审；冻结base/六方法不改，不是第3次修订，不用原D2的结果知情设计充独立确认。
+
+
+## 恢复最终检查点（2026-12-04）
+最终四simple＋同信息因果参考完整保留；每行最佳simple是描述包络，非可部署第5策略。候选C1仅追平normal，C2逊totalwork0.5，C3胜全部simple3.5，C4追平SRPT/totalwork。官方近邻算法数值复现/真正calendar-aware最强规则尚缺，不能把本first-tier对手称完整论文SOTA。

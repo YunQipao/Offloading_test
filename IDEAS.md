@@ -30,3 +30,7 @@ I0-A rev1仍1/2修订：24首轮中的12A支持有限batch耦合，独立GO-EXPL
 独立A/B批准source d0ab6493与12精确配置。对象包数(3,1,1,1)，多块收齐，单次最终任务C计费，因果belief两次发送lookahead+固定normal尾，对手全恢复优先/最后缺块优先/同信息全因果参考。旧one_step两点失败永久保留。R2-D2为结果启发的明确结构诊断（ACK+4、发送空档、burst），非真实常见频率，不回改原D2，不把多个改变归成单因果。只12新E1单位、无额外realized重放/隐藏执行。
 原预注册kill保留：候选须在D1/D2至少一点的prior期望ΣC严格胜两normal中较好者，N0不能退化；仅选中branch胜不算。参考150000唯一belief/horizon48超限PARTIAL，失败计费即停。不再允许第3次实质修订。模型转移是规划计算，唯一execute为actualbranch1次。prior预测预热cache，decisionCPU不是冷启动延迟，报告全process/priorCPU。
 运行前同意资源代理60CPU秒/75wall秒/512MiB，所有policy一致、1核串行、GPU0；理由150k嵌套Pythonbelief缓存可能先碰256MiB，不改scientificpayload/statecap/horizon，未发生运行失败后追加资源。资源仍远低原8CPU16GB，最坏720CPU秒在剩余预算内。精确confighash及补充审查见research/B_rev2_final_config_manifest.json、reviews/recovery_B_rev2_model.md。
+
+
+## 恢复最终检查点（2026-12-04）
+最终保留B2-B2 rev2/2条件GO-RESEARCH，证据/潜力创新分仍2/3快照，不自动升为已证原创；A仍REVISE/INCONCLUSIVE，quota第三候补、I0-C第四修订候补未强行凑实验。19逐项最终处置见REASSESSMENT，六维原向量不改。

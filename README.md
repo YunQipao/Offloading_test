@@ -1,17 +1,11 @@
 # Offloading TMC Research
 
-Start with DASHBOARD.md, STATE.json, REVIEW.md and FINDING.md. This bounded exploration stopped after2 independently screened batches/16 candidates without a defensible original TMC mainline. It is not a completed paper.
+恢复研究已完成一个检查点：B2-B2冻结rev2获**限定GO-RESEARCH**，值得继续结构分析；完整TMC贡献/规模/投稿尚未通过。先读[DASHBOARD](DASHBOARD.md)、[REASSESSMENT](REASSESSMENT.md)、[FINDING](FINDING.md)及两份独立终审。原STOPPED、负面结果和预算历史保留，不机械重启。
 
-Evidence:30 core literature entries with access tiers;7 user PDFs referenced read-only; all source/config hashes and failed/timeout records;1 fixed correctness suite with17event+7CPU-reference evaluations. No GPU, randomized search, real mobile workload, official-baseline performance reproduction or scale experiment was performed.
+10篇TMC代表作含7用户PDF正文，30核心文献图谱；19候选重评。恢复后106评价单位（98科学＋8新契约），原34继承，累计140/200；新封存四例显示gap场景有效、密集持平/退化，详见[RESULTS](RESULTS.md)。E1与在线E2、真实trace/系统测量严格区分；没有真实radio/部署/官方全文基线数值复现。
 
-Budget:34 conservative units/200 (9guard probes+24fixed subevaluations+1pre-runner missing-script failure),10 controlled launches. Measured childCPU1.537069s plus recorded analysis code0.014512s; preparationCPU unknown, provisional10s reserve is not measurement or a proved bound. Do not silently reset budgets or the original72h deadline2026-12-06T13:07:16Z.
+截至2026-12-04 00:19:49（Asia/Shanghai）：累计140/200计费单位、117登记尝试（116受控启动＋1准备失败），2/3创意批；GPU0。受控wait4实测CPU15.384253秒、明确计时的分析代码段1.890472秒；其余分析/编辑/工具及推理计算不声称已完整计量。历史PREP实际CPU仍null，用69248秒容量包络保守扣减、其中首probe0.056230秒不重复扣。有效预算扣费19.240338coreh，余76.759662coreh、60单位。原起点2026-12-03T13:07:16Z、截止2026-12-06T13:07:16Z未重置。
 
-Recovery: read append-only EXPERIMENT_REGISTRY.jsonl, exact run/config/code hashes and the STOP reason. The runner now blocks STOPPED state and any unreconciled null-CPU record before **all** launches, including infrastructure. Read-only --inspect remains available with an existing config. No active tests or background continuation are promised. Do not rerun C01 automatically or open128/seed lists. Reopening requires Director review of genuinely new application evidence and conservative budget reconciliation within user authorization; GPU/budget expansion needs user authorization.
+实验门当前关闭、无登记中的活动任务，无后台延续保证。读取STATE/append-only registry/精确raw身份后恢复，跳过有效已完成任务；不得重跑C01、重置计数或用第3修订换名。Linux runner提供fresh资源检查、单核亲和、rlimits、锁/累计预算和不可变源/config快照，仅适合已审单进程stdlib，不是敌对代码沙箱。原生子Agent共享宿主权限，独立上下文/文件职责/哈希隔离不是OS权限隔离。
 
-The stdlib experiment runner is Linux-only for verified affinity/rlimits, serial and for reviewed nonforking tasks. It is not a hostile-code sandbox; native agent roles share parent permissions. Reviewer snapshots are hashes/read-only workflow separation. Sudden supervisor death/wallkill/power-loss recovery is not fully tested. Local Git retains history; designated GitHub repository is public, so unpublished material was never pushed.
-
-Current artifacts are also mirrored to the dedicated /Users/palma/Offloading/Offloading_TMC_Research and /luot/luotao/Offloading_TMC_Research directories after final verification. Do not touch sibling projects.
-
-Accounting scopes: registry experiment+reserve total11.537069s; STATE adds0.014512s measured analyst code, giving11.551581s. Neither is total measured research CPU or a proved upper bound on unmetered costs.
-
-Publication update: the user subsequently explicitly authorized pushing this archived project to the public YunQipao/Offloading_test repository. Earlier no-push statements describe the pre-authorization archive. See PUBLICATION.md; research stop/gates are unchanged.
+代码/配置/原始日志及失败记录用于用户授权的[GitHub仓库](https://github.com/YunQipao/Offloading_test)版本备份，恢复分支research/recalibrated-exploration；用户许可PDF和凭据不发布。仅同步自己的指定项目子目录，不触及其他项目。后续主张和缺口见[SCALE-PLAN](SCALE-PLAN.md)。

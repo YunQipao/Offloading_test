@@ -20,3 +20,7 @@ B的N0独立下界3+5=8，普通策略达到、one_step为9；D2两隐藏分支�
 ## 两步rollout相对自身尾策略的经典保证（独立复核）
 独立Theory Checker核源与手推：在完整有限先验belief、无cap截断且所有合法policy按期终止条件下，闭环两次发送rollout期望ΣC不大于自己的criticality-recovery尾策略μ。设R1为一次发送lookahead后接Vμ，R2为两次；R2≤R1≤Vμ。sending state上Tπ₂R1=R2，forced tick上为R1而非R2，均≤R1；有限后向归纳得Vπ₂≤R1≤Vμ。详证reviews/recovery_B_rollout_theory.md。
 这是经典policy-improvement，不是新定理/对更强SRPT保证/逐样本支配/模型外保证。纠正旧作者提案“不能保证闭环优于尾策略”的过宽否定，旧原文保留、不改算法。浮点半整数费用和当前有限可终止族满足核查条件；新conditions需单独确认properness，不无条件推广。
+
+
+## 恢复最终检查点（2026-12-04）
+终审B独立重证有限properbelief下Vrollout≤Vcriticality尾，forcedtick上TπR1=R1而非R2；与先前独立证明一致。无对更强SRPT或reference的一般近似界、无新复杂度/稳定性定理。未来结构命题先推导后独立复核，不能把待证明agenda写为贡献。

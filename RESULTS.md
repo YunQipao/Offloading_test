@@ -85,3 +85,18 @@ D1期望优势消失：简单策略无损14对候选15，而选中loss分支17�
 纠正作者baseline spec的隐含解释：D2新SJF策略p4@0若无损，CPUstage2@1开始、APP-start@3应到；实际APP缺失使共同belief在t3已辨识loss，早于transport@4。这是合法公开正/负消息证据，不是读取实际隐藏分支。代码正确；历史文字中“尚无loss/ACK”不能理解为prior一定仍0.5。候选自身不同prefix在t3确仍混合。审计报告reviews/recovery_B_simple_analysis.md。
 
 新独立Designer完全未读结果，封存四条件24unit提案作input-domain confirmation；尚未执行，方法/基座/短工作基线均不改，no revision3。只有精确harness和A/B准入后才允许，结果仍标E1，不能借24重复变E2或真实普遍性。
+
+
+## 2026-12-04 最终封存确认与阶段裁决
+24全部COMPLETE/SUCCEEDED。每格为prior期望/单一选中branchΣC；均无量纲E1。
+
+|case|criticality|lastblock|CPU-SRPT|totalwork|候选|因果参考|
+|---|---:|---:|---:|---:|---:|---:|
+|C1|22/22|22/22|24/26|24/26|22/22|22/22|
+|C2|32/36|32/36|31/34|30/32|30.5/29|28.5/32|
+|C3|24/29|24/29|24/31|24/31|20.5/23|18.5/19|
+|C4|20/20|20/20|15/15|15/15|15/15|15/15|
+
+字面预登记bounded数值条件满足（C1胜两objective-aligned、设计均值22胜最好固定simple23.25）；密集场景胜四simple的更强主张不成立，C2期望回归保留，C3是唯一新全简单分离。参考优化共同prior而不是选中branch，所以C2候选actual29<ref32不意味着“胜最优”。此表无CI/人口均值，四条件平均只描述封存设计，不是真实频率。
+
+全新Reviewer A/B均从raw/source开始，实际读近邻/模型后再看他人分析，支持条件GO-RESEARCH，广泛必要性/净系统收益/规模/投稿保持REVISE或INCONCLUSIVE。B核456新raw_hashes＋1394旧项、所有24事件与旧registry字节前缀，无失效缺陷。完整证据reviews/recovery_final_value_a.md、recovery_final_reliability_b.md。

@@ -5,3 +5,7 @@ The user explicitly confirmed publishing the archived project to YunQipao/Offloa
 The complete local Git history is included for provenance. A pre-publication scan of all133 distinct tracked history blobs found no private-key/token-pattern matches and no PDF blobs. This is a bounded content scan, not a universal guarantee. The user-supplied licensed PDF originals, SSH private key, venv and temporary workspace assets are not tracked or uploaded. Research reports retain bibliographic references, original results and provenance paths.
 
 The previous delivery manifest is preserved in research/delivery_manifest_pre_publication.json; raw result hashes and historical commits are unchanged. The current DELIVERY_MANIFEST describes the publication metadata revision. Actual remote commit verification is recorded separately in the desktop outputs publication receipt after the push.
+
+
+## 恢复分支备份
+用户此前明确确认将本项目推送指定GitHub仓库；该授权用于恢复分支research/recalibrated-exploration的版本备份，仓库可见性不变。此次结果为有限条件研究，不是论文发布/投稿。只同步项目代码、配置、原始证据与报告，许可PDF/私钥/API凭据不进入版本。原公开归档与负面历史保留。

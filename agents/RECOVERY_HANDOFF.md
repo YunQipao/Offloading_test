@@ -1,0 +1,7 @@
+# Recovery checkpoint handoff
+
+Read AGENTS, STATE, DASHBOARD, REASSESSMENT and both reviews/recovery_final_* first. Main branch legacy archive is historical; recovery branch research/recalibrated-exploration contains current scope. Experiment ledger is append-only,140/200units, original deadline2026-12-06T13:07:16Z. No new active/STARTED or background guarantee.
+
+Candidate B2-B2 revision2/2, conditionalGate2 only. Frozenbase prototypes/recovery_b_rev2.py D0; simpleadapter4e069; confirmationharnessfc12. Exact full hashes/configs/versions in each raw and final manifests. Rawcodehash187e2f5d finalconfirmation. Skipvalidcompletedconfigs, do not silentlyretrycrashedones, do notrepeatC01. Everynewkindneeds exactconfig/code whitelist+resource/ledger gates, includinginfra. PREPactualCPU null has bindingcapacityreconciliation, notmeasured10s; use scripts/budget_accounting.py account once.
+
+Reports and originalproposals are self-contained under research/reviews, including independent19-candidate matrix,10paper standard, scientificprereg/authorstatic manifests, failure and finalreviews. No work/ scratch path is needed by experimententrypoints; importedbase+adapter are copied in immutable source manifests. The next authorized reasoning task is zero-new-experiment structural/exchange analysis and nearest-policy mapping. Any newclaim/runtime experiment needs explicit internalDirector+independentreview within remainingbudgets. No coremechanism revision3, automaticgrid, GPU,paidservice,systemconfig orotherprojectwrites.
