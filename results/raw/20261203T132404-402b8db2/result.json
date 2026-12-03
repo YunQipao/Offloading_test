@@ -1,0 +1,18 @@
+{
+  "mode": "smoke",
+  "affinity": [
+    0
+  ],
+  "threads": 1,
+  "as_limit": [
+    134217728,
+    134217728
+  ],
+  "cpu_limit": [
+    3,
+    3
+  ],
+  "omp": "1",
+  "gpu": "",
+  "conclusion": "infrastructure only; no scientific performance evidence"
+}

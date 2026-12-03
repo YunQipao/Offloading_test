@@ -9,3 +9,8 @@
 - CLI 0.171.0-alpha.13.2 observed; native spawn/message/wait tools available. Three fresh-context literature agents dispatched. Native tool surface does not select named Custom Agent profiles; provide persistent role TOMLs and use explicit task instructions, do not claim automatic loading in this active session.
 - Official Codex documentation confirms inherited subagent permissions; custom instructions do not establish separate read-only sandbox. Read-only snapshots/hashes and file ownership supplement context independence.
 - Manual helper failed DNS in sandbox; official web fallback worked. No global configuration modified.
+
+- First independent screening: inherited broad claims do not GO; batch1 eight candidates all NO-GO for submission. OnlyL4 fixed deterministic resource/analytic-reference checks approved. No research novelty or population phenomenon established.
+- Independent infrastructure review found and closed code-manifest coverage and absolute-entry snapshot-binding bugs; original raw records retained. Four v3 regression launches and exact duplicate refusal passed; cumulative9 launches,1.441646 CPU s. Hard-supervisor-crash recovery remains untested and conservative manual reconciliation required.
+- Managed worktree creation eventually succeeded; dedicated code ownership assigned to new Engineer. Second batch generation opened based on missing novelty/evidence in batch1, not algorithm-name substitution.
+- Director visually verified DGOLB p8 proof text: general finite-game existence does not justify pure-NE convergence/social optimality; independent mathematical review pending. No claim that DGOLB specific game/algorithm has been disproved.

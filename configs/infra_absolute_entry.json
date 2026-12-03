@@ -1,0 +1,13 @@
+{
+  "kind": "infrastructure",
+  "idea_id": "INFRA",
+  "hypothesis_id": "INFRA-GUARDS-1",
+  "entry": "/luot/luotao/Offloading_TMC_Research/tests/infra_probe.py",
+  "mode": "smoke",
+  "seed": null,
+  "data_version": "none",
+  "single_process_reviewed": true,
+  "cpu_limit_seconds": 3,
+  "wall_limit_seconds": 5,
+  "memory_mib": 128
+}

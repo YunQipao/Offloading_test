@@ -54,13 +54,19 @@ def main():
   rows=ledger();runs=current(rows)
   spent=sum(x.get('resources',{}).get('cpu_seconds',0) for x in runs.values())
   active=[x for x in runs.values() if x['status']=='STARTED']
+  charged_units=sum(x.get('budget_run_units',1) for x in runs.values())
+  units=int(cfg.get('budget_run_units',1))
+  if not 1<=units<=24:raise RuntimeError('Unapproved subevaluation budget')
+  if cfg['kind']=='infrastructure' and units!=1:raise RuntimeError('Infrastructure requires one run unit')
   if args.inspect:
-   print(json.dumps({'runs':len(runs),'cpu_seconds':spent,'unreconciled_started':active},indent=2));return
-  if cfg['kind']!='infrastructure' and not state.get('experiments_allowed',False):
-   raise RuntimeError('GATE_CLOSED: literature/model/simulator/baselines not approved')
+   print(json.dumps({'launches':len(runs),'experiment_run_units':charged_units,'cpu_seconds':spent,'unreconciled_started':active},indent=2));return
+  if cfg['kind']!='infrastructure':
+   config_key=digest({k:v for k,v in cfg.items() if k!='label'})
+   if not state.get('experiments_allowed',False) or config_key not in state.get('approved_config_hashes',[]):
+    raise RuntimeError('GATE_CLOSED: this exact scientific config is not approved')
   now=dt.datetime.now(dt.timezone.utc)
   if now>=dt.datetime.fromisoformat(state['deadline_utc'].replace('Z','+00:00')):raise RuntimeError('BUDGET_EXHAUSTED: time')
-  if len(runs)>=b['experiment_runs_limit']:raise RuntimeError('BUDGET_EXHAUSTED: run count')
+  if charged_units+units>b['experiment_runs_limit']:raise RuntimeError('BUDGET_EXHAUSTED: run count')
   if active:
    # Do not silently assume a remote STARTED PID is dead; director must reconcile.
    raise RuntimeError('RECOVERY_REQUIRED: inspect existing STARTED runs before new launch')
@@ -77,7 +83,8 @@ def main():
   if not entry.is_relative_to(ROOT) or entry.suffix!='.py' or not entry.is_file():raise RuntimeError('Entry must be project Python file')
   if cfg.get('single_process_reviewed') is not True:raise RuntimeError('Single-process code review attestation required')
   manifest=code_manifest();code_hash=digest(manifest)
-  if str(entry.relative_to(ROOT)) not in manifest:raise RuntimeError('Entry absent from reviewed code manifest')
+  entry_rel=str(entry.relative_to(ROOT))
+  if entry_rel not in manifest:raise RuntimeError('Entry absent from reviewed code manifest')
   if cfg['data_version']!='none' or cfg.get('data_files'):raise RuntimeError('External data not yet approved; only config+seed synthetic inputs allowed')
   # Intentionally exclude display run label, but include replicate tag if explicitly predeclared.
   ident_cfg={k:v for k,v in cfg.items() if k not in ('label',)}
@@ -97,9 +104,9 @@ def main():
   except Exception:
    version_file=ROOT/'CODE_VERSION.json'
    commit=json.loads(version_file.read_text()).get('git_commit','UNCOMMITTED') if version_file.exists() else 'UNCOMMITTED'
-  cmd=[sys.executable,str(snap/cfg['entry']),'--config',str(out/'config.json'),'--output',str(out/'result.json')]
+  cmd=[sys.executable,str(snap/entry_rel),'--config',str(out/'config.json'),'--output',str(out/'result.json')]
   record={'run_id':run_id,'kind':cfg['kind'],'idea_id':cfg['idea_id'],'hypothesis_id':cfg['hypothesis_id'],
-    'identity':identity,'config_hash':digest(ident_cfg),'code_hash':code_hash,'git_commit':commit,
+    'budget_run_units':units,'identity':identity,'config_hash':digest(ident_cfg),'code_hash':code_hash,'git_commit':commit,
     'data_version':cfg['data_version'],'seed':cfg.get('seed'),'command':cmd,'started_at':utc(),
     'status':'STARTED','raw_path':str(out.relative_to(ROOT)),'preflight':pf,
     'limits':{'cpu_seconds':cpu_s,'wall_seconds':wall_s,'memory_bytes':memory,'logical_cpus':1,'gpu':0},
@@ -146,9 +153,15 @@ def main():
     cpu=usage.ru_utime+usage.ru_stime if usage else (after.ru_utime+after.ru_stime-child_cpu_before.ru_utime-child_cpu_before.ru_stime)
     record['ended_at']=utc();record['root_source_hashes_unchanged']=(code_manifest()==manifest);record['resources']={'wall_seconds':time.monotonic()-started,
       'cpu_seconds':cpu,'cpu_core_hours':cpu/3600,'peak_rss_bytes':usage.ru_maxrss*1024 if usage else None,
-      'disk_bytes':sum(p.stat().st_size for p in out.rglob('*') if p.is_file()),'gpu_seconds':0}
+      'disk_bytes':sum(p.stat().st_size for p in out.rglob('*') if p.is_file()),'gpu_seconds':0,'disk_scope':'raw payload before final_record.json and shared registry'}
     if record['status']!='SUCCEEDED' and 'failure_reason' not in record:
      record['failure_reason']='wall timeout' if timedout else 'nonzero exit; see preserved stderr'
+    if cfg['kind']=='correctness' and (out/'result.json').exists():
+     evidence=json.loads((out/'result.json').read_text()).get('evidence',[])
+     record['subevaluations']=[{'experiment_id':run_id+'/E'+str(i+1).zfill(3),'implementation':row.get('implementation'),'input_hash':digest(row.get('config',{'tasks':row.get('tasks'),'options':row.get('options')})),'raw_json_pointer':'/evidence/'+str(i),'status':'EXECUTED' if row.get('passed_execution') else 'FAILED','cpu_accounting':'included once in parent process resources'} for i,row in enumerate(evidence)]
+     record['actual_subevaluations']=len(evidence)
+     if len(evidence)>units:
+      record['status']='BUDGET_CONTRACT_FAILED';record['failure_reason']='actual subevaluations exceed reserved units'
     record['raw_hashes']={str(p.relative_to(out)):hashlib.sha256(p.read_bytes()).hexdigest() for p in out.rglob('*') if p.is_file()}
     append(record)
     (out/'final_record.json').write_text(json.dumps(record,indent=2,sort_keys=True)+'\n')
