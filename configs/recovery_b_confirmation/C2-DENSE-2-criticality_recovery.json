@@ -1,0 +1,70 @@
+{
+  "budget_run_units": 1,
+  "cpu_limit_seconds": 60,
+  "data_files": [],
+  "data_version": "none",
+  "entry": "prototypes/recovery_b_confirmation.py",
+  "gpu": false,
+  "hypothesis_id": "C2-DENSE-2",
+  "idea_id": "B2-B2",
+  "kind": "experiment",
+  "label": "C2-DENSE-2-criticality_recovery",
+  "memory_mib": 512,
+  "payload": {
+    "case": "C2-DENSE-2",
+    "cpu": [
+      3,
+      4,
+      4,
+      4
+    ],
+    "deadlines": [
+      30,
+      30
+    ],
+    "feedback_delay": 4,
+    "horizon": 48,
+    "idea": "B2-B2-rev2",
+    "loss_scenarios": [
+      [],
+      [
+        0,
+        1
+      ]
+    ],
+    "object_packets": [
+      3,
+      1,
+      1,
+      1
+    ],
+    "opportunities": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "policy": "criticality_recovery",
+    "realized_scenario": 1,
+    "reference_state_cap": 150000
+  },
+  "seed": 0,
+  "single_process_reviewed": true,
+  "wall_limit_seconds": 75
+}

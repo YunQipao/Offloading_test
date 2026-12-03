@@ -31,3 +31,8 @@ CPU核账：保留PREP实际CPU=null；10s未证明预留由独立B批准的541�
 ## 定向控制与B rev2之后
 A的8H/Z控制保留一处有限年龄因果作用：任务12改路由少等.293119s、episodeI均值好1.156%，但仍不及P，原H失败与REVISE/INCONCLUSIVE不变。B rev2的12E1达到预登记kill条件，双D期望优于两恢复基线、N0下界10；独立raw审查支持GO-EXPLORE。新Reviewer A从raw和一手文献提出workflow-SRPT/输入剩余工作这一必要公平性挑战，未给GO-RESEARCH。候选保持最后rev2/2，不许通过第3次修改tail/先验救结果。
 B修订有合理技术依据但D2为结果启发结构诊断，现有成熟rollout/优先级传输可能充分解释全部贡献。接下来只6个同case的简单强对手，代码复用不改物理模型，不强行晋级或抹去旧失败。
+
+
+## 强简单挑战后的收缩与待确认
+6项新对手已执行且独立核验：D1期望15.5与候选追平，N0totalwork10追平；D2最强简单27、候选24，来自无损21>19而loss27<35的tradeoff。不能继续宣称一般密集场景都胜简单方法。D2 APP-arrival/absence在tick3可提前识别hidden scenario，纠正旧baseline文字的隐含0.5假定，代码本身按合法public history正确过滤。
+目前GO-EXPLORE限D2窄差，Gate2仍未获得。独立Designer未看任何结果，四个新E1条件与24评价封存待审；冻结base/六方法不改，不是第3次修订，不用原D2的结果知情设计充独立确认。

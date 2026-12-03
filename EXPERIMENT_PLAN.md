@@ -29,3 +29,7 @@ B首次执行前修正：原instant receipt版本从未执行B；正时长source
 
 ## B强简单挑战6单位（待精确审查）
 两SRPT/totalwork基线固定原R2三个case、seed/prior不动，每个1actual执行，合计110→116。只改变baseline policy，不重跑原12、不加cases、不调weights。比較prior以及actual/开销，保留胜负边界；若成熟简单机制全面达到或优于candidate停止其扩张；若仍有结构差，只建议独立确认/分析，不自动Gate2。实现与精确config先由独立B审核；代码adapter不改候选、不是第3修订。
+
+
+## 封存独立条件提案（未开跑）
+独立Designer不读任何结果，从固定seed202612031..34生成CPU vectors[2,2,4,4]/[3,4,4,4]/[1,4,2,1]/[3,2,1,3]，dense单loss、dense双loss、plannedgap、无loss四类型。24=4×6方法，原候选/基线/动作/CPU纪律/对象结构不变。新strict case whitelist harness而非修改方法、仍E1，待A/B与资源门。当前116，若全执行则140/200，不另造seed找优势。

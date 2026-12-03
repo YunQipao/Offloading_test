@@ -1,0 +1,206 @@
+{
+  "case_constants_file_sha256": "e1f3787d03f8869735fea6b7ccbe66583a3b30e645599e790ee8588dfbb9df05",
+  "code_hashes": {
+    "base": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+    "baseline": "4e069a493c49be92bcdb8ead55615ff6c901edcd67099ef83573cd980f4138d8",
+    "design": "e4380132227623ee198fbf2d86e5ec58ef3c6dee7c7bc70f45bf87c21e347c9d",
+    "harness": "fc12d68b17635e219dfa20e4141de8e9e8f9ce8247d643f0691c423376463038"
+  },
+  "configs": {
+    "C1-DENSE-1-causal_reference.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "7f263150688c0ba967c61ff95c842611e7796868e3875043ff59ade799012e3f",
+      "config_file_sha256": "b2cdea2cb5d936cbdbf061c198bb02a8aa998fda4fee23e2d1478c7b46724c34",
+      "parameter_generation_seed": 202612031,
+      "payload_sha256": "ddb8291452271e09cc743ab6de85fb00c6f75d9bc427e2e1332d1c3a6dda6877",
+      "runner_approval_digest": "415f16460a09d7e47fb70ad2949635f88d1f78c7c4826a955fcb588788cc498e"
+    },
+    "C1-DENSE-1-causal_two_step.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "7f263150688c0ba967c61ff95c842611e7796868e3875043ff59ade799012e3f",
+      "config_file_sha256": "f2b920826f3f1729322b2533442206cf15808ef58e07aa2bdfab4e9a5b5dc30e",
+      "parameter_generation_seed": 202612031,
+      "payload_sha256": "6b3fffc0afdf92a6d3cbc585cfcfb675d29c99867615f438e7d491aba85c8630",
+      "runner_approval_digest": "49111f7435115c2f9ddf5ded765f374627769735b32616de6bb8afd394ca461f"
+    },
+    "C1-DENSE-1-criticality_recovery.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "7f263150688c0ba967c61ff95c842611e7796868e3875043ff59ade799012e3f",
+      "config_file_sha256": "e1ffbc0d0eaf3deac6d1ffeca2453e17af71ccb481bf8fcd41610200c59383dc",
+      "parameter_generation_seed": 202612031,
+      "payload_sha256": "8a71cd78f125fc764cfc4b3e86408885bb0a10258aab5117c4cae64c40325c6d",
+      "runner_approval_digest": "a6e998cc3cb3ea9b899d8b6c32806876172dc178f3652a4a12d32238efdecb1b"
+    },
+    "C1-DENSE-1-expected_remaining_cpu_srpt.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "7f263150688c0ba967c61ff95c842611e7796868e3875043ff59ade799012e3f",
+      "config_file_sha256": "e9b51823a2f351412a8d9b90a9f50053b29461aee9f725d216577de94e4323b8",
+      "parameter_generation_seed": 202612031,
+      "payload_sha256": "ec8a69e9950c2653599560e80d9eeebcdfdf0ad38d20155b16f848f792a84164",
+      "runner_approval_digest": "f66b9d8637ebbdb44d50f1293f04cf0f289936308611a67eb6388e01b1bfc337"
+    },
+    "C1-DENSE-1-expected_remaining_total_work.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "7f263150688c0ba967c61ff95c842611e7796868e3875043ff59ade799012e3f",
+      "config_file_sha256": "499f9d099472affaec5950cce5ea511622874e602dc5b6aa5972086d0ac1791f",
+      "parameter_generation_seed": 202612031,
+      "payload_sha256": "cf6b83ff9ffab072dabb02090a1241d43ce637be46498d5b1cb8af9b4a02d746",
+      "runner_approval_digest": "2b1eb5f6e8f05f8c1f2ebb0d3eea2f40146f84cda6fa134b1cbad60858e5de49"
+    },
+    "C1-DENSE-1-last_block_first.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "7f263150688c0ba967c61ff95c842611e7796868e3875043ff59ade799012e3f",
+      "config_file_sha256": "7092c80e9120470e58f6821ff6ecdd5cd7aa2efc6feaaa1590c84f5d56ab9e90",
+      "parameter_generation_seed": 202612031,
+      "payload_sha256": "35880817ef23ef61507c9cbeab8af5e9c34469d449ca350990091dd7a03b4693",
+      "runner_approval_digest": "a42bf997b28cfc0d9512bbb51bc167989ec8cedc38003513bee768cf6097fd05"
+    },
+    "C2-DENSE-2-causal_reference.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "1043459685d38a023945902a4bcceb9d89b96ec96f5bf005ff15c3d909cf0adb",
+      "config_file_sha256": "49e7c7789926e0a5044c1ae77d391286b74f394a06cd39cb36cc482f42a8c9c3",
+      "parameter_generation_seed": 202612032,
+      "payload_sha256": "0421e36ef60d89d4a6440cc61fd70a1989d7951bda992eabf4e7f915a745135c",
+      "runner_approval_digest": "2242ebb685339dbcccc9fa6912fc3aa83e8409207e9d175084ad6f7ec0c0e843"
+    },
+    "C2-DENSE-2-causal_two_step.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "1043459685d38a023945902a4bcceb9d89b96ec96f5bf005ff15c3d909cf0adb",
+      "config_file_sha256": "cd8c542db93f2f467218a02ea1b79951ffdbc56963c1309bd9922bd6c65d2978",
+      "parameter_generation_seed": 202612032,
+      "payload_sha256": "b803e0a89dc286a120a4426915ca6a6a22c3e3ef3ede08c2c97cbd540c70ad17",
+      "runner_approval_digest": "3900fa6ee2bed00f65d1e6a8934f41a3ed1e2f53f758a8d7c191c4baffe2d5a2"
+    },
+    "C2-DENSE-2-criticality_recovery.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "1043459685d38a023945902a4bcceb9d89b96ec96f5bf005ff15c3d909cf0adb",
+      "config_file_sha256": "7edc449bbcfe8f983c6ec511b1c1537f65a8b23f5cfe1c32b82a84302482fe0b",
+      "parameter_generation_seed": 202612032,
+      "payload_sha256": "ec5ffec72c269a673bfd1abd296e482cd129c8616de6184d63c723156d0b7425",
+      "runner_approval_digest": "e4e3b44ea08d58e8746c2bdf30cd1a7456aff7bf67282bc9c8b276d19a25e754"
+    },
+    "C2-DENSE-2-expected_remaining_cpu_srpt.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "1043459685d38a023945902a4bcceb9d89b96ec96f5bf005ff15c3d909cf0adb",
+      "config_file_sha256": "1be9cdeb14b1a171beed331e27c184f4c2bc7a6f54ef099691f2e3325b8dafa3",
+      "parameter_generation_seed": 202612032,
+      "payload_sha256": "665bc4855749780082454fc6e14ddc0908cb0c0caeeadd159a684f5bc39cb5b8",
+      "runner_approval_digest": "7a898ea25715cddc35ab907715a28cfac1c057f451d6ce2b1a954fe13247bb8f"
+    },
+    "C2-DENSE-2-expected_remaining_total_work.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "1043459685d38a023945902a4bcceb9d89b96ec96f5bf005ff15c3d909cf0adb",
+      "config_file_sha256": "c753d7fc84a34323ab99a4072626b7431812c7f2c05e31b03821318946d78dc8",
+      "parameter_generation_seed": 202612032,
+      "payload_sha256": "5935c0996de12c778e900a59f18b882ade7510c752a5e48cba8676bec20cbc93",
+      "runner_approval_digest": "a8eeaaa33c7141955ff9fd88e451e5cdafd129e0feaba1f858655bbeaf2f4788"
+    },
+    "C2-DENSE-2-last_block_first.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "1043459685d38a023945902a4bcceb9d89b96ec96f5bf005ff15c3d909cf0adb",
+      "config_file_sha256": "0ed2ac42887563a58507ab141f4a37998771b11a6d901da15ef54f0cf4ddf9aa",
+      "parameter_generation_seed": 202612032,
+      "payload_sha256": "adf331048cc8966ff6b6611b5e30a69895b55f62abfd5b430d714a571de5baf4",
+      "runner_approval_digest": "da0a7459b4c0607e5fc9bb6499cff3a92fc6c646b28c4d2ab50289a4e369201d"
+    },
+    "C3-GAP-1-causal_reference.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "1e3f6bce2780f2da40b47d8d7e42a2d93ad94588e52547f9dae38b49b8bea814",
+      "config_file_sha256": "dd71ec029bb1e59677724124dc874fc7bf5fb8e3bd49110792d3890285d677e6",
+      "parameter_generation_seed": 202612033,
+      "payload_sha256": "9c68492fcdcd9196e44ad0fd27d241e0682265f5ee703e2150b0555e0c3a2a50",
+      "runner_approval_digest": "367ee0415dd042bc87dbc5569e6c7f0a35c7569ebe87789b575127b93b361dbe"
+    },
+    "C3-GAP-1-causal_two_step.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "1e3f6bce2780f2da40b47d8d7e42a2d93ad94588e52547f9dae38b49b8bea814",
+      "config_file_sha256": "ff4d6a4b93984b6d201fa0f37ff0519b30da6b07457a9e048ef8dd81dcbd87b4",
+      "parameter_generation_seed": 202612033,
+      "payload_sha256": "8bc445b47e79d11deb0f6d9bcc814b2976a820b3479df501ca4e49a8c3231d74",
+      "runner_approval_digest": "d0108629ce565764b47cdf33edb27fedc32f047fb4de01e6d37d34d941c9aabf"
+    },
+    "C3-GAP-1-criticality_recovery.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "1e3f6bce2780f2da40b47d8d7e42a2d93ad94588e52547f9dae38b49b8bea814",
+      "config_file_sha256": "dc88579f0a425afb3ff6564fa82875ab6914a96cfb13b0cbd597d1da6caa0c1e",
+      "parameter_generation_seed": 202612033,
+      "payload_sha256": "38270abf48ad20373fe2b952528428a87fe95a64cbf2aeaa1e5590f3b0c427c1",
+      "runner_approval_digest": "8b9ce7fffec8fa74920aeb7d328fe76bfcef114076596cf3b417c0f48e4db28a"
+    },
+    "C3-GAP-1-expected_remaining_cpu_srpt.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "1e3f6bce2780f2da40b47d8d7e42a2d93ad94588e52547f9dae38b49b8bea814",
+      "config_file_sha256": "d42382b7c43b17d441f0b57c61acfd02c0aef681149b4d3ce0ce3d59f1deb17d",
+      "parameter_generation_seed": 202612033,
+      "payload_sha256": "08278a84695da26b4a12b2f4cbf26ae61081df82512359f284bb1f5774f06703",
+      "runner_approval_digest": "f1278bf9c02196073cfbc830d2e63700089f53e827e2fb9bea9ca32966d9e61d"
+    },
+    "C3-GAP-1-expected_remaining_total_work.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "1e3f6bce2780f2da40b47d8d7e42a2d93ad94588e52547f9dae38b49b8bea814",
+      "config_file_sha256": "b617394dfc68341e5142f08768b00b00e109a16778e8f42638c3e6cf9869063d",
+      "parameter_generation_seed": 202612033,
+      "payload_sha256": "c24096fda90f1af469c6dc3c0e7bc2316d2fd930702146bf7e96e0e832624827",
+      "runner_approval_digest": "e11f1a65a9ef504ad1d8331c92e2c50cc15ce961df94ee91cf315d0db848e3ca"
+    },
+    "C3-GAP-1-last_block_first.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "1e3f6bce2780f2da40b47d8d7e42a2d93ad94588e52547f9dae38b49b8bea814",
+      "config_file_sha256": "c9721f974e47aa0c92ecc21e42e69eaf03fc036a4dfbce704a3cc3048022ed88",
+      "parameter_generation_seed": 202612033,
+      "payload_sha256": "5290e98344b6f3655d3598d709b8e5a9a1dd9c62e492f56957173d27fbcf9859",
+      "runner_approval_digest": "fe310edd1f4213e78f096dad4ce1cc49e6e03de9f08dc3434d847d2f329e1c17"
+    },
+    "C4-NOLOSS-causal_reference.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "c1bdf2701fef99942ec337a6fa735083bf0c83462e4380ab2a2640de50af968b",
+      "config_file_sha256": "b8d9c98e6f0c86568114bbc08ea3f3b3152eb5e2c6f16060f88d7aaf3d76f685",
+      "parameter_generation_seed": 202612034,
+      "payload_sha256": "4271a085d55bb957fb0f347388e2843dadea64c0ebf547f5b53f62802053bf63",
+      "runner_approval_digest": "c32572c31549ef5767b7235648705a9d5280a3430f3e224024349799150981ae"
+    },
+    "C4-NOLOSS-causal_two_step.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "c1bdf2701fef99942ec337a6fa735083bf0c83462e4380ab2a2640de50af968b",
+      "config_file_sha256": "b8171718d12e2c8e9731e74499a856a4797a6ec475f66fea1c92f989305c4e4c",
+      "parameter_generation_seed": 202612034,
+      "payload_sha256": "0882eb44785d2b992fdafa7eff052cfb16ca279b95cffe480b1dc614d088fe79",
+      "runner_approval_digest": "64d5b964a028ad0a7a9b76564021d7e40af60922541304e0a305250741e0a225"
+    },
+    "C4-NOLOSS-criticality_recovery.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "c1bdf2701fef99942ec337a6fa735083bf0c83462e4380ab2a2640de50af968b",
+      "config_file_sha256": "6c7220660e713fff48bf294b0d78952d74f5cb22e0ab902e316423eea990ecd8",
+      "parameter_generation_seed": 202612034,
+      "payload_sha256": "96b55f8fc75a099d11dec457904ffb5aea66fc04918bcfdadb1417a5353372eb",
+      "runner_approval_digest": "ddb8d8796fb555c6c9fed2e73520294ef6482306246a68382f2cb686fb1cd6d1"
+    },
+    "C4-NOLOSS-expected_remaining_cpu_srpt.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "c1bdf2701fef99942ec337a6fa735083bf0c83462e4380ab2a2640de50af968b",
+      "config_file_sha256": "13c30945cba4485b23fd99a8d99223313c66ab00e5a68ede9f773c3ce01166c6",
+      "parameter_generation_seed": 202612034,
+      "payload_sha256": "b9bb636339af369702d82c03cb605126ee12273802721b4e30847415026258c6",
+      "runner_approval_digest": "92df262b167f4abf960a3a271fd7442818b3db5f80a1b97481ead9c67cd45d6e"
+    },
+    "C4-NOLOSS-expected_remaining_total_work.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "c1bdf2701fef99942ec337a6fa735083bf0c83462e4380ab2a2640de50af968b",
+      "config_file_sha256": "1894f34080ffcb69a33a1253eb37232e1f12b2438b2279a6c4054398d6485787",
+      "parameter_generation_seed": 202612034,
+      "payload_sha256": "62abb00bdd9479b1c2e2479dd4515a8eeec5d08a69911abc2427203d117bbddd",
+      "runner_approval_digest": "05584d6b9efb2be08dd6e28e9a7e52a4867630055a62c7697b6b4585814146b1"
+    },
+    "C4-NOLOSS-last_block_first.json": {
+      "budget_units": 1,
+      "case_seal_sha256": "c1bdf2701fef99942ec337a6fa735083bf0c83462e4380ab2a2640de50af968b",
+      "config_file_sha256": "b526b60d59a350d7cc0425f77973c75d55e2d6945816afffb00beb92385d7ad0",
+      "parameter_generation_seed": 202612034,
+      "payload_sha256": "4f3e9c834172bc74d360259d20c0e47e60c88780ff4ff745ab48c7764e5e88ac",
+      "runner_approval_digest": "4b0cbae31fdc105a185ecf5e398cf04ef45eb99dac98bb6a477174c01e903211"
+    }
+  },
+  "data_version": "none",
+  "status": "REVIEW_ONLY_EXECUTION_HOLD",
+  "total_reserved_units": 24
+}

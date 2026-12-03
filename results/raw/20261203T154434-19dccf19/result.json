@@ -1,0 +1,1376 @@
+{
+  "actual_evaluation_calls": 1,
+  "adapter_sha256": "4e069a493c49be92bcdb8ead55615ff6c901edcd67099ef83573cd980f4138d8",
+  "base_code_sha256": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+  "case": "R2-N0",
+  "code_sha256": "4e069a493c49be92bcdb8ead55615ff6c901edcd67099ef83573cd980f4138d8",
+  "completion": [
+    5,
+    7
+  ],
+  "config_sha256": "be29cc53b30b2d44b97b2ff7377289c5578c6b82a4c94810034b571e63ca3f8f",
+  "control_bytes": 0,
+  "cpu_idle": 5,
+  "cpu_service": 4,
+  "data_bytes": 6,
+  "evaluation_identity": "c1a815e9a41b4e11422bcbfaaf30135c6f2eec68d4d67eea20a524ca2b9d8796",
+  "events": [
+    {
+      "action": 0,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        0,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 0,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 0
+    },
+    {
+      "byte_units": 1,
+      "finish": 1,
+      "kind": "packet",
+      "lost": false,
+      "object": 0,
+      "packet": 0,
+      "receiver_receipt_at": 1,
+      "recovery": false,
+      "start": 0,
+      "tick": 0
+    },
+    {
+      "kind": "receiver_packet",
+      "object": 0,
+      "packet": 0,
+      "tick": 1
+    },
+    {
+      "action": 1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        1,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 0,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 1
+    },
+    {
+      "byte_units": 1,
+      "finish": 2,
+      "kind": "packet",
+      "lost": false,
+      "object": 0,
+      "packet": 1,
+      "receiver_receipt_at": 2,
+      "recovery": false,
+      "start": 1,
+      "tick": 1
+    },
+    {
+      "kind": "receiver_packet",
+      "object": 0,
+      "packet": 1,
+      "tick": 2
+    },
+    {
+      "kind": "ack",
+      "packet": 0,
+      "tick": 2
+    },
+    {
+      "action": 2,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        2,
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 0,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 2
+    },
+    {
+      "byte_units": 1,
+      "finish": 3,
+      "kind": "packet",
+      "lost": false,
+      "object": 0,
+      "packet": 2,
+      "receiver_receipt_at": 3,
+      "recovery": false,
+      "start": 2,
+      "tick": 2
+    },
+    {
+      "kind": "receiver_packet",
+      "object": 0,
+      "packet": 2,
+      "tick": 3
+    },
+    {
+      "kind": "receiver_object_ready",
+      "object": 0,
+      "tick": 3
+    },
+    {
+      "kind": "ack",
+      "packet": 1,
+      "tick": 3
+    },
+    {
+      "finish": 4,
+      "kind": "cpu_start",
+      "stage": 0,
+      "tick": 3
+    },
+    {
+      "action": 3,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        3,
+        [
+          2,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 0,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 3
+    },
+    {
+      "byte_units": 1,
+      "finish": 4,
+      "kind": "packet",
+      "lost": false,
+      "object": 1,
+      "packet": 3,
+      "receiver_receipt_at": 4,
+      "recovery": false,
+      "start": 3,
+      "tick": 3
+    },
+    {
+      "kind": "cpu_finish",
+      "stage": 0,
+      "tick": 4
+    },
+    {
+      "kind": "receiver_packet",
+      "object": 1,
+      "packet": 3,
+      "tick": 4
+    },
+    {
+      "kind": "receiver_object_ready",
+      "object": 1,
+      "tick": 4
+    },
+    {
+      "kind": "ack",
+      "packet": 2,
+      "tick": 4
+    },
+    {
+      "finish": 5,
+      "kind": "cpu_start",
+      "stage": 1,
+      "tick": 4
+    },
+    {
+      "action": 4,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        4,
+        [
+          2,
+          2,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 0,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 4
+    },
+    {
+      "byte_units": 1,
+      "finish": 5,
+      "kind": "packet",
+      "lost": false,
+      "object": 2,
+      "packet": 4,
+      "receiver_receipt_at": 5,
+      "recovery": false,
+      "start": 4,
+      "tick": 4
+    },
+    {
+      "kind": "cpu_finish",
+      "stage": 1,
+      "tick": 5
+    },
+    {
+      "kind": "receiver_packet",
+      "object": 2,
+      "packet": 4,
+      "tick": 5
+    },
+    {
+      "kind": "receiver_object_ready",
+      "object": 2,
+      "tick": 5
+    },
+    {
+      "kind": "ack",
+      "packet": 3,
+      "tick": 5
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 0,
+      "status": 1,
+      "tick": 5
+    },
+    {
+      "finish": 6,
+      "kind": "cpu_start",
+      "stage": 2,
+      "tick": 5
+    },
+    {
+      "action": 5,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        5,
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 0,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 5
+    },
+    {
+      "byte_units": 1,
+      "finish": 6,
+      "kind": "packet",
+      "lost": false,
+      "object": 3,
+      "packet": 5,
+      "receiver_receipt_at": 6,
+      "recovery": false,
+      "start": 5,
+      "tick": 5
+    },
+    {
+      "kind": "cpu_finish",
+      "stage": 2,
+      "tick": 6
+    },
+    {
+      "kind": "receiver_packet",
+      "object": 3,
+      "packet": 5,
+      "tick": 6
+    },
+    {
+      "kind": "receiver_object_ready",
+      "object": 3,
+      "tick": 6
+    },
+    {
+      "kind": "ack",
+      "packet": 4,
+      "tick": 6
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 0,
+      "status": 2,
+      "tick": 6
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 1,
+      "status": 1,
+      "tick": 6
+    },
+    {
+      "finish": 7,
+      "kind": "cpu_start",
+      "stage": 3,
+      "tick": 6
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        6,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 0,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 6
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 6
+    },
+    {
+      "kind": "cpu_finish",
+      "stage": 3,
+      "tick": 7
+    },
+    {
+      "kind": "ack",
+      "packet": 5,
+      "tick": 7
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 1,
+      "status": 2,
+      "tick": 7
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 2,
+      "status": 1,
+      "tick": 7
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        7,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          1,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 0,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ]
+      ],
+      "tick": 7
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 7
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 2,
+      "status": 2,
+      "tick": 8
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 3,
+      "status": 1,
+      "tick": 8
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        8,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          1
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 0,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ]
+      ],
+      "tick": 8
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 8
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 3,
+      "status": 2,
+      "tick": 9
+    }
+  ],
+  "evidence_level": "dimensionless deterministic structural model; no deployment claim",
+  "final_received": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "final_sender_transport": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "horizon": 9,
+  "idea": "B2-B2-rev2",
+  "input_sha256": "1b5a6c572a2bb042c28ff5f8ac4e1853698341ff9e6afd84fc259f615ddd39dc",
+  "miss": 0,
+  "opportunities_idle": 10,
+  "opportunities_used": 6,
+  "opportunity_capacity": 16,
+  "planner": {
+    "actual_decision_cpu_seconds": 0.0,
+    "horizon_cap": 48,
+    "model_transitions": {
+      "belief_filter": 9,
+      "fixed_policy_expectation": 9,
+      "reference": 0,
+      "rollout": 0
+    },
+    "physical_tick_transitions": 9,
+    "prior_prediction_cpu_seconds": 0.0,
+    "reference_state_cap": 150000,
+    "states": {
+      "fixed_policy_expectation": 10,
+      "reference": 0,
+      "rollout": 0,
+      "selector": 9
+    }
+  },
+  "policy": "expected_remaining_cpu_srpt",
+  "prior_expected_sum_completion": 12.0,
+  "process_cpu_seconds": 6.490700000000293e-05,
+  "retransmission_bytes": 0,
+  "schema": "recovery-b-rev2-v1",
+  "status": "COMPLETE",
+  "sum_completion": 12,
+  "unique_delivered_bytes": 6
+}

@@ -21,3 +21,8 @@ P/G用公开Markov当前速率的孤立传输条件平均 hitting time，插入�
 
 ## B复核后的必要补充（首次6运行前）
 原criticality/lastblock两条是正常恢复对手，但ΣC目标还必须挑战短工作流优先。新增两条作者冻结基线：按共同belief预测剩余workflow CPU最短、按CPU+未接收packet总服务工作最短；所有合法恢复/新包平等竞争，非全局retxfirst弱化，只有同workflow tie偏恢复。平均全共同belief而非真实私有分支。两条只作成熟代理，不起新机制名；与候选同资源/先验/动作/物理。3旧case×2=6单位，sourceadapter导入未变d0ab基座，no revision3。若简单对手取得全部收益，应关闭复杂机制必要性。
+
+
+## 强简单挑战后的收缩与待确认
+6项新对手已执行且独立核验：D1期望15.5与候选追平，N0totalwork10追平；D2最强简单27、候选24，来自无损21>19而loss27<35的tradeoff。不能继续宣称一般密集场景都胜简单方法。D2 APP-arrival/absence在tick3可提前识别hidden scenario，纠正旧baseline文字的隐含0.5假定，代码本身按合法public history正确过滤。
+目前GO-EXPLORE限D2窄差，Gate2仍未获得。独立Designer未看任何结果，四个新E1条件与24评价封存待审；冻结base/六方法不改，不是第3次修订，不用原D2的结果知情设计充独立确认。

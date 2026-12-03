@@ -1,0 +1,66 @@
+{
+  "budget_run_units": 1,
+  "cpu_limit_seconds": 60,
+  "data_files": [],
+  "data_version": "none",
+  "entry": "prototypes/recovery_b_confirmation.py",
+  "gpu": false,
+  "hypothesis_id": "C3-GAP-1",
+  "idea_id": "B2-B2",
+  "kind": "experiment",
+  "label": "C3-GAP-1-last_block_first",
+  "memory_mib": 512,
+  "payload": {
+    "case": "C3-GAP-1",
+    "cpu": [
+      1,
+      4,
+      2,
+      1
+    ],
+    "deadlines": [
+      30,
+      30
+    ],
+    "feedback_delay": 4,
+    "horizon": 48,
+    "idea": "B2-B2-rev2",
+    "loss_scenarios": [
+      [],
+      [
+        0
+      ]
+    ],
+    "object_packets": [
+      3,
+      1,
+      1,
+      1
+    ],
+    "opportunities": [
+      0,
+      1,
+      2,
+      3,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "policy": "last_block_first",
+    "realized_scenario": 1,
+    "reference_state_cap": 150000
+  },
+  "seed": 0,
+  "single_process_reviewed": true,
+  "wall_limit_seconds": 75
+}

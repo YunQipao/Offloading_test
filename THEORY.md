@@ -15,3 +15,8 @@ B的N0独立下界3+5=8，普通策略达到、one_step为9；D2两隐藏分支�
 ## 条件均值压缩的解释引理（经典Jensen效应，独立复核GO）
 给定同一公共历史，已有FCFS工作清空时间F取l/h、概率1−p/p，新任务固定输入到达u、服务c，且l<u<h。真实期望边缘完成De=(1−p)u+ph+c；点代入Dp=max(u,(1−p)l+ph)+c。J=De−Dp=min((1−p)(u−l),p(h−u))，最大p(1−p)(h−l)在u=E[F]；若F始终在u一侧则J=0。Dp<L<De时点策略选边缘但期望最优本地，例l=.05,h=.25,p=.5,u=.15,c=.1,L=.28，期望regret=.02。deadline版本须另看风险及tie，不能由均值证明lexmiss最优。
 独立Theory Checker证书reviews/recovery_point_compression_theory.md。条件固定u/c、F不受当前任务影响且不能越过已有工作；随机相关(U,F)须联合模型。此经典max凸性不是原创定理，也不证明E2模型收益或MPC方法新颖；只提供可检验边界解释，未调整任何在线参数或策略。
+
+
+## 两步rollout相对自身尾策略的经典保证（独立复核）
+独立Theory Checker核源与手推：在完整有限先验belief、无cap截断且所有合法policy按期终止条件下，闭环两次发送rollout期望ΣC不大于自己的criticality-recovery尾策略μ。设R1为一次发送lookahead后接Vμ，R2为两次；R2≤R1≤Vμ。sending state上Tπ₂R1=R2，forced tick上为R1而非R2，均≤R1；有限后向归纳得Vπ₂≤R1≤Vμ。详证reviews/recovery_B_rollout_theory.md。
+这是经典policy-improvement，不是新定理/对更强SRPT保证/逐样本支配/模型外保证。纠正旧作者提案“不能保证闭环优于尾策略”的过宽否定，旧原文保留、不改算法。浮点半整数费用和当前有限可终止族满足核查条件；新conditions需单独确认properness，不无条件推广。

@@ -1,0 +1,517 @@
+{
+  "analysis_process_cpu_seconds": 0.006259000000000001,
+  "calls": [
+    {
+      "line": 28,
+      "name": "frozenset"
+    },
+    {
+      "line": 31,
+      "name": "frozenset"
+    },
+    {
+      "line": 115,
+      "name": "argparse.ArgumentParser"
+    },
+    {
+      "line": 116,
+      "name": "parser.add_argument"
+    },
+    {
+      "line": 117,
+      "name": "parser.add_argument"
+    },
+    {
+      "line": 118,
+      "name": "parser.parse_args"
+    },
+    {
+      "line": 134,
+      "name": "time.process_time"
+    },
+    {
+      "line": 198,
+      "name": "main"
+    },
+    {
+      "line": 22,
+      "name": "tuple"
+    },
+    {
+      "line": 23,
+      "name": "tuple"
+    },
+    {
+      "line": 26,
+      "name": "tuple"
+    },
+    {
+      "line": 38,
+      "name": "all"
+    },
+    {
+      "line": 53,
+      "name": "ValueError"
+    },
+    {
+      "line": 56,
+      "name": "ValueError"
+    },
+    {
+      "line": 62,
+      "name": "ValueError"
+    },
+    {
+      "line": 67,
+      "name": "ValueError"
+    },
+    {
+      "line": 74,
+      "name": "ValueError"
+    },
+    {
+      "line": 77,
+      "name": "ValueError"
+    },
+    {
+      "line": 84,
+      "name": "len"
+    },
+    {
+      "line": 84,
+      "name": "len"
+    },
+    {
+      "line": 85,
+      "name": "ValueError"
+    },
+    {
+      "line": 87,
+      "name": "ValueError"
+    },
+    {
+      "line": 90,
+      "name": "tuple"
+    },
+    {
+      "line": 90,
+      "name": "tuple"
+    },
+    {
+      "line": 91,
+      "name": "tuple"
+    },
+    {
+      "line": 95,
+      "name": "ValueError"
+    },
+    {
+      "line": 102,
+      "name": "ValueError"
+    },
+    {
+      "line": 103,
+      "name": "type"
+    },
+    {
+      "line": 104,
+      "name": "ValueError"
+    },
+    {
+      "line": 109,
+      "name": "any"
+    },
+    {
+      "line": 111,
+      "name": "ValueError"
+    },
+    {
+      "line": 119,
+      "name": "Path"
+    },
+    {
+      "line": 119,
+      "name": "Path"
+    },
+    {
+      "line": 121,
+      "name": "ValueError"
+    },
+    {
+      "line": 122,
+      "name": "output_path.exists"
+    },
+    {
+      "line": 122,
+      "name": "output_path.is_symlink"
+    },
+    {
+      "line": 123,
+      "name": "ValueError"
+    },
+    {
+      "line": 136,
+      "name": "b.sha"
+    },
+    {
+      "line": 137,
+      "name": "b.sha"
+    },
+    {
+      "line": 138,
+      "name": "b.sha"
+    },
+    {
+      "line": 139,
+      "name": "result.update"
+    },
+    {
+      "line": 145,
+      "name": "config_path.read_bytes"
+    },
+    {
+      "line": 146,
+      "name": "json.loads"
+    },
+    {
+      "line": 147,
+      "name": "validate"
+    },
+    {
+      "line": 158,
+      "name": "b.sha"
+    },
+    {
+      "line": 164,
+      "name": "result.update"
+    },
+    {
+      "line": 176,
+      "name": "planner_class"
+    },
+    {
+      "line": 177,
+      "name": "time.process_time"
+    },
+    {
+      "line": 182,
+      "name": "b.execute"
+    },
+    {
+      "line": 194,
+      "name": "sys.exit"
+    },
+    {
+      "line": 22,
+      "name": "range"
+    },
+    {
+      "line": 23,
+      "name": "range"
+    },
+    {
+      "line": 24,
+      "name": "tuple"
+    },
+    {
+      "line": 26,
+      "name": "range"
+    },
+    {
+      "line": 38,
+      "name": "type"
+    },
+    {
+      "line": 45,
+      "name": "ValueError"
+    },
+    {
+      "line": 52,
+      "name": "type"
+    },
+    {
+      "line": 52,
+      "name": "set"
+    },
+    {
+      "line": 55,
+      "name": "type"
+    },
+    {
+      "line": 55,
+      "name": "set"
+    },
+    {
+      "line": 58,
+      "name": "type"
+    },
+    {
+      "line": 59,
+      "name": "ValueError"
+    },
+    {
+      "line": 64,
+      "name": "type"
+    },
+    {
+      "line": 65,
+      "name": "ValueError"
+    },
+    {
+      "line": 66,
+      "name": "integer_list"
+    },
+    {
+      "line": 66,
+      "name": "len"
+    },
+    {
+      "line": 69,
+      "name": "integer_list"
+    },
+    {
+      "line": 70,
+      "name": "ValueError"
+    },
+    {
+      "line": 72,
+      "name": "sorted"
+    },
+    {
+      "line": 76,
+      "name": "type"
+    },
+    {
+      "line": 81,
+      "name": "ValueError"
+    },
+    {
+      "line": 82,
+      "name": "len"
+    },
+    {
+      "line": 83,
+      "name": "ValueError"
+    },
+    {
+      "line": 86,
+      "name": "len"
+    },
+    {
+      "line": 97,
+      "name": "type"
+    },
+    {
+      "line": 98,
+      "name": "ValueError"
+    },
+    {
+      "line": 110,
+      "name": "type"
+    },
+    {
+      "line": 120,
+      "name": "config_path.is_absolute"
+    },
+    {
+      "line": 120,
+      "name": "output_path.is_absolute"
+    },
+    {
+      "line": 128,
+      "name": "dict.fromkeys"
+    },
+    {
+      "line": 136,
+      "name": "Path(__file__).read_bytes"
+    },
+    {
+      "line": 137,
+      "name": "Path(b.__file__).read_bytes"
+    },
+    {
+      "line": 138,
+      "name": "Path(simple.__file__).read_bytes"
+    },
+    {
+      "line": 142,
+      "name": "ValueError"
+    },
+    {
+      "line": 144,
+      "name": "ValueError"
+    },
+    {
+      "line": 158,
+      "name": "b.canonical"
+    },
+    {
+      "line": 162,
+      "name": "b.sha"
+    },
+    {
+      "line": 163,
+      "name": "b.sha"
+    },
+    {
+      "line": 179,
+      "name": "planner.expected"
+    },
+    {
+      "line": 187,
+      "name": "time.process_time"
+    },
+    {
+      "line": 188,
+      "name": "output_path.open"
+    },
+    {
+      "line": 189,
+      "name": "json.dump"
+    },
+    {
+      "line": 190,
+      "name": "stream.write"
+    },
+    {
+      "line": 191,
+      "name": "stream.flush"
+    },
+    {
+      "line": 192,
+      "name": "os.fsync"
+    },
+    {
+      "line": 24,
+      "name": "range"
+    },
+    {
+      "line": 72,
+      "name": "set"
+    },
+    {
+      "line": 79,
+      "name": "integer_list"
+    },
+    {
+      "line": 79,
+      "name": "sorted"
+    },
+    {
+      "line": 80,
+      "name": "set(loss).issubset"
+    },
+    {
+      "line": 82,
+      "name": "len"
+    },
+    {
+      "line": 84,
+      "name": "tuple"
+    },
+    {
+      "line": 91,
+      "name": "tuple"
+    },
+    {
+      "line": 162,
+      "name": "b.canonical"
+    },
+    {
+      "line": 163,
+      "name": "b.canonical"
+    },
+    {
+      "line": 164,
+      "name": "b.sha"
+    },
+    {
+      "line": 169,
+      "name": "b.sha"
+    },
+    {
+      "line": 174,
+      "name": "payload.items"
+    },
+    {
+      "line": 179,
+      "name": "planner.root"
+    },
+    {
+      "line": 181,
+      "name": "time.process_time"
+    },
+    {
+      "line": 185,
+      "name": "str"
+    },
+    {
+      "line": 192,
+      "name": "stream.fileno"
+    },
+    {
+      "line": 79,
+      "name": "set"
+    },
+    {
+      "line": 109,
+      "name": "metadata.items"
+    },
+    {
+      "line": 136,
+      "name": "Path"
+    },
+    {
+      "line": 137,
+      "name": "Path"
+    },
+    {
+      "line": 138,
+      "name": "Path"
+    },
+    {
+      "line": 169,
+      "name": "b.canonical"
+    },
+    {
+      "line": 38,
+      "name": "type"
+    },
+    {
+      "line": 80,
+      "name": "set"
+    },
+    {
+      "line": 109,
+      "name": "type"
+    },
+    {
+      "line": 185,
+      "name": "type"
+    }
+  ],
+  "code_hashes": {
+    "base": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+    "baseline": "4e069a493c49be92bcdb8ead55615ff6c901edcd67099ef83573cd980f4138d8",
+    "design": "e4380132227623ee198fbf2d86e5ec58ef3c6dee7c7bc70f45bf87c21e347c9d",
+    "harness": "fc12d68b17635e219dfa20e4141de8e9e8f9ce8247d643f0691c423376463038"
+  },
+  "imports": [
+    "import argparse",
+    "import json",
+    "import os",
+    "from pathlib import Path",
+    "import sys",
+    "import time",
+    "import recovery_b_rev2 as b",
+    "import recovery_b_rev2_baselines as simple"
+  ],
+  "limitations": [
+    "AST acceptance is not semantic validation",
+    "CPU excludes shell/tool/editor overhead",
+    "author cannot self-approve"
+  ],
+  "new_environment_calls": 0,
+  "scope": "static AST/JSON authorship and byte hashes only; no target import/compile/tests/model/executor",
+  "syntax": "ast.parse accepted"
+}

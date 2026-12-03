@@ -69,3 +69,19 @@ H1/H2各4方法只将feedbackdelta80ms→0，CPUerror25%、任务、网络和种
 预注册kill通过两D1/D2且N0不退化。D1无损另一支候选15对普通19，D2无损另一支全21；D2收益来自loss分支，不能将D1说成loss-only。D2同时改慢反馈/空档/burst为结果启发的诊断，不是现实频率或独立发现；旧singleton负面12不动，新旧模型不能横比百分比。
 暖cache：prior预测先填selector缓存，actualdecision CPU记0，不能宣称在线免费。12runner总CPU1.050507s、wall1.572287658s、最大RSS28,033,024B；target内部计时不额外重复扣。零控制费用/准确先验/必成功重传仍是E1理想化。
 独立新Reviewer A要求objective-aligned workflow-SRPT/CPU+输入剩余工作基线；普通criticality长任务优先可能对ΣC不利，N0简单输入大小排序即可解释。当前只有GO-EXPLORE，需先6个冻结强简单对照，不以E1正值直接晋级。
+
+
+## 强简单基线6项完成：优势收缩至特定条件
+独立source/raw-first审计108哈希、三payload等价、adapter与base依赖及标准身份通过。新六项CPU0.443187s（不再加target内部），累计116/200。
+
+|case|CPU-SRPT prior/actual|CPU+输入totalwork prior/actual|原候选 prior/actual|
+|---|---|---|---|
+|R2-D1|15.5/17|15.5/17|15.5/16|
+|R2-D2|27/35|27/35|24/27|
+|R2-N0|12/12|10/10|10/10|
+
+D1期望优势消失：简单策略无损14对候选15，而选中loss分支17对16，均prior15.5。N0由普通输入大小感知排序解释。D2简单策略无损19对候选21、loss35对27，prior27对24；候选用无损退化换burst分支改善，不能把actual8tick差当prior8tick收益。当前最强成熟prior为15.5/27/10而非原20/27.5/12，只保留D2条件性3tick差。
+
+纠正作者baseline spec的隐含解释：D2新SJF策略p4@0若无损，CPUstage2@1开始、APP-start@3应到；实际APP缺失使共同belief在t3已辨识loss，早于transport@4。这是合法公开正/负消息证据，不是读取实际隐藏分支。代码正确；历史文字中“尚无loss/ACK”不能理解为prior一定仍0.5。候选自身不同prefix在t3确仍混合。审计报告reviews/recovery_B_simple_analysis.md。
+
+新独立Designer完全未读结果，封存四条件24unit提案作input-domain confirmation；尚未执行，方法/基座/短工作基线均不改，no revision3。只有精确harness和A/B准入后才允许，结果仍标E1，不能借24重复变E2或真实普遍性。

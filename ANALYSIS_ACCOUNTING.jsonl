@@ -6,3 +6,5 @@
 {"entry": "matched_feedback_control_analysis", "cpu_seconds": 0.81539, "components": [0.056791, 0.250987, 0.224647, 0.226695, 0.05627], "scope": "distincttimedcodeportionsonly", "new_experiment_units": 0}
 {"entry": "B_rev2_analysis", "cpu_seconds": null, "scope": "read-only auditCPU unmetered; notzero/notexperimentcostrecounted", "new_experiment_units": 0}
 {"entry": "B_strongbaseline_static_authoring", "cpu_seconds": 0.002998, "scope": "measuredAST/JSONauthoringprocessonly", "new_experiment_units": 0}
+{"entry": "B_simple_independent_analysis", "cpu_seconds": 0.011723, "scope": "three explicitly timed read-only script portions only; other audit overhead unmetered", "new_experiment_units": 0}
+{"entry": "B_confirmation_harness_static_authoring", "cpu_seconds": 0.006259, "scope": "measuredAST/JSONauthoringprocessonly", "new_experiment_units": 0}
