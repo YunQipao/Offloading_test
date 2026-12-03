@@ -18,3 +18,6 @@ Experiments require fresh CPU/memory/disk preflight, queue/lock, immutable confi
 
 ## Persistence
 Raw records append-only. Durable registry records must be fsynced. Completed configuration+seed+code+data duplicates are skipped; crashed STARTED runs require inspection, never silent replay. Save checkpoint on interruption or uncertain continued operation. Use AGENTS.md and project files for handoff. Do not assume subagents or experiments continue after chat closure. Human decisions only for direction/permissions/resources/major safety/submission changes.
+
+## Subsequent explicit user authorization
+On 2026-12-03 the user explicitly confirmed publishing this project to https://github.com/YunQipao/Offloading_test. This supersedes the earlier no-public-push restriction for that repository only. Preserve raw research evidence and failure records; never publish credentials or the user-supplied licensed PDFs. Research/compute gates remain closed.

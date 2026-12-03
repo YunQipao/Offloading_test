@@ -26,7 +26,7 @@ execution_defaults:
   gpu: forbidden
   paid_api: forbidden
   overwrite_raw_data: forbidden
-  public_push: forbidden
+  public_push: authorized_for_YunQipao_Offloading_test_by_explicit_user_confirmation
   preferred_host: local
   remote_fallback: dedicated_project_subdirectory_only
 accounting:

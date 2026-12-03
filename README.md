@@ -13,3 +13,5 @@ The stdlib experiment runner is Linux-only for verified affinity/rlimits, serial
 Current artifacts are also mirrored to the dedicated /Users/palma/Offloading/Offloading_TMC_Research and /luot/luotao/Offloading_TMC_Research directories after final verification. Do not touch sibling projects.
 
 Accounting scopes: registry experiment+reserve total11.537069s; STATE adds0.014512s measured analyst code, giving11.551581s. Neither is total measured research CPU or a proved upper bound on unmetered costs.
+
+Publication update: the user subsequently explicitly authorized pushing this archived project to the public YunQipao/Offloading_test repository. Earlier no-push statements describe the pre-authorization archive. See PUBLICATION.md; research stop/gates are unchanged.

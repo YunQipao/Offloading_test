@@ -120,7 +120,7 @@
   ],
   "remote_used_for_experiments": true,
   "github_visibility": "public",
-  "github_push_permitted": false,
+  "github_push_permitted": true,
   "resume_next": [
     "Read STOP reason and reviews before any new proposal or execution",
     "Preserve existing deadline2026-12-06T13:07:16Z and34 run-unit charges; no budget reset",
@@ -156,5 +156,11 @@
   "last_verified_at_utc": "2026-12-03T13:56:15.479534+00:00",
   "delivery_prepared_at_utc": "2026-12-03T14:04:08.621384+00:00",
   "total_session_wall_seconds_at_archive": 3412.621384,
-  "active_experiment_tasks": 0
+  "active_experiment_tasks": 0,
+  "github_publication_authorization": {
+    "repository": "YunQipao/Offloading_test",
+    "visibility": "public",
+    "explicit_user_confirmation": "确认将项目推送到github",
+    "recorded_at_utc": "2026-12-03T14:10:18.190478+00:00"
+  }
 }

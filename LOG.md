@@ -24,3 +24,5 @@
 - 最终归档消除过期stage0/UNRUN文字，细化E019/E020同刻释放coverage；历史review/snapshot不改。
 
 - Managed implementation worktree已由原生archive_worktree归档并验证attachment为archived_worktree；源码所有提交保存在main，未清理公共目录。全部Agent任务结束，受控实验0运行中，启动门已关闭。
+
+- Subsequent user confirmation authorizes public GitHub publication to YunQipao/Offloading_test.133 history blobs scanned: no credential-pattern/PDF matches. No experiments reopened; publication metadata only.
