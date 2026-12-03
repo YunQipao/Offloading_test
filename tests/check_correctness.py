@@ -243,6 +243,7 @@ def main():
         parser.error("distinct absolute paths required")
     with src.open(encoding="utf-8") as handle:
         selected = json.load(handle)
+    selected = selected.get("payload", selected)
     if selected != {"schema_version": 1, "suite": "deterministic_v1"}:
         parser.error("unsupported fixed correctness suite")
     result = dict(schema_version=1, passed=False)
