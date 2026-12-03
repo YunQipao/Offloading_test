@@ -1,7 +1,18 @@
-# Frozen hypotheses and evidence status
+# 恢复后假设与证据层级（首次执行前）
 
-H-CON-1 (correctness only): fixed event cases and independent CPU reference match exactly; tasks/resources/bytes obey declared invariants. Zero tolerance for integers; any unexplained difference blocks implementation acceptance. Pre-registration research/model_and_prereg.md and scoped execution EXPERIMENT_PLAN.md predate first execution. No performance/novelty conclusion follows.
+旧判据/结果原文保留research/history/recovery_20261203/HYPOTHESES.md，旧C01仅作设施正确性记录，不重跑。本版依据用户新Gate1/E1/E2指令制定，未查看任何恢复后科研结果。
 
-H-L4-value (research, NOT approved for empirical testing): corrected lifecycle semantics have important robust effects beyond known cancellation-overhead results under calibrated mobile workloads and strong mechanisms. No such calibrated workload, independent policy reproduction or residual mechanism evidence currently exists. Case2 or a code bug is explicitly insufficient; L4 becomes NO-GO main innovation if only known accounting effects remain.
+## H-A-E1：当前已提交batch的上传/CPU日历耦合
+I0-A rev1（1/2实质修订），先检有限确定性子问题：相同已提交任务、上传/CPU资源与可见信息下，标量承诺、同信息arrival-aware rolling greedy、日历路由及当前batch联合精确参考的决策是否等价。主目标为(截止违约数,ΣC)词典序，报告完整route/order、每任务交付、CPU/链路资源和planner成本。不以15%等固定提升作准入。
 
-No stochastic seed, trace, metric or success threshold has been selected from results. R03/R04 and all future random/confirmation seeds remain unopened. Other candidates remain unvalidated proposals or stopped claims, not experimentally disproved hypotheses.
+一项经独立手算的严格差且来自日历/排程耦合而非额外信息、不同资源或错误计费，只允许继续结构探索；不是Gate2已证。全部固定族中简单日历规则等价最优时，停止当前有限新控制需求，记录负面等价边界；不能据此否定完整ACK区间/异步rev1。正确性错误属工程REVISE，不判科学假设失败。
+
+## H-B-E1：可靠对象收齐与发送端观察之间的解锁选择
+B2-B2 rev1（1/2实质修订），同发送机会/可靠性/先验与可见历史，比较正常动态criticality+重传、缺最后块优先、因果解锁规则及明确标注的有限参考。ΣC为主；少量确定性fixture不能报P95或显著性。sender不可见未来loss、receiver真实ready/CPU状态或尚未收到的ACK。所有输入最终可靠交付；动作必须同栈能力。
+
+若只胜RR/SRPT而不胜正常动态恢复对手，不证明剩余机制；若差来自未来/多连接/丢数据/早读receiver真值，结果无效。三固定配置的未定/阴性结果保留，不能调loss时间点找正值。任何clairvoyant参考仅理论界，不作部署算法或因果optimality证据。具体可执行策略/参考需独立B逐源审查后才放行。
+
+## 候补与升级
+B2-B3当前Gate1候补，只允许先periodic-supply条件模型；Linux quota上限不等于保底服务，不能从合成独占供给保证推真实租户deadline。I0-C REVISE保留，未消耗新实验或rev号。
+
+E1数学/手算/精确合成仅支持模型内结论；E2应有参数来源/含义/范围/敏感性与合理任务网络模型；E3才是公开真实trace驱动，E4是实际原型/测量。科学家报告中“CPU代理E2”仅在仿真时适用，若实际测量应标E4，不沿用含混证据标签。

@@ -1,11 +1,11 @@
-# Finite correctness execution freeze — C01
+# 恢复科学实验预注册（计划，源码/配置审批待完成）
 
-Before execution: independent A permits only fixed deterministic conservation/reference validation. Model pre-registration preserved verbatim in research/model_and_prereg.md. Engineer original commits c7a4a04,7885c64,fdbe576 are integrated as121ab39,1643d2a,13cbfd5; raw code hash is authoritative.
+历史C01计划保留research/history/recovery_20261203/EXPERIMENT_PLAN.md；不重复运行既有设施检查，不将其计为本轮科学证据。独立A给I0-A/B2-B2 GO-EXPLORE，资源B给固定保守核账GO，精确源码/config科学启动仍待独立B。
 
-C01 combines the executable R01/R02/R05 portions into one process: fixed deterministic_v1 suite,11 check entries,17 event evaluations +7 integer CPU-reference evaluations. No random seeds or search. All24 subevaluations are conservatively charged as24 experiment-run units, despite a single OS launch. Each receives parentID/E### and an immutable JSON-pointer/input hash in the registry. CPU/RSS are counted once at parent process, not multiplied across24 calls. Failed suite still charged24 reserved units; individual traces/check failures retained. Ordinary exception does not erase earlier subcases.
+首轮最多24实验计费单位：每题3个在结果出现前固定的外生环境×4方法，每次一个方法在一个环境的最终评价，使用独立ID/immutable原始目录。算法内部解析搜索/DP transition计计算状态和真实CPU，不当独立统计重复；禁止额外隐藏环境/seed调用。可先执行A的12单位，B若未能正确实现则继续REVISE，不堵住A或伪称全部24已运行。
 
-No128 grid (R03/R04), full byte-label/storage proof, two-worker simultaneous release, official algorithm reproduction, mobile prototype, scale or performance comparison is approved. Their status is UNRUN. The independent CPU reference is algorithmically separate but written by the same Engineer; external Model/Reviewer manual checks add independent reasoning, not an independent author implementation claim.
+I0-A采用engineering spec所列全已提交batch、整对象共享上行、FCFS、local+两edge的E1子模型；完整异步/ACK区间未测试。基线必须有同信息arrival-aware rolling greedy，不让旧标量弱实现充唯一对手。B2-B2需先冻结因果观测/丢包先验/ACK与ready时序/恢复动作；源码未完成不得批准。若参考为未来全知，只作理论界，不能冒充因果DP。
 
-Primary acceptance: each declared fixed check exact equality, CPU nonoverlap and transmitted-capacity assertions, inspected causal event traces, no unexplained mismatch. Integer/rational fixtures use zero tolerance. Correctness pass does not approve novel hypothesis or establish real problem magnitude. Revisit scientific mechanism only with new evidence. L4 main-innovation NO-GO if outcome only reproduces known cancellation semantics.
+主指标及停止分流见HYPOTHESES.md；少量合成fixture不报置信区间、p值或现实发生率。完整参数/政策选择、schema/代码hash将在launch前冻结于configs，任何变化在结果前备案；旧15/20%门槛不倒灌Gate1，新标准也不回写旧结果。
 
-Limits: one CPU,128MiB AS,10CPU s,20wall s, no GPU/subprocess/external data; fresh resource preflight and flock. Exact approved config hash required by runner. Future reproducibility run would need separate replica identity and preregistered budget; no automatic repeat.
+资源：继承34/200单位，CPU暂扣69249.495351秒（含容量包络，非实测），剩约76.764核时；仍原期限12-06 13:07:16Z。每次1逻辑核、128–1024MiB AS、独立venv，精确state/config/code白名单、flock、fresh资源检查、CPU/wall限制、single-process和线程上限保留；无GPU/付费API/系统修改。所有失败、超时、未知状态照记，不扩预算。

@@ -1,0 +1,46 @@
+{
+  "budget_run_units": 1,
+  "cpu_limit_seconds": 30,
+  "data_files": [],
+  "data_version": "none",
+  "entry": "prototypes/recovery_e1.py",
+  "gpu": false,
+  "hypothesis_id": "A_D1",
+  "idea_id": "I0-A",
+  "kind": "experiment",
+  "label": "A_D1-arrival_greedy",
+  "memory_mib": 256,
+  "payload": {
+    "background": [
+      8,
+      0,
+      3
+    ],
+    "case": "A_D1",
+    "idea": "I0-A",
+    "policy": "arrival_greedy",
+    "tasks": [
+      {
+        "bytes": 4,
+        "cpu": 1,
+        "deadline": 7,
+        "id": "a"
+      },
+      {
+        "bytes": 1,
+        "cpu": 4,
+        "deadline": 7,
+        "id": "b"
+      },
+      {
+        "bytes": 1,
+        "cpu": 2,
+        "deadline": 8,
+        "id": "c"
+      }
+    ]
+  },
+  "seed": 0,
+  "single_process_reviewed": true,
+  "wall_limit_seconds": 45
+}

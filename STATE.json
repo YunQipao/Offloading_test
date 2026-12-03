@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "ACTIVE_RECALIBRATION",
-  "stage": "GATE1_APPROVED_TWO_E1_MODELS_PENDING_CODE_REVIEW",
+  "status": "ACTIVE_EXPLORING",
+  "stage": "I0_A_REV1_E1_BATCH_SUBPROBLEM",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -49,7 +49,7 @@
     "cpu_budget_accounting_scope": "single-remote-host541s/128logicalCPU capacity-envelope69248s (not measured), plus controlled measuredCPU outside covered firstprobe, plus0.014512s separately recorded analysis; other unmetered overhead not claimed measured",
     "capacity_envelope_cpu_seconds": 69248
   },
-  "experiments_allowed": false,
+  "experiments_allowed": true,
   "gates": {
     "literature_review": "2 batches independently screened;30 core sources with read tiers",
     "problem_validation": "E1 planned, no resumed scientific results yet",
@@ -58,7 +58,9 @@
     "correctness_C01": "GO: runtime passed and independently raw-verified",
     "novelty": "Gate1 GO-EXPLORE for substantive incremental hypotheses; not confirmed originality",
     "scale": "CLOSED",
-    "submission": "not evaluated atGate1"
+    "submission": "not evaluated atGate1",
+    "I0-A_E1": "GO-EXPLORE exact12 A; known-batch subproblem only",
+    "B2-B2_E1": "HOLD positive upload timing correction before first B run"
   },
   "agents": [
     {
@@ -141,10 +143,25 @@
   },
   "worktree_tool_status": "created and registered; source commit1d76df7",
   "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research",
-  "approved_config_hashes": [],
+  "approved_config_hashes": [
+    "77940617def5435c276ee3359ef025a45c476d1d3f3662f236ffa104dfd27efe",
+    "c68f6b7b057cab92eeae2f1498b0894366ecd9f57626afc4a16b3ff372ff8d3e",
+    "dff768056ebe0330608943d01dcaea3cbe48dbd5b4eff400e9b55a62aa9c39e7",
+    "fc46a8d5ba418db4d89e3b5d509f374857734624a8c48564d65e426785a9bc7b",
+    "ad88274cf8bd86928cc6f15a14b44d8a0c841abcf5eb407609572791fd7165be",
+    "617cdc93fea0f2c3a6baeec215c5e38834c6f2193d4a49f4ca26bff3216ed899",
+    "3e695fe4360596307f992eb9d30ec9c8362b5c99e1125eecfebeab43623c2b30",
+    "cf174e60aebac111a92e0ef005ef3f78541e4109ecefadbad704677fe70c2b8b",
+    "8b210deac4d23f8f5b21fe6561bf66e86bc759777b1fe32852e93244acc32cd3",
+    "698f27e35c314485e32db8881a59f1be46b89ad560087bcd1af7dc6235655b48",
+    "59f287e9d94d8a661568457ffb842bb5d7bb4eac258376f103a4a4295e2e469e",
+    "9e488a911e810d18f9a27e5e75ef1e9e2b1403620d91aa4b379e32a754ee6ff5"
+  ],
   "agents_active": [],
   "batch2_status": "COMPLETE:8 independently screened,0 GO for validation/mainline/submission",
-  "approved_code_hashes": [],
+  "approved_code_hashes": [
+    "87da2324d20094ac753b34942baac4878b3e92c72d03b40be70b598231e33d78"
+  ],
   "last_run_id": "20261203T134356-f6dbe1f0",
   "last_run_status": "SUCCEEDED",
   "stopped_at_utc": "2026-12-03T13:52:32.671874+00:00",
@@ -165,7 +182,7 @@
     "explicit_user_confirmation": "确认将项目推送到github",
     "recorded_at_utc": "2026-12-03T14:10:18.190478+00:00"
   },
-  "execution_hold": true,
+  "execution_hold": false,
   "recovery_authorization": {
     "at_utc": "2026-12-03T14:33:18.022482+00:00",
     "prior_status": "STOPPED_NO_RELIABLE_NOVELTY_AFTER_TWO_BATCHES",
@@ -215,5 +232,19 @@
       "gate": "REVISE",
       "scope": "candidate not denied by lack of real data"
     }
+  ],
+  "pending_configs": [
+    "configs/recovery/A_D1-arrival_greedy.json",
+    "configs/recovery/A_D1-batch_exact.json",
+    "configs/recovery/A_D1-calendar_route.json",
+    "configs/recovery/A_D1-scalar_history.json",
+    "configs/recovery/A_D2-arrival_greedy.json",
+    "configs/recovery/A_D2-batch_exact.json",
+    "configs/recovery/A_D2-calendar_route.json",
+    "configs/recovery/A_D2-scalar_history.json",
+    "configs/recovery/A_N0-arrival_greedy.json",
+    "configs/recovery/A_N0-batch_exact.json",
+    "configs/recovery/A_N0-calendar_route.json",
+    "configs/recovery/A_N0-scalar_history.json"
   ]
 }

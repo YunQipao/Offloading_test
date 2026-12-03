@@ -1,0 +1,46 @@
+{
+  "budget_run_units": 1,
+  "cpu_limit_seconds": 30,
+  "data_files": [],
+  "data_version": "none",
+  "entry": "prototypes/recovery_e1.py",
+  "gpu": false,
+  "hypothesis_id": "A_D2",
+  "idea_id": "I0-A",
+  "kind": "experiment",
+  "label": "A_D2-calendar_route",
+  "memory_mib": 256,
+  "payload": {
+    "background": [
+      7,
+      2,
+      0
+    ],
+    "case": "A_D2",
+    "idea": "I0-A",
+    "policy": "calendar_route",
+    "tasks": [
+      {
+        "bytes": 1,
+        "cpu": 4,
+        "deadline": 7,
+        "id": "a"
+      },
+      {
+        "bytes": 4,
+        "cpu": 1,
+        "deadline": 8,
+        "id": "b"
+      },
+      {
+        "bytes": 2,
+        "cpu": 2,
+        "deadline": 9,
+        "id": "c"
+      }
+    ]
+  },
+  "seed": 0,
+  "single_process_reviewed": true,
+  "wall_limit_seconds": 45
+}
