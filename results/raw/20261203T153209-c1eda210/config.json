@@ -1,0 +1,65 @@
+{
+  "budget_run_units": 1,
+  "cpu_limit_seconds": 60,
+  "data_files": [],
+  "data_version": "none",
+  "entry": "prototypes/recovery_b_rev2.py",
+  "gpu": false,
+  "hypothesis_id": "R2-D1",
+  "idea_id": "B2-B2",
+  "kind": "experiment",
+  "label": "R2-D1-causal_two_step",
+  "memory_mib": 512,
+  "payload": {
+    "case": "R2-D1",
+    "cpu": [
+      4,
+      1,
+      1,
+      2
+    ],
+    "deadlines": [
+      30,
+      30
+    ],
+    "feedback_delay": 2,
+    "horizon": 48,
+    "idea": "B2-B2-rev2",
+    "loss_scenarios": [
+      [],
+      [
+        1
+      ]
+    ],
+    "object_packets": [
+      3,
+      1,
+      1,
+      1
+    ],
+    "opportunities": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "policy": "causal_two_step",
+    "realized_scenario": 1,
+    "reference_state_cap": 150000
+  },
+  "seed": 0,
+  "single_process_reviewed": true,
+  "wall_limit_seconds": 75
+}

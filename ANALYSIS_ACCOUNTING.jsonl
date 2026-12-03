@@ -3,3 +3,6 @@
 {"entry": "Director_micro8_raw_hash_check", "cpu_seconds": 0.005043, "new_experiment_units": 0, "checks": "all8 raw_hashes + fixture checks + complete single-call status; crosshash gate in online_admin"}
 {"entry": "online_independent_analysis", "cpu_seconds": 0.8180910000000001, "components": [0.006746, 0.001632, 0.057468, 0.411842, 0.172607, 0.167796], "scope": "distinct timedcodeportions only", "new_experiment_units": 0}
 {"entry": "B_rev2_two_static_authoring_processes", "cpu_seconds": 0.012387, "scope": "onlymeasuredAST/fixtureauthoringprocesses,editor/tooloverheadunmetered", "new_experiment_units": 0}
+{"entry": "matched_feedback_control_analysis", "cpu_seconds": 0.81539, "components": [0.056791, 0.250987, 0.224647, 0.226695, 0.05627], "scope": "distincttimedcodeportionsonly", "new_experiment_units": 0}
+{"entry": "B_rev2_analysis", "cpu_seconds": null, "scope": "read-only auditCPU unmetered; notzero/notexperimentcostrecounted", "new_experiment_units": 0}
+{"entry": "B_strongbaseline_static_authoring", "cpu_seconds": 0.002998, "scope": "measuredAST/JSONauthoringprocessonly", "new_experiment_units": 0}

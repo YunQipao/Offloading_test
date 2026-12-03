@@ -1,0 +1,304 @@
+{
+  "adapter_sha256": "4e069a493c49be92bcdb8ead55615ff6c901edcd67099ef83573cd980f4138d8",
+  "analysis_process_cpu_seconds": 0.0029980000000000007,
+  "base_code_sha256": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+  "calls": [
+    {
+      "line": 70,
+      "name": "b.validate"
+    },
+    {
+      "line": 74,
+      "name": "argparse.ArgumentParser"
+    },
+    {
+      "line": 75,
+      "name": "parser.add_argument"
+    },
+    {
+      "line": 76,
+      "name": "parser.add_argument"
+    },
+    {
+      "line": 77,
+      "name": "parser.parse_args"
+    },
+    {
+      "line": 94,
+      "name": "time.process_time"
+    },
+    {
+      "line": 141,
+      "name": "main"
+    },
+    {
+      "line": 24,
+      "name": "self.obs"
+    },
+    {
+      "line": 29,
+      "name": "b.actions"
+    },
+    {
+      "line": 66,
+      "name": "payload.get"
+    },
+    {
+      "line": 67,
+      "name": "ValueError"
+    },
+    {
+      "line": 70,
+      "name": "dict"
+    },
+    {
+      "line": 78,
+      "name": "Path"
+    },
+    {
+      "line": 78,
+      "name": "Path"
+    },
+    {
+      "line": 80,
+      "name": "ValueError"
+    },
+    {
+      "line": 81,
+      "name": "output_path.exists"
+    },
+    {
+      "line": 81,
+      "name": "output_path.is_symlink"
+    },
+    {
+      "line": 82,
+      "name": "ValueError"
+    },
+    {
+      "line": 96,
+      "name": "config_path.read_bytes"
+    },
+    {
+      "line": 97,
+      "name": "json.loads"
+    },
+    {
+      "line": 104,
+      "name": "validate"
+    },
+    {
+      "line": 105,
+      "name": "b.sha"
+    },
+    {
+      "line": 106,
+      "name": "b.sha"
+    },
+    {
+      "line": 109,
+      "name": "result.update"
+    },
+    {
+      "line": 119,
+      "name": "Planner"
+    },
+    {
+      "line": 120,
+      "name": "time.process_time"
+    },
+    {
+      "line": 125,
+      "name": "b.execute"
+    },
+    {
+      "line": 137,
+      "name": "sys.exit"
+    },
+    {
+      "line": 28,
+      "name": "ValueError"
+    },
+    {
+      "line": 30,
+      "name": "b.terminal"
+    },
+    {
+      "line": 79,
+      "name": "config_path.is_absolute"
+    },
+    {
+      "line": 79,
+      "name": "output_path.is_absolute"
+    },
+    {
+      "line": 87,
+      "name": "dict.fromkeys"
+    },
+    {
+      "line": 100,
+      "name": "ValueError"
+    },
+    {
+      "line": 103,
+      "name": "ValueError"
+    },
+    {
+      "line": 105,
+      "name": "Path(__file__).read_bytes"
+    },
+    {
+      "line": 106,
+      "name": "Path(b.__file__).read_bytes"
+    },
+    {
+      "line": 108,
+      "name": "ValueError"
+    },
+    {
+      "line": 122,
+      "name": "planner.expected"
+    },
+    {
+      "line": 130,
+      "name": "time.process_time"
+    },
+    {
+      "line": 131,
+      "name": "output_path.open"
+    },
+    {
+      "line": 132,
+      "name": "json.dump"
+    },
+    {
+      "line": 133,
+      "name": "stream.write"
+    },
+    {
+      "line": 134,
+      "name": "stream.flush"
+    },
+    {
+      "line": 135,
+      "name": "os.fsync"
+    },
+    {
+      "line": 38,
+      "name": "range"
+    },
+    {
+      "line": 60,
+      "name": "min"
+    },
+    {
+      "line": 99,
+      "name": "wrapper.get"
+    },
+    {
+      "line": 99,
+      "name": "wrapper.get"
+    },
+    {
+      "line": 101,
+      "name": "wrapper.get"
+    },
+    {
+      "line": 101,
+      "name": "wrapper.get"
+    },
+    {
+      "line": 102,
+      "name": "wrapper.get"
+    },
+    {
+      "line": 102,
+      "name": "wrapper.get"
+    },
+    {
+      "line": 109,
+      "name": "b.sha"
+    },
+    {
+      "line": 110,
+      "name": "b.sha"
+    },
+    {
+      "line": 115,
+      "name": "b.sha"
+    },
+    {
+      "line": 118,
+      "name": "payload.items"
+    },
+    {
+      "line": 122,
+      "name": "planner.root"
+    },
+    {
+      "line": 124,
+      "name": "time.process_time"
+    },
+    {
+      "line": 128,
+      "name": "str"
+    },
+    {
+      "line": 135,
+      "name": "stream.fileno"
+    },
+    {
+      "line": 56,
+      "name": "int"
+    },
+    {
+      "line": 105,
+      "name": "Path"
+    },
+    {
+      "line": 106,
+      "name": "Path"
+    },
+    {
+      "line": 110,
+      "name": "b.canonical"
+    },
+    {
+      "line": 115,
+      "name": "b.canonical"
+    },
+    {
+      "line": 128,
+      "name": "type"
+    },
+    {
+      "line": 50,
+      "name": "sum"
+    },
+    {
+      "line": 45,
+      "name": "max"
+    },
+    {
+      "line": 44,
+      "name": "ValueError"
+    }
+  ],
+  "imports": [
+    "import argparse",
+    "import json",
+    "import os",
+    "from pathlib import Path",
+    "import sys",
+    "import time",
+    "import recovery_b_rev2 as b"
+  ],
+  "limitations": [
+    "AST does not certify semantics",
+    "CPU excludes editing/tool/shell overhead",
+    "author does not approve own artifact"
+  ],
+  "new_environment_calls": 0,
+  "scope": "AST/JSON/byte hashes only; no target import/compile/test/execution",
+  "syntax": "ast.parse accepted"
+}

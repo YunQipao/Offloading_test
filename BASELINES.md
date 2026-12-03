@@ -17,3 +17,7 @@ B的criticality_recovery与last_block在singleton确实同规则，只算一个�
 
 ## 在线层对手的实际含义
 P/G用公开Markov当前速率的孤立传输条件平均 hitting time，插入点日历，非真实联合队列后验；P/S/I同两步动作/EDF尾，S/I四端点是成熟有限场景近似，不是Bayes最优或严格robust界。S比I强，不能忽略S。原论文官方基线未数值复现；目前第一层有辨别力对手，不冒称完整论文基线。
+
+
+## B复核后的必要补充（首次6运行前）
+原criticality/lastblock两条是正常恢复对手，但ΣC目标还必须挑战短工作流优先。新增两条作者冻结基线：按共同belief预测剩余workflow CPU最短、按CPU+未接收packet总服务工作最短；所有合法恢复/新包平等竞争，非全局retxfirst弱化，只有同workflow tie偏恢复。平均全共同belief而非真实私有分支。两条只作成熟代理，不起新机制名；与候选同资源/先验/动作/物理。3旧case×2=6单位，sourceadapter导入未变d0ab基座，no revision3。若简单对手取得全部收益，应关闭复杂机制必要性。

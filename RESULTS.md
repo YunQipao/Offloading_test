@@ -51,3 +51,21 @@ B2-B2（raw 20261203T145242-*至145246-*）：修正后的正传输时长源22ea
 G/P/S/I六episode的planner wall合计.014093/.082677/.141424/.113148秒，对应模型固定binding delay均仅.018秒；wait有实际规划成本却无模型延迟。CPU-completion收益不是部署净收益。CPU/wall短调用有计量分辨率差异，不能用CPU0说免费。输出下载被忽略，不能叫完整端到端用户时延。
 
 裁决：A当前迟延反馈/新保守方法REVISE/INCONCLUSIVE，暂不GO-RESEARCH，不改H判据、不追加扫种子求正值。保留“普通两步比单步有效”“某些条件场景状态比点日历有效”的有限证据，成熟S解释最强改进。详见reviews/recovery_online_analysis.md。
+
+
+## 定向H/Z配对控制8项（源码不变，先注册再运行）
+H1/H2各4方法只将feedbackdelta80ms→0，CPUerror25%、任务、网络和种子不变。独立分析全hash/identity与外生流配对通过。7对完成向量逐字相同；Z2-I均值.835256275 vs H2-I .845026920，均7miss，唯一任务12少等.2931193298秒，episode均值下降1.156252%。对应task9 finish更早可见，I将task12从edge2改edge1避开edge2等待。若只说其他轨迹全同则错误：另有若干route变化却完成不变。
+这确认有限模型内反馈年龄在有CPU误差时能够影响控制及一个任务等待；不证明CPU误差必要或现实普遍。Z2-I仍比点P慢2.18354%，原H非伤害/方法晋级失败不改。没有借新控制重写旧成功标准。报告reviews/recovery_feedback_control_analysis.md。
+
+## B2-B2最后rev2：12项实际E1（d0ab6493/code6ce7e7ad）
+全部SUCCEEDED，一次actual轨迹/单位；prior为共同belief模型计算期望，不是第二次实际分支测量。独立Analyst核204原始hash、身份/时序/资源、N0手算下界10及D2事件。
+
+|环境|criticality prior/actual|lastblock prior/actual|two-step prior/actual|causal reference prior/actual|
+|---|---|---|---|---|
+|R2-D1|20/21|20/21|15.5/16|15.5/16|
+|R2-D2|27.5/34|28.5/36|24/27|24/27|
+|R2-N0|12/12|12/12|10/10|10/10|
+
+预注册kill通过两D1/D2且N0不退化。D1无损另一支候选15对普通19，D2无损另一支全21；D2收益来自loss分支，不能将D1说成loss-only。D2同时改慢反馈/空档/burst为结果启发的诊断，不是现实频率或独立发现；旧singleton负面12不动，新旧模型不能横比百分比。
+暖cache：prior预测先填selector缓存，actualdecision CPU记0，不能宣称在线免费。12runner总CPU1.050507s、wall1.572287658s、最大RSS28,033,024B；target内部计时不额外重复扣。零控制费用/准确先验/必成功重传仍是E1理想化。
+独立新Reviewer A要求objective-aligned workflow-SRPT/CPU+输入剩余工作基线；普通criticality长任务优先可能对ΣC不利，N0简单输入大小排序即可解释。当前只有GO-EXPLORE，需先6个冻结强简单对照，不以E1正值直接晋级。

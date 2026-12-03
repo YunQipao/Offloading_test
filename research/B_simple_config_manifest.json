@@ -1,0 +1,57 @@
+{
+  "adapter_sha256": "4e069a493c49be92bcdb8ead55615ff6c901edcd67099ef83573cd980f4138d8",
+  "base_code_sha256": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+  "base_staging_path": "prototypes/recovery_b_rev2.py",
+  "configs": {
+    "R2-D1-expected_remaining_cpu_srpt.json": {
+      "budget_units": 1,
+      "config_file_sha256": "bc491e6f083155c4aefd3baf74e549d4bf17935a8da58db2e479d50e71d60d58",
+      "original_reference_config_sha256": "6fcfd86430bf49abe432ae0fbdda31d20a021e69d66c87866ceb1150b4bbc5ce",
+      "payload_sha256": "7d9ab452fdbd0e1b984e639c35b01a38fe5ffc7edfde7f0957c5882017d316e3",
+      "runner_approval_digest": "72a1593129b64ee58f4fc35eec5c2323ee594bd359a5faeb40ff2b71ece3b2b4",
+      "science_payload_except_policy_equals_original": true
+    },
+    "R2-D1-expected_remaining_total_work.json": {
+      "budget_units": 1,
+      "config_file_sha256": "afd6ae4f402ae5eb543100b96c50e5faf91575b527be164f69266efca3b68e95",
+      "original_reference_config_sha256": "6fcfd86430bf49abe432ae0fbdda31d20a021e69d66c87866ceb1150b4bbc5ce",
+      "payload_sha256": "3b2c9ac705f3bab9dee749d7107e2b6c5ee68a45651cba4befd8a7b0e58431fa",
+      "runner_approval_digest": "7f3f343992e23449634542328ae8ffc0ffaae8ab18936d670673d6820fdcaffb",
+      "science_payload_except_policy_equals_original": true
+    },
+    "R2-D2-expected_remaining_cpu_srpt.json": {
+      "budget_units": 1,
+      "config_file_sha256": "d7e545b97d21173eb8f6cbd24482de0c6e9f0a914d28d06c5bdec6bab7134ff1",
+      "original_reference_config_sha256": "c65e8d750243cb8d0a6ba634eca6d6b3a9bd682b8ff91ea29539af5495705813",
+      "payload_sha256": "1903fcdbe922bf948f08b8c918e86c0c4eaa5a768b5610c915af3c2c6695a7d6",
+      "runner_approval_digest": "aa0b7dd95ab74f904fce225a6fb21d6e2918027cb6dc5a3e00c6ab7bb367874b",
+      "science_payload_except_policy_equals_original": true
+    },
+    "R2-D2-expected_remaining_total_work.json": {
+      "budget_units": 1,
+      "config_file_sha256": "7e3754d84763515dc2a6f5a9be8ab2bd5f73f6017abbf3bf5792adacf12617a1",
+      "original_reference_config_sha256": "c65e8d750243cb8d0a6ba634eca6d6b3a9bd682b8ff91ea29539af5495705813",
+      "payload_sha256": "d264d48a263b0dbbdd21e02b2109a810380a1bff964b85fea632e78d92d42f7e",
+      "runner_approval_digest": "1aa1119b3107552f1b99ee20abb3378d81481013c5900a07b16bfb517bdc338d",
+      "science_payload_except_policy_equals_original": true
+    },
+    "R2-N0-expected_remaining_cpu_srpt.json": {
+      "budget_units": 1,
+      "config_file_sha256": "12f7adcd70004fa63314782a00fefeef973ccf92b1bbb1b16ff6f644831e05f2",
+      "original_reference_config_sha256": "d647f181e3f4f52e08f26f72fcfa5e55434236382373549372742ef2d402b054",
+      "payload_sha256": "1b5a6c572a2bb042c28ff5f8ac4e1853698341ff9e6afd84fc259f615ddd39dc",
+      "runner_approval_digest": "e89f209c77b1c33f6200961fd0e553fb01a3d0c612362fb5baf4ca45d583bf2c",
+      "science_payload_except_policy_equals_original": true
+    },
+    "R2-N0-expected_remaining_total_work.json": {
+      "budget_units": 1,
+      "config_file_sha256": "67af0030ec4ba34cbfedf9d11f2a5409f239029a487e998f798b17766a4ea13a",
+      "original_reference_config_sha256": "d647f181e3f4f52e08f26f72fcfa5e55434236382373549372742ef2d402b054",
+      "payload_sha256": "d78856c5fc576be94cfd1a36d8a28ec0e9096520d5e16563c0f9e1f001917faa",
+      "runner_approval_digest": "b969322e245c4a4d72d2341bde50be1519ea22fcc9c3ca3144000ebeeb294a9b",
+      "science_payload_except_policy_equals_original": true
+    }
+  },
+  "status": "REVIEW_ONLY_EXECUTION_HOLD",
+  "total_reserved_units": 6
+}

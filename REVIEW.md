@@ -33,3 +33,8 @@ Director采纳两份否定与条件性证据。A下一轮24在线E2+8专属E1只
 独立A/B批准source d0ab6493与12精确配置。对象包数(3,1,1,1)，多块收齐，单次最终任务C计费，因果belief两次发送lookahead+固定normal尾，对手全恢复优先/最后缺块优先/同信息全因果参考。旧one_step两点失败永久保留。R2-D2为结果启发的明确结构诊断（ACK+4、发送空档、burst），非真实常见频率，不回改原D2，不把多个改变归成单因果。只12新E1单位、无额外realized重放/隐藏执行。
 原预注册kill保留：候选须在D1/D2至少一点的prior期望ΣC严格胜两normal中较好者，N0不能退化；仅选中branch胜不算。参考150000唯一belief/horizon48超限PARTIAL，失败计费即停。不再允许第3次实质修订。模型转移是规划计算，唯一execute为actualbranch1次。prior预测预热cache，decisionCPU不是冷启动延迟，报告全process/priorCPU。
 运行前同意资源代理60CPU秒/75wall秒/512MiB，所有policy一致、1核串行、GPU0；理由150k嵌套Pythonbelief缓存可能先碰256MiB，不改scientificpayload/statecap/horizon，未发生运行失败后追加资源。资源仍远低原8CPU16GB，最坏720CPU秒在剩余预算内。精确confighash及补充审查见research/B_rev2_final_config_manifest.json、reviews/recovery_B_rev2_model.md。
+
+
+## 定向控制与B rev2之后
+A的8H/Z控制保留一处有限年龄因果作用：任务12改路由少等.293119s、episodeI均值好1.156%，但仍不及P，原H失败与REVISE/INCONCLUSIVE不变。B rev2的12E1达到预登记kill条件，双D期望优于两恢复基线、N0下界10；独立raw审查支持GO-EXPLORE。新Reviewer A从raw和一手文献提出workflow-SRPT/输入剩余工作这一必要公平性挑战，未给GO-RESEARCH。候选保持最后rev2/2，不许通过第3次修改tail/先验救结果。
+B修订有合理技术依据但D2为结果启发结构诊断，现有成熟rollout/优先级传输可能充分解释全部贡献。接下来只6个同case的简单强对手，代码复用不改物理模型，不强行晋级或抹去旧失败。

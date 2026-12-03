@@ -1,0 +1,32 @@
+{
+  "entry_sha256": "4e069a493c49be92bcdb8ead55615ff6c901edcd67099ef83573cd980f4138d8",
+  "base_sha256": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+  "only_change_from_author": "single_process_reviewed false\u2192true",
+  "units": 6,
+  "configs": [
+    {
+      "file": "R2-D1-expected_remaining_cpu_srpt.json",
+      "sha256": "b27f6cda468595aab4bcb3378ec41068254101783584ba930b515054498e3c7c"
+    },
+    {
+      "file": "R2-D1-expected_remaining_total_work.json",
+      "sha256": "318a1fa16a809c30dc491840d7d0831f3316db2bd0689a4a9c34786f169be8e4"
+    },
+    {
+      "file": "R2-D2-expected_remaining_cpu_srpt.json",
+      "sha256": "b3a3a53364fb093371a8bf2a626b7720ba73397592df0fc21b4c6f1f0d420cb8"
+    },
+    {
+      "file": "R2-D2-expected_remaining_total_work.json",
+      "sha256": "edf09aa18f20072375cf9e764060d19314fb733067d9c9dc5cfb98432edcc903"
+    },
+    {
+      "file": "R2-N0-expected_remaining_cpu_srpt.json",
+      "sha256": "be29cc53b30b2d44b97b2ff7377289c5578c6b82a4c94810034b571e63ca3f8f"
+    },
+    {
+      "file": "R2-N0-expected_remaining_total_work.json",
+      "sha256": "1b1c65c073c88a514c1767c7b6b41a196b619b6dccaaca6d14343580e55739e6"
+    }
+  ]
+}

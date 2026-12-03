@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
   "status": "ACTIVE_EXPLORING",
-  "stage": "B2_B2_REV2_EXACT_REVIEW_GO_PENDING_LAUNCH",
+  "stage": "B_STRONG_SIMPLE6_REVIEWED_PENDING_LAUNCH",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -29,23 +29,23 @@
     "resource_wait_hours_limit": 24
   },
   "usage": {
-    "experiment_runs": 98,
-    "cpu_seconds": 11.811021000000004,
+    "experiment_runs": 110,
+    "cpu_seconds": 12.861528000000003,
     "gpu_seconds": 0,
     "batches_generated": 2,
     "candidate_revisions": {
       "I0-A": 1,
       "B2-B2": 2
     },
-    "launch_count": 74,
-    "experiment_run_units": 98,
+    "launch_count": 86,
+    "experiment_run_units": 110,
     "peak_experiment_rss_bytes": 28237824,
     "experiment_wall_seconds": 13.621596257202327,
     "failed_pre_runner_attempts": 1,
     "unmeasured_cpu_reservation_seconds": 69248,
-    "cpu_budget_accounted_seconds": 69260.63539799997,
+    "cpu_budget_accounted_seconds": 69262.50429299998,
     "cpu_measurement_caveat": "PREP actualCPU remains null;69248s is conservative single-host541s capacity envelope, replaces10s provisional; firstprobe0.056230s included, not double-charged",
-    "recorded_analysis_cpu_seconds": 0.8806070000000001,
+    "recorded_analysis_cpu_seconds": 1.6989950000000003,
     "cpu_budget_accounting_scope": "single-host541s capacity envelope69248s nonmeasurement + outside-window measured childCPU + explicitlytimedanalysis; unmeteredtool/editoroverhead excluded, inferenceunobservable",
     "capacity_envelope_cpu_seconds": 69248
   },
@@ -65,7 +65,9 @@
     "B2_B2": "REVISE currentone_step; rev2 proposal pending, not approved",
     "A_online_source": "GO-EXPLORE exact49306ff; first8 required, not Gate2",
     "A_online_results": "REVISE/INCONCLUSIVE: H nonharm fails; D/N bindings/completionsidentical; noGate2",
-    "B2_B2_rev2": "GO-EXPLORE source d0ab6493 finalrevision2/2; frozen12E1diagnostic, notGate2"
+    "B2_B2_rev2": "GO-EXPLORE source d0ab6493 finalrevision2/2; frozen12E1diagnostic, notGate2",
+    "A_matched_control": "one narrow feedback-dependent CPU-flow effect, oldH failurestands, REVISE/INCONCLUSIVE",
+    "B2_B2_rev2_results": "passesE1prekill; GO-EXPLORE essentialSRPT/simpletotalworkchallenge, notGate2"
   },
   "agents": [
     {
@@ -133,10 +135,10 @@
   "github_visibility": "public",
   "github_push_permitted": true,
   "resume_next": [
-    "Review last B2-B2 rev2 exactsource/config technicalbasis; original12negativepreserved",
-    "Do notpromoteA fromG comparison; Hcriteriafail andD/Nzero causalageeffect",
-    "Any furtherAevidence requires narrowpredeclared question, no sweeping delay/load/seed; oldHfailureunchanged",
-    "Originaldeadline and90/200units retained"
+    "Approve exact6objectivealignedsimplebaseline configs; no candidate/sourcebasechange/revision3",
+    "ComparepriorvsbestSRPT/composite pluscausalref; preservealloldnegative andnewpositive",
+    "New evidence onlyGO-EXPLORE untilreview; noautomaticresearch/scale/submission",
+    "Continueoriginaldeadline/budgets110/200/GPU0"
   ],
   "continuation_guarantee": false,
   "infrastructure_validation": "GO v3 for reviewed nonforking stdlib synthetic tasks only; four v3 regression probes verified",
@@ -184,15 +186,15 @@
     "history": "research/history/recovery_20261203",
     "batch3_authorized_only_if_existing_exhausted": true
   },
-  "accounting_extra_cpu_seconds": 0.8806070000000001,
+  "accounting_extra_cpu_seconds": 1.6989950000000003,
   "accounting_summary": {
-    "registered_attempts": 75,
-    "controlled_launches": 74,
-    "experiment_run_units": 98,
-    "measured_cpu_seconds": 11.811021000000004,
+    "registered_attempts": 87,
+    "controlled_launches": 86,
+    "experiment_run_units": 110,
+    "measured_cpu_seconds": 12.861528000000003,
     "capacity_envelope_cpu_seconds": 69248,
-    "accounted_cpu_seconds": 69260.63539799997,
-    "extra_recorded_analysis_cpu_seconds": 0.8806070000000001,
+    "accounted_cpu_seconds": 69262.50429299998,
+    "extra_recorded_analysis_cpu_seconds": 1.6989950000000003,
     "unknown_actual_cpu_ids": [
       "PREP-0001-missing-runner"
     ],
@@ -228,5 +230,8 @@
     }
   ],
   "pending_configs": [],
-  "current_stop_reason": null
+  "current_stop_reason": null,
+  "unmetered_analysis_scopes": [
+    "Brev2 read-onlyaudit scripts; editor/tool/shell overheadnotfullyretained; providerinferenceunobservable"
+  ]
 }

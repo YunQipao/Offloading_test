@@ -26,3 +26,8 @@ CPU核账：保留PREP实际CPU=null；10s未证明预留由独立B批准的541�
 ## 在线E2后的阶段决定
 8契约＋24E2完成，见RESULTS表和reviews/recovery_online_analysis.md。预注册H非伤害失败（S在H2+5.77%），I无H正信号；D/N绑定/完成完全相同，年龄因果证据未成立。Director采纳REVISE/INCONCLUSIVE，不升Gate2，不把G对照增益包装为区间创新。不等于整个异步课题已被全称证伪。
 独立查新已覆盖成熟belief/MPC、通信计算联控；目前只能保留状态压缩何时足够的研究空间。B2-B2原one_step失败仍保留，最后rev2作者稿恢复多块、修复重复计价，当前代码/查新独立审中，未批准消耗第2修订名额。第三批未启动。
+
+
+## 定向控制与B rev2之后
+A的8H/Z控制保留一处有限年龄因果作用：任务12改路由少等.293119s、episodeI均值好1.156%，但仍不及P，原H失败与REVISE/INCONCLUSIVE不变。B rev2的12E1达到预登记kill条件，双D期望优于两恢复基线、N0下界10；独立raw审查支持GO-EXPLORE。新Reviewer A从raw和一手文献提出workflow-SRPT/输入剩余工作这一必要公平性挑战，未给GO-RESEARCH。候选保持最后rev2/2，不许通过第3次修改tail/先验救结果。
+B修订有合理技术依据但D2为结果启发结构诊断，现有成熟rollout/优先级传输可能充分解释全部贡献。接下来只6个同case的简单强对手，代码复用不改物理模型，不强行晋级或抹去旧失败。

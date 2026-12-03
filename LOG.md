@@ -45,3 +45,7 @@
 独立A/B批准source d0ab6493与12精确配置。对象包数(3,1,1,1)，多块收齐，单次最终任务C计费，因果belief两次发送lookahead+固定normal尾，对手全恢复优先/最后缺块优先/同信息全因果参考。旧one_step两点失败永久保留。R2-D2为结果启发的明确结构诊断（ACK+4、发送空档、burst），非真实常见频率，不回改原D2，不把多个改变归成单因果。只12新E1单位、无额外realized重放/隐藏执行。
 原预注册kill保留：候选须在D1/D2至少一点的prior期望ΣC严格胜两normal中较好者，N0不能退化；仅选中branch胜不算。参考150000唯一belief/horizon48超限PARTIAL，失败计费即停。不再允许第3次实质修订。模型转移是规划计算，唯一execute为actualbranch1次。prior预测预热cache，decisionCPU不是冷启动延迟，报告全process/priorCPU。
 运行前同意资源代理60CPU秒/75wall秒/512MiB，所有policy一致、1核串行、GPU0；理由150k嵌套Pythonbelief缓存可能先碰256MiB，不改scientificpayload/statecap/horizon，未发生运行失败后追加资源。资源仍远低原8CPU16GB，最坏720CPU秒在剩余预算内。精确confighash及补充审查见research/B_rev2_final_config_manifest.json、reviews/recovery_B_rev2_model.md。
+
+
+## 2026-12-03 B最后修订12通过、强简单挑战补齐
+12E1全部成功，独立raw审计与N0下界通过；预注册prior kill成立。但新价值审查指出ΣC应挑战短工作流而非只比长criticality，因此不晋Gate2，先补两个同信息成熟SRPT/totalwork对手6单位。候选最后rev2/2不改。A定向控制8找到窄年龄效应但P仍更强，不救旧H失败。累计110/200。实测controlledchild12.861528s，analysis明确计时1.695997s；Brev2审计CPU未计量如实记null，不填0或与实验CPU重复扣。
