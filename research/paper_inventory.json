@@ -1,0 +1,51 @@
+[
+  {
+    "source": "/Users/palma/Offloading/Computation_Offloading_in_Resource-Constrained_Multi-Access_Edge_Computing.pdf",
+    "sha256": "e3553b34e43418b4b842de438c027679cb44105218d86aa16d011f943e2adcd4",
+    "pages": 13,
+    "text": "/Users/palma/Documents/Codex/2026-12-03/agent-ieee-tmc-computation-offloading-task/work/papers/Computation_Offloading_in_Resource-Constrained_Multi-Access_Edge_Computing.txt",
+    "metadata": "{'/Creator': 'LaTeX with hyperref package', '/ModDate': \"D:20241002162848-04'00'\", '/IEEE Article ID': '10485479', '/CreationDate': \"D:20240920153451+05'30'\", '/IEEE Issue ID': '10704790', '/Producer': 'Acrobat Distiller 11.0 (Windows); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV', '/Subject': 'IEEE Transactions on Mobile Computing;2024;23;11;10.1109/TMC.2024.3383041', '/IEEE Publication ID': '7755', '/Title': 'Computation Offloading in Resource-Constrained Multi-Access Edge Computing'}"
+  },
+  {
+    "source": "/Users/palma/Offloading/Dependency-Aware_Task_Reconfiguration_and_Offloading_in_Multi-Access_Edge_Cloud_Networks.pdf",
+    "sha256": "739684b74979bceb2e5e3a7a17f5b3596965e13ab0b65305c3db8982516dcbdf",
+    "pages": 18,
+    "text": "/Users/palma/Documents/Codex/2026-12-03/agent-ieee-tmc-computation-offloading-task/work/papers/Dependency-Aware_Task_Reconfiguration_and_Offloading_in_Multi-Access_Edge_Cloud_Networks.txt",
+    "metadata": "{'/Creator': 'LaTeX with hyperref package', '/ModDate': \"D:20240903212733-04'00'\", '/IEEE Article ID': '10418555', '/CreationDate': \"D:20240620173410+05'30'\", '/IEEE Issue ID': '10663873', '/Producer': 'Acrobat Distiller 11.0 (Windows); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV', '/Subject': 'IEEE Transactions on Mobile Computing;2024;23;10;10.1109/TMC.2024.3360978', '/IEEE Publication ID': '7755', '/Title': 'Dependency-Aware Task Reconfiguration and Offloading in Multi-Access Edge Cloud Networks'}"
+  },
+  {
+    "source": "/Users/palma/Offloading/Distributed_Optimization_of_Task_Offloading_and_Resource_Allocation_for_Mobile_Edge_Computing_With_Multifactorial_Uncertainty.pdf",
+    "sha256": "fd1f857b2a44286e034427ca7ac246300a39ded4c18ebd785d6b33eb2aa018fe",
+    "pages": 16,
+    "text": "/Users/palma/Documents/Codex/2026-12-03/agent-ieee-tmc-computation-offloading-task/work/papers/Distributed_Optimization_of_Task_Offloading_and_Resource_Allocation_for_Mobile_Edge_Computing_With_Multifactorial_Uncertainty.txt",
+    "metadata": "{'/Creator': 'LaTeX with hyperref package', '/ModDate': \"D:20260108202445-05'00'\", '/IEEE Article ID': '11142343', '/CreationDate': \"D:20251220130303+05'30'\", '/IEEE Issue ID': '11345503', '/Producer': 'Acrobat Distiller 11.0 (Windows); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV', '/Subject': 'IEEE Transactions on Mobile Computing;2026;25;2;10.1109/TMC.2025.3603064', '/IEEE Publication ID': '7755', '/Title': 'Distributed Optimization of Task Offloading and Resource Allocation for Mobile Edge Computing With Multifactorial Uncertainty'}"
+  },
+  {
+    "source": "/Users/palma/Offloading/Distributed_Task_Offloading_and_Resource_Allocation_for_Latency_Minimization_in_Mobile_Edge_Computing_Networks.pdf",
+    "sha256": "b7f67db7cf8c8b5bd0c7ccad087f83762a421458d3bd5d2f2755fe7917d63f4e",
+    "pages": 18,
+    "text": "/Users/palma/Documents/Codex/2026-12-03/agent-ieee-tmc-computation-offloading-task/work/papers/Distributed_Task_Offloading_and_Resource_Allocation_for_Latency_Minimization_in_Mobile_Edge_Computing_Networks.txt",
+    "metadata": "{'/Creator': 'LaTeX with hyperref package', '/ModDate': \"D:20241106042753-05'00'\", '/IEEE Article ID': '10675431', '/CreationDate': \"D:20241024213030+05'30'\", '/IEEE Issue ID': '10746253', '/Producer': 'Acrobat Distiller 11.0 (Windows); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV', '/Subject': 'IEEE Transactions on Mobile Computing;2024;23;12;10.1109/TMC.2024.3458185', '/IEEE Publication ID': '7755', '/Title': 'Distributed Task Offloading and Resource Allocation for Latency Minimization in Mobile Edge Computing Networks'}"
+  },
+  {
+    "source": "/Users/palma/Offloading/Joint_Inference_Offloading_and_Model_Caching_for_Small_and_Large_Language_Model_Collaboration.pdf",
+    "sha256": "9ce16d3cb4347319eb70dd509a910089baa83948ba6ddb7490dba0597373c3b2",
+    "pages": 16,
+    "text": "/Users/palma/Documents/Codex/2026-12-03/agent-ieee-tmc-computation-offloading-task/work/papers/Joint_Inference_Offloading_and_Model_Caching_for_Small_and_Large_Language_Model_Collaboration.txt",
+    "metadata": "{'/Creator': 'LaTeX with hyperref package', '/ModDate': \"D:20260108202428-05'00'\", '/IEEE Article ID': '11154975', '/CreationDate': \"D:20251222151443+05'30'\", '/IEEE Issue ID': '11345503', '/Producer': 'Acrobat Distiller 11.0 (Windows); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV', '/Subject': 'IEEE Transactions on Mobile Computing;2026;25;2;10.1109/TMC.2025.3608303', '/IEEE Publication ID': '7755', '/Title': 'Joint Inference Offloading and Model Caching for Small and Large Language Model Collaboration'}"
+  },
+  {
+    "source": "/Users/palma/Offloading/MobiSplit_Mobility-Aware_Inference_Partitioning_and_Offloading_for_Efficient_Edge_Intelligence.pdf",
+    "sha256": "9ad6fb755423b501c0cde00a10dd3668e025f6ad76bdfba21d1d382900db981e",
+    "pages": 16,
+    "text": "/Users/palma/Documents/Codex/2026-12-03/agent-ieee-tmc-computation-offloading-task/work/papers/MobiSplit_Mobility-Aware_Inference_Partitioning_and_Offloading_for_Efficient_Edge_Intelligence.txt",
+    "metadata": "{'/Creator': 'LaTeX with hyperref package', '/ModDate': \"D:20260204082438-05'00'\", '/IEEE Article ID': '11202426', '/CreationDate': \"D:20260117163218+05'30'\", '/IEEE Issue ID': '11372515', '/Producer': 'Acrobat Distiller 11.0 (Windows); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV', '/Subject': 'IEEE Transactions on Mobile Computing;2026;25;3;10.1109/TMC.2025.3620438', '/IEEE Publication ID': '7755', '/Title': 'MobiSplit: Mobility-Aware Inference Partitioning and Offloading for Efficient Edge Intelligence'}"
+  },
+  {
+    "source": "/Users/palma/Offloading/SITOff_Enabling_Size-Insensitive_Task_Offloading_in_D2D-Assisted_Mobile_Edge_Computing.pdf",
+    "sha256": "12ea61be4b52a3d08a880a3d4066ab3dddada17056cbc61c9ea858b6cd3c59b8",
+    "pages": 18,
+    "text": "/Users/palma/Documents/Codex/2026-12-03/agent-ieee-tmc-computation-offloading-task/work/papers/SITOff_Enabling_Size-Insensitive_Task_Offloading_in_D2D-Assisted_Mobile_Edge_Computing.txt",
+    "metadata": "{'/Creator': 'LaTeX with hyperref package', '/ModDate': \"D:20250204172707-05'00'\", '/IEEE Article ID': '10736958', '/CreationDate': \"D:20250117115459+05'30'\", '/IEEE Issue ID': '10874847', '/Producer': 'Acrobat Distiller 11.0 (Windows); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV', '/Subject': 'IEEE Transactions on Mobile Computing;2025;24;3;10.1109/TMC.2024.3483951', '/IEEE Publication ID': '7755', '/Title': 'SITOff: Enabling Size-Insensitive Task Offloading in D2D-Assisted Mobile Edge Computing'}"
+  }
+]

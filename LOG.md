@@ -1,0 +1,11 @@
+# Decision log
+
+## Day 1 — 2026-12-03 (Asia/Shanghai)
+- 21:07:16 formal research start; fixed 72 h deadline 2026-12-06 21:07:16.
+- Local input contains 7 PDFs (115 pages); no prior project logs/ideas found in authorized local directory. No inherited positive evidence exists yet.
+- Server login verified read-only. /luot/luotao contains unrelated projects: do not inspect/modify them. Server has 128 logical CPUs, ~503.5 GiB physical RAM, load ~5 at audit; authorization still capped at 8 CPU/16 GiB.
+- Local has 10 logical CPUs/16 GiB total, memory compression substantial: do not infer 16 GiB is available for experiments. Tiny stdlib-only experiments or dedicated server fallback.
+- GitHub repository exists, empty and PUBLIC. Do not back up unpublished findings there.
+- CLI 0.171.0-alpha.13.2 observed; native spawn/message/wait tools available. Three fresh-context literature agents dispatched. Native tool surface does not select named Custom Agent profiles; provide persistent role TOMLs and use explicit task instructions, do not claim automatic loading in this active session.
+- Official Codex documentation confirms inherited subagent permissions; custom instructions do not establish separate read-only sandbox. Read-only snapshots/hashes and file ownership supplement context independence.
+- Manual helper failed DNS in sandbox; official web fallback worked. No global configuration modified.

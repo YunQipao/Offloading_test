@@ -1,0 +1,11 @@
+# Capability audit (observed 2026-12-03)
+
+- CLI: codex-cli 0.171.0-alpha.13.2; help exposes agents, resume, fork, queue, archive and exec. Feature report: multi_agent=true (deprecated flag), multi_agent_v2=false. Do not toggle global flags to match documentation.
+- This session actually exposes collaboration.spawn_agent/followup_task/send_message/list_agents/wait_agent/interrupt_agent; three calls succeeded with fresh contexts. Four total active slots including Director, thus at most three simultaneous workers despite user ceiling four subagents.
+- Custom Agents documented as .codex/agents/*.toml with name, description, developer_instructions. These files will be saved project-scoped. Current native spawn schema has no agent-type/profile field; profiles are reusable instructions, not proven active auto-selection.
+- Official docs: https://learn.chatgpt.com/docs/agent-configuration/subagents ; https://learn.chatgpt.com/docs/config-file/config-reference . Docs fetched 2026-12-03; local behavior overrides inferred availability.
+- Official documentation states subagents inherit parent sandbox; custom instructions cannot create read-only permission isolation. Fresh contexts and separate write ownership are verified organizational separation; OS user/permission separation is NOT established. Reviewer snapshots will be write-protected and hashed, with before/after verification; malicious same-user override remains possible.
+- Skills: openai-docs used for capability verification, pdf used for reading source PDFs. Bundled pypdf 6.21.4 available; initial extraction warns fontTools missing, so math/figures require original-page review. No skill authorizes extra external writes.
+- Persistence: STATE + registry + config/code/data hashes, local Git, file handoffs. No guarantee of autonomous work after session exit; no recurring automation for a one-off task. Resume is file-driven.
+- Git worktree tool available. Use when concurrent code editing begins; first literature agents are read-only and have separate report files, so no worktree needed for them.
+- Sandbox permits workspace writes, /Users/palma/Offloading writes and SSH need narrowly scoped escalation. SSH read-only escalation succeeded. No private key contents read.
