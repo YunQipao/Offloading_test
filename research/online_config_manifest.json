@@ -1,0 +1,296 @@
+{
+  "correctness_units": 8,
+  "scientific_units": 24,
+  "source_sha256": "49306ff48939194ba6680f20521a5d9e039f5da0f27f0e5d330f7fee12b1abbb",
+  "total_units": 32,
+  "wrappers": [
+    {
+      "case": "D1",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_D1-G.json",
+      "policy": "G",
+      "seed": 4101,
+      "sha256": "cf15a81526c65620492a61f17b9a56e7d276a0cea3ac033d1619c7554ab27232",
+      "units": 1
+    },
+    {
+      "case": "D1",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_D1-P.json",
+      "policy": "P",
+      "seed": 4101,
+      "sha256": "30afa101b1df8bb0e8f6b6dcafc26ab321185a4b25f04edf0c89e9c253d38674",
+      "units": 1
+    },
+    {
+      "case": "D1",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_D1-S.json",
+      "policy": "S",
+      "seed": 4101,
+      "sha256": "ecb25ce6a28d35f42bd568dd772cf76fa2d6b5ce05d26502405d99d65743a9d0",
+      "units": 1
+    },
+    {
+      "case": "D1",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_D1-I.json",
+      "policy": "I",
+      "seed": 4101,
+      "sha256": "3c8a61389ce0d06c37d59555c238965075d7586d8d974dd4c9222135d0828a2b",
+      "units": 1
+    },
+    {
+      "case": "D2",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_D2-G.json",
+      "policy": "G",
+      "seed": 4102,
+      "sha256": "cb9f6681aa23959dd89ba07a2df886a7a70a96a11c1e5125b463c6029a2f3820",
+      "units": 1
+    },
+    {
+      "case": "D2",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_D2-P.json",
+      "policy": "P",
+      "seed": 4102,
+      "sha256": "b40a06d977320390a49ceab6ce08163e7dbf6d1c09b9d528eaf365e052c0e569",
+      "units": 1
+    },
+    {
+      "case": "D2",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_D2-S.json",
+      "policy": "S",
+      "seed": 4102,
+      "sha256": "0e0e667c02ac0ffe11c322adc3079c36f7abc77e3332e3df88a56195b0a0a50e",
+      "units": 1
+    },
+    {
+      "case": "D2",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_D2-I.json",
+      "policy": "I",
+      "seed": 4102,
+      "sha256": "560b7f6a42473fe3ec33d916cf7ca367c9ceb5149e516516642637350e4266d2",
+      "units": 1
+    },
+    {
+      "case": "H1",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_H1-G.json",
+      "policy": "G",
+      "seed": 5101,
+      "sha256": "5a22e5150274a30cc50f9b0266dac90753f0d850a8df6b6b90d14151318970e6",
+      "units": 1
+    },
+    {
+      "case": "H1",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_H1-P.json",
+      "policy": "P",
+      "seed": 5101,
+      "sha256": "df198f3b5e2d07eb320481d3daf4649bfca464c7b3a1723f591f2528e65303e6",
+      "units": 1
+    },
+    {
+      "case": "H1",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_H1-S.json",
+      "policy": "S",
+      "seed": 5101,
+      "sha256": "33448cf7f04739f31d727b65f4451b3ce3a4e75f3502a5c4852360c2a91ccb4f",
+      "units": 1
+    },
+    {
+      "case": "H1",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_H1-I.json",
+      "policy": "I",
+      "seed": 5101,
+      "sha256": "5b0f4f9fc29626dc9025ff7244ee9a6a7c2ca06b7dc80b3c7509d9c1509bf429",
+      "units": 1
+    },
+    {
+      "case": "H2",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_H2-G.json",
+      "policy": "G",
+      "seed": 5102,
+      "sha256": "f70041dbcab2d0849040db1b805384afb207a131041cdeb5ebec78f907b68438",
+      "units": 1
+    },
+    {
+      "case": "H2",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_H2-P.json",
+      "policy": "P",
+      "seed": 5102,
+      "sha256": "c9d1b26559ce9755e4319d7764c9bd32fd831ebdaba03ddcde047d5bd30de6ec",
+      "units": 1
+    },
+    {
+      "case": "H2",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_H2-S.json",
+      "policy": "S",
+      "seed": 5102,
+      "sha256": "497d69a969d63537867b5fcccaa68298528bd6197429e858fb686eefefd34c06",
+      "units": 1
+    },
+    {
+      "case": "H2",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_H2-I.json",
+      "policy": "I",
+      "seed": 5102,
+      "sha256": "0ebb7da5ba2b603f1d3adc9ceebbc2eb4a3a89a7a7fd67a29b14c8b28a331940",
+      "units": 1
+    },
+    {
+      "case": "N1",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_N1-G.json",
+      "policy": "G",
+      "seed": 4101,
+      "sha256": "2e2a76dbb8517b051bba52a8529a14e5857675e7f52d2c1e16407a0ac0be1a63",
+      "units": 1
+    },
+    {
+      "case": "N1",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_N1-P.json",
+      "policy": "P",
+      "seed": 4101,
+      "sha256": "89a88d32c91936dd19413db13bc99b294da07ec8e5ee951adfb2209f1a858336",
+      "units": 1
+    },
+    {
+      "case": "N1",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_N1-S.json",
+      "policy": "S",
+      "seed": 4101,
+      "sha256": "0b37fbcc6c86b293ac061b5bb8ad4bb7b0f59f97d06dee46e2c67d4a7051ef83",
+      "units": 1
+    },
+    {
+      "case": "N1",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_N1-I.json",
+      "policy": "I",
+      "seed": 4101,
+      "sha256": "1c382a2a3e503daeb741b4424ce0d3c3bcdec1243ccda3736f21cd6339ec1c81",
+      "units": 1
+    },
+    {
+      "case": "N2",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_N2-G.json",
+      "policy": "G",
+      "seed": 4102,
+      "sha256": "4490696284ea07ea08c3cab56b74b25c7f4ec4ddc903d5e92939c29a15807882",
+      "units": 1
+    },
+    {
+      "case": "N2",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_N2-P.json",
+      "policy": "P",
+      "seed": 4102,
+      "sha256": "dc93603f4917c4bebd5547d3971092978927332756885160e4366cf515b20e38",
+      "units": 1
+    },
+    {
+      "case": "N2",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_N2-S.json",
+      "policy": "S",
+      "seed": 4102,
+      "sha256": "98266d79f2ea9f6569a607a477fd8d5da3ffb08b2bf56c65f28f473d71b1dad9",
+      "units": 1
+    },
+    {
+      "case": "N2",
+      "evidence_level": "E2",
+      "path": "configs/A_E2_N2-I.json",
+      "policy": "I",
+      "seed": 4102,
+      "sha256": "3e91d091219ed4ee11fe913be4074f34fd27fdb70bc2d085b138f416a531bced",
+      "units": 1
+    },
+    {
+      "case": "C1",
+      "evidence_level": "E1",
+      "path": "configs/A_E2_C1-P.json",
+      "policy": "P",
+      "seed": 9001,
+      "sha256": "0135c9a738bbd40bd1b492cb60b484777b46543305f62ffc08d96038c8c681a3",
+      "units": 1
+    },
+    {
+      "case": "C2",
+      "evidence_level": "E1",
+      "path": "configs/A_E2_C2-P.json",
+      "policy": "P",
+      "seed": 9001,
+      "sha256": "b232ec36da6a0681eb8dbae033e5caa973b90c53e601086c7f655163ba616f4d",
+      "units": 1
+    },
+    {
+      "case": "C3",
+      "evidence_level": "E1",
+      "path": "configs/A_E2_C3-G.json",
+      "policy": "G",
+      "seed": 9003,
+      "sha256": "78e6cc4ae6f41e2e87dee2a7dde879991c380f8f3b5e73f4a579a79df5b1e1b6",
+      "units": 1
+    },
+    {
+      "case": "C4",
+      "evidence_level": "E1",
+      "path": "configs/A_E2_C4-G.json",
+      "policy": "G",
+      "seed": 9004,
+      "sha256": "c238c875478e52d8298c7efae971020b55ee23f77bd28de21c821ae2378092e3",
+      "units": 1
+    },
+    {
+      "case": "C5",
+      "evidence_level": "E1",
+      "path": "configs/A_E2_C5-P.json",
+      "policy": "P",
+      "seed": 9005,
+      "sha256": "6a8db4a6a0622611dcf562b97c0b2345cc72e2c29592cd538e1d0626751ac933",
+      "units": 1
+    },
+    {
+      "case": "C6",
+      "evidence_level": "E1",
+      "path": "configs/A_E2_C6-I.json",
+      "policy": "I",
+      "seed": 9005,
+      "sha256": "e9f7036c5f1c536c4efe30f1a3ce82c06649db002bbf4d0abb9ad2ca122b283f",
+      "units": 1
+    },
+    {
+      "case": "C7",
+      "evidence_level": "E1",
+      "path": "configs/A_E2_C7-S.json",
+      "policy": "S",
+      "seed": 9007,
+      "sha256": "2ddea4ad0c4f38292214b08000e36ae8e67dc27cb925b380fc0ec73dffd54d09",
+      "units": 1
+    },
+    {
+      "case": "C8",
+      "evidence_level": "E1",
+      "path": "configs/A_E2_C8-I.json",
+      "policy": "I",
+      "seed": 9007,
+      "sha256": "cfbb07d08a0f1658712510a995469f7d3564433296c9a0da6d8b4836a9195092",
+      "units": 1
+    }
+  ]
+}

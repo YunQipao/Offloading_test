@@ -1,0 +1,25 @@
+{
+  "budget_run_units": 1,
+  "cpu_limit_seconds": 30,
+  "data_files": [],
+  "data_version": "none",
+  "entry": "prototypes/a_e2.py",
+  "gpu": false,
+  "hypothesis_id": "A_E2_N1",
+  "idea_id": "I0-A",
+  "kind": "experiment",
+  "label": "A_E2_N1-P",
+  "memory_mib": 256,
+  "payload": {
+    "arrival_rate": 0.5,
+    "case": "N1",
+    "error": 0.0,
+    "evidence_level": "E2",
+    "feedback_delay": 0.0,
+    "n_tasks": 30,
+    "policy": "P"
+  },
+  "seed": 4101,
+  "single_process_reviewed": true,
+  "wall_limit_seconds": 45
+}

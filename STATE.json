@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
   "status": "ACTIVE_EXPLORING",
-  "stage": "E1_24_INDEPENDENTLY_ANALYZED_PREPARING_A_ONLINE_E2",
+  "stage": "ONLINE_SOURCE_REVIEWED_PENDING_MICRO8",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -62,7 +62,8 @@
     "I0-A_E1": "GO-EXPLORE exact12 A; known-batch subproblem only",
     "B2-B2_E1": "GO-EXPLORE exact12 physical-timing subset only; singleton degeneration disclosed",
     "I0_A": "GO-EXPLORE next online E2 proposal; noGate2",
-    "B2_B2": "REVISE currentone_step; rev2 proposal pending, not approved"
+    "B2_B2": "REVISE currentone_step; rev2 proposal pending, not approved",
+    "A_online_source": "GO-EXPLORE exact49306ff; first8 required, not Gate2"
   },
   "agents": [
     {
@@ -180,15 +181,15 @@
     "history": "research/history/recovery_20261203",
     "batch3_authorized_only_if_existing_exhausted": true
   },
-  "accounting_extra_cpu_seconds": 0.034406,
+  "accounting_extra_cpu_seconds": 0.045086,
   "accounting_summary": {
     "registered_attempts": 35,
     "controlled_launches": 34,
     "experiment_run_units": 58,
     "measured_cpu_seconds": 3.2107590000000004,
     "capacity_envelope_cpu_seconds": 69248,
-    "accounted_cpu_seconds": 69251.18893499997,
-    "extra_recorded_analysis_cpu_seconds": 0.034406,
+    "accounted_cpu_seconds": 69251.19961499996,
+    "extra_recorded_analysis_cpu_seconds": 0.045086,
     "unknown_actual_cpu_ids": [
       "PREP-0001-missing-runner"
     ],

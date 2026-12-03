@@ -1,0 +1,25 @@
+{
+  "environment_executions": 0,
+  "imports": [
+    "argparse",
+    "copy",
+    "functools",
+    "hashlib",
+    "heapq",
+    "json",
+    "math",
+    "os",
+    "pathlib",
+    "random",
+    "sys",
+    "time"
+  ],
+  "reserved_units": 32,
+  "server_access": false,
+  "source_sha256": "49306ff48939194ba6680f20521a5d9e039f5da0f27f0e5d330f7fee12b1abbb",
+  "static_authoring_process_cpu_seconds": 0.010680000000000002,
+  "static_parse": "ast.parse only; no compile/import/target execution",
+  "status": "REVIEW_ONLY_NOT_SELF_APPROVED",
+  "tests": 0,
+  "wrapper_count": 32
+}

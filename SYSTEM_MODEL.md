@@ -3,3 +3,8 @@
 Detailed frozen design: research/model_and_prereg.md. One logical edge, two colocated one-slotCPU workers, immutable input, shared packetized uplink plus separate downlink; no free cross-server state movement. Source validity and server-observed cancellation are distinct. Dispatch after full upload; edge sees local events, not future/cancel-in-flight information. Control packets share uplink, cancellation reaches a safety point then cleanup before physical release; natural completion tie wins. Deadline delivery equality allowed, same-time supersession invalidates.
 
 Actual C01 scope is narrower: fixed FCFS/EDF routing fixtures with hand-derived network cases and independent integer CPU reference. No realistic output-memory bottleneck, mobile trace, GPU, source-side in-flight credit scheme or measured cancellation distribution. The finite128 design and full storage/byte-label certificates are unimplemented/unrun. Exact known task sizes and zero decisionCPU are mathematical idealizations for correctness, not deployable-policy benefit assumptions.
+
+
+## 恢复后的模型版本（不混淆C01）
+已执行A12是local+两edge、单shared整对象uplink、FCFS、准确已知有限batch，无异步ACK、零控制费用；B12是两任务各两CPUstage、四singleton输入、1tick发送、ACK/loss+2、app真实事件+2、固定单CPU最小ready-ID、共同有限隐藏lossprior。B sender没有私有receiver/CPU或realized scenario；旧instant receipt版本只执行过A函数，未执行B。
+A下一online模型见research/recovery_A_e2_proposal.md，当前未执行。信息必须sender/receiver分离，unknownfuture任务/带宽/CPU误差不得进入policy，正header/反馈有限通道与decision delay；参数来自论文量级的显式合成映射。新source未审前不声称仿真器已通过。

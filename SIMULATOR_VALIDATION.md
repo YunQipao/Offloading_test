@@ -9,3 +9,7 @@
 E019/E020有t3双worker自然释放轨迹，但未覆盖双槽同刻释放后两个等待队列的dispatch及其独立CPU参考。R03/R04的128集合、完整byte效用标签、partial-storage守恒、所有异常路径、真实无线/移动负载、源端在途信用和策略性能仍UNRUN/INCONCLUSIVE。无“整个仿真器已证明正确”的结论。
 
 独立最终审稿要求修正的过期状态已在当前STATE/DASHBOARD/DATASETS/本文件更新；原历史快照及审稿原文保持不变，便于追溯。
+
+
+## 恢复E1新增限定审核
+A12源3f103e4（仅A执行），B12正时长源22ea4209；raw-first独立Analyst核哈希/任务/链路/CPU守恒与因果时序。A独立解析全动作证书，B独立三配置手推/负控下界。B instant receipt物理缺陷在首次B运行前已修复，原源快照保留。四singleton导致两正常恢复完全相同已披露。此GO仅限24固定E1，不自动批准未来online或多块代码。新8micro是新增契约验证，不重复旧C01。
