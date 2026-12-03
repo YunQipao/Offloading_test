@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
   "status": "ACTIVE",
-  "stage": "1_BATCH_2_GENERATION_AND_L4_CORRECTNESS",
+  "stage": "2_C01_APPROVED_FIXED_CORRECTNESS_ONLY",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -33,14 +33,17 @@
     "cpu_seconds": 1.441646,
     "gpu_seconds": 0,
     "batches_generated": 2,
-    "candidate_revisions": {}
+    "candidate_revisions": {},
+    "launch_count": 9,
+    "experiment_run_units": 9
   },
-  "experiments_allowed": false,
+  "experiments_allowed": true,
   "gates": {
-    "literature_review": "RUNNING",
-    "problem_validation": "NOT_STARTED",
-    "simulator_review": "NOT_STARTED",
-    "baseline_review": "NOT_STARTED"
+    "literature_review": "BATCH1_REVIEWED; BATCH2_RUNNING",
+    "problem_validation": "CLOSED for novel mechanism/performance",
+    "simulator_review": "LOCAL_GO fixed deterministic_v1; runtime unexecuted",
+    "baseline_review": "CPU reference/FCFS/EDF correctness only; research baseline gate CLOSED",
+    "correctness_C01": "GO A+B; exact config and source hash only"
   },
   "agents": [
     {
@@ -70,12 +73,24 @@
   ],
   "continuation_guarantee": false,
   "infrastructure_validation": "GO v3 for reviewed nonforking stdlib synthetic tasks only; four v3 regression probes verified",
-  "candidate_count": 8,
+  "candidate_count": 16,
   "inherited_decisions": {
     "I0-A": "REVISE, pending narrowed evidence",
     "I0-B": "NO-GO broad innovation; narrow variants INCONCLUSIVE",
     "I0-C": "REVISE, pending narrowed evidence"
   },
   "worktree_tool_status": "created and registered; source commit1d76df7",
-  "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research"
+  "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research",
+  "approved_config_hashes": [
+    "1c30bddea3a2ab5765f0033057e55bce60fdd2d59895197065a9607a9c8f7a15"
+  ],
+  "agents_active": [
+    "science_batch2b",
+    "review_batch2_a",
+    "review_infra_b"
+  ],
+  "batch2_status": "8 candidates, independent novelty review running",
+  "approved_code_hashes": [
+    "174ae068531026435a75a6d52fa07e0c4327e0805c91a3bfa4e7215073613139"
+  ]
 }

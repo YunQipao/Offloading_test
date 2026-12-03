@@ -14,3 +14,5 @@
 - Independent infrastructure review found and closed code-manifest coverage and absolute-entry snapshot-binding bugs; original raw records retained. Four v3 regression launches and exact duplicate refusal passed; cumulative9 launches,1.441646 CPU s. Hard-supervisor-crash recovery remains untested and conservative manual reconciliation required.
 - Managed worktree creation eventually succeeded; dedicated code ownership assigned to new Engineer. Second batch generation opened based on missing novelty/evidence in batch1, not algorithm-name substitution.
 - Director visually verified DGOLB p8 proof text: general finite-game existence does not justify pure-NE convergence/social optimality; independent mathematical review pending. No claim that DGOLB specific game/algorithm has been disproved.
+
+- Before first C01 run: independent source/model B and v4b resource B both GO limited fixed suite. Exact config+code hash whitelist frozen. Conservative charge24 subevaluations (17event+7CPU-reference) in1process, on top of9 infra units; full128 and random gates closed.

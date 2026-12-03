@@ -1,0 +1,5 @@
+# Approved-scope system model
+
+Detailed frozen design: research/model_and_prereg.md. One logical edge, two colocated one-slotCPU workers, immutable input, shared packetized uplink plus separate downlink; no free cross-server state movement. Source validity and server-observed cancellation are distinct. Dispatch after full upload; edge sees local events, not future/cancel-in-flight information. Control packets share uplink, cancellation reaches a safety point then cleanup before physical release; natural completion tie wins. Deadline delivery equality allowed, same-time supersession invalidates.
+
+Actual C01 scope is narrower: fixed FCFS/EDF routing fixtures with hand-derived network cases and independent integer CPU reference. No realistic output-memory bottleneck, mobile trace, GPU, source-side in-flight credit scheme or measured cancellation distribution. The finite128 design and full storage/byte-label certificates are unimplemented/unrun. Exact known task sizes and zero decisionCPU are mathematical idealizations for correctness, not deployable-policy benefit assumptions.

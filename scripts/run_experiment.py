@@ -67,6 +67,8 @@ def main():
   now=dt.datetime.now(dt.timezone.utc)
   if now>=dt.datetime.fromisoformat(state['deadline_utc'].replace('Z','+00:00')):raise RuntimeError('BUDGET_EXHAUSTED: time')
   if charged_units+units>b['experiment_runs_limit']:raise RuntimeError('BUDGET_EXHAUSTED: run count')
+  if any(x['status'] in ('BUDGET_CONTRACT_FAILED','INVALID_EVIDENCE') for x in runs.values()):
+   raise RuntimeError('RECOVERY_REQUIRED: prior experiment evidence/accounting contract needs review')
   if active:
    # Do not silently assume a remote STARTED PID is dead; director must reconcile.
    raise RuntimeError('RECOVERY_REQUIRED: inspect existing STARTED runs before new launch')
@@ -83,6 +85,8 @@ def main():
   if not entry.is_relative_to(ROOT) or entry.suffix!='.py' or not entry.is_file():raise RuntimeError('Entry must be project Python file')
   if cfg.get('single_process_reviewed') is not True:raise RuntimeError('Single-process code review attestation required')
   manifest=code_manifest();code_hash=digest(manifest)
+  if cfg['kind']!='infrastructure' and code_hash not in state.get('approved_code_hashes',[]):
+   raise RuntimeError('GATE_CLOSED: code manifest is not approved')
   entry_rel=str(entry.relative_to(ROOT))
   if entry_rel not in manifest:raise RuntimeError('Entry absent from reviewed code manifest')
   if cfg['data_version']!='none' or cfg.get('data_files'):raise RuntimeError('External data not yet approved; only config+seed synthetic inputs allowed')
@@ -157,11 +161,18 @@ def main():
     if record['status']!='SUCCEEDED' and 'failure_reason' not in record:
      record['failure_reason']='wall timeout' if timedout else 'nonzero exit; see preserved stderr'
     if cfg['kind']=='correctness' and (out/'result.json').exists():
-     evidence=json.loads((out/'result.json').read_text()).get('evidence',[])
-     record['subevaluations']=[{'experiment_id':run_id+'/E'+str(i+1).zfill(3),'implementation':row.get('implementation'),'input_hash':digest(row.get('config',{'tasks':row.get('tasks'),'options':row.get('options')})),'raw_json_pointer':'/evidence/'+str(i),'status':'EXECUTED' if row.get('passed_execution') else 'FAILED','cpu_accounting':'included once in parent process resources'} for i,row in enumerate(evidence)]
-     record['actual_subevaluations']=len(evidence)
-     if len(evidence)>units:
-      record['status']='BUDGET_CONTRACT_FAILED';record['failure_reason']='actual subevaluations exceed reserved units'
+     try:
+      evidence=json.loads((out/'result.json').read_text()).get('evidence',[])
+      if not isinstance(evidence,list) or not all(isinstance(row,dict) for row in evidence):
+       raise ValueError('evidence must be a list of objects')
+      record['subevaluations']=[{'experiment_id':run_id+'/E'+str(i+1).zfill(3),'implementation':row.get('implementation'),'input_hash':digest(row.get('config',{'tasks':row.get('tasks'),'options':row.get('options')})),'raw_json_pointer':'/evidence/'+str(i),'status':'EXECUTED' if row.get('passed_execution') else 'FAILED','cpu_accounting':'included once in parent process resources'} for i,row in enumerate(evidence)]
+      record['actual_subevaluations']=len(evidence)
+      if len(evidence)>units:
+       record['budget_run_units']=len(evidence)
+       record['status']='BUDGET_CONTRACT_FAILED';record['failure_reason']='actual subevaluations exceed reserved units; charged actual and block new launches'
+     except Exception as error:
+      record['subevaluation_evidence_error']=type(error).__name__+': '+str(error)
+      record['status']='INVALID_EVIDENCE';record['failure_reason']='evidence extraction failed; retain reservation and require review'
     record['raw_hashes']={str(p.relative_to(out)):hashlib.sha256(p.read_bytes()).hexdigest() for p in out.rglob('*') if p.is_file()}
     append(record)
     (out/'final_record.json').write_text(json.dumps(record,indent=2,sort_keys=True)+'\n')
