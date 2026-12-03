@@ -1,0 +1,13 @@
+{
+  "kind": "infrastructure",
+  "idea_id": "INFRA",
+  "hypothesis_id": "INFRA-GUARDS-1",
+  "entry": "tests/infra_probe.py",
+  "mode": "timeout",
+  "seed": null,
+  "data_version": "none",
+  "single_process_reviewed": true,
+  "cpu_limit_seconds": 3,
+  "wall_limit_seconds": 0.15,
+  "memory_mib": 128
+}
