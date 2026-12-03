@@ -22,3 +22,14 @@ Director决定：STOPPED_NO_RELIABLE_NOVELTY_AFTER_TWO_BATCHES。两批均未形
 - A Analyst：raw/源码先读、独立解析最优性与资源核对；GO-EXPLORE下一轮有界在线验证，暂不GO-RESEARCH。确定族差不能外推异步区间；成熟两步/晚绑定是必要对手。
 - B Analyst：raw/源码先读、正时长/因果belief/全hash核验；当前one_step REVISE，D2/N0负面证据成立。普通方法在此族足够，不晋级E2方法性能或主线；整个多块问题INCONCLUSIVE。
 Director采纳两份否定与条件性证据。A下一轮24在线E2+8专属E1只为作者设计，尚需独立A查新与B代码/fixture准入。B最后rev2为待审实质修订提案，未使用第2修订机会、未开跑，不以改loss换正值。
+
+
+## 在线E2后的阶段决定
+8契约＋24E2完成，见RESULTS表和reviews/recovery_online_analysis.md。预注册H非伤害失败（S在H2+5.77%），I无H正信号；D/N绑定/完成完全相同，年龄因果证据未成立。Director采纳REVISE/INCONCLUSIVE，不升Gate2，不把G对照增益包装为区间创新。不等于整个异步课题已被全称证伪。
+独立查新已覆盖成熟belief/MPC、通信计算联控；目前只能保留状态压缩何时足够的研究空间。B2-B2原one_step失败仍保留，最后rev2作者稿恢复多块、修复重复计价，当前代码/查新独立审中，未批准消耗第2修订名额。第三批未启动。
+
+
+## B2-B2最后实质修订：rev2/2首次执行前冻结
+独立A/B批准source d0ab6493与12精确配置。对象包数(3,1,1,1)，多块收齐，单次最终任务C计费，因果belief两次发送lookahead+固定normal尾，对手全恢复优先/最后缺块优先/同信息全因果参考。旧one_step两点失败永久保留。R2-D2为结果启发的明确结构诊断（ACK+4、发送空档、burst），非真实常见频率，不回改原D2，不把多个改变归成单因果。只12新E1单位、无额外realized重放/隐藏执行。
+原预注册kill保留：候选须在D1/D2至少一点的prior期望ΣC严格胜两normal中较好者，N0不能退化；仅选中branch胜不算。参考150000唯一belief/horizon48超限PARTIAL，失败计费即停。不再允许第3次实质修订。模型转移是规划计算，唯一execute为actualbranch1次。prior预测预热cache，decisionCPU不是冷启动延迟，报告全process/priorCPU。
+运行前同意资源代理60CPU秒/75wall秒/512MiB，所有policy一致、1核串行、GPU0；理由150k嵌套Pythonbelief缓存可能先碰256MiB，不改scientificpayload/statecap/horizon，未发生运行失败后追加资源。资源仍远低原8CPU16GB，最坏720CPU秒在剩余预算内。精确confighash及补充审查见research/B_rev2_final_config_manifest.json、reviews/recovery_B_rev2_model.md。

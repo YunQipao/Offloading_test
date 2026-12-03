@@ -1,0 +1,55 @@
+{
+  "source_sha256": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+  "units": 12,
+  "changes_from_author": "attestationtrue; sharedresourcebounds60CPU75wall512MiB; payload/cap/horizon/seeds unchanged",
+  "configs": [
+    {
+      "file": "R2-D1-causal_reference.json",
+      "sha256": "5672f64c63abc5b8a4674daf084889cbd6f0f1986deccae0826f1ea22c5e5120"
+    },
+    {
+      "file": "R2-D1-causal_two_step.json",
+      "sha256": "1e9457ce4dbb2dbdf86a79d920fe73224d69257035d55fc77f765481acb6706b"
+    },
+    {
+      "file": "R2-D1-criticality_recovery.json",
+      "sha256": "c7b721bdc9b464ea669783d6f9d235b242f33c48b90d0290cac6c6df69753907"
+    },
+    {
+      "file": "R2-D1-last_block_first.json",
+      "sha256": "65513542d7ed8e3ffcce036307e679e73c1c9dc79cb9c02f388a30155515e5a1"
+    },
+    {
+      "file": "R2-D2-causal_reference.json",
+      "sha256": "5f844d81fd3fd5d98054d2c4c2f28147c0d0f1138a4c79aa2920c53733b377b8"
+    },
+    {
+      "file": "R2-D2-causal_two_step.json",
+      "sha256": "95b6e5a1311291379a2cbd68324b958e553d8f07d974e74acd5d9f0bbbf4d468"
+    },
+    {
+      "file": "R2-D2-criticality_recovery.json",
+      "sha256": "078af4280d976de565bbb6f3521b3b51f120bce55a71c8f0653b3170668ab5a8"
+    },
+    {
+      "file": "R2-D2-last_block_first.json",
+      "sha256": "43c185669f0b1781085526643aabe636b07ad143371b819e9246c3caa65f2cda"
+    },
+    {
+      "file": "R2-N0-causal_reference.json",
+      "sha256": "d473c7d4801bfa64e4b156bd6120e462321d9593b2bff5095b06e14fd6b8dc2b"
+    },
+    {
+      "file": "R2-N0-causal_two_step.json",
+      "sha256": "e008c2db71ffaca863e8ca29a716844b80bb86ab90df5361ac519873e8acf9de"
+    },
+    {
+      "file": "R2-N0-criticality_recovery.json",
+      "sha256": "c4646e7d26d3c26df6b0aa5f344ccc5c8d4a0af15dd3b5e5ebcec6e52d8f1dfa"
+    },
+    {
+      "file": "R2-N0-last_block_first.json",
+      "sha256": "1b5c03e1968b42d7ee9685b6664c47fefbbf2d744cb8135bdd39fe5d0f784620"
+    }
+  ]
+}

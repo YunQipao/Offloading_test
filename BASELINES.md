@@ -13,3 +13,7 @@ Gate1不要求全论文复现，但必须有辨别力：I0-A保留同信息arriv
 ## 恢复E1实际分层对照
 A的arrival_greedy为同信息简单个体贪心，calendar_route仅固定EDF上传下选route，batch_exact只对已知当前batch联合最优、并非未知未来oracle。D2简单calendar已最优；接下来必须加入同信息两步到达日历/晚绑定与成熟场景MPC，不能只保留标量史账。
 B的criticality_recovery与last_block在singleton确实同规则，只算一个正常对手；causal_reference优化共同prior，使用已公开历史的belief，不按真实隐藏场景挑动作。one_step失败，不删普通强对手或改其优先级。尚无原论文官方代码数值复现。
+
+
+## 在线层对手的实际含义
+P/G用公开Markov当前速率的孤立传输条件平均 hitting time，插入点日历，非真实联合队列后验；P/S/I同两步动作/EDF尾，S/I四端点是成熟有限场景近似，不是Bayes最优或严格robust界。S比I强，不能忽略S。原论文官方基线未数值复现；目前第一层有辨别力对手，不冒称完整论文基线。

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
   "status": "ACTIVE_EXPLORING",
-  "stage": "ONLINE_SOURCE_REVIEWED_PENDING_MICRO8",
+  "stage": "B2_B2_REV2_EXACT_REVIEW_GO_PENDING_LAUNCH",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -29,24 +29,24 @@
     "resource_wait_hours_limit": 24
   },
   "usage": {
-    "experiment_runs": 58,
-    "cpu_seconds": 3.2107590000000004,
+    "experiment_runs": 98,
+    "cpu_seconds": 11.811021000000004,
     "gpu_seconds": 0,
     "batches_generated": 2,
     "candidate_revisions": {
       "I0-A": 1,
-      "B2-B2": 1
+      "B2-B2": 2
     },
-    "launch_count": 34,
-    "experiment_run_units": 58,
-    "peak_experiment_rss_bytes": 19693568,
-    "experiment_wall_seconds": 1.9805681146681309,
+    "launch_count": 74,
+    "experiment_run_units": 98,
+    "peak_experiment_rss_bytes": 28237824,
+    "experiment_wall_seconds": 13.621596257202327,
     "failed_pre_runner_attempts": 1,
     "unmeasured_cpu_reservation_seconds": 69248,
-    "cpu_budget_accounted_seconds": 69251.18893499997,
+    "cpu_budget_accounted_seconds": 69260.63539799997,
     "cpu_measurement_caveat": "PREP actualCPU remains null;69248s is conservative single-host541s capacity envelope, replaces10s provisional; firstprobe0.056230s included, not double-charged",
-    "recorded_analysis_cpu_seconds": 0.034406,
-    "cpu_budget_accounting_scope": "single-host541s/128logicalCPU capacity-envelope69248s (not measured), plus controlled measuredCPU outside covered firstprobe, plus separately recorded0.034406s analysis; other unmetered overhead not claimed measured",
+    "recorded_analysis_cpu_seconds": 0.8806070000000001,
+    "cpu_budget_accounting_scope": "single-host541s capacity envelope69248s nonmeasurement + outside-window measured childCPU + explicitlytimedanalysis; unmeteredtool/editoroverhead excluded, inferenceunobservable",
     "capacity_envelope_cpu_seconds": 69248
   },
   "experiments_allowed": false,
@@ -63,7 +63,9 @@
     "B2-B2_E1": "GO-EXPLORE exact12 physical-timing subset only; singleton degeneration disclosed",
     "I0_A": "GO-EXPLORE next online E2 proposal; noGate2",
     "B2_B2": "REVISE currentone_step; rev2 proposal pending, not approved",
-    "A_online_source": "GO-EXPLORE exact49306ff; first8 required, not Gate2"
+    "A_online_source": "GO-EXPLORE exact49306ff; first8 required, not Gate2",
+    "A_online_results": "REVISE/INCONCLUSIVE: H nonharm fails; D/N bindings/completionsidentical; noGate2",
+    "B2_B2_rev2": "GO-EXPLORE source d0ab6493 finalrevision2/2; frozen12E1diagnostic, notGate2"
   },
   "agents": [
     {
@@ -131,10 +133,10 @@
   "github_visibility": "public",
   "github_push_permitted": true,
   "resume_next": [
-    "Read research/recovery_A_e2_proposal.md and staged engineering; independent novelty/model/code review before any newrun",
-    "Freeze exact8E1 and24online E2 configs, source and positive control cost; holdout remains unseen",
-    "Preserve failedB naivepolicy; evaluate finalrev2 technicalbasis separately, no automatic launch",
-    "Original deadline and cumulative58units retained; localhold closed until exactwhitelist"
+    "Review last B2-B2 rev2 exactsource/config technicalbasis; original12negativepreserved",
+    "Do notpromoteA fromG comparison; Hcriteriafail andD/Nzero causalageeffect",
+    "Any furtherAevidence requires narrowpredeclared question, no sweeping delay/load/seed; oldHfailureunchanged",
+    "Originaldeadline and90/200units retained"
   ],
   "continuation_guarantee": false,
   "infrastructure_validation": "GO v3 for reviewed nonforking stdlib synthetic tasks only; four v3 regression probes verified",
@@ -148,8 +150,9 @@
   "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research",
   "approved_config_hashes": [],
   "agents_active": [
-    "recovery_a_engineer",
-    "recovery_gate2_novelty"
+    "recovery_b2_engineer",
+    "recovery_b2_novelty",
+    "recovery_b2_model"
   ],
   "batch2_status": "COMPLETE:8 independently screened,0 GO for validation/mainline/submission",
   "approved_code_hashes": [],
@@ -163,7 +166,7 @@
   "implementation_worktree_status": "ARCHIVED and registered; implementation commits preserved in main and recoverable archive",
   "cpu_reconciliation_approved": true,
   "archive_consistency_review": "CLOSED by fresh final Reviewer B; caveats retained",
-  "last_verified_at_utc": "2026-12-03T15:04:30.879804+00:00",
+  "last_verified_at_utc": "2026-12-03T15:25:00.490979+00:00",
   "delivery_prepared_at_utc": "2026-12-03T14:04:08.621384+00:00",
   "total_session_wall_seconds_at_archive": 3412.621384,
   "active_experiment_tasks": 0,
@@ -181,15 +184,15 @@
     "history": "research/history/recovery_20261203",
     "batch3_authorized_only_if_existing_exhausted": true
   },
-  "accounting_extra_cpu_seconds": 0.045086,
+  "accounting_extra_cpu_seconds": 0.8806070000000001,
   "accounting_summary": {
-    "registered_attempts": 35,
-    "controlled_launches": 34,
-    "experiment_run_units": 58,
-    "measured_cpu_seconds": 3.2107590000000004,
+    "registered_attempts": 75,
+    "controlled_launches": 74,
+    "experiment_run_units": 98,
+    "measured_cpu_seconds": 11.811021000000004,
     "capacity_envelope_cpu_seconds": 69248,
-    "accounted_cpu_seconds": 69251.19961499996,
-    "extra_recorded_analysis_cpu_seconds": 0.045086,
+    "accounted_cpu_seconds": 69260.63539799997,
+    "extra_recorded_analysis_cpu_seconds": 0.8806070000000001,
     "unknown_actual_cpu_ids": [
       "PREP-0001-missing-runner"
     ],

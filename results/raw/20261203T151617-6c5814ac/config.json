@@ -1,0 +1,90 @@
+{
+  "budget_run_units": 1,
+  "cpu_limit_seconds": 30,
+  "data_files": [],
+  "data_version": "none",
+  "entry": "prototypes/a_e2.py",
+  "gpu": false,
+  "hypothesis_id": "A_E2_C3",
+  "idea_id": "I0-A",
+  "kind": "experiment",
+  "label": "A_E2_C3-G",
+  "memory_mib": 256,
+  "payload": {
+    "case": "C3",
+    "error": 0.0,
+    "evidence_level": "E1",
+    "expected": {
+      "completion": {
+        "0": 0.330356,
+        "1": 0.530356,
+        "2": 0.1003
+      },
+      "controller_model_seconds": 0.0003,
+      "feedback_bytes": 1536,
+      "uplink_header_bytes": 256
+    },
+    "feedback_delay": 0.04,
+    "fixed_rate": 4000000.0,
+    "policy": "G",
+    "script": [
+      {
+        "action": [
+          1,
+          0,
+          1
+        ],
+        "at": 0.0
+      },
+      {
+        "action": [
+          0,
+          2,
+          0
+        ],
+        "at": 0.0002
+      },
+      {
+        "action": [
+          1,
+          1,
+          1
+        ],
+        "at": 0.1205
+      }
+    ],
+    "script_mode": true,
+    "tasks": [
+      {
+        "actual_cpu": 200000000,
+        "bytes": 60000,
+        "cpu_estimate": 200000000,
+        "deadline": 10.0,
+        "id": 0,
+        "propagation": 0.01,
+        "release": 0.0
+      },
+      {
+        "actual_cpu": 200000000,
+        "bytes": 60000,
+        "cpu_estimate": 200000000,
+        "deadline": 10.0,
+        "id": 1,
+        "propagation": 0.01,
+        "release": 0.0
+      },
+      {
+        "actual_cpu": 80000000,
+        "bytes": 60000,
+        "cpu_estimate": 80000000,
+        "deadline": 10.0,
+        "id": 2,
+        "propagation": 0.01,
+        "release": 0.0
+      }
+    ]
+  },
+  "seed": 9003,
+  "single_process_reviewed": true,
+  "wall_limit_seconds": 45
+}

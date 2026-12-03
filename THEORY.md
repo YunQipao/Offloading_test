@@ -10,3 +10,8 @@
 ## 恢复E1的独立有限证书（非原创定理）
 A的独立Analyst不调用原sim：对本地集合、remote上传全排列及两边缘路由枚举，n=3动作数Σ_k C(3,k)2^k k!=79。D1有local必miss，六remote序中最优(0,17)；D2含local各子集与六remote序都不能优于(0,18)。N0最早完成下界3+4=7。这仅认证冻结有限动作族，不能推出一般在线最优或区间承诺价值。完整证书reviews/recovery_A_analysis.md。
 B的N0独立下界3+5=8，普通策略达到、one_step为9；D2两隐藏分支手推普通prior18、one_step20。因果belief参考递推在冻结有限状态/固定CPU纪律内正确，但与执行共享transition，不能充独立二次全模型实现。没有新理论保证或普适最优性主张。
+
+
+## 条件均值压缩的解释引理（经典Jensen效应，独立复核GO）
+给定同一公共历史，已有FCFS工作清空时间F取l/h、概率1−p/p，新任务固定输入到达u、服务c，且l<u<h。真实期望边缘完成De=(1−p)u+ph+c；点代入Dp=max(u,(1−p)l+ph)+c。J=De−Dp=min((1−p)(u−l),p(h−u))，最大p(1−p)(h−l)在u=E[F]；若F始终在u一侧则J=0。Dp<L<De时点策略选边缘但期望最优本地，例l=.05,h=.25,p=.5,u=.15,c=.1,L=.28，期望regret=.02。deadline版本须另看风险及tie，不能由均值证明lexmiss最优。
+独立Theory Checker证书reviews/recovery_point_compression_theory.md。条件固定u/c、F不受当前任务影响且不能越过已有工作；随机相关(U,F)须联合模型。此经典max凸性不是原创定理，也不证明E2模型收益或MPC方法新颖；只提供可检验边界解释，未调整任何在线参数或策略。

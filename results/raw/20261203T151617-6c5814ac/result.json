@@ -1,0 +1,449 @@
+{
+  "actual_evaluation_calls": 1,
+  "bindings": [
+    {
+      "accepted": 0.0,
+      "bytes_total": 60128,
+      "commit": 0.0001,
+      "destination": 1,
+      "id": 0,
+      "tx_end": 0.120356,
+      "tx_start": 0.0001
+    },
+    {
+      "accepted": 0.0002,
+      "commit": 0.00030000000000000003,
+      "destination": 0,
+      "id": 2
+    },
+    {
+      "accepted": 0.1205,
+      "bytes_total": 60128,
+      "commit": 0.1206,
+      "destination": 1,
+      "id": 1,
+      "tx_end": 0.240856,
+      "tx_start": 0.1206
+    }
+  ],
+  "case": "C3",
+  "completion": {
+    "0": 0.330356,
+    "1": 0.530356,
+    "2": 0.1003
+  },
+  "config_sha256": "5dd40493acfed092e52472ee71abd5697e5fb2ed51f04561f7b7f0760c510696",
+  "controller_model_seconds": 0.00030000000000000003,
+  "cpu_idle": [
+    0.47086800000000006,
+    0.17086800000000002,
+    0.570868
+  ],
+  "cpu_service": [
+    0.1,
+    0.4,
+    0.0
+  ],
+  "decisions": [],
+  "downlink_busy": 0.003072000000000019,
+  "downlink_idle": 0.567796,
+  "events": [
+    {
+      "clock": 0.0,
+      "kind": "release",
+      "task": {
+        "actual_cpu": 200000000,
+        "bytes": 60000,
+        "cpu_estimate": 200000000,
+        "deadline": 10.0,
+        "id": 0,
+        "propagation": 0.01,
+        "release": 0.0
+      }
+    },
+    {
+      "clock": 0.0,
+      "kind": "release",
+      "task": {
+        "actual_cpu": 200000000,
+        "bytes": 60000,
+        "cpu_estimate": 200000000,
+        "deadline": 10.0,
+        "id": 1,
+        "propagation": 0.01,
+        "release": 0.0
+      }
+    },
+    {
+      "clock": 0.0,
+      "kind": "release",
+      "task": {
+        "actual_cpu": 80000000,
+        "bytes": 60000,
+        "cpu_estimate": 80000000,
+        "deadline": 10.0,
+        "id": 2,
+        "propagation": 0.01,
+        "release": 0.0
+      }
+    },
+    {
+      "action": [
+        1,
+        0,
+        1
+      ],
+      "clock": 0.0,
+      "commit": 0.0001,
+      "kind": "action_accepted"
+    },
+    {
+      "bytes": 60128,
+      "clock": 0.0001,
+      "destination": 1,
+      "finish": 0.120356,
+      "header": 128,
+      "id": 0,
+      "kind": "upload",
+      "start": 0.0001
+    },
+    {
+      "action": [
+        0,
+        2,
+        0
+      ],
+      "clock": 0.0002,
+      "commit": 0.00030000000000000003,
+      "kind": "action_accepted"
+    },
+    {
+      "clock": 0.00030000000000000003,
+      "destination": 0,
+      "id": 2,
+      "kind": "receiver_ready"
+    },
+    {
+      "clock": 0.00030000000000000003,
+      "cycles": 80000000,
+      "destination": 0,
+      "finish": 0.1003,
+      "id": 2,
+      "kind": "cpu_start",
+      "ready": 0.00030000000000000003,
+      "service": 0.1,
+      "start": 0.00030000000000000003
+    },
+    {
+      "clock": 0.1003,
+      "destination": 0,
+      "id": 2,
+      "kind": "cpu_finish"
+    },
+    {
+      "clock": 0.120356,
+      "id": 0,
+      "kind": "sender_upload_complete"
+    },
+    {
+      "action": [
+        1,
+        1,
+        1
+      ],
+      "clock": 0.1205,
+      "commit": 0.1206,
+      "kind": "action_accepted"
+    },
+    {
+      "bytes": 60128,
+      "clock": 0.1206,
+      "destination": 1,
+      "finish": 0.240856,
+      "header": 128,
+      "id": 1,
+      "kind": "upload",
+      "start": 0.1206
+    },
+    {
+      "clock": 0.130356,
+      "destination": 1,
+      "id": 0,
+      "kind": "receiver_ready"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.130356,
+      "down_end": 0.130868,
+      "down_start": 0.130356,
+      "generated": 0.130356,
+      "id": 0,
+      "kind": "feedback_generated",
+      "received": 0.17086800000000002,
+      "status_kind": "ready"
+    },
+    {
+      "clock": 0.130356,
+      "cycles": 200000000,
+      "destination": 1,
+      "finish": 0.330356,
+      "id": 0,
+      "kind": "cpu_start",
+      "ready": 0.130356,
+      "service": 0.2,
+      "start": 0.130356
+    },
+    {
+      "bytes": 256,
+      "clock": 0.130356,
+      "down_end": 0.13138000000000002,
+      "down_start": 0.130868,
+      "generated": 0.130356,
+      "id": 0,
+      "kind": "feedback_generated",
+      "received": 0.17138000000000003,
+      "status_kind": "start"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.17086800000000002,
+      "down_end": 0.130868,
+      "down_start": 0.130356,
+      "generated": 0.130356,
+      "id": 0,
+      "kind": "feedback_received",
+      "received": 0.17086800000000002,
+      "status_kind": "ready"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.17138000000000003,
+      "down_end": 0.13138000000000002,
+      "down_start": 0.130868,
+      "generated": 0.130356,
+      "id": 0,
+      "kind": "feedback_received",
+      "received": 0.17138000000000003,
+      "status_kind": "start"
+    },
+    {
+      "clock": 0.240856,
+      "id": 1,
+      "kind": "sender_upload_complete"
+    },
+    {
+      "clock": 0.25085599999999997,
+      "destination": 1,
+      "id": 1,
+      "kind": "receiver_ready"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.25085599999999997,
+      "down_end": 0.251368,
+      "down_start": 0.25085599999999997,
+      "generated": 0.25085599999999997,
+      "id": 1,
+      "kind": "feedback_generated",
+      "received": 0.29136799999999996,
+      "status_kind": "ready"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.29136799999999996,
+      "down_end": 0.251368,
+      "down_start": 0.25085599999999997,
+      "generated": 0.25085599999999997,
+      "id": 1,
+      "kind": "feedback_received",
+      "received": 0.29136799999999996,
+      "status_kind": "ready"
+    },
+    {
+      "clock": 0.330356,
+      "destination": 1,
+      "id": 0,
+      "kind": "cpu_finish"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.330356,
+      "down_end": 0.330868,
+      "down_start": 0.330356,
+      "generated": 0.330356,
+      "id": 0,
+      "kind": "feedback_generated",
+      "received": 0.370868,
+      "status_kind": "finish"
+    },
+    {
+      "clock": 0.330356,
+      "cycles": 200000000,
+      "destination": 1,
+      "finish": 0.530356,
+      "id": 1,
+      "kind": "cpu_start",
+      "ready": 0.25085599999999997,
+      "service": 0.2,
+      "start": 0.330356
+    },
+    {
+      "bytes": 256,
+      "clock": 0.330356,
+      "down_end": 0.33138,
+      "down_start": 0.330868,
+      "generated": 0.330356,
+      "id": 1,
+      "kind": "feedback_generated",
+      "received": 0.37138,
+      "status_kind": "start"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.370868,
+      "down_end": 0.330868,
+      "down_start": 0.330356,
+      "generated": 0.330356,
+      "id": 0,
+      "kind": "feedback_received",
+      "received": 0.370868,
+      "status_kind": "finish"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.37138,
+      "down_end": 0.33138,
+      "down_start": 0.330868,
+      "generated": 0.330356,
+      "id": 1,
+      "kind": "feedback_received",
+      "received": 0.37138,
+      "status_kind": "start"
+    },
+    {
+      "clock": 0.530356,
+      "destination": 1,
+      "id": 1,
+      "kind": "cpu_finish"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.530356,
+      "down_end": 0.530868,
+      "down_start": 0.530356,
+      "generated": 0.530356,
+      "id": 1,
+      "kind": "feedback_generated",
+      "received": 0.570868,
+      "status_kind": "finish"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.570868,
+      "down_end": 0.530868,
+      "down_start": 0.530356,
+      "generated": 0.530356,
+      "id": 1,
+      "kind": "feedback_received",
+      "received": 0.570868,
+      "status_kind": "finish"
+    }
+  ],
+  "evidence_level": "E1",
+  "exogenous_rate_history": [
+    2000000.0
+  ],
+  "exogenous_task_hash": "dc5d5aaec011899a004c8327ffa568053646903dede08e50bd6f17402036df7e",
+  "exogenous_task_trace": [
+    {
+      "actual_cpu": 200000000,
+      "bytes": 60000,
+      "cpu_estimate": 200000000,
+      "deadline": 10.0,
+      "id": 0,
+      "propagation": 0.01,
+      "release": 0.0
+    },
+    {
+      "actual_cpu": 200000000,
+      "bytes": 60000,
+      "cpu_estimate": 200000000,
+      "deadline": 10.0,
+      "id": 1,
+      "propagation": 0.01,
+      "release": 0.0
+    },
+    {
+      "actual_cpu": 80000000,
+      "bytes": 60000,
+      "cpu_estimate": 80000000,
+      "deadline": 10.0,
+      "id": 2,
+      "propagation": 0.01,
+      "release": 0.0
+    }
+  ],
+  "feedback_bytes": 1536,
+  "fixture_checks": [
+    {
+      "actual": 0.330356,
+      "expected": 0.330356,
+      "name": "completion_0",
+      "passed": true
+    },
+    {
+      "actual": 0.530356,
+      "expected": 0.530356,
+      "name": "completion_1",
+      "passed": true
+    },
+    {
+      "actual": 0.1003,
+      "expected": 0.1003,
+      "name": "completion_2",
+      "passed": true
+    },
+    {
+      "actual": 256,
+      "expected": 256,
+      "name": "uplink_header_bytes",
+      "passed": true
+    },
+    {
+      "actual": 1536,
+      "expected": 1536,
+      "name": "feedback_bytes",
+      "passed": true
+    },
+    {
+      "actual": 0.00030000000000000003,
+      "expected": 0.0003,
+      "name": "controller_model_seconds",
+      "passed": true
+    }
+  ],
+  "generated_feedback": 6,
+  "heartbeat_without_planning": 65,
+  "horizon": 0.570868,
+  "input_bytes": 120000,
+  "max_flow": 0.530356,
+  "mean_flow": 0.3203373333333333,
+  "objective": [
+    0,
+    0.961012
+  ],
+  "payload_sha256": "04ac2ebac6c8060c2c5b3354045716c0ab92f7b2fe89fc635456d94e45070ad5",
+  "planner_cpu_seconds": 0,
+  "planner_schedule_scores": 0,
+  "planner_wall_seconds": 0,
+  "policy": "G",
+  "process_cpu_seconds": 3.5114000000002754e-05,
+  "received_feedback": 6,
+  "schema": "A-e2-review-v1",
+  "seed": 9003,
+  "source_sha256": "49306ff48939194ba6680f20521a5d9e039f5da0f27f0e5d330f7fee12b1abbb",
+  "status": "COMPLETE",
+  "uplink_busy": 0.240512,
+  "uplink_header_bytes": 256,
+  "uplink_idle": 0.33035600000000004
+}

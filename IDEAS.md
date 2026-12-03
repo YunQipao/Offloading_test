@@ -20,3 +20,13 @@ I0-A在途承诺REVISE；I0-B宽泛上传进度复用NO-GO，窄问题INCONCLUSI
 
 ## 恢复后实际证据更新
 I0-A rev1仍1/2修订：24首轮中的12A支持有限batch耦合，独立GO-EXPLORE；真正在线/迟延公共反馈的32单位方案为待审，未到Gate2。B2-B2 rev1仍1/2：12B当前one_step负面，REVISE；作者提出多块、单次完成计费的rev2，但未审批、未执行，不占用已批准修订。B2-B3有明确周期供给条件E1稿，预期成熟规则即精确最优，非新复杂算法；I0-C仍REVISE候补。19项总复核及分数保持research/reassessment_scientist.md和reviews/recovery_gate1_a.md。
+
+
+## A在线后：仍1/2修订，未晋Gate2
+准确区分：有限耦合问题E1支持、24E2合成模型有效、迟延反馈特定贡献INCONCLUSIVE。普通两步日历大部分有效；成熟S少数场景优于P却未达H非伤害。B rev2待审1/2仍保持，未生成新批次。
+
+
+## B2-B2最后实质修订：rev2/2首次执行前冻结
+独立A/B批准source d0ab6493与12精确配置。对象包数(3,1,1,1)，多块收齐，单次最终任务C计费，因果belief两次发送lookahead+固定normal尾，对手全恢复优先/最后缺块优先/同信息全因果参考。旧one_step两点失败永久保留。R2-D2为结果启发的明确结构诊断（ACK+4、发送空档、burst），非真实常见频率，不回改原D2，不把多个改变归成单因果。只12新E1单位、无额外realized重放/隐藏执行。
+原预注册kill保留：候选须在D1/D2至少一点的prior期望ΣC严格胜两normal中较好者，N0不能退化；仅选中branch胜不算。参考150000唯一belief/horizon48超限PARTIAL，失败计费即停。不再允许第3次实质修订。模型转移是规划计算，唯一execute为actualbranch1次。prior预测预热cache，decisionCPU不是冷启动延迟，报告全process/priorCPU。
+运行前同意资源代理60CPU秒/75wall秒/512MiB，所有policy一致、1核串行、GPU0；理由150k嵌套Pythonbelief缓存可能先碰256MiB，不改scientificpayload/statecap/horizon，未发生运行失败后追加资源。资源仍远低原8CPU16GB，最坏720CPU秒在剩余预算内。精确confighash及补充审查见research/B_rev2_final_config_manifest.json、reviews/recovery_B_rev2_model.md。

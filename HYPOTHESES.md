@@ -20,3 +20,13 @@ E1数学/手算/精确合成仅支持模型内结论；E2应有参数来源/含�
 
 ## E1之后的预注册分流
 H-A-E1有限batch差成立，完整异步区间H尚未检验；继续提案research/recovery_A_e2_proposal.md保留原任务/两边缘/有限上传/FCFS动作，不新增批次。六episode×四方法、每episode30未知未来任务，8专属micro先过；所有科学评分之前冻结源码/参数/seed。H-B-E1当前one_step收益主张负，停止原策略扩张；只可依据独立失败机制提出最后rev2并重新审查。
+
+
+## 冻结H-A-online实际判定（保留原标准）
+H1改善、H2超过非伤害线，D/N年龄归因不成立；原正信号整体未满足。不是实现错误，不能通过改变阈值宣布通过。未来若做新控制必须另行预注册，解释不同问题/补缺目的，旧失败不改。
+
+
+## B2-B2最后实质修订：rev2/2首次执行前冻结
+独立A/B批准source d0ab6493与12精确配置。对象包数(3,1,1,1)，多块收齐，单次最终任务C计费，因果belief两次发送lookahead+固定normal尾，对手全恢复优先/最后缺块优先/同信息全因果参考。旧one_step两点失败永久保留。R2-D2为结果启发的明确结构诊断（ACK+4、发送空档、burst），非真实常见频率，不回改原D2，不把多个改变归成单因果。只12新E1单位、无额外realized重放/隐藏执行。
+原预注册kill保留：候选须在D1/D2至少一点的prior期望ΣC严格胜两normal中较好者，N0不能退化；仅选中branch胜不算。参考150000唯一belief/horizon48超限PARTIAL，失败计费即停。不再允许第3次实质修订。模型转移是规划计算，唯一execute为actualbranch1次。prior预测预热cache，decisionCPU不是冷启动延迟，报告全process/priorCPU。
+运行前同意资源代理60CPU秒/75wall秒/512MiB，所有policy一致、1核串行、GPU0；理由150k嵌套Pythonbelief缓存可能先碰256MiB，不改scientificpayload/statecap/horizon，未发生运行失败后追加资源。资源仍远低原8CPU16GB，最坏720CPU秒在剩余预算内。精确confighash及补充审查见research/B_rev2_final_config_manifest.json、reviews/recovery_B_rev2_model.md。

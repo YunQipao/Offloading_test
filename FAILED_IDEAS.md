@@ -16,3 +16,7 @@ In-flight queues/action delays and resource reservations have direct precedents;
 B2-B2 rev1冻结one_step：D2实际ΣC21>普通20，N0为9>普通8，D1无差。独立分析识别单CPU排队外部性遗漏与早期stage价值双计；当前方法需REVISE。不是执行错误/时序泄漏，也不否定所有多块可靠恢复问题。原12raw保持不变。
 I0-A D2普通calendar_route达到参考(0,18)，N0四法全同。关闭“确定族所有场景都需要复杂机制”的表述；异步区间假设未被此batch实验验证或证伪。
 两题都没有被宣布具有已证原创性；不通过挑新参数隐藏反例。
+
+
+## A在线冻结候选未通过晋级条件
+S/H1减少1miss，但H2均值+5.7713%违反预设非伤害；I无H积极条件。D/N逐方法绑定与完成相同，不能认定反馈年龄引起收益。当前I新方法/异步优势扩张停止，完整核心假设INCONCLUSIVE；无负面数据删除、指标改写或新seed追正。

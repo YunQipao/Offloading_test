@@ -1,0 +1,556 @@
+{
+  "actual_evaluation_calls": 1,
+  "bindings": [
+    {
+      "accepted": 0.0,
+      "commit": 0.0001,
+      "destination": 0,
+      "id": 1
+    },
+    {
+      "accepted": 0.01,
+      "bytes_total": 60128,
+      "commit": 0.0101,
+      "destination": 1,
+      "id": 0,
+      "tx_end": 0.130356,
+      "tx_start": 0.0101
+    }
+  ],
+  "case": "C6",
+  "completion": {
+    "0": 0.555356,
+    "1": 0.3751
+  },
+  "config_sha256": "ace63e5aae7be56f38b5a77c2304ae92e495802f0e55d48cad6b963a2a6095ff",
+  "controller_model_seconds": 0.0002,
+  "cpu_idle": [
+    0.22086799999999995,
+    0.19586799999999993,
+    0.595868
+  ],
+  "cpu_service": [
+    0.375,
+    0.4,
+    0.0
+  ],
+  "decisions": [
+    {
+      "action": [
+        0,
+        1,
+        0
+      ],
+      "action_hash": "b478c82900a216d741ae56917973ab7e435ca61a52b209649be1150d04f239ef",
+      "clock": 0.0,
+      "observation": {
+        "bindings": [],
+        "clock": 0.0,
+        "degenerate": false,
+        "error": 0.0,
+        "fixed_rate": 4000000.0,
+        "jobs": [
+          {
+            "bytes": 60000,
+            "cpu_estimate": 400000000,
+            "deadline": 10.0,
+            "id": 0,
+            "release": 0.0
+          },
+          {
+            "bytes": 60000,
+            "cpu_estimate": 300000000,
+            "deadline": 10.0,
+            "id": 1,
+            "release": 0.0
+          }
+        ],
+        "link_history": [
+          {
+            "rate": 4000000.0,
+            "start": 0.0
+          }
+        ],
+        "messages": [],
+        "params": {
+          "candidate_cap": 3,
+          "capacities": [
+            800000000.0,
+            1000000000.0,
+            1000000000.0
+          ],
+          "decision_delay": 0.0001,
+          "down_rate": 4000000.0,
+          "feedback": 256,
+          "header": 128,
+          "heartbeat": 0.01,
+          "prop_high": 0.04,
+          "prop_low": 0.01,
+          "rate_high": 6000000.0,
+          "rate_low": 2000000.0,
+          "rate_period": 0.1,
+          "rate_stay": 0.9,
+          "score_cap": 2000
+        },
+        "uplink_idle": true
+      },
+      "observation_hash": "59a978176b4fe4c067887bfcc23ae2f952a35842f0609001ac4aed796283b600",
+      "projection": [],
+      "scene_count": 4,
+      "selected": {
+        "scenario_objectives": [
+          [
+            0,
+            1.035712
+          ],
+          [
+            0,
+            1.065712
+          ],
+          [
+            0,
+            0.875370666667
+          ],
+          [
+            0,
+            0.905370666667
+          ]
+        ],
+        "second": [
+          1,
+          0,
+          1
+        ]
+      },
+      "stats": {
+        "cpu_seconds": 0.0,
+        "point_upload_cache_hits": 0,
+        "point_upload_cache_misses": 0,
+        "schedule_scores": 92,
+        "tail_route_calculations": 168,
+        "wall_seconds": 0.0010472973808646202
+      }
+    },
+    {
+      "action": [
+        1,
+        0,
+        1
+      ],
+      "action_hash": "c7bb5f341a4da17ecddc1682496663dfcb82bdc79e6b47f44de79f18611f9a1b",
+      "clock": 0.01,
+      "observation": {
+        "bindings": [
+          {
+            "accepted": 0.0,
+            "commit": 0.0001,
+            "destination": 0,
+            "id": 1
+          }
+        ],
+        "clock": 0.01,
+        "degenerate": false,
+        "error": 0.0,
+        "fixed_rate": 4000000.0,
+        "jobs": [
+          {
+            "bytes": 60000,
+            "cpu_estimate": 400000000,
+            "deadline": 10.0,
+            "id": 0,
+            "release": 0.0
+          },
+          {
+            "bytes": 60000,
+            "cpu_estimate": 300000000,
+            "deadline": 10.0,
+            "id": 1,
+            "release": 0.0
+          }
+        ],
+        "link_history": [
+          {
+            "rate": 4000000.0,
+            "start": 0.0
+          }
+        ],
+        "messages": [
+          {
+            "generated": 0.0001,
+            "id": 1,
+            "kind": "start",
+            "received": 0.0001
+          }
+        ],
+        "params": {
+          "candidate_cap": 3,
+          "capacities": [
+            800000000.0,
+            1000000000.0,
+            1000000000.0
+          ],
+          "decision_delay": 0.0001,
+          "down_rate": 4000000.0,
+          "feedback": 256,
+          "header": 128,
+          "heartbeat": 0.01,
+          "prop_high": 0.04,
+          "prop_low": 0.01,
+          "rate_high": 6000000.0,
+          "rate_low": 2000000.0,
+          "rate_period": 0.1,
+          "rate_stay": 0.9,
+          "score_cap": 2000
+        },
+        "uplink_idle": true
+      },
+      "observation_hash": "55afa9573379ed6f4f3a1f3d450c1cfe924f635a25de828db320e98b1f18b25a",
+      "projection": [
+        {
+          "destination": 0,
+          "finish": 0.3751,
+          "id": 1,
+          "observed": [
+            "start"
+          ],
+          "ready": 0.0001,
+          "start": 0.0001
+        }
+      ],
+      "scene_count": 4,
+      "selected": {
+        "scenario_objectives": [
+          [
+            0,
+            1.035712
+          ],
+          [
+            0,
+            1.065712
+          ],
+          [
+            0,
+            0.875370666667
+          ],
+          [
+            0,
+            0.905370666667
+          ]
+        ],
+        "second": [
+          2,
+          -1,
+          -1
+        ]
+      },
+      "stats": {
+        "cpu_seconds": 0.0,
+        "point_upload_cache_hits": 0,
+        "point_upload_cache_misses": 0,
+        "schedule_scores": 28,
+        "tail_route_calculations": 12,
+        "wall_seconds": 0.00020426511764526367
+      }
+    }
+  ],
+  "downlink_busy": 0.0015359999999999818,
+  "downlink_idle": 0.594332,
+  "events": [
+    {
+      "clock": 0.0,
+      "kind": "release",
+      "task": {
+        "actual_cpu": 400000000,
+        "bytes": 60000,
+        "cpu_estimate": 400000000,
+        "deadline": 10.0,
+        "id": 0,
+        "propagation": 0.025,
+        "release": 0.0
+      }
+    },
+    {
+      "clock": 0.0,
+      "kind": "release",
+      "task": {
+        "actual_cpu": 300000000,
+        "bytes": 60000,
+        "cpu_estimate": 300000000,
+        "deadline": 10.0,
+        "id": 1,
+        "propagation": 0.025,
+        "release": 0.0
+      }
+    },
+    {
+      "action": [
+        0,
+        1,
+        0
+      ],
+      "clock": 0.0,
+      "commit": 0.0001,
+      "kind": "action_accepted"
+    },
+    {
+      "clock": 0.0001,
+      "destination": 0,
+      "id": 1,
+      "kind": "receiver_ready"
+    },
+    {
+      "clock": 0.0001,
+      "cycles": 300000000,
+      "destination": 0,
+      "finish": 0.3751,
+      "id": 1,
+      "kind": "cpu_start",
+      "ready": 0.0001,
+      "service": 0.375,
+      "start": 0.0001
+    },
+    {
+      "action": [
+        1,
+        0,
+        1
+      ],
+      "clock": 0.01,
+      "commit": 0.0101,
+      "kind": "action_accepted"
+    },
+    {
+      "bytes": 60128,
+      "clock": 0.0101,
+      "destination": 1,
+      "finish": 0.130356,
+      "header": 128,
+      "id": 0,
+      "kind": "upload",
+      "start": 0.0101
+    },
+    {
+      "clock": 0.130356,
+      "id": 0,
+      "kind": "sender_upload_complete"
+    },
+    {
+      "clock": 0.155356,
+      "destination": 1,
+      "id": 0,
+      "kind": "receiver_ready"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.155356,
+      "down_end": 0.155868,
+      "down_start": 0.155356,
+      "generated": 0.155356,
+      "id": 0,
+      "kind": "feedback_generated",
+      "received": 0.19586800000000001,
+      "status_kind": "ready"
+    },
+    {
+      "clock": 0.155356,
+      "cycles": 400000000,
+      "destination": 1,
+      "finish": 0.555356,
+      "id": 0,
+      "kind": "cpu_start",
+      "ready": 0.155356,
+      "service": 0.4,
+      "start": 0.155356
+    },
+    {
+      "bytes": 256,
+      "clock": 0.155356,
+      "down_end": 0.15638000000000002,
+      "down_start": 0.155868,
+      "generated": 0.155356,
+      "id": 0,
+      "kind": "feedback_generated",
+      "received": 0.19638000000000003,
+      "status_kind": "start"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.19586800000000001,
+      "down_end": 0.155868,
+      "down_start": 0.155356,
+      "generated": 0.155356,
+      "id": 0,
+      "kind": "feedback_received",
+      "received": 0.19586800000000001,
+      "status_kind": "ready"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.19638000000000003,
+      "down_end": 0.15638000000000002,
+      "down_start": 0.155868,
+      "generated": 0.155356,
+      "id": 0,
+      "kind": "feedback_received",
+      "received": 0.19638000000000003,
+      "status_kind": "start"
+    },
+    {
+      "clock": 0.3751,
+      "destination": 0,
+      "id": 1,
+      "kind": "cpu_finish"
+    },
+    {
+      "clock": 0.555356,
+      "destination": 1,
+      "id": 0,
+      "kind": "cpu_finish"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.555356,
+      "down_end": 0.5558679999999999,
+      "down_start": 0.555356,
+      "generated": 0.555356,
+      "id": 0,
+      "kind": "feedback_generated",
+      "received": 0.595868,
+      "status_kind": "finish"
+    },
+    {
+      "bytes": 256,
+      "clock": 0.595868,
+      "down_end": 0.5558679999999999,
+      "down_start": 0.555356,
+      "generated": 0.555356,
+      "id": 0,
+      "kind": "feedback_received",
+      "received": 0.595868,
+      "status_kind": "finish"
+    }
+  ],
+  "evidence_level": "E1",
+  "exogenous_rate_history": [
+    2000000.0
+  ],
+  "exogenous_task_hash": "65fb382853719327175aeee2aecb98dc8f5e8ef89db8223d5fd13f40dc6cc87d",
+  "exogenous_task_trace": [
+    {
+      "actual_cpu": 400000000,
+      "bytes": 60000,
+      "cpu_estimate": 400000000,
+      "deadline": 10.0,
+      "id": 0,
+      "propagation": 0.025,
+      "release": 0.0
+    },
+    {
+      "actual_cpu": 300000000,
+      "bytes": 60000,
+      "cpu_estimate": 300000000,
+      "deadline": 10.0,
+      "id": 1,
+      "propagation": 0.025,
+      "release": 0.0
+    }
+  ],
+  "feedback_bytes": 768,
+  "first_public_prefix": {
+    "action_hash": "b478c82900a216d741ae56917973ab7e435ca61a52b209649be1150d04f239ef",
+    "clock": 0.0,
+    "observation_hash": "59a978176b4fe4c067887bfcc23ae2f952a35842f0609001ac4aed796283b600"
+  },
+  "fixture_checks": [
+    {
+      "actual": 0.555356,
+      "expected": 0.555356,
+      "name": "completion_0",
+      "passed": true
+    },
+    {
+      "actual": 0.3751,
+      "expected": 0.3751,
+      "name": "completion_1",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          0,
+          1.035712
+        ],
+        [
+          0,
+          1.065712
+        ],
+        [
+          0,
+          0.875370666667
+        ],
+        [
+          0,
+          0.905370666667
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          1.035712
+        ],
+        [
+          0,
+          1.065712
+        ],
+        [
+          0,
+          0.875370666667
+        ],
+        [
+          0,
+          0.905370666667
+        ]
+      ],
+      "name": "selected_objectives",
+      "passed": true
+    },
+    {
+      "actual": [
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        0,
+        1,
+        0
+      ],
+      "name": "first_action",
+      "passed": true
+    }
+  ],
+  "generated_feedback": 3,
+  "heartbeat_without_planning": 62,
+  "horizon": 0.595868,
+  "input_bytes": 60000,
+  "max_flow": 0.555356,
+  "mean_flow": 0.465228,
+  "objective": [
+    0,
+    0.930456
+  ],
+  "payload_sha256": "696a01cb0dc85b1ac70c055461d395ba7834a7f98537904a53352eccffe01fe5",
+  "planner_cpu_seconds": 0.0,
+  "planner_schedule_scores": 120,
+  "planner_wall_seconds": 0.0012515624985098839,
+  "policy": "I",
+  "process_cpu_seconds": 0.00039547800000000466,
+  "received_feedback": 3,
+  "schema": "A-e2-review-v1",
+  "seed": 9005,
+  "source_sha256": "49306ff48939194ba6680f20521a5d9e039f5da0f27f0e5d330f7fee12b1abbb",
+  "status": "COMPLETE",
+  "uplink_busy": 0.120256,
+  "uplink_header_bytes": 128,
+  "uplink_idle": 0.4756119999999999
+}

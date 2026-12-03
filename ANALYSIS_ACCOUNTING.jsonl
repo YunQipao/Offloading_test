@@ -1,2 +1,5 @@
 {"entry": "recovery_E1_independent_analysis", "A_cpu_seconds": 0.004423, "B_cpu_seconds": 0.015471, "evidence": ["reviews/recovery_A_analysis.md", "reviews/recovery_B_analysis.md"], "scope": "timed code portions only; no new environment evaluations", "new_experiment_units": 0}
 {"entry": "online_static_authoring_final_process", "cpu_seconds": 0.01068, "scope": "timed final authoring process only, prior file edits/tool costs not measured", "new_experiment_units": 0}
+{"entry": "Director_micro8_raw_hash_check", "cpu_seconds": 0.005043, "new_experiment_units": 0, "checks": "all8 raw_hashes + fixture checks + complete single-call status; crosshash gate in online_admin"}
+{"entry": "online_independent_analysis", "cpu_seconds": 0.8180910000000001, "components": [0.006746, 0.001632, 0.057468, 0.411842, 0.172607, 0.167796], "scope": "distinct timedcodeportions only", "new_experiment_units": 0}
+{"entry": "B_rev2_two_static_authoring_processes", "cpu_seconds": 0.012387, "scope": "onlymeasuredAST/fixtureauthoringprocesses,editor/tooloverheadunmetered", "new_experiment_units": 0}

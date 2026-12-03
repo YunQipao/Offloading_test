@@ -1,0 +1,34 @@
+[
+  {
+    "file": "configs/recovery_online/A_E2_Z2-P.json",
+    "sha256": "d4111defc8dea190488aca0636429f40e03053f74a6edcabcb7e24b9d9f3b7c1"
+  },
+  {
+    "file": "configs/recovery_online/A_E2_Z2-I.json",
+    "sha256": "79f2db74f4a6bb405be20d11f7ba3f3b050313df88c51a5d09beb0f573a8ee70"
+  },
+  {
+    "file": "configs/recovery_online/A_E2_Z1-S.json",
+    "sha256": "9b3bc85d982f0c2d559964dea19e651a6f4e6c3616270af74b2231ff8458dd6f"
+  },
+  {
+    "file": "configs/recovery_online/A_E2_Z1-G.json",
+    "sha256": "bd024a4adeade3feb11b20ec4a3d99563d2e00d4ca3af821e649497fd81425ea"
+  },
+  {
+    "file": "configs/recovery_online/A_E2_Z1-P.json",
+    "sha256": "ea810516afe6491b3bb34644054b06176298cd74a5e945d6f24fd5faa618fe0d"
+  },
+  {
+    "file": "configs/recovery_online/A_E2_Z1-I.json",
+    "sha256": "57fb38fadb4d273764082a9490f41e5d3e6f0361f48847c7c2456171b72a911d"
+  },
+  {
+    "file": "configs/recovery_online/A_E2_Z2-G.json",
+    "sha256": "065fdd03cc946366133c317be5173493c3ac0257d9ea88682c8a841ca239141b"
+  },
+  {
+    "file": "configs/recovery_online/A_E2_Z2-S.json",
+    "sha256": "01e0fa875877a6765da4046c29cc700531f60644d719d8785b9a3f38f4903ee3"
+  }
+]

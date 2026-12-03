@@ -1,0 +1,807 @@
+{
+  "authoring_process_cpu_seconds": 0.006072000000000001,
+  "calls": [
+    {
+      "line": 25,
+      "name": "json.dumps(value, sort_keys=True, separators=(',', ':')).encode"
+    },
+    {
+      "line": 29,
+      "name": "hashlib.sha256(value).hexdigest"
+    },
+    {
+      "line": 54,
+      "name": "tuple"
+    },
+    {
+      "line": 71,
+      "name": "map"
+    },
+    {
+      "line": 137,
+      "name": "actions"
+    },
+    {
+      "line": 151,
+      "name": "min"
+    },
+    {
+      "line": 318,
+      "name": "any"
+    },
+    {
+      "line": 320,
+      "name": "result.update"
+    },
+    {
+      "line": 347,
+      "name": "tuple"
+    },
+    {
+      "line": 357,
+      "name": "argparse.ArgumentParser"
+    },
+    {
+      "line": 358,
+      "name": "parser.add_argument"
+    },
+    {
+      "line": 359,
+      "name": "parser.add_argument"
+    },
+    {
+      "line": 360,
+      "name": "parser.parse_args"
+    },
+    {
+      "line": 376,
+      "name": "time.process_time"
+    },
+    {
+      "line": 414,
+      "name": "main"
+    },
+    {
+      "line": 69,
+      "name": "actions"
+    },
+    {
+      "line": 70,
+      "name": "ValueError"
+    },
+    {
+      "line": 72,
+      "name": "list"
+    },
+    {
+      "line": 72,
+      "name": "list"
+    },
+    {
+      "line": 83,
+      "name": "pending.append"
+    },
+    {
+      "line": 85,
+      "name": "emit"
+    },
+    {
+      "line": 89,
+      "name": "emit"
+    },
+    {
+      "line": 95,
+      "name": "app_pending.append"
+    },
+    {
+      "line": 96,
+      "name": "emit"
+    },
+    {
+      "line": 103,
+      "name": "emit"
+    },
+    {
+      "line": 104,
+      "name": "all"
+    },
+    {
+      "line": 126,
+      "name": "min"
+    },
+    {
+      "line": 129,
+      "name": "remaining_app.append"
+    },
+    {
+      "line": 130,
+      "name": "emit"
+    },
+    {
+      "line": 144,
+      "name": "sum"
+    },
+    {
+      "line": 170,
+      "name": "tuple"
+    },
+    {
+      "line": 175,
+      "name": "observation"
+    },
+    {
+      "line": 176,
+      "name": "any"
+    },
+    {
+      "line": 193,
+      "name": "self.branches"
+    },
+    {
+      "line": 200,
+      "name": "self.obs"
+    },
+    {
+      "line": 204,
+      "name": "terminal"
+    },
+    {
+      "line": 210,
+      "name": "min"
+    },
+    {
+      "line": 212,
+      "name": "tuple"
+    },
+    {
+      "line": 219,
+      "name": "self.obs"
+    },
+    {
+      "line": 221,
+      "name": "terminal"
+    },
+    {
+      "line": 224,
+      "name": "actions"
+    },
+    {
+      "line": 234,
+      "name": "min"
+    },
+    {
+      "line": 241,
+      "name": "self.obs"
+    },
+    {
+      "line": 269,
+      "name": "self.obs"
+    },
+    {
+      "line": 271,
+      "name": "terminal"
+    },
+    {
+      "line": 274,
+      "name": "self.choose"
+    },
+    {
+      "line": 275,
+      "name": "self.q"
+    },
+    {
+      "line": 284,
+      "name": "ValueError"
+    },
+    {
+      "line": 286,
+      "name": "planner.root"
+    },
+    {
+      "line": 286,
+      "name": "initial"
+    },
+    {
+      "line": 288,
+      "name": "observation"
+    },
+    {
+      "line": 289,
+      "name": "terminal"
+    },
+    {
+      "line": 292,
+      "name": "time.process_time"
+    },
+    {
+      "line": 293,
+      "name": "planner.choose"
+    },
+    {
+      "line": 295,
+      "name": "events.append"
+    },
+    {
+      "line": 304,
+      "name": "len"
+    },
+    {
+      "line": 305,
+      "name": "transition"
+    },
+    {
+      "line": 312,
+      "name": "planner.branches"
+    },
+    {
+      "line": 317,
+      "name": "public_history.append"
+    },
+    {
+      "line": 319,
+      "name": "ValueError"
+    },
+    {
+      "line": 336,
+      "name": "ValueError"
+    },
+    {
+      "line": 338,
+      "name": "ValueError"
+    },
+    {
+      "line": 345,
+      "name": "ValueError"
+    },
+    {
+      "line": 350,
+      "name": "ValueError"
+    },
+    {
+      "line": 353,
+      "name": "ValueError"
+    },
+    {
+      "line": 361,
+      "name": "Path"
+    },
+    {
+      "line": 361,
+      "name": "Path"
+    },
+    {
+      "line": 363,
+      "name": "ValueError"
+    },
+    {
+      "line": 364,
+      "name": "output_path.exists"
+    },
+    {
+      "line": 364,
+      "name": "output_path.is_symlink"
+    },
+    {
+      "line": 365,
+      "name": "ValueError"
+    },
+    {
+      "line": 378,
+      "name": "config_path.read_bytes"
+    },
+    {
+      "line": 379,
+      "name": "json.loads"
+    },
+    {
+      "line": 383,
+      "name": "validate"
+    },
+    {
+      "line": 384,
+      "name": "sha"
+    },
+    {
+      "line": 385,
+      "name": "result.update"
+    },
+    {
+      "line": 392,
+      "name": "Planner"
+    },
+    {
+      "line": 393,
+      "name": "time.process_time"
+    },
+    {
+      "line": 398,
+      "name": "execute"
+    },
+    {
+      "line": 410,
+      "name": "sys.exit"
+    },
+    {
+      "line": 25,
+      "name": "json.dumps"
+    },
+    {
+      "line": 29,
+      "name": "hashlib.sha256"
+    },
+    {
+      "line": 69,
+      "name": "observation"
+    },
+    {
+      "line": 76,
+      "name": "record.append"
+    },
+    {
+      "line": 105,
+      "name": "emit"
+    },
+    {
+      "line": 111,
+      "name": "emit"
+    },
+    {
+      "line": 113,
+      "name": "remaining_transport.append"
+    },
+    {
+      "line": 117,
+      "name": "max"
+    },
+    {
+      "line": 118,
+      "name": "emit"
+    },
+    {
+      "line": 120,
+      "name": "remaining_app.append"
+    },
+    {
+      "line": 122,
+      "name": "range"
+    },
+    {
+      "line": 131,
+      "name": "tuple"
+    },
+    {
+      "line": 131,
+      "name": "tuple"
+    },
+    {
+      "line": 131,
+      "name": "tuple"
+    },
+    {
+      "line": 132,
+      "name": "tuple"
+    },
+    {
+      "line": 132,
+      "name": "tuple"
+    },
+    {
+      "line": 133,
+      "name": "tuple"
+    },
+    {
+      "line": 147,
+      "name": "all"
+    },
+    {
+      "line": 149,
+      "name": "int"
+    },
+    {
+      "line": 174,
+      "name": "ValueError"
+    },
+    {
+      "line": 177,
+      "name": "ValueError"
+    },
+    {
+      "line": 179,
+      "name": "Incomplete"
+    },
+    {
+      "line": 185,
+      "name": "transition"
+    },
+    {
+      "line": 189,
+      "name": "groups.setdefault(observation(nxt), []).append"
+    },
+    {
+      "line": 190,
+      "name": "tuple"
+    },
+    {
+      "line": 194,
+      "name": "sum"
+    },
+    {
+      "line": 203,
+      "name": "Incomplete"
+    },
+    {
+      "line": 231,
+      "name": "self.q"
+    },
+    {
+      "line": 233,
+      "name": "candidates.append"
+    },
+    {
+      "line": 244,
+      "name": "terminal"
+    },
+    {
+      "line": 289,
+      "name": "observation"
+    },
+    {
+      "line": 291,
+      "name": "Incomplete"
+    },
+    {
+      "line": 294,
+      "name": "time.process_time"
+    },
+    {
+      "line": 303,
+      "name": "int"
+    },
+    {
+      "line": 314,
+      "name": "len"
+    },
+    {
+      "line": 315,
+      "name": "ValueError"
+    },
+    {
+      "line": 317,
+      "name": "observation"
+    },
+    {
+      "line": 320,
+      "name": "sum"
+    },
+    {
+      "line": 321,
+      "name": "sum"
+    },
+    {
+      "line": 322,
+      "name": "sum"
+    },
+    {
+      "line": 325,
+      "name": "len"
+    },
+    {
+      "line": 335,
+      "name": "set"
+    },
+    {
+      "line": 340,
+      "name": "list"
+    },
+    {
+      "line": 342,
+      "name": "list"
+    },
+    {
+      "line": 362,
+      "name": "config_path.is_absolute"
+    },
+    {
+      "line": 362,
+      "name": "output_path.is_absolute"
+    },
+    {
+      "line": 370,
+      "name": "dict.fromkeys"
+    },
+    {
+      "line": 382,
+      "name": "ValueError"
+    },
+    {
+      "line": 384,
+      "name": "Path(__file__).read_bytes"
+    },
+    {
+      "line": 395,
+      "name": "planner.expected"
+    },
+    {
+      "line": 403,
+      "name": "time.process_time"
+    },
+    {
+      "line": 404,
+      "name": "output_path.open"
+    },
+    {
+      "line": 405,
+      "name": "json.dump"
+    },
+    {
+      "line": 406,
+      "name": "stream.write"
+    },
+    {
+      "line": 407,
+      "name": "stream.flush"
+    },
+    {
+      "line": 408,
+      "name": "os.fsync"
+    },
+    {
+      "line": 54,
+      "name": "enumerate"
+    },
+    {
+      "line": 76,
+      "name": "dict"
+    },
+    {
+      "line": 123,
+      "name": "all"
+    },
+    {
+      "line": 132,
+      "name": "sorted"
+    },
+    {
+      "line": 132,
+      "name": "sorted"
+    },
+    {
+      "line": 178,
+      "name": "terminal"
+    },
+    {
+      "line": 190,
+      "name": "len"
+    },
+    {
+      "line": 207,
+      "name": "self.q"
+    },
+    {
+      "line": 209,
+      "name": "actions"
+    },
+    {
+      "line": 227,
+      "name": "normal_action"
+    },
+    {
+      "line": 230,
+      "name": "int"
+    },
+    {
+      "line": 244,
+      "name": "actions"
+    },
+    {
+      "line": 296,
+      "name": "list"
+    },
+    {
+      "line": 297,
+      "name": "observation"
+    },
+    {
+      "line": 300,
+      "name": "list"
+    },
+    {
+      "line": 327,
+      "name": "len"
+    },
+    {
+      "line": 340,
+      "name": "range"
+    },
+    {
+      "line": 341,
+      "name": "list"
+    },
+    {
+      "line": 342,
+      "name": "range"
+    },
+    {
+      "line": 381,
+      "name": "wrapper.get"
+    },
+    {
+      "line": 381,
+      "name": "wrapper.get"
+    },
+    {
+      "line": 385,
+      "name": "sha"
+    },
+    {
+      "line": 385,
+      "name": "sha"
+    },
+    {
+      "line": 388,
+      "name": "sha"
+    },
+    {
+      "line": 391,
+      "name": "payload.items"
+    },
+    {
+      "line": 395,
+      "name": "planner.root"
+    },
+    {
+      "line": 397,
+      "name": "time.process_time"
+    },
+    {
+      "line": 401,
+      "name": "str"
+    },
+    {
+      "line": 408,
+      "name": "stream.fileno"
+    },
+    {
+      "line": 170,
+      "name": "initial"
+    },
+    {
+      "line": 170,
+      "name": "range"
+    },
+    {
+      "line": 176,
+      "name": "observation"
+    },
+    {
+      "line": 189,
+      "name": "groups.setdefault"
+    },
+    {
+      "line": 190,
+      "name": "tuple"
+    },
+    {
+      "line": 247,
+      "name": "normal_action"
+    },
+    {
+      "line": 249,
+      "name": "self.reference"
+    },
+    {
+      "line": 313,
+      "name": "observation"
+    },
+    {
+      "line": 313,
+      "name": "observation"
+    },
+    {
+      "line": 341,
+      "name": "range"
+    },
+    {
+      "line": 384,
+      "name": "Path"
+    },
+    {
+      "line": 385,
+      "name": "canonical"
+    },
+    {
+      "line": 388,
+      "name": "canonical"
+    },
+    {
+      "line": 170,
+      "name": "len"
+    },
+    {
+      "line": 189,
+      "name": "observation"
+    },
+    {
+      "line": 190,
+      "name": "groups.values"
+    },
+    {
+      "line": 194,
+      "name": "continuation"
+    },
+    {
+      "line": 232,
+      "name": "self.rollout"
+    },
+    {
+      "line": 252,
+      "name": "tuple"
+    },
+    {
+      "line": 257,
+      "name": "ValueError"
+    },
+    {
+      "line": 321,
+      "name": "zip"
+    },
+    {
+      "line": 401,
+      "name": "type"
+    },
+    {
+      "line": 194,
+      "name": "len"
+    },
+    {
+      "line": 194,
+      "name": "len"
+    },
+    {
+      "line": 207,
+      "name": "self.reference"
+    },
+    {
+      "line": 298,
+      "name": "len"
+    },
+    {
+      "line": 303,
+      "name": "observation"
+    },
+    {
+      "line": 255,
+      "name": "min"
+    },
+    {
+      "line": 252,
+      "name": "self.q"
+    },
+    {
+      "line": 254,
+      "name": "actions"
+    },
+    {
+      "line": 253,
+      "name": "self.rollout"
+    }
+  ],
+  "imports": [
+    "argparse",
+    "hashlib",
+    "json",
+    "os",
+    "pathlib",
+    "sys",
+    "time"
+  ],
+  "limitations": [
+    "AST acceptance does not certify semantics",
+    "CPU excludes earlier editor/tool/shell overhead",
+    "No independent approval by author"
+  ],
+  "new_environment_calls": 0,
+  "scope": "AST/fixture generation only; no target import/compile/test/execution",
+  "source_sha256": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+  "syntax": "ast.parse accepted"
+}

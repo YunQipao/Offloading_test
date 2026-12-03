@@ -1,0 +1,61 @@
+{
+  "budget_run_units": 1,
+  "cpu_limit_seconds": 30,
+  "data_files": [],
+  "data_version": "none",
+  "entry": "prototypes/a_e2.py",
+  "gpu": false,
+  "hypothesis_id": "A_E2_C5",
+  "idea_id": "I0-A",
+  "kind": "experiment",
+  "label": "A_E2_C5-P",
+  "memory_mib": 256,
+  "payload": {
+    "case": "C5",
+    "error": 0.0,
+    "evidence_level": "E1",
+    "expected": {
+      "completion": {
+        "0": 0.555356,
+        "1": 0.3751
+      },
+      "first_action": [
+        0,
+        1,
+        0
+      ],
+      "selected_objectives": [
+        [
+          0,
+          0.930456
+        ]
+      ]
+    },
+    "feedback_delay": 0.04,
+    "fixed_rate": 4000000.0,
+    "policy": "P",
+    "tasks": [
+      {
+        "actual_cpu": 400000000,
+        "bytes": 60000,
+        "cpu_estimate": 400000000,
+        "deadline": 10.0,
+        "id": 0,
+        "propagation": 0.025,
+        "release": 0.0
+      },
+      {
+        "actual_cpu": 300000000,
+        "bytes": 60000,
+        "cpu_estimate": 300000000,
+        "deadline": 10.0,
+        "id": 1,
+        "propagation": 0.025,
+        "release": 0.0
+      }
+    ]
+  },
+  "seed": 9005,
+  "single_process_reviewed": true,
+  "wall_limit_seconds": 45
+}

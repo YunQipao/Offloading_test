@@ -1,0 +1,26 @@
+{
+  "status": "PAPER_REFERENCES_NOT_EXECUTED_RESULTS",
+  "independent_reference_origin": "Reviewer /root/recovery_b2_model supplied N0 lower-bound/normal witnesses and D2 divergence by message; final independent review owns certification",
+  "R2-N0": {
+    "normal_packet_order": [0, 1, 2, 3, 4, 5],
+    "normal_send_ticks": [0, 1, 2, 3, 4, 5],
+    "normal_cpu_intervals": [[0, 3, 4], [1, 4, 5], [2, 5, 6], [3, 6, 7]],
+    "normal_completion": [5, 7],
+    "normal_sum_completion": 12,
+    "normal_public_horizon": 9,
+    "optimal_feasible_order": [4, 5, 0, 1, 2, 3],
+    "optimal_feasible_cpu_intervals": [[2, 1, 2], [3, 2, 3], [0, 5, 6], [1, 6, 7]],
+    "optimal_feasible_completion": [7, 3],
+    "paper_lower_bound_sum_completion": 10,
+    "proof_scope": "First task completion at least3; sixth packet arrives at least6 and its consumer still needs positive CPU so last completion at least7. Feasible order attains3+7. No code execution."
+  },
+  "R2-D2": {
+    "shared_normal_prefix_packets": [0, 1, 2, 3],
+    "shared_normal_prefix_ticks": [0, 1, 2, 3],
+    "actual_public_transport_at_tick8": [3, 3, 2, 3, 0, 0],
+    "actual_public_app_at_tick8": [0, 0, 0, 0],
+    "criticality_action_tick8": 0,
+    "last_block_action_tick8": 3,
+    "claim_scope": "Reachable normal-policy action divergence; no candidate performance claim. Other policies may choose different prefixes."
+  }
+}
