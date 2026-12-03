@@ -14,3 +14,7 @@
 下一步先做零新实验的结构分析：解释C3输入预置/恢复与CPU空洞的交换条件，解释C2回归，并忠实映射calendar-aware近邻。冻结方法不再修订，不自动增加实验/seed/grid。GO-SCALE、GO-SUBMISSION均未开放。完整缺口与可执行后续计划见SCALE-PLAN。
 
 阅读顺序：REASSESSMENT → FINDING → RESULTS → 两份reviews/recovery_final_* → STATE。GitHub备份分支research/recalibrated-exploration；代码、配置和证据可追溯，许可PDF/私钥不随项目发布。
+
+
+## GitHub恢复备份未推送（自动审批阻断）
+本次新恢复分支仅在本地。自动审批认为旧备份授权不足以明确覆盖新增未发表成果的公开，已阻断推送，不得换工具/镜像绕过；待用户对这批新成果公开范围明确确认。详情PUBLICATION_BLOCKED.md；本地/指定服务器和私有下载归档继续完成。此前旧归档发布授权和研究结论均保留。

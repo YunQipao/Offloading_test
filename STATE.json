@@ -153,7 +153,7 @@
   ],
   "remote_used_for_experiments": true,
   "github_visibility": "public",
-  "github_push_permitted": true,
+  "github_push_permitted": false,
   "resume_next": [
     "Read DASHBOARD/REASSESSMENT/FINDING and both final scoped reviews before any new work",
     "Do zero-unit structural/exchange analysis of C3 gap scheduling and C2 prior regression; nearest calendar-aware comparator mapping first",
@@ -186,7 +186,7 @@
   "cpu_reconciliation_approved": true,
   "archive_consistency_review": "CLOSED by fresh final Reviewer B; caveats retained",
   "last_verified_at_utc": "2026-12-03T16:19:49.030759+00:00",
-  "delivery_prepared_at_utc": "2026-12-03T16:22:59.877449+00:00",
+  "delivery_prepared_at_utc": "2026-12-03T16:26:21.476973+00:00",
   "total_session_wall_seconds_at_archive": 3412.621384,
   "active_experiment_tasks": 0,
   "github_publication_authorization": {
@@ -294,5 +294,15 @@
     "scope": "du snapshot includes eachhostmetadata/venv/archive differences, not experimental raw disk totals",
     "recorded_at_utc": "2026-12-03T16:22:59.877296+00:00"
   },
-  "elapsed_at_delivery_seconds": 11743.877451
+  "elapsed_at_delivery_seconds": 11743.877451,
+  "github_recovery_push_status": "BLOCKED_AUTO_REVIEW_NEW_PUBLICATION_SCOPE",
+  "github_recovery_push_requires_explicit_new_scope_confirmation": true,
+  "github_recovery_push_block": {
+    "at_utc": "2026-12-03T16:26:21.476973+00:00",
+    "action": "git push -u origin research/recalibrated-exploration",
+    "executed": false,
+    "source": "automatic approval review",
+    "reason": "Prior project backup authorization was judged insufficiently explicit for public disclosure of newly recovered unpublished research. Do not bypass or retry without explicit scope confirmation.",
+    "independent_git_configuration_observation": "Artifact checkout has no origin remote; no remote was added or changed."
+  }
 }

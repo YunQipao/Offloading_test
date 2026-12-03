@@ -9,3 +9,7 @@ The previous delivery manifest is preserved in research/delivery_manifest_pre_pu
 
 ## 恢复分支备份
 用户此前明确确认将本项目推送指定GitHub仓库；该授权用于恢复分支research/recalibrated-exploration的版本备份，仓库可见性不变。此次结果为有限条件研究，不是论文发布/投稿。只同步项目代码、配置、原始证据与报告，许可PDF/私钥/API凭据不进入版本。原公开归档与负面历史保留。
+
+
+## GitHub恢复备份未推送（自动审批阻断）
+本次新恢复分支仅在本地。自动审批认为旧备份授权不足以明确覆盖新增未发表成果的公开，已阻断推送，不得换工具/镜像绕过；待用户对这批新成果公开范围明确确认。详情PUBLICATION_BLOCKED.md；本地/指定服务器和私有下载归档继续完成。此前旧归档发布授权和研究结论均保留。
