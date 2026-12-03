@@ -1,0 +1,12 @@
+{
+  "schema_version": 1, "seed": 0, "nodes": 1,
+  "uplink_rate": 1, "downlink_rate": 1,
+  "up_propagation": 0, "control_propagation": 0, "down_propagation": 0,
+  "packet_bytes": 1, "cancel_bytes": 0, "result_bytes": 0,
+  "checkpoint_period": 3, "cleanup_time": 0,
+  "semantics": "physical", "discipline": "fcfs", "drain_deadline": 100,
+  "tasks": [
+    {"id":"a","stream":"s","arrival":0,"work":4,"upload_bytes":0,"deadline":10,"node":0},
+    {"id":"b","stream":"s","arrival":1,"work":1,"upload_bytes":0,"deadline":3,"node":0}
+  ]
+}
