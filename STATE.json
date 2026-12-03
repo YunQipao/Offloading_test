@@ -29,8 +29,8 @@
     "resource_wait_hours_limit": 24
   },
   "usage": {
-    "experiment_runs": 0,
-    "cpu_seconds": 0,
+    "experiment_runs": 5,
+    "cpu_seconds": 1.217507,
     "gpu_seconds": 0,
     "batches_generated": 0,
     "candidate_revisions": {}
@@ -59,7 +59,7 @@
       "output": "work/agents/tmc_audit.md"
     }
   ],
-  "remote_used_for_experiments": false,
+  "remote_used_for_experiments": true,
   "github_visibility": "public",
   "github_push_permitted": false,
   "resume_next": [
@@ -68,5 +68,6 @@
     "Decide on inherited I0-A/I0-B/I0-C before new batch",
     "Review preregistration and simulator before performance runs"
   ],
-  "continuation_guarantee": false
+  "continuation_guarantee": false,
+  "infrastructure_validation": "5 probes executed; pending independent review"
 }

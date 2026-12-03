@@ -24,7 +24,9 @@ def current(rows):
 def code_manifest():
  files={}
  for pattern in ('scripts/*.py','simulator/*.py','baselines/*.py','methods/*.py','prototypes/*.py','tests/*.py'):
-  for p in sorted(ROOT.glob(pattern)): files[str(p.relative_to(ROOT))]=hashlib.sha256(p.read_bytes()).hexdigest()
+  for p in sorted(ROOT.glob(pattern)):
+   if p.name.startswith('.') or p.is_symlink(): continue
+   files[str(p.relative_to(ROOT))]=hashlib.sha256(p.read_bytes()).hexdigest()
  return files
 
 def preflight(memory_bytes):
@@ -75,6 +77,8 @@ def main():
   if not entry.is_relative_to(ROOT) or entry.suffix!='.py' or not entry.is_file():raise RuntimeError('Entry must be project Python file')
   if cfg.get('single_process_reviewed') is not True:raise RuntimeError('Single-process code review attestation required')
   manifest=code_manifest();code_hash=digest(manifest)
+  if str(entry.relative_to(ROOT)) not in manifest:raise RuntimeError('Entry absent from reviewed code manifest')
+  if cfg['data_version']!='none' or cfg.get('data_files'):raise RuntimeError('External data not yet approved; only config+seed synthetic inputs allowed')
   # Intentionally exclude display run label, but include replicate tag if explicitly predeclared.
   ident_cfg={k:v for k,v in cfg.items() if k not in ('label',)}
   identity=digest({'config':ident_cfg,'code_hash':code_hash,'data_version':cfg['data_version']})
@@ -88,9 +92,12 @@ def main():
   snap=out/'source';snap.mkdir()
   for rel in manifest:
    target=snap/rel;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/rel,target)
+   if hashlib.sha256(target.read_bytes()).hexdigest()!=manifest[rel]:raise RuntimeError('Source changed during snapshot')
   try:commit=subprocess.check_output(['git','-C',str(ROOT),'rev-parse','HEAD'],text=True,stderr=subprocess.DEVNULL).strip()
-  except Exception:commit='UNCOMMITTED'
-  cmd=[sys.executable,str(entry),'--config',str(out/'config.json'),'--output',str(out/'result.json')]
+  except Exception:
+   version_file=ROOT/'CODE_VERSION.json'
+   commit=json.loads(version_file.read_text()).get('git_commit','UNCOMMITTED') if version_file.exists() else 'UNCOMMITTED'
+  cmd=[sys.executable,str(snap/cfg['entry']),'--config',str(out/'config.json'),'--output',str(out/'result.json')]
   record={'run_id':run_id,'kind':cfg['kind'],'idea_id':cfg['idea_id'],'hypothesis_id':cfg['hypothesis_id'],
     'identity':identity,'config_hash':digest(ident_cfg),'code_hash':code_hash,'git_commit':commit,
     'data_version':cfg['data_version'],'seed':cfg.get('seed'),'command':cmd,'started_at':utc(),
@@ -110,10 +117,10 @@ def main():
   env=os.environ.copy()
   for key in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS']:
    env[key]='1'
-  env['CUDA_VISIBLE_DEVICES']='';env['PYTHONHASHSEED']='0';env['PYTHONDONTWRITEBYTECODE']='1'
+  env['PYTHONPATH']=str(snap);env['CUDA_VISIBLE_DEVICES']='';env['PYTHONHASHSEED']='0';env['PYTHONDONTWRITEBYTECODE']='1'
   with (out/'stdout.log').open('wb') as so,(out/'stderr.log').open('wb') as se:
    try:
-    proc=subprocess.Popen(cmd,cwd=ROOT,env=env,preexec_fn=limits,stdout=so,stderr=se)
+    proc=subprocess.Popen(cmd,cwd=snap,env=env,preexec_fn=limits,stdout=so,stderr=se)
     record['pid']=proc.pid;record['process_group']=proc.pid;append(record)
     while True:
      pid,status,polled_usage=os.wait4(proc.pid,os.WNOHANG)
@@ -137,7 +144,7 @@ def main():
    finally:
     after=resource.getrusage(resource.RUSAGE_CHILDREN)
     cpu=usage.ru_utime+usage.ru_stime if usage else (after.ru_utime+after.ru_stime-child_cpu_before.ru_utime-child_cpu_before.ru_stime)
-    record['ended_at']=utc();record['resources']={'wall_seconds':time.monotonic()-started,
+    record['ended_at']=utc();record['root_source_hashes_unchanged']=(code_manifest()==manifest);record['resources']={'wall_seconds':time.monotonic()-started,
       'cpu_seconds':cpu,'cpu_core_hours':cpu/3600,'peak_rss_bytes':usage.ru_maxrss*1024 if usage else None,
       'disk_bytes':sum(p.stat().st_size for p in out.rglob('*') if p.is_file()),'gpu_seconds':0}
     if record['status']!='SUCCEEDED' and 'failure_reason' not in record:
