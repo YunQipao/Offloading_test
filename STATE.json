@@ -150,8 +150,11 @@
   "stop_reason": "Two independently screened batches produced no defensible original TMC research mainline; L4 only reproduced known lifecycle accounting; do not generate third batch or scale without new problem evidence.",
   "scientific_mainlines_approved": 0,
   "submission_ready": false,
-  "implementation_worktree_status": "archive queued; code preserved in main and snapshots",
+  "implementation_worktree_status": "ARCHIVED and registered; implementation commits preserved in main and recoverable archive",
   "cpu_reconciliation_approved": false,
   "archive_consistency_review": "CLOSED by fresh final Reviewer B; caveats retained",
-  "last_verified_at_utc": "2026-12-03T13:56:15.479534+00:00"
+  "last_verified_at_utc": "2026-12-03T13:56:15.479534+00:00",
+  "delivery_prepared_at_utc": "2026-12-03T14:04:08.621384+00:00",
+  "total_session_wall_seconds_at_archive": 3412.621384,
+  "active_experiment_tasks": 0
 }

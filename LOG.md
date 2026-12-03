@@ -22,3 +22,5 @@
 - 21:52:32 C01 runtime11checks/24evaluations全部通过，独立Analyst与全新B完成raw-first复核。未形成新机制/真实问题重要性证据。
 - 第二批全新A给0/8验证GO，建议补证据而非继续泛化生成。Director按连续两批无可靠主线原创证据停止本轮；不启动第三批/随机或规模实验，预算未耗尽。
 - 最终归档消除过期stage0/UNRUN文字，细化E019/E020同刻释放coverage；历史review/snapshot不改。
+
+- Managed implementation worktree已由原生archive_worktree归档并验证attachment为archived_worktree；源码所有提交保存在main，未清理公共目录。全部Agent任务结束，受控实验0运行中，启动门已关闭。
