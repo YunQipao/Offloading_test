@@ -1,0 +1,37 @@
+project: Offloading_TMC_Research
+research: [Computation Offloading, Task Offloading, Mobile Edge Computing, Device-Edge-Cloud Collaboration]
+target_journal: IEEE Transactions on Mobile Computing
+started_at_utc: 2026-12-03T13:07:16Z
+deadline_utc: 2026-12-06T13:07:16Z
+timezone: Asia/Shanghai
+budget:
+  wall_hours: 72
+  cpu_core_hours: 96
+  gpu_hours: 0
+  experiment_runs: 200
+  idea_batches: 3
+  candidates_per_batch: [8, 12]
+  minimal_validation_per_batch: 3
+  substantive_revisions_per_idea: 2
+  concurrent_subagents: 4
+  effective_subagents_this_session: 3
+  concurrent_primary_experiments: 2
+  logical_cpu: 8
+  memory_gib: 16
+  resource_wait_hours: 24
+execution_defaults:
+  experiment_cpu: 1
+  experiment_memory_gib: 1
+  experiment_wall_seconds: 120
+  gpu: forbidden
+  paid_api: forbidden
+  overwrite_raw_data: forbidden
+  public_push: authorized_for_YunQipao_Offloading_test_by_explicit_user_confirmation
+  preferred_host: local
+  remote_fallback: dedicated_project_subdirectory_only
+accounting:
+  scope: experiment_process_and_descendants
+  unit: cumulative_user_plus_system_CPU_seconds
+  seeds_count_as_separate_runs: true
+  include_failures_timeouts_reproductions: true
+  agent_inference_CPU: provider_side_unobservable_not_experimental_budget

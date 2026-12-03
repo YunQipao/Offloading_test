@@ -13,3 +13,6 @@ Director决定：STOPPED_NO_RELIABLE_NOVELTY_AFTER_TWO_BATCHES。两批均未形
 交付修正：当前STATE/DASHBOARD/SIMULATOR_VALIDATION/DATASETS/RESULTS已反映C01已执行；原只读snapshot保留历史草稿，不能视作最终状态。E019/E020确有t3双worker自然释放，但双ready后继dispatch+独立参考仍未覆盖。最终账含PREP追加为34单位；10受控启动实测CPU1.537069s，准备失败未知CPU单独暂预留10s，不混成测量。历史33单位审稿在其快照时点正确。
 
 最终B追加复核已关闭归档REVISE：当前batch2状态、C01原始映射与coverage准确；PREP补记和未知CPU边界已核。当前runner在STOPPED及未核清null-CPU账本时阻断所有新启动（含infra），inspect只读允许。该最后修改仅静态复核，未新增实验。实验registry暂记11.537069s，STATE另含Analyst已测代码段0.014512s为11.551581s，两者scope不同，均包含10s非实测暂预留。
+
+## 恢复后分阶段裁决
+用户新指令明确校准并恢复。TMC_RESEARCH_STANDARD的10篇代表作支持实质增量与分阶段证据，不能把TMC最终证据倒灌Gate1。独立A报告reviews/recovery_gate1_a.md覆盖19项，I0-A/B2-B2 rev1 GO-EXPLORE，B3第三候补，I0-C REVISE；这不构成GO-RESEARCH/SCALE/SUBMISSION。独立资源B当前单包络/统一计费恢复GO，科学代码与精确配置仍待独立B；旧审查原文/结果保留。

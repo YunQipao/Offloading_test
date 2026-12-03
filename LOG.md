@@ -26,3 +26,7 @@
 - Managed implementation worktree已由原生archive_worktree归档并验证attachment为archived_worktree；源码所有提交保存在main，未清理公共目录。全部Agent任务结束，受控实验0运行中，启动门已关闭。
 
 - Subsequent user confirmation authorizes public GitHub publication to YunQipao/Offloading_test.133 history blobs scanned: no credential-pattern/PDF matches. No experiments reopened; publication metadata only.
+
+- 2026-12-03T14:33:18.022482+00:00 用户明确授权恢复并校准阶段门；旧STOPPED/负面证据/原始数据已版本化保留。当前ACTIVE_RECALIBRATION，执行hold仍开，预算34单位/原截止不变；先做19候选与10篇TMC标准，再审批E1/E2探索，不直接第三批。
+
+- 2026-12-03T14:40:21.106900+00:00 独立A基于新标准批准I0-A/B2-B2的rev1 Gate1；各消耗1次实质修订，B3候补、I0-C REVISE不当NO-GO。有限E1代码待审，尚未新launch。

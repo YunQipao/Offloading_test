@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "STOPPED_NO_RELIABLE_NOVELTY_AFTER_TWO_BATCHES",
-  "stage": "EXPLORATION_STOPPED_WITH_AUDITED_FINITE_ARTIFACT",
+  "status": "ACTIVE_RECALIBRATION",
+  "stage": "GATE1_APPROVED_TWO_E1_MODELS_PENDING_CODE_REVIEW",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -33,28 +33,32 @@
     "cpu_seconds": 1.537069,
     "gpu_seconds": 0,
     "batches_generated": 2,
-    "candidate_revisions": {},
+    "candidate_revisions": {
+      "I0-A": 1,
+      "B2-B2": 1
+    },
     "launch_count": 10,
     "experiment_run_units": 34,
     "peak_experiment_rss_bytes": 19693568,
     "experiment_wall_seconds": 1.9805681146681309,
     "failed_pre_runner_attempts": 1,
-    "unmeasured_cpu_reservation_seconds": 10,
-    "cpu_budget_accounted_seconds": 11.551581,
-    "cpu_measurement_caveat": "1 earlier missing-script preparation failure unmetered; reserved10s, not measured and not proved upper bound; no continued experiments approved",
+    "unmeasured_cpu_reservation_seconds": 69248,
+    "cpu_budget_accounted_seconds": 69249.495351,
+    "cpu_measurement_caveat": "PREP actualCPU remains null;69248s is conservative single-host541s capacity envelope, replaces10s provisional; firstprobe0.056230s included, not double-charged",
     "recorded_analysis_cpu_seconds": 0.014512,
-    "cpu_budget_accounting_scope": "measured controlled experiment child CPU1.537069s + recorded analyst parsingCPU0.014512s +10s provisional unmeasured preparation reserve; provider inference and literature-tool overhead not measured"
+    "cpu_budget_accounting_scope": "single-remote-host541s/128logicalCPU capacity-envelope69248s (not measured), plus controlled measuredCPU outside covered firstprobe, plus0.014512s separately recorded analysis; other unmetered overhead not claimed measured",
+    "capacity_envelope_cpu_seconds": 69248
   },
   "experiments_allowed": false,
   "gates": {
     "literature_review": "2 batches independently screened;30 core sources with read tiers",
-    "problem_validation": "INCONCLUSIVE for novel real-world problem; not approved",
+    "problem_validation": "E1 planned, no resumed scientific results yet",
     "simulator_review": "GO limited C01 raw24 evaluations; broader coverage INCONCLUSIVE",
     "baseline_review": "FCFS/EDF+CPU-reference correctness only; no official algorithm reproduction",
     "correctness_C01": "GO: runtime passed and independently raw-verified",
-    "novelty": "NO-GO current TMC mainline; unresolved ideas remain REVISE/INCONCLUSIVE",
+    "novelty": "Gate1 GO-EXPLORE for substantive incremental hypotheses; not confirmed originality",
     "scale": "CLOSED",
-    "submission": "NO-GO"
+    "submission": "not evaluated atGate1"
   },
   "agents": [
     {
@@ -122,12 +126,10 @@
   "github_visibility": "public",
   "github_push_permitted": true,
   "resume_next": [
-    "Read STOP reason and reviews before any new proposal or execution",
-    "Preserve existing deadline2026-12-06T13:07:16Z and34 run-unit charges; no budget reset",
-    "Do not rerun C01 or openR03/R04/seed lists automatically",
-    "If new authentic application/platform evidence is supplied, reassess a single specific question with fresh reviewers",
-    "Unmetered preparationCPU remains unknown; provisional10s is not a proved upper bound, reconcile conservatively before further execution",
-    "All experiments and code/config whitelists remain closed; no background continuation claimed"
+    "Finalize representative10-paper TMC calibration",
+    "Independently Gate1-screen19 existing candidates and specific rev1 proposals",
+    "Implement approved per-ID CPU capacity-envelope accounting; keep actual PREP CPU null",
+    "Approve exact code/config only after scientific model/review; no repeated C01 or infrastructure probes"
   ],
   "continuation_guarantee": false,
   "infrastructure_validation": "GO v3 for reviewed nonforking stdlib synthetic tasks only; four v3 regression probes verified",
@@ -151,7 +153,7 @@
   "scientific_mainlines_approved": 0,
   "submission_ready": false,
   "implementation_worktree_status": "ARCHIVED and registered; implementation commits preserved in main and recoverable archive",
-  "cpu_reconciliation_approved": false,
+  "cpu_reconciliation_approved": true,
   "archive_consistency_review": "CLOSED by fresh final Reviewer B; caveats retained",
   "last_verified_at_utc": "2026-12-03T13:56:15.479534+00:00",
   "delivery_prepared_at_utc": "2026-12-03T14:04:08.621384+00:00",
@@ -162,5 +164,56 @@
     "visibility": "public",
     "explicit_user_confirmation": "确认将项目推送到github",
     "recorded_at_utc": "2026-12-03T14:10:18.190478+00:00"
-  }
+  },
+  "execution_hold": true,
+  "recovery_authorization": {
+    "at_utc": "2026-12-03T14:33:18.022482+00:00",
+    "prior_status": "STOPPED_NO_RELIABLE_NOVELTY_AFTER_TWO_BATCHES",
+    "scope": "User explicitly authorizes recalibrated Gate1/2/3 and E1/E2 exploration of existing19 candidates; original deadline/CPU/run limits unchanged",
+    "history": "research/history/recovery_20261203",
+    "batch3_authorized_only_if_existing_exhausted": true
+  },
+  "accounting_extra_cpu_seconds": 0.014512,
+  "accounting_summary": {
+    "registered_attempts": 11,
+    "controlled_launches": 10,
+    "experiment_run_units": 34,
+    "measured_cpu_seconds": 1.537069,
+    "capacity_envelope_cpu_seconds": 69248,
+    "accounted_cpu_seconds": 69249.495351,
+    "extra_recorded_analysis_cpu_seconds": 0.014512,
+    "unknown_actual_cpu_ids": [
+      "PREP-0001-missing-runner"
+    ],
+    "unreconciled_unknown_cpu_ids": [],
+    "covered_measured_runs": {
+      "20261203T131615-542c2a10": "PREP-0001-missing-runner"
+    },
+    "unreconciled_started": []
+  },
+  "accounting_policy": "per-ID BUDGET_RECONCILIATIONS; measured vs charged separate, firstprobe covered once",
+  "exploration_shortlist": [
+    {
+      "idea": "I0-A",
+      "revision": 1,
+      "gate": "GO-EXPLORE",
+      "scope": "fixed submitted-batch E1 subproblem first; full asynchronous interval-state untested"
+    },
+    {
+      "idea": "B2-B2",
+      "revision": 1,
+      "gate": "GO-EXPLORE",
+      "scope": "causal reliable-input E1; hidden loss branch not revealed"
+    },
+    {
+      "idea": "B2-B3",
+      "gate": "GO-EXPLORE_CANDIDATE",
+      "scope": "third optional E1; not yet run"
+    },
+    {
+      "idea": "I0-C",
+      "gate": "REVISE",
+      "scope": "candidate not denied by lack of real data"
+    }
+  ]
 }

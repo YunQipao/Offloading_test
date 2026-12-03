@@ -5,6 +5,7 @@ All seeds are separate invocations; comparisons within a seed share the same wor
 """
 import argparse, datetime as dt, fcntl, hashlib, json, os, pathlib, platform
 import resource, shutil, signal, subprocess, sys, time, uuid
+from budget_accounting import account
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 REG=ROOT/'EXPERIMENT_REGISTRY.jsonl'
 def utc(): return dt.datetime.now(dt.timezone.utc).isoformat()
@@ -52,24 +53,24 @@ def main():
   fcntl.flock(lock,fcntl.LOCK_EX)
   state=json.loads((ROOT/'STATE.json').read_text());b=state['budgets']
   rows=ledger();runs=current(rows)
-  measured_cpu=sum((x.get('resources',{}).get('cpu_seconds') or 0) for x in runs.values())
-  reserved_cpu=sum(x.get('resources',{}).get('cpu_budget_reservation_seconds',0) for x in runs.values())
-  spent=measured_cpu+reserved_cpu
-  active=[x for x in runs.values() if x['status']=='STARTED']
-  charged_units=sum(x.get('budget_run_units',1) for x in runs.values())
+  recon_path=ROOT/'BUDGET_RECONCILIATIONS.jsonl'
+  reconciliations=[json.loads(l) for l in recon_path.read_text().splitlines() if l.strip()] if recon_path.exists() else []
+  accounting=account(rows,reconciliations,state.get('accounting_extra_cpu_seconds',0))
+  spent=accounting['accounted_cpu_seconds']
+  active=accounting['unreconciled_started']
+  charged_units=accounting['experiment_run_units']
   units=int(cfg.get('budget_run_units',1))
   if not 1<=units<=24:raise RuntimeError('Unapproved subevaluation budget')
   if cfg['kind']=='infrastructure' and units!=1:raise RuntimeError('Infrastructure requires one run unit')
   if args.inspect:
-   print(json.dumps({'registered_attempts':len(runs),'controlled_launches':sum(x.get('kind')!='infrastructure_preparation' for x in runs.values()),'experiment_run_units':charged_units,'measured_cpu_seconds':measured_cpu,'reserved_unmeasured_cpu_seconds':reserved_cpu,'accounted_cpu_seconds':spent,'unreconciled_started':active},indent=2));return
-  if state.get('status','').startswith('STOPPED'):
-   raise RuntimeError('PROJECT_STOPPED: no new launches; inspect saved state and independent stop review')
-  if any(x.get('resources',{}).get('cpu_seconds') is None for x in runs.values()) and not state.get('cpu_reconciliation_approved',False):
-   raise RuntimeError('RECOVERY_REQUIRED: unmeasured CPU ledger must be reviewed before any launch')
-  if cfg['kind']!='infrastructure':
-   config_key=digest({k:v for k,v in cfg.items() if k!='label'})
-   if not state.get('experiments_allowed',False) or config_key not in state.get('approved_config_hashes',[]):
-    raise RuntimeError('GATE_CLOSED: this exact scientific config is not approved')
+   print(json.dumps(accounting,indent=2));return
+  if state.get('execution_hold',True) or state.get('status','').startswith('STOPPED'):
+   raise RuntimeError('EXECUTION_HELD: need explicit current-stage exact approval')
+  if accounting['unreconciled_unknown_cpu_ids']:
+   raise RuntimeError('RECOVERY_REQUIRED: per-ID CPU reconciliation missing')
+  config_key=digest({k:v for k,v in cfg.items() if k!='label'})
+  if not state.get('experiments_allowed',False) or config_key not in state.get('approved_config_hashes',[]):
+   raise RuntimeError('GATE_CLOSED: exact config approval required for every kind')
   now=dt.datetime.now(dt.timezone.utc)
   if now>=dt.datetime.fromisoformat(state['deadline_utc'].replace('Z','+00:00')):raise RuntimeError('BUDGET_EXHAUSTED: time')
   if charged_units+units>b['experiment_runs_limit']:raise RuntimeError('BUDGET_EXHAUSTED: run count')
@@ -91,7 +92,7 @@ def main():
   if not entry.is_relative_to(ROOT) or entry.suffix!='.py' or not entry.is_file():raise RuntimeError('Entry must be project Python file')
   if cfg.get('single_process_reviewed') is not True:raise RuntimeError('Single-process code review attestation required')
   manifest=code_manifest();code_hash=digest(manifest)
-  if cfg['kind']!='infrastructure' and code_hash not in state.get('approved_code_hashes',[]):
+  if code_hash not in state.get('approved_code_hashes',[]):
    raise RuntimeError('GATE_CLOSED: code manifest is not approved')
   entry_rel=str(entry.relative_to(ROOT))
   if entry_rel not in manifest:raise RuntimeError('Entry absent from reviewed code manifest')

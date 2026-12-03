@@ -35,3 +35,12 @@ accounting:
   seeds_count_as_separate_runs: true
   include_failures_timeouts_reproductions: true
   agent_inference_CPU: provider_side_unobservable_not_experimental_budget
+
+recovery_policy:
+  gate1: GO-EXPLORE_E1_E2_incremental_novelty2_allowed
+  gate2: GO-RESEARCH_positive_evidence_and_substantive_difference
+  gate3: GO-SCALE_or_GO-SUBMISSION_sufficient_full_evidence
+  literature_only_two_batch_stop: superseded_by_user
+  reassess_existing_candidates: 19
+  exploration_shortlist: [2, 4]
+  reset_budgets: false
