@@ -33,12 +33,40 @@ def v5_evaluation_audit(cfg, result, succeeded):
  if not isinstance(calls,list):raise ValueError('V5 physical call list missing')
  count=contract.get('physical_evaluation_count')
  if type(count) is not int or count!=len(calls):raise ValueError('V5 call count mismatch')
- if count==0 and succeeded:raise ValueError('V5 successful run has no physical evaluation')
+ analytic=contract.get('analytic_evaluations',[])
+ analytic_count=contract.get('independent_analytic_evaluation_count',0)
+ if not isinstance(analytic,list) or type(analytic_count) is not int or analytic_count!=len(analytic):
+  raise ValueError('V5 independent analytic call count mismatch')
+ if cfg.get('v5_operation')=='analytic_equivalence':
+  if cfg['kind']!='correctness' or cfg.get('budget_run_units')!=2 or count!=0:
+   raise ValueError('V5 analytic equivalence is exactly two pure implementations, zero physical entries')
+  if not 0<=analytic_count<=2 or (succeeded and analytic_count!=2):
+   raise ValueError('V5 analytic equivalence requires two completed implementation calls on success')
+  expected=cfg.get('analytic_implementations')
+  if expected!=['FROZEN_REFERENCE','SHARED_PREFIX']:
+   raise ValueError('V5 analytic implementation identities not frozen')
+  if [x.get('policy') for x in analytic if isinstance(x,dict)]!=expected[:analytic_count]:
+   raise ValueError('V5 analytic call identities differ from config')
+  for key in ('branch_replays','training_episodes','fits','gradient_updates','checkpoint_writes','checkpoint_evaluations','validation_evaluations'):
+   if type(contract.get(key)) is not int or contract[key]!=0:
+    raise ValueError('V5 pure analytic check forbids '+key)
+  if succeeded:
+   evidence=result.get('evidence')
+   if not isinstance(evidence,list) or len(evidence)!=2 or not all(isinstance(x,dict) for x in evidence):
+    raise ValueError('V5 analytic check needs exactly two implementation evidence rows')
+   if [x.get('implementation') for x in evidence]!=expected or not all(x.get('passed_execution') is True for x in evidence):
+    raise ValueError('V5 analytic implementation evidence mismatch')
+   if result.get('equivalence_passed') is not True:
+    raise ValueError('V5 analytic success omitted explicit equivalence assertion')
+ elif analytic_count or analytic:
+  raise ValueError('V5 independent analytic evaluations require their own exact operation/config')
+ elif count==0 and succeeded:
+  raise ValueError('V5 successful physical run has no physical evaluation')
  # A pre-evaluator failure can report zero physical entries. The outer runner
  # still charges its full reserved attempted-run units, never zero.
  resets=contract.get('environment_reset_count')
  if type(resets) is not int or resets!=0:raise ValueError('V5 resets require a separately reviewed contract')
- for call in calls:
+ for call in calls+analytic:
   if not isinstance(call,dict) or call.get('seed')!=cfg.get('seed'):
    raise ValueError('V5 call seed differs from exact config')
   if not isinstance(call.get('policy'),str) or not call['policy']:
@@ -51,7 +79,7 @@ def v5_evaluation_audit(cfg, result, succeeded):
     raise ValueError('V5 training counter missing: '+key)
   if contract['checkpoint_evaluations'] or contract['validation_evaluations']:
    raise ValueError('V5 independent checkpoint/validation calls not authorized in this contract')
- return count
+ return {'physical':count,'analytic':analytic_count,'billable':count+analytic_count}
 
 def code_manifest():
  files={}
@@ -212,16 +240,27 @@ def main():
       record['subevaluation_evidence_error']=type(error).__name__+': '+str(error)
       record['status']='INVALID_EVIDENCE';record['failure_reason']='evidence extraction failed; retain reservation and require review'
     if cfg.get('accounting_contract')=='v5-physical-v1' and (out/'result.json').exists():
+     result=None
      try:
       result=json.loads((out/'result.json').read_text())
-      count=v5_evaluation_audit(cfg,result,record.get('returncode')==0)
+      counts=v5_evaluation_audit(cfg,result,record.get('returncode')==0)
       record['v5_execution_contract']=result['execution_contract']
-      record['actual_physical_evaluations']=count
-      if count>units:
-       record['budget_run_units']=max(record['budget_run_units'],count)
+      record['actual_physical_evaluations']=counts['physical']
+      record['actual_independent_analytic_evaluations']=counts['analytic']
+      record['actual_billable_evaluations']=counts['billable']
+      if counts['billable']>units:
+       record['budget_run_units']=max(record['budget_run_units'],counts['billable'])
        record['status']='BUDGET_CONTRACT_FAILED'
-       record['failure_reason']='V5 physical evaluations exceed reservation; charge actual and block'
+       record['failure_reason']='V5 physical/independent analytic evaluations exceed reservation; charge actual and block'
      except Exception as error:
+      # Preserve known reported overrun counts even when operation/identity
+      # validation failed. Invalid evidence still blocks all subsequent calls.
+      contract=result.get('execution_contract',{}) if isinstance(result,dict) else {}
+      lists=[contract.get('physical_evaluations'),contract.get('analytic_evaluations',[])] if isinstance(contract,dict) else []
+      if len(lists)==2 and all(isinstance(x,list) and all(isinstance(y,dict) for y in x) for x in lists):
+       reported=sum(len(x) for x in lists)
+       record['reported_evaluation_entries_on_invalid_audit']=reported
+       record['budget_run_units']=max(record['budget_run_units'],reported)
       record['v5_audit_error']=type(error).__name__+': '+str(error)
       record['status']='INVALID_EVIDENCE'
       record['failure_reason']='V5 evaluation audit failed; preserve reservation and require review'

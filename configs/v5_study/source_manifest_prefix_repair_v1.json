@@ -1,0 +1,26 @@
+{
+  "schema":"v5-prefix-repair-source-proposal-v1","proposal_only":true,"execution_approved":false,
+  "original_failed_run":"20261204T092928-9b942386",
+  "original_code_identity":"f81f8052f182de8145c36e2362a5bd0ef1264eab1f3a06e6df3c55498e9c095e",
+  "model_contract_sha256":"3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+  "files":{
+    "baselines/v5_forecast.py":"c2a7265ae91fc0b9f566114e4582c1ac0a127244044cdbb3c9dd4f96a1df9ab1",
+    "baselines/v5_controls.py":"741d7c6f3a2e9d4aaf10fcf78f3773393900c26f191c9d34e80bf9e3aba40613",
+    "baselines/v5_forecast_reference.py":"1f34ce85d335c40c258b90cd3236db82b7d322fc74fbe304ffb9c18d9ef1d4fd",
+    "baselines/v5_controls_reference.py":"9bdd0923604b5ae60b284678ab2ae3aa8e27b8df09f94f5140ef599b4068c80f",
+    "simulator/v5_failure_snapshot.py":"619c428a63b4d3b402b77c0e5d0de6bf1fafc4df48007099cda12a625eeea2a1",
+    "scripts/v5_prefix_equivalence_entry.py":"e745783572e8bf47bc796b0038679922aa15eeb231513aae5d8618144504df25",
+    "scripts/v5_prefix_retry_entry.py":"742a7ad92b08b2b098402e52aa5a53568234a87e5bb8b6f795f963cd528b53e5",
+    "simulator/v5_kernel.py":"6e196e0bbf937d37c9a11afc5b4a48cba47b8331732b972a142d194c24e6c093",
+    "simulator/v5_workload.py":"b2740a9bba830ff385273b1591883e95f3feae8838ba0d715f5783c69a196534",
+    "simulator/__init__.py":"d4b555e0ec297c500d3946f9b7da35ed24c785cef761f636c79b89cea3bc0a82",
+    "baselines/__init__.py":"513327d75370bf281ec96525261a422502f514c5fda8684eca7716f83ce323f1"
+  },
+  "configs":{
+    "configs/v5_study/PREFIX_ANALYTIC_EQUIVALENCE.json":"e3355d06ad480b042dce7328459f8311fdede07c478b12acb76f97acc1fa23d9",
+    "configs/v5_study/P1_MATURE_CALENDAR_PREFIX_RETRY.json":"468cdff22b2749e74ea5b509b697a9772c5b7e602c693224150b8fd9b8afd395"
+  },
+  "scope":"one strict pre-apply prefix reuse implementation repair and read-only failure evidence; reference semantics/search/law/ceilings unchanged",
+  "gate_order":["independent source/config/runner/resource approval","2-unit analytic check","independent equivalence review and exact retry approval","1-unit P1 development retry"],
+  "runner_owner":"Director; complete source manifest and analytic billing gate additionally required"
+}

@@ -415,7 +415,7 @@ class PlanCalendar:
             return self.F.radio.rate(u,self.t,self.F.diag=='B_CPU')
         if resource=='down':return law['downlink_bytes_per_ms']
         return law[resource+'_bytes_per_ms']
-    def explicit(self,end):
+    def explicit(self,end,finalize_boundary=True):
         d=self.law['delta_ms'];law=self.law
         while self.t<end-EPS and any(j['completion'] is None for j in self.jobs.values()):
             self.count.add('explicit_world_slots');self._events()
@@ -464,7 +464,7 @@ class PlanCalendar:
                 if e[2]=='forecast_feedback':self._put('down','progress',law['progress_feedback_bytes'],e[3])
                 else:pending.append(e)
             for e in pending:heapq.heappush(self.events,e)
-        self._events()
+        if finalize_boundary:self._events()
     def drain(self):
         """Continuous fixed-rate acyclic FIFO drain; no future discrete reports."""
         self.terminal=True;law=self.law;tau=law['reports_period_ms'];d=law['delta_ms']
@@ -536,3 +536,30 @@ class PlanCalendar:
         self.explicit(self.apply_at+2*max(self.law['edge_P_ms']))
         completions=self.drain()
         return completions,self.control_bytes
+
+    def clone_for_plan(self,forecast,plan):
+        """Copy only calendar-owned numeric/queue state, never F/owner/counters.
+
+        Prefix stops before apply-at events. Replacing future plan/rank here
+        preserves the pending apply event's original heap position and seq ID.
+        """
+        cloned=object.__new__(type(self))
+        owned={key:value for key,value in self.__dict__.items()
+               if key not in ('F','law','count','plan','rank')}
+        cloned.__dict__.update(copy.deepcopy(owned))
+        cloned.F=forecast;cloned.law=forecast.law;cloned.count=forecast.count
+        cloned.plan=plan;cloned.rank=list(plan['rank'])
+        return cloned
+
+
+def causal_key_value(value):
+    """Lossless typed JSON projection of retained public-derived forecast state."""
+    if isinstance(value,dict):
+        return ['dict',[[causal_key_value(k),causal_key_value(v)] for k,v in value.items()]]
+    if isinstance(value,(tuple,list)):
+        return [type(value).__name__,[causal_key_value(v) for v in value]]
+    if isinstance(value,set):
+        return ['set',[causal_key_value(v) for v in sorted(value,key=repr)]]
+    if hasattr(value,'__dict__'):
+        return [type(value).__name__,causal_key_value(value.__dict__)]
+    return value
