@@ -1,11 +1,15 @@
-# V5 joint optimization: model and benchmark review
+# V5：联合问题验证中，尚无 GO-CONFIRM / GO-SCALE
 
-User authorizes offloading/MEC/device-edge-cloud topicreselection; B2-B2 archiveandalloldnegativeevidence frozen. Newprivatebranchresearch/v5-joint-optimization inheritsactualfe81cd4. Three independentScientists quota/network,semanticreuse/resources,dynamicworkflow/serviceplacement each<=2topics, firstreportssealedbeforepeerread. SuppliedsevenTMCsourcePDFhashesandbodytextsverified.
+当前主线 A-QN1：在外部固定 CPU 配额和变化的无线服务下，联合决定任务交给哪台服务器、先上传哪个输入。三名独立 Scientist 完成课题首轮；独立文献及两名 Reviewer 保留限定 GO-RESEARCH。动态工作流/服务准备为休眠备选，语义复用暂缓。旧 B2-B2 算法、原始数据及否定证据全部保留。
 
-151/200units49remaining,>=16confirmationreserved,~76.7593CPUhremaining inclhistoricalcapacityenvelopeaccounting. Originaldeadline2026-12-06 21:07:16Beijing;GPU0. Serverready/holdclosed, noV5targetcalls. CPUlearningpermitted subjecttosource/config/resource/countinggates; no packagespresentinoldisolatedenv; newenvironmentonlyifneeded. No newpublicpush.
+三名方法 Agent 已独立封存方案。传统优化没有完整额外新方法；单轨迹策略梯度的竞争证据不足，暂不消耗训练额度；混合预测加日历方案可能属于成熟参考，仍须解决预测定义及重复性。没有新算法不自动否定联合模型，模型主张与方法优越性采用分别预登记的判据。
 
-Three independent scientists each proposed one joint topic. Independent literature and A/B reviews conditionally prioritize A-QN1: external CPU-cap timing with causal radio conditions, joint destination and ingress scheduling. C-WSC is a dormant reserve; semantic reuse is deferred, not refuted. No novelty or performance claim is established.
+已实际完成两条手算物理轨迹 C1/C2，全部28项断言通过，总流时间39/31 job-ms，与独立手算一致；独立 runtime Reviewer B 核对原始哈希、源码及计量后确认仅这两条路径 PASS。这些是合成模型正确性检查，不是算法收益或真实网络测量。新20用户/3副本工作负载、成熟日历/预测/分别优化对照正在编写，尚未执行性能实验。
 
-Paper model and prospective complete charge matrix are under final independent consistency review. Main objective is all-job end-to-end mean flow. Three strong controls (calendar, completion predictor, separate optimization) remain on representative20-user/3-replica conditions, leaving at most2 tested candidate routes. Optimization/Learning/Hybrid authors will still design independently.
+另发现未获批准的 E1 精确参考终止论证存在“逐世界上界不能直接推出期望最优策略终止”的缺口。未运行该求解器、未声称最优；独立理论复核已确认该缺口。该问题不影响已经通过的两条物理轨迹。
 
-Independent Designer sealed4 fresh confirmation conditions before method design; Director has not read their content. At least16 units remain reserved. Execution gates closed, zeroV5 scientific calls, no GO-CONFIRM/SCALE. New results PRIVATE.
+累计153/200单位，剩余47；至少16单位保留确认，当前非预留31。V5新增2单位，实测CPU0.195279秒、墙钟0.343717秒、峰值23,064,576字节。累计受控实验CPU17.001390秒；历史未知CPU仍用69,248秒容量包络计费，绝不称为实测。总计费CPU预算剩余约76.759208 core-hours，GPU0。原截止2026年12月6日21:07:16北京时间不变。
+
+实验门已重新关闭。确认条件及两组代表性测试seed仍封存；主Agent和方法作者未读。下一步先审查新生成器与强对照的具体源码，批准后运行一条计费的20用户/3副本成本与物理诊断，再决定有限比较。不得自动训练、扩大规模或打开确认集。
+
+本轮成果仅在本地私有研究分支及授权项目服务器保存，不推送GitHub。完整原始记录见 RESULTS.md，恢复位置见 STATE.json。

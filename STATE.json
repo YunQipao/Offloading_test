@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
   "status": "ACTIVE_V5_CONDITIONAL_GO_RESEARCH",
-  "stage": "V5_KERNEL_AND_MATURE_BASELINE_AUTHORING",
+  "stage": "V5_BASELINE_GENERATOR_AUTHORING_AFTER_TWO_CORRECTNESS_PASSES",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -29,21 +29,21 @@
     "resource_wait_hours_limit": 24
   },
   "usage": {
-    "experiment_runs": 151,
-    "cpu_seconds": 16.806111,
+    "experiment_runs": 153,
+    "cpu_seconds": 17.00139,
     "gpu_seconds": 0,
     "batches_generated": 3,
     "candidate_revisions": {
       "I0-A": 1,
       "B2-B2": 2
     },
-    "launch_count": 127,
-    "experiment_run_units": 151,
+    "launch_count": 129,
+    "experiment_run_units": 153,
     "peak_experiment_rss_bytes": 28237824,
-    "experiment_wall_seconds": 24.025649439543486,
+    "experiment_wall_seconds": 24.369366503320634,
     "failed_pre_runner_attempts": 1,
     "unmeasured_cpu_reservation_seconds": 69248,
-    "cpu_budget_accounted_seconds": 69266.65604499997,
+    "cpu_budget_accounted_seconds": 69266.85132399996,
     "cpu_measurement_caveat": "PREP actualCPU remains null;69248s is conservative single-host541s capacity envelope, replaces10s provisional; firstprobe0.056230s included, not double-charged",
     "recorded_analysis_cpu_seconds": 1.9061640000000002,
     "cpu_budget_accounting_scope": "controlled experiment wait4 CPU plus69248s historical capacity envelope(notmeasured) minuscoveredfirstprobe plus explicitlytimedanalysisportions; otherread-only/editor/toolCPUunmetered/providerinferenceunobservable",
@@ -510,7 +510,7 @@
       "confirmation": 16
     },
     "provided_seven_pdf_hashes_verified": true,
-    "current_new_units": 0,
+    "current_new_units": 2,
     "initial_sealed_reports": {
       "scientist_a": "970872f1bf3821445c73aefeaa2e9535f3d5efb0862475c35a0001478e5e9231",
       "scientist_b": "a6ff11cbbdf9563dcde8c7e51a13b74c0f9e61e548c289f5732eda153985e34c",
@@ -547,12 +547,35 @@
     "learning_current_decision": "DEFER competitive one-trajectory policy; optional cost-only probe not allocated",
     "hybrid_current_decision": "CONDITIONAL mature reference; estimator definition/data/provenance not approved",
     "model_coupling_validation_admitted": true,
-    "model_claim_preregistration": "research/v5/model_claim_prereg.md proposed before targets; independent review pending"
+    "model_claim_preregistration": "research/v5/model_claim_prereg.md proposed before targets; independent review pending",
+    "correctness_launch_scope": {
+      "units": 2,
+      "configs": [
+        "C1",
+        "C2"
+      ],
+      "reviews": {
+        "kernel_source_review_a.md": "2c5a18d6ffd5c8cd8f1a1b1a6af7e618d57493d7a943b4698efb8214efa5df30",
+        "kernel_source_review_b.md": "c9f8aef1a6e97b8d5b4113e1b55d9279d861ddfbb5b146fef6f81871b3cff5cf"
+      },
+      "hand_erratum": "C2 edge readiness6/8 due mandatory local delivery ACK; expected sum31 unchanged; A/B independently accepted before execution",
+      "no_other_execution": true
+    },
+    "completed_correctness_ids": [
+      "20261204T085924-ea2c7c86",
+      "20261204T085950-f5083ae8"
+    ],
+    "remaining_units": 47,
+    "remaining_nonreserved_units": 31,
+    "correctness_status": "C1/C2 actual all assertions passed; new generators/rates/baselines not yet validated",
+    "e1_exact_status": "INCONCLUSIVE/unimplemented/unapproved; independent theory4fb64ac8 confirms H400 sufficiency invalid for expected objective. Conditional pmin(H-25)>180 bound, product prior not fully frozen. No exact call.",
+    "correctness_runtime_review": "c322bf50a0fbb0e5cacec9a2b0bef56ecfe50cca7042f4bbff55f3ff5eebac35 PASS onlyC1C2",
+    "model_study_amendment_sha256": "d6499ba8fffdf914191a914371c3a804db0d5fb2bdbbe06a7e32aa3dbcdeec6b"
   },
   "active_agents": [
     "v5_shared_kernel_engineer",
-    "v5_method_optimization(baseline followup)",
-    "v5_kernel_review_b"
+    "v5_baseline_review_a",
+    "v5_baseline_review_b"
   ],
-  "updated_at_utc": "2026-12-04T08:53:07.959520+00:00"
+  "updated_at_utc": "2026-12-04T09:05:16.013047+00:00"
 }

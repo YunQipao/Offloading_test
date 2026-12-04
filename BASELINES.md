@@ -34,3 +34,12 @@ P/G用公开Markov当前速率的孤立传输条件平均 hitting time，插入�
 
 ## V3 mature matched-information controls (private)
 CAL and QECT are custom adaptations of mature list/calendar/policy-switching scheduling, not official reproductions or original methods. Exact source a0798144648b86b22d300578076a651f3c0cd7fef9d927c28f8fa54af35969fc; frozen D0 unchanged. CAL forecasts each target workflow under a fixed global block list; QECT forecasts four fixed block/interleaved global lists against expected sum completion and replans after real feedback. Both obey the same finite prior, observations, transmission eligibility, CPU law and calendar. Protocol and exact config seals: research/v3/baseline_prereg.md and baseline_approved_configs.json; fresh code reviews in reviews/v3_baseline_code_*.md. Eight units actually executed, no old control reruns.
+# V5 operational mature-controller study (private, unexecuted)
+
+BC1 contract: research/v5/baseline_contract.md, SHA9e0d248a; prospective independent Designer amendment: research/v5/designer_public/model_study_amendment.md SHAd6499ba8. These are mature adaptations, not official paper reproductions or automatically novel methods. Same causal history, action rights, fixed FCFS discipline and paid transport/report/decision costs apply.
+
+- STRONG_SEPARATE: quota/queue-aware individual association followed by objective-aligned radio scheduling, with lawful idle/resume.
+- MATURE_CALENDAR: full known-frontier waiting cost with a bounded single insertion sweep over destination/upload plans.
+- ACTION_CONDITIONED_PREDICTOR_ZF: full known-frontier completion/marginal-flow predictor under a fixed continuation; zero-fit deterministic public-law approximation, not a learned checkpoint or calibrated exact posterior.
+
+BC1 explicitly bounds its four-scenario forecast, finite explicit calendar plus fluid terminal surrogate, queue/counter/radio-history approximations and search/ties. All three remain mandatory on both representative E2 streams. A zero-fit amendment leaves FIT-PREDICTIVE_EFT RESERVED/UNSPENT; it fabricates no training and removes no paid evaluation. New source/config identities and remaining operational repairs require independent review before P1 or E2. Old E1 exact terminal sufficiency is withdrawn; no exact solver/filter implementation or exactness claim is approved. Old baseline/failed-results sections remain history.

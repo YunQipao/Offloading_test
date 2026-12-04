@@ -1,5 +1,5 @@
 {
-  "git_commit": "3cc308ca77aed856287d57b8e06efd4bdb284902",
-  "source_hash_authoritative": true,
-  "branch": "research/v3-scientific-admission"
+  "git_commit": "c7b0b99b6174c6131d581a67a1d5df6b98c9749b",
+  "source_manifest_sha256": "3d3efbcad9a7e415f29148e7400b13b6da56b96ffdfbbedb4206ebd0d9d51a7c",
+  "scope": "PRIVATE_V5_C1_C2_SOURCE_STAGING_NOT_EXECUTION_APPROVAL"
 }

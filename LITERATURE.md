@@ -57,3 +57,8 @@ Tahir等POL/TC2023（arXiv2109.08548v2）已用迟延ACK的POMDP/POSMDP、粒子
 
 ## 恢复最终检查点（2026-12-04）
 最终A实际复核He2026/SDTS/RFC9218/RFC1693等最近问题/机制信息，给有条件研究空间而非穷尽排重；PLANNED_WINDOW_CONTEXT补官方RFC7554/8180/9033与ETSI已知MAC日历，但未核app API。成熟priority/rollout/共同belief不作为新贡献。
+# V5 current source-access addendum
+
+See research/v5/literature_novelty.md for the independent audit of all seven supplied TMC bodies, required starting references and five-neighbor comparisons per selected topic. Actual selected-body access is distinguished from metadata/abstract inference.
+
+Director additionally searched direct quota/offload/cgroup neighbors: research/v5/literature_addendum.md records official PUMA-Former Nov2026 preprint body, Serverledge PMC2024 publisher/primary indexed excerpts with direct-access failure, and the2022/2023 SPEC-RG body as classic grounding. All already cover broad pieces of quotas, network/resource feasibility, delayed CPU information and joint allocation. V5's particular cap/FCFS/ingress/full-flow model is prospective; no broad first-of-kind or new-Transformer claim is available. Prior source records and failures below remain history.

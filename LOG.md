@@ -98,3 +98,7 @@ V5 first topicreportssealed independently:1each A-QN1/B-V5-1/C-WSC (3total). Cou
 V5 freshtopicA/B+independentlit conditionalA-QN1priority/C-WSCdormantreserve/B-V5-1defer, no exactjoint+corecollisionproved andno noveltycertificate. DirectorselectsAmodel/benchmarkpreregfocus; oldpercomponentveto/small-model-only trap rejected, initial20user3edgeE2preparedaftercorrectnessneednotawaitformalGO-SCALE. Only33nonreserveunits: authorceilingsnotadditive. Modelcontractauthoringactive, no targetcalls.
 
 V5 paper model and independent Designer freeze accepted by two native reviewers (A485a8e13/B2c99f762). Public manifest e4e86301. All initial consistency defects closed. Proceed to three independent method authors only; no target authorization,151units unchanged;16confirmation reserved.
+
+V5 fresh source A/B GO scoped ONLY two immutable scripted physics checks. Full manifest3d3efbca; C1 key1b58120c/C2key5188b7f0. C2 hand erratum6/8 instead of6/7 accepted prospectively by both, scalar31 unchanged. Director opens exactly2config keys, no broader model/performance/training permission.
+
+V5 two exact approved scripted physics calls SUCCEEDED; raw IDs20261204T085924-ea2c7c86/20261204T085950-f5083ae8, holding39/31job-ms. Raw hashes and append-only registry prefix verified;153units total,2new,47remain16reserved. New CPU0.195279s, wall0.343717064s,peak23,064,576B. Gates immediately reclosed. These are correctness observations only. Director also flagged unapproved E1 H400 pathwise-vs-expected terminal argument as insufficient; no E1 solver executed or optimality claimed.

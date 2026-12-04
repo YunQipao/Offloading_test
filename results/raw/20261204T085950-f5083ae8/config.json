@@ -1,0 +1,183 @@
+{
+  "accounting_contract": "v5-physical-v1",
+  "budget_run_units": 1,
+  "cpu_limit_seconds": 600,
+  "data_version": "none",
+  "entry": "scripts/v5_entry.py",
+  "hypothesis_id": "V5-SHARED-PHYSICS",
+  "idea_id": "V5-A-QN1",
+  "kind": "correctness",
+  "memory_mib": 1024,
+  "payload": {
+    "fixture_id": "C2",
+    "model": {
+      "arrival_window_ms": 0,
+      "buffers": {
+        "device_input_bytes": 2097152,
+        "device_result_bytes": 1048576,
+        "edge_input_bytes": 33554432,
+        "edge_result_bytes": 8388608,
+        "gateway_input_bytes": 33554432,
+        "gateway_output_bytes": 8388608,
+        "jobs_max": 40
+      },
+      "decision_interval_ms": 1,
+      "delta_ms": 1,
+      "edges": [
+        {
+          "P_ms": 10,
+          "Q_ms": 5,
+          "host": 1,
+          "host_intervals": [
+            [
+              6,
+              9,
+              0
+            ]
+          ],
+          "phase_ms": 0,
+          "speed": 1
+        },
+        {
+          "P_ms": 10,
+          "Q_ms": 5,
+          "host": 1,
+          "host_intervals": [
+            [
+              7,
+              9,
+              0
+            ]
+          ],
+          "phase_ms": 0,
+          "speed": 1
+        }
+      ],
+      "encoding": {
+        "command_receipt_ack_bytes": 32,
+        "delivery_ack_bytes": 32,
+        "descriptor_bytes": 128,
+        "grant_bytes": 64,
+        "progress_feedback_bytes": 32
+      },
+      "event_cap": 2000000,
+      "fixed_decision_latency_ms": 0,
+      "jobs": [
+        {
+          "actual_work_ms": 1,
+          "class": "fixture",
+          "estimated_work_ms": 1,
+          "id": 0,
+          "input_bytes": 1000,
+          "release_ms": 0,
+          "result_bytes": 1000,
+          "user": 0
+        },
+        {
+          "actual_work_ms": 1,
+          "class": "fixture",
+          "estimated_work_ms": 1,
+          "id": 1,
+          "input_bytes": 1000,
+          "release_ms": 0,
+          "result_bytes": 1000,
+          "user": 1
+        },
+        {
+          "actual_work_ms": 2,
+          "class": "fixture",
+          "estimated_work_ms": 2,
+          "id": 2,
+          "input_bytes": 1000,
+          "release_ms": 0,
+          "result_bytes": 1000,
+          "user": 2
+        }
+      ],
+      "local": {
+        "host": 1,
+        "speed": 1
+      },
+      "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+      "network": {
+        "downlink_bytes_per_ms": 1000,
+        "fabric_propagation_ms": 1,
+        "feedback_ms": 1,
+        "forward_bytes_per_ms": 1000,
+        "radio_propagation_ms": 0,
+        "reverse_bytes_per_ms": 1000,
+        "uplink_bytes_per_ms": 1000
+      },
+      "public_model": {
+        "delta_ms": 1,
+        "edge_cap_ms": [
+          5,
+          5
+        ],
+        "edge_period_ms": [
+          10,
+          10
+        ],
+        "edge_speed": [
+          1,
+          1
+        ],
+        "local_speed": 1,
+        "prior": "deterministic scripted correctness anchor; no latent evaluator fields",
+        "required_jobs": 3,
+        "version": "v5-C2-structural"
+      },
+      "record_trace": true,
+      "reports": {
+        "base_bytes": 128,
+        "bytes_per_id": 8,
+        "cpu_ms": 1,
+        "period_ms": 100
+      },
+      "service": "ideal_bucket",
+      "simulation_cap_ms": 100,
+      "users": 3
+    },
+    "proposal_only": true,
+    "scripted_actions": [
+      {
+        "action": {
+          "assignments": [
+            {
+              "destination": 1,
+              "job_id": 0
+            },
+            {
+              "destination": 2,
+              "job_id": 1
+            },
+            {
+              "destination": 0,
+              "job_id": 2
+            }
+          ],
+          "uplink_job_id": null
+        },
+        "time_ms": 1
+      },
+      {
+        "action": {
+          "assignments": [],
+          "uplink_job_id": 0
+        },
+        "time_ms": 3
+      },
+      {
+        "action": {
+          "assignments": [],
+          "uplink_job_id": 1
+        },
+        "time_ms": 4
+      }
+    ]
+  },
+  "seed": 1297934912687296509,
+  "single_process_reviewed": true,
+  "v5_operation": "correctness",
+  "wall_limit_seconds": 600
+}

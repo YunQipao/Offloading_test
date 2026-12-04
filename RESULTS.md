@@ -129,3 +129,15 @@ Primaryapp supports real localgenerated map versions and sharedCPU work; an even
 No V4 targetcalls/implementations/simulatorcorrectness runs have occurred. Historical151units/49remaining/16reserve unchanged; finalindependent analyticalreviewpending. Do not count this paperwitness as simulation or independentconfirmation.
 
 V4 finalA/B source/paper reviewconfirms handwitness andordinaryearliestcalendar bound under itsdeclared fixedcontract. No empiricalcounterexample/reference run needed; no newmethod validated. FinalDecisionB INACTIVE ARCHIVE,0newexperimentalunits,151total. Old empiricalresults andCPUledger unchanged.
+# V5 actual controlled correctness observations (private)
+
+These are synthetic model-time correctness checks, NOT offloading performance comparisons, measured network latency, model prevalence or novel-method evidence. Both exact source/config gates were approved independently before execution. Full frozen manifest3d3efbca, source checkpointc7b0b99; preserved raw paths below include exact source/config/seed/preflight/limits/PID/status/resources/hashes.
+
+|Run|Required usable-result times (model ms)|All-job flow sum|Actual CPU|Actual wall|Peak RSS|
+|---|---|---|---|---|---|
+|results/raw/20261204T085924-ea2c7c86 (C1)|14,25|39 job-ms|0.101642s|0.182571s|22,974,464B|
+|results/raw/20261204T085950-f5083ae8 (C2)|13,14,4|31 job-ms|0.093637s|0.161146s|23,064,576B|
+
+Each performs exactly one scripted physical evaluation and one evidence row with nested assertions; all assertions passed. C1 checks quota-spanning work, paid reports and delayed report sampling. C2 checks host stalls, shared reverse traffic and local readiness. C2 hand-table readiness was corrected prospectively to6/8ms because the mandatory local completion ACK consumes uplink airtime; both reviewers independently accepted this before launch. Raw results preserve that correction. Combined controlled CPU0.195279s; two charged units, cumulative153/200,47 remain,>=16 confirmation reserved. Accounted remaining CPU approximately76.759208core-hours includes historical capacity envelope, not all measured CPU.
+
+Independent runtime reviewer B c322bf50 rechecked all28 assertions, raw hashes, source/config identities and accounting: PASS onlyC1/C2. Constant-only fixtures do not validate new Markov generators, general finite-buffer saturation, E1 exactness, practical planner costs or representative performance. Execution gates were closed immediately afterward. No V5 method or model has achieved GO-CONFIRM/SCALE.
