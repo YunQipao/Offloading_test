@@ -18,3 +18,8 @@ Original reports and source-access evidence: research/v5/method_optimization.md,
 |Hybrid|HDC interval-derived residence prediction inside a joint calendar|Conditional mature reference/adaptation. Remaining-time/censor-likelihood/forecast/count closure and data lineage unresolved; possible baseline duplicate. No fit or distinct-route approval.|
 
 Question/model exploration remains conditional GO-RESEARCH. Familiar solvers alone do not invalidate a meaningful joint model. No original method, measured advantage, GO-CONFIRM or GO-SCALE is established. Preserve the original distinct-method criterion and separately preregister any model-level claim before outcomes. Optional route cells stay unspent; do not force weak training to fill a slot.
+## V5 final checkpoint — 2026-12-04
+
+Zero distinct original methods implemented/validated; five mature controls tested. Pair-additivity exact screen has a counterexample, not a general approximation impossibility. L-PG1 untrained/untested; HDC unimplemented/unfitted with unresolved labels/endogeneity/remaining time. CPU learning allowed; no training-failure claim. FinalA/B find no clear different evidence-grounded supplemental mechanism; zero supplemental round. Prefix implementation repair is not new method or Rollout/A1 revision.
+
+Earlier entries above are preserved history; old launch plans do not authorize new calls.

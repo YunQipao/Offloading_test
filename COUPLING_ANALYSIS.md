@@ -14,3 +14,8 @@ Servicecode/modelmayexistandbelegallyprefetchedwhilefuturetaskinput/actualbranch
 Validprefixretentionchangesremainingworkandwheredataexists;placementchangesfetch/recomputecostandliveworkingcopies. Hardmemorycanforcefrontierchoices,butcorrectfingerprints/referencesarepriorartandspill/scratchmustnotbeomittedtomanufacturebenefit. No-reuse/nonbindingmemory limitsmustcontractproposedcoupling. Exactbackendcompatiblecanonicalidentityandactiveimmutableobligationsmandatory.
 
 Allthreearecandidatecouplingswithprimary/sourcegrounding,notalreadyprovednovelcontributions. OldB2-B2C3/A1negatives remain; nosource/modelreuseimpliesuniversalradio/computejointoptimizationnegative.
+## V5 final checkpoint — 2026-12-04
+
+Actual calendar loses to separate and cheap controls on both streams. Fixed5ms calendar/separate/predictor have identical complete actions, jobs, workers and report histories. This rejects added joint-search value on these histories, not physical coupling generally. Clock intervention is not a CPU-by-radio environmental factorial; sparse effective choices and approximate known-frontier forecasts limit interpretation.
+
+Earlier entries above are preserved history; old launch plans do not authorize new calls.

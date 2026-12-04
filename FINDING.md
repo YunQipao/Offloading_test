@@ -32,3 +32,8 @@ Bounded method exploration stops with zero retained original methods; broad B2-B
 
 24独立封存评价、6强简单挑战、12rev2诊断均有immutable config/source/registry/raw；终审独立核全部24事件与456新hash，并抽核1394旧hash/账本。来源见RESULTS/REVIEW。
 模型仅E1：准确CPU/先验、已知机会、必成功重传、免费固定延迟反馈、两工作流、预热规划缓存；真实接口、radio/数据、先验失配、输出交付/能耗、一般规模和冷规划成本均未验证。不得将条件GO-RESEARCH写成已完成TMC贡献或录用概率。
+## V5 final checkpoint — 2026-12-04
+
+Current finding: measured planning overhead dominates this frozen synthetic instrument; at the preregistered common clock, enhanced joint search yields exactly the SAME actions/jobs/workers/reports as competent separate control on both streams. Scoped negative/sufficiency result, not standalone TMC novelty or universal joint-offloading failure. Plain/example/math in V5_REPORT.md. No independent confirmation performed;16-unit payload unopened.
+
+Earlier entries above are preserved history; old launch plans do not authorize new calls.

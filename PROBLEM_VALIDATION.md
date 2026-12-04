@@ -38,3 +38,8 @@ The observed C3 alignment effect remains physically real within synthetic M0, bu
 
 ## V4 final problem/model audit
 Realgeneratedmapversions/localCPUsharing areprimary-supported, buttriggersmayselectexistingbytes. Explicitversionmaterialization and fixedresourcecontract yields hand-checkablecutoffamplification; maturecausalcalendarfullyexplains THIS instance. No newpolicyadvantageorapplicationfrequencyestablished. Broaderquery/reliability/producerdecisioncontractsremainINCONCLUSIVE; currentB2-B2inactivearchive.0newtargetexperiments.
+## V5 final checkpoint — 2026-12-04
+
+Natural cap/network/queue coupling received conditional admission and actual20 comparisons. Added joint instrument value is unsupported: actual cost failure, fixed exact equality to mature separate/predictor. This is not a population-frequency estimate or universal disproof of joint offloading. Real application load, consequential competition and specific novelty remain unresolved. No deployed trace/Linux measurements used.
+
+Earlier entries above are preserved history; old launch plans do not authorize new calls.

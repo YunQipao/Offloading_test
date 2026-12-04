@@ -13,3 +13,8 @@ Independent currentnoveltyevidence2/5 versusconditionalpotential3/5, notacceptan
 Director rationale: A hasdocumentedcontrollableedgeconfiguration, smallestsemanticsfootprint, naturalradio-arrival/CPUserviceexternality andordinaryCPUvalidation path. ItneednotinventnewquotaornewRL. C needsmorestartup/cache/revelationstate; Bsemantic/memorycorrectnessburdenlarger. Onlyonepriorityisimplementedfirst; no automaticthree12-unitmatrices (40>33nonreserve).
 
 Next: precisecommonphysics/info/actions;independentDesignercomplete49unitplanincludinginitialrepresentative20users3servers and>=16unseenconfirmation; source/proof review;thenindependentOptimization/Learning/Hybridfirstdesigns. CPUlearningexplicitlypermitted,butexactseed/interaction/reset/eval/count/artifactgate precedestraining.
+## V5 final checkpoint — 2026-12-04
+
+A-QN1 completed the finite comparison: archive the enhanced-search claim; broader model INCONCLUSIVE. C-WSC is dormant and B-V5-1 deferred, neither experimentally disproved. Three independent topic proposals, one selection round, no automatic new batch. Details: V5_REPORT.md.
+
+Earlier entries above are preserved history; old launch plans do not authorize new calls.

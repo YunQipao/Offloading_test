@@ -58,3 +58,8 @@ Both hypotheses remain CONDITIONAL-ADMIT for design. Designer freezes laws, actu
 
 ## V5 actual E2 verdict (supersedes no preregistration)
 The original actual-cost model-support rule in research/v5/model_claim_prereg.md and EPA1 was tested unchanged. MATURE_CALENDAR failed to improve on SEPARATE by>1ms on BOTH complete E2 streams and failed the cheap-control safeguard. Practical support for this frozen instrument is NO-GO. This does not falsify all quota/network coupling; equal-clock structural explanation and nearest-problem space remain pending independent triage. The frozen criteria and negative raw data are retained. No GO-CONFIRM/SCALE.
+## V5 final checkpoint — 2026-12-04
+
+Unchanged structural principal FAIL: separate-minus-calendar gain0/0ms, below required>1ms on BOTH streams. Fixed cheap safeguard PASS, insufficient to replace failed principal. Actual principal+cheap safeguards remain FAIL. Exact strong-control action/job/report/worker identity holds on both fixed histories. No post-result success change/winner substitution; no qualifying claim to open confirmation.
+
+Earlier entries above are preserved history; old launch plans do not authorize new calls.

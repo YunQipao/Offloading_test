@@ -147,3 +147,8 @@ The current phase is A-QN1, externally imposed CPU-cap temporal service jointly 
 |HarvestContainers, NSDI2026, official body|Platform resource harvesting/isolation and monitoring|Application-only fixed-cap scope; lack of platform privilege is not novelty itself.|
 
 Current supported novelty2/5 and prospective3/5 are separate. CONDITIONAL-ADMIT authorizes model/method design only. No method, empirical advantage, Linux fidelity, GO-CONFIRM or GO-SCALE is established. DODQ/DGMA and PODPA body gaps remain unresolved; absent abstract keywords do not clear collisions. C-WSC is dormant reserve; B-V5-1 deferred for semantics/cost, not disproved. Do not launch either without renewed exact approval.
+## V5 final checkpoint — 2026-12-04
+
+Final primary-body mapping: research/v5/final_value_review_a.md. PRAISE/SDTS/Kim/PUMA cover temporal allocation, calendars, joint association and uncertain queues. Fixed external caps/FCFS/paid full-request control remains a plausible specific model distinction, without positive validated incremental support. Body-access gaps for DGMA/DODQ/PODPA remain explicit. No first-quota/first-joint or originality-clearance claim.
+
+Earlier entries above are preserved history; old launch plans do not authorize new calls.

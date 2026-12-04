@@ -108,3 +108,7 @@ V5 P1 raw20261204T092928-9b942386 FAILED at predeclared20,000,001forecastslots;4
 - V5 P1 prefix retry completes40 jobs but decision cost dominates; fresh reviews require cheap local/EFT controls. EPA1 frozen before seed opening:10 practical+conditional10 structural,16 confirmation reserved.157units; all execution held.
 
 - E2 ten actual-cost comparisons all complete,167units. Calendar fails principal and cheap-control safeguards on both streams; independent raw-first triage underway. All gates closed; optional structural panel and16 confirmation units unused.
+
+- EPA1 fixed10 executed only after fresh raw-firstA/B trigger/scientific-value review. All10complete; strongcontrols sameactions/jobs bothstreams, jointgain0/0; actualfailure preserved.
+- Final freshA/B scopedNO-GO instrument/inactivearchive, broadmodelINCONCLUSIVE; no qualifying supplemental mechanism/GO-CONFIRM/SCALE. Holdout unopened,23units retained16reserved.
+- Director corrected inherited151/49/agent/gate displays from177-unit ledger; preserved originals underSTATE.v5.pre_final_display_metadata_preserved. Allholdsclosed; private version/backup delivery only.

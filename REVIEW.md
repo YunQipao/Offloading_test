@@ -65,3 +65,8 @@ Three independently sealedScientists initiallynominate0 hypotheses. Independentm
 Director chooses user-definedB: INACTIVE ARCHIVE B2-B2/INCONCLUSIVE, no ongoingsearch. BothreviewersnoteC(currentB2-B2topicstop) also defensible; theirinitialphrases extendingC tofield-wide/universalimpossibility were corrected in labeledappendices. Director doesnot requireuniversalnegativeproof tostop a topic. B is chosen becauseinfo/reliability/version/applicationcontracts remain unknown, preserving dormantoptionwithoutfurtherbudgetuse. NoGO-CONFIRM/SCALE/SUBMISSION. Rawnegativeevidence/firstreports/initialconditionaladmission preserved.
 
 One legit question+paperresolution,0newmethods/0runs/0newchargedunits;151/20049remain16reserve. KnownCPUaccountingunchanged; V4analysis/tool/inferenceunmetered, notclaimedzero. NextfactualverificationB2-B3thenI0-C/B1-M1/I0-A, no autoprojectswitch ornewruns. NewV4PRIVATE; V3publicauthorizationdoesnotcoverit.
+## V5 final checkpoint — 2026-12-04
+
+Final freshA research/v5/final_value_review_a.md SHA3b1807c1052099248e248cd25fdedf18c020e396b358d72290a723b04cdd98ba; B final_reliability_review_b.md SHA3fa5dd26d9997e636df12e067e77793bb350b56cb3e3be98970dff4539e8dba9. Own raw/source/primary findings sealed before Analyst crosscheck. A disclosed prior practical-stage STATE metadata exposure; no current structural peer report before own recomputation. Both archive current claims/broadmodelINCONCLUSIVE, no GO-CONFIRM/SCALE or supplemental mechanism. No invalidating source/physics/count defect. B stale151/49 display issue corrected by Director, old values retained under STATE.v5.pre_final_display_metadata_preserved; ledger/raw unchanged.
+
+Earlier entries above are preserved history; old launch plans do not authorize new calls.

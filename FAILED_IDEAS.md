@@ -26,3 +26,8 @@ S/H1减少1miss，但H2均值+5.7713%违反预设非伤害；I无H积极条件�
 最终确认中的C2candidate30.5逊于totalwork30（即使选中branch29快于32）；D1/N0旧优势被简单机制解释，密集普遍优势主张不成立。这些作为真实负例保留。A-H/旧B-one_step失败不被新条件GO-RESEARCH覆盖；未运行候补没有伪造失败。
 
 V4 adds no empiricalhypothesisfailure ornewrawdata. TheclarifiedCcutoffeffectismaturecausalcalendarunderfixedcontract; otherspecificfeedback/reliabilitycontractsremainunformulated/unknown. Do not writeallthreewereexperimentallyfalsified. No originalnegativeevidenceerased. FinalBarchiveandnexttopiccomparisoninFINAL_TRIAGE/NEXT_TOPIC.
+## V5 final checkpoint — 2026-12-04
+
+A-QN1 enhanced-search claims are NO-GO on two preregistered streams; broad model INCONCLUSIVE/inactive archive. C-WSC and B-V5-1 remain dormant/deferred, not empirically falsified. No B2-B2/I0-A/version-reuse negative was deleted or broadened to all joint optimization.
+
+Earlier entries above are preserved history; old launch plans do not authorize new calls.

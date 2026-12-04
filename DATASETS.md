@@ -14,3 +14,8 @@ C01模型参数用于因果/守恒手算，未经验校准，不代表实际发�
 
 ## 恢复最终检查点（2026-12-04）
 封存CPU vectors来自固定seed202612031..34的stdlib randint静态输入生成，runtime seed0无随机采样，所有数据仍合成E1。不是移动trace。TSCH/NR标准与2019IoT paper只支持条件语境，不是本方法真实测量数据。
+## V5 final checkpoint — 2026-12-04
+
+Only explicitly synthetic main-law-v1 marks and Markov host/radio paths; data_version=none. No real mobility/application/cloud trace or Linux/network measurement. Two exploration seeds opened after source/design freeze; immutable paired components. Sources/physical meanings/sensitivity gaps in research/v5/designer_public/parameter_sources.md. No deployed frequency/performance inference.
+
+Earlier entries above are preserved history; old launch plans do not authorize new calls.

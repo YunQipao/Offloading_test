@@ -22,3 +22,8 @@ Director 建议先复核 **B2-B3 的真实部署与信号可见性**。这是下
 复核的停止条件也应明确：目标业务无相关配额；租户不能得到有用信息；父限额／竞争使信号失真；普通配置或相同信息预测器已解决问题；贡献实际退回云容器调优。此时停止该候选，不转向人为配额和有利参数。
 
 I0-C 的语义来源、B1-M1 的输出依据和 I0-A 的新接口若出现更强证据，优先级可以改变。当前不批准任何新课题代码、仿真、容器配置或资源消耗，原累计预算与截止时间不变。
+## V5 final checkpoint — 2026-12-04
+
+V5 supersedes B2-B3-first fact-check priority: A-QN1 actually explored and enhanced search archived, not all quota questions disproved. C-WSC is next DORMANT application/body-verification candidate; exclude SDTS/He/service-cache overlap before implementation. Its12-unit initial fair plan exceeds7nonreserve now. B-V5-1 needs precise version/application/memory semantics. I0-A H/nonharm failure and P challenger remain binding. No automatic new topic/method round or reserve use.
+
+Earlier entries above are preserved history; old launch plans do not authorize new calls.

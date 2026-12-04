@@ -51,3 +51,8 @@ Raw `20261204T101108-2313cd18` completed all40 required jobs: mean13710.2 synthe
 Independent A/B adequacy review requires essential cheap ALL_LOCAL and AVG_QUEUE_EFT in addition to SEPARATE/MATURE_CALENDAR/ACTION_CONDITIONED_PREDICTOR_ZF. EPA1 prospectively reserves10 practical cells (5families×2 unopened exploration streams); at most10 matched hypothetical fixed5ms cells only after complete practical raw review and a separate conditional release. Fixed costs use fresh-state causal4+1ms stages and cannot rescue a failed practical net-benefit claim. Seeds stay closed until five-family source/design freeze and independent reviews. Each cell is1 physical call/1unit, failures included. No fitted model, training, new original algorithm or scale/confirmation gate has been approved.
 
 Budget now157/200,43remaining including16reserved confirmation; measured controlled CPU286.250966s. Historical69248s capacity envelope remains explicitly unmeasured. Latest separately timed raw-analysis CPU0.028388s is charged once; accounted total69536.133092s. Exact E2 execution gates remain CLOSED.
+## V5 final checkpoint — 2026-12-04
+
+Five mature adapted controls completed both streams under both clocks; no official reproduction/exact-optimum claim. ALL_LOCAL pays lawful commands/reports. AVG_QUEUE_EFT is a competent scalar shared-debt/full-result reference. SEPARATE uses individual association plus full-known-flow radio; predictor full-flow association/fixed rank; calendar adds rank insertion. Fixed strong controls have identical realized schedules on both streams. See RESULTS/V5_REPORT and actual sources; shared forecast is approximate, not calibrated/exact.
+
+Earlier entries above are preserved history; old launch plans do not authorize new calls.

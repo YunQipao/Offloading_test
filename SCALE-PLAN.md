@@ -34,3 +34,8 @@ No GO-CONFIRM/SCALE: do not execute older proposed scale plans automatically. C3
 
 ## V4 current stop / no scale authorization
 B2-B2 is INACTIVE ARCHIVE after boundedquestion/modelaudit, no newmethod/confirmation/scale. Oldplansarehistoricalandmustnotlaunch. Remaining49units16reservedandoriginaldeadline retained, no budgetreset. NEXT_TOPIC.md onlyranksoldcandidateverification; it grantsnoimplementation/experiments. AllV4private.
+## V5 final checkpoint — 2026-12-04
+
+INACTIVE ARCHIVE current instrument; no GO-CONFIRM/SCALE/FULL-EVAL/SUBMISSION. No historical scale auto-run, source/clock/load repair or holdout opening. Future scope needs a specific admitted application/model consequence, complete fair matrix, mechanism evidence and unseen confirmation before scale. C-WSC initial12>7nonreserve; reserve16 untouched.23units/76.562765accountedCPUh/originalDec6UTC13:07:16 remain; no automatic budget/publication expansion.
+
+Earlier entries above are preserved history; old launch plans do not authorize new calls.

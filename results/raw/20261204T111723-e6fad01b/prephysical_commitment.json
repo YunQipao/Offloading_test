@@ -1,0 +1,16 @@
+{
+  "config_sha256": "5df9e6d788e7ef5beab1262d43dd016a95167c3a8d0850347cf292c2f3b77382",
+  "cost_regime": "COMMON_FIXED_5MS",
+  "exogenous_component_sha256": {
+    "buffers": "cdf91cc41b9c8ee427fbd32775fc60a00102ed047ec6f4dfbd23d25dafdaa8a6",
+    "edges": "0239c255620f6f24dcab4e779e51dc1eaf8907932c566000efdc1d565db61141",
+    "jobs": "5a272ab24481145a36fe0fea23509b42f277849f98fbb84b3f273d193ccdccb2",
+    "local": "0c89df36967054be50651e9e139f54fa31568aee3addd14fc6471c82829ff595",
+    "network": "3cf524dadcfc2d64402f6f56db3ad69a0a0f8110e84074b0a3f23956ada786bf",
+    "reports": "69f681abe913e2233ee27ed330592b514d7fc28bc28a14235c935b835522a035"
+  },
+  "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+  "physical_entries_before_commitment": 0,
+  "public_law_sha256": "371ba8c9f0d9a5a18b106a8d46ea624ff091a10fb83064fa17507ef159b9238b",
+  "schema": "v5-prephysical-commitment-v1"
+}

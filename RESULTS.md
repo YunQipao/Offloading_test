@@ -175,3 +175,18 @@ Code frozen before exploration seeds:29-file manifest `5f53fbefceb5ddf6fa6778c2f
 The preregistered practical principal criterion fails on BOTH streams: calendar minus separate = +6770.425/+21063.625ms per job (positive is worse). The cheap-control safeguard also fails by a large margin. This rejects net-benefit support for the frozen calendar instrument under this synthetic law; it does not establish that every joint optimization method or quota/network regime is useless. No favorable controller is substituted as the principal. No post-result source/method/parameter change, seed replacement or confirmation access occurred.
 
 The ten targets used230.911394 measured CPU seconds; queue administrative CPU3.615741808s was measured separately and charged after subtracting the same already-registered target CPU. Cumulative167/200 units,33remaining including16reserved. All launch gates CLOSED. Independent raw-first Analyst/A/B are assessing timing, causal interpretation, specific novelty and whether the prespecified optional fixed5ms panel is informative. That panel is not authorized or executed by this record.
+
+
+## V5 fixed5ms final result -- all10 complete
+
+|Controller|Stream1 mean synthetic ms/job|Stream2|
+|---|---:|---:|
+|ALL_LOCAL|180.450|191.325|
+|AVG_QUEUE_EFT|179.850|181.750|
+|SEPARATE|179.275|169.350|
+|ACTION_CONDITIONED_PREDICTOR_ZF|179.275|169.350|
+|MATURE_CALENDAR|179.275|169.350|
+
+All40jobs complete in each cell. All3BC1 controls have identical complete committed proposed/validated actions/timestamps, job arrays, workers and reports within each stream. Principalgain0/0 FAIL; cheapguardPASS. Fixed5ms is artificial4+1ms, not measured5msexecution, and cannot rescue actual failure. Newtarget199.465034CPU/200.913724585wall seconds. All source/raw/config/clock/pairing checks pass. E2total20cells=only2independentstreams, no confirmation.
+
+Final177/200,23remainincluding16reserved; controlledCPU716.627394s; historical69248s capacity(notmeasured), extra9.475137703s; accounted69974.046301703s. No GO-CONFIRM/SCALE. Allraw IDs inSTATE.v5, independent Analysts/finalA-B inresearch/v5, fullscope V5_REPORT.md.
