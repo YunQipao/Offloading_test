@@ -58,12 +58,15 @@ class Kernel:
         self.trace = []
         self.reports = []
         self.decisions = []
+        self.public_opportunities = 0
+        self.skipped_public_opportunities = 0
         self.history = deque(maxlen=4096)
         self.delivered = deque(maxlen=4096)
         self.descriptors = {}
         self.latest_reports = {}
         self.progress = {}
         self.command_status = {}
+        self.gateway_status = {}
         self.reservations = {}
         self.active_payload = None
         self.pending_action = None
@@ -76,8 +79,9 @@ class Kernel:
         for spec in self.cfg['jobs']:
             j = copy.deepcopy(spec)
             j.update(destination=None, known=False, command_received=False, grant_ready=False,
-                     upload=F(0), consumed_cpu=F(0), work_remaining=rational(j['actual_work_ms']),
+                     upload=F(0), positive_sequence=0, consumed_cpu=F(0), work_remaining=rational(j['actual_work_ms']),
                      owner='unreleased', usable_ms=None, cpu_complete_ms=None,
+                     cpu_start_ms=None, first_payload_ms=None,last_payload_end_ms=None,
                      edge_ready_ms=None, local_ready_ms=None)
             self.jobs[int(j['id'])] = j
         if not 0 < len(self.jobs) <= self.cfg['buffers']['jobs_max']:
@@ -92,6 +96,8 @@ class Kernel:
         w = copy.deepcopy(spec)
         w.update(kind=kind, id=index, queue=[], current=None, usage=F(0), job_cpu=F(0),
                  report_cpu=F(0), waste=F(0), throttle_ms=0, throttle_count=0,
+                 app_occupied_slots=0, report_occupied_slots=0, app_positive_cpu_slots=0,
+                 report_positive_cpu_slots=0, app_waste=F(0), report_waste=F(0), reset_discarded_cpu=F(0),
                  blocked=False, bucket=rational(spec.get('Q_ms', 0)), period_use=F(0),
                  completed_periods=[], starts=[], completions=[], report_seq=0)
         self.workers[key] = w
@@ -146,6 +152,7 @@ class Kernel:
             if key[0] == 'edge' and (self.t - w['phase_ms']) % w['P_ms'] == 0:
                 if self.t > 0:
                     w['completed_periods'].append(w['period_use'])
+                    w['reset_discarded_cpu'] += w['bucket']
                 w['period_use'] = F(0)
                 w['bucket'] = rational(w['Q_ms'])
 
@@ -204,6 +211,7 @@ class Kernel:
         j = self.jobs[jid] if jid is not None else None
         if k == 'descriptor':
             j['known'] = True
+            self.gateway_status[jid] = dict(job_id=jid)
             self.descriptors[jid] = {field: copy.deepcopy(j[field]) for field in
                                     ('id', 'user', 'release_ms', 'input_bytes', 'result_bytes',
                                      'class', 'estimated_work_ms')}
@@ -220,6 +228,7 @@ class Kernel:
             self.command_status[jid]['ack_received_ms'] = self.t
         elif k == 'payload':
             j['owner'] = 'gateway_input'
+            self.gateway_status[jid]['upload_received_ms'] = self.t
             self._enqueue('forward', 'input', j['input_bytes'], j['user'], jid)
         elif k == 'input':
             j['owner'] = 'edge_input'
@@ -229,6 +238,7 @@ class Kernel:
         elif k == 'result':
             if msg['resource'] == 'reverse':
                 j['owner'] = 'gateway_result'
+                self.gateway_status[jid]['result_received_ms'] = self.t
                 self.reservations[jid]['edge_input'] = 0
                 self._enqueue('downlink', 'result', j['result_bytes'], j['user'], jid)
             else:
@@ -243,6 +253,7 @@ class Kernel:
             self._due(self.t + self.cfg['network']['feedback_ms'], 'feedback', msg['content'])
         elif k == 'delivery_ack':
             self.command_status[jid]['result_ack_ms'] = self.t
+            self.gateway_status[jid]['usable_ack_received_ms'] = self.t
         self._audit('message_delivered', message_id=mid, kind=k, job_id=jid)
 
     def _boundary(self):
@@ -254,6 +265,11 @@ class Kernel:
             else:
                 msg = self.messages[item[1]]
                 msg['serialized_ms'] = self.t
+                if msg['kind'] == 'input':
+                    self.gateway_status[msg['job']]['forward_serialized_ms'] = self.t
+                elif msg['resource'] == 'downlink' and msg['kind'] in ('command', 'result'):
+                    field = 'command_serialized_ms' if msg['kind'] == 'command' else 'result_serialized_ms'
+                    self.gateway_status[msg['job']][field] = self.t
                 prop = self.cfg['network']['fabric_propagation_ms'] if msg['resource'] in ('forward', 'reverse') else self.cfg['network']['radio_propagation_ms']
                 self._due(self.t + prop, msg['kind'], msg['id'])
         while self.events and self.events[0][0] <= self.t:
@@ -269,6 +285,11 @@ class Kernel:
 
     def _host(self, key, w):
         h = rational(w.get('host', 1))
+        if 'host_series' in w:
+            index = self.t // w['host_step_ms']
+            if index >= len(w['host_series']):
+                raise RuntimeError('evaluator host series exhausted')
+            h = rational(w['host_series'][index])
         for start, stop, value in w.get('host_intervals', []):
             if start <= self.t < stop:
                 h = rational(value)
@@ -276,6 +297,12 @@ class Kernel:
 
     def _rate(self, direction, user):
         cfg = self.cfg['network']
+        if direction + '_series' in cfg:
+            index = self.t // cfg[direction + '_step_ms']
+            series = cfg[direction + '_series'][str(user)]
+            if index >= len(series):
+                raise RuntimeError('evaluator radio series exhausted')
+            return rational(series[index])
         return rational(cfg[direction + '_bytes_per_ms'])
 
     def _serve_cpu(self):
@@ -287,6 +314,8 @@ class Kernel:
                     ready = j['local_ready_ms'] if key[0] == 'local' else j['edge_ready_ms']
                     assert ready is not None and ready <= self.t
                     w['starts'].append(j['id'])
+                    assert j['cpu_start_ms'] is None
+                    j['cpu_start_ms'] = self.t
                     self._audit('cpu_start', worker=key, job_id=j['id'])
             rec = w['current']
             cap = self._host(key, w) * self.d
@@ -306,12 +335,17 @@ class Kernel:
                     raise ValueError('unknown service')
             consumed = F(0)
             if rec is not None:
+                prefix = 'app' if rec['kind'] == 'app' else 'report'
+                w[prefix + '_occupied_slots'] += 1
                 speed = rational(w['speed']) if rec['kind'] == 'app' else F(1)
                 consumed = min(cap, rec['remaining'] / speed)
                 rec['remaining'] -= speed * consumed
                 w['usage'] += consumed
                 w['job_cpu' if rec['kind'] == 'app' else 'report_cpu'] += consumed
                 w['waste'] += cap - consumed
+                w[prefix + '_waste'] += cap - consumed
+                if consumed > 0:
+                    w[prefix + '_positive_cpu_slots'] += 1
                 if key[0] == 'edge' and self.cfg['service'] == 'ideal_bucket':
                     w['bucket'] -= consumed
                     w['period_use'] += consumed
@@ -363,11 +397,15 @@ class Kernel:
             amount = min(F(j['input_bytes']) - j['upload'], rate * (self.d - used))
             if amount > 0:
                 j['upload'] += amount
+                j['positive_sequence'] += 1
+                if j['first_payload_ms'] is None:j['first_payload_ms']=self.t
+                j['last_payload_end_ms']=self.t+self.d
                 used += amount / rate
                 self.bytes_created['payload'] = self.bytes_created.get('payload', F(0)) + amount
                 self.bytes_served['payload'] = self.bytes_served.get('payload', F(0)) + amount
                 # Receiver-generated feedback is finalized at the slot end.
-                self._due(self.t + self.d, 'payload_feedback', dict(job_id=jid, uploaded_bytes=j['upload']))
+                self._due(self.t + self.d, 'payload_feedback', dict(job_id=jid, uploaded_bytes=j['upload'],
+                    service_end_ms=self.t + self.d, positive_sequence=j['positive_sequence']))
                 if j['upload'] == j['input_bytes']:
                     mid = self._next()
                     self.messages[mid] = dict(id=mid, kind='payload', size=F(j['input_bytes']), remaining=F(0),
@@ -421,6 +459,8 @@ class Kernel:
                    public_model=copy.deepcopy(self.cfg['public_model']),
                    descriptors=[copy.deepcopy(v) for _, v in sorted(self.descriptors.items())],
                    commands=[dict(job_id=k, **copy.deepcopy(v)) for k, v in sorted(self.command_status.items())],
+                   gateway_job_status=[copy.deepcopy(v) for _, v in sorted(self.gateway_status.items())],
+                   previous_decision_delay_ms=(self.decisions[-1]['applied_delay_ms'] if self.decisions else None),
                    progress=[copy.deepcopy(v) for _, v in sorted(self.progress.items())],
                    reports=[copy.deepcopy(v) for _, v in sorted(self.latest_reports.items())],
                    reservations=[dict(job_id=k, **copy.deepcopy(v)) for k, v in sorted(self.reservations.items())],
@@ -456,30 +496,78 @@ class Kernel:
             raise ValueError('invalid uplink ID')
         return a
 
-    def _apply(self, a):
+    def _prepare(self, a):
+        """Paid late validity/serialization, with no simulator mutation or search."""
+        accepted=[]
+        b=self.cfg['buffers']
+        gateway=sum(v['gateway_input'] for v in self.reservations.values())
+        edge={d:sum(v['edge_input'] for v in self.reservations.values() if v['destination']==d)
+              for d in range(1,len(self.cfg['edges'])+1)}
+        for item in a['assignments']:
+            jid,destination=item['job_id'],item['destination'];j=self.jobs.get(jid)
+            if j is None or not j['known'] or j['destination'] is not None:continue
+            if destination:
+                size=j['input_bytes']
+                if gateway+size>b['gateway_input_bytes'] or edge[destination]+size>b['edge_input_bytes']:continue
+                gateway+=size;edge[destination]+=size
+            accepted.append(item)
+        prepared=dict(assignments=accepted,uplink_job_id=a['uplink_job_id'] if self._eligible(a['uplink_job_id']) else None)
+        return self._validate(prepared)
+
+    def _commit(self, a):
+        """Fixed physical transition of already validated output, no new search.
+
+        Between prepare and commit no other invocation can bind jobs or reserve
+        buffers; older physical handoffs only release reservations. Final stale
+        payload exhaustion is handled by the serializer's ordinary eligibility.
+        """
         for item in a['assignments']:
             jid, destination = item['job_id'], item['destination']
             j = self.jobs.get(jid)
-            if j is None or not j['known'] or j['destination'] is not None:
-                continue
+            assert j is not None and j['known'] and j['destination'] is None
             if destination:
-                b = self.cfg['buffers']
-                gateway = sum(v['gateway_input'] for v in self.reservations.values())
-                edge = sum(v['edge_input'] for v in self.reservations.values() if v['destination'] == destination)
-                if gateway + j['input_bytes'] > b['gateway_input_bytes'] or edge + j['input_bytes'] > b['edge_input_bytes']:
-                    continue
                 self.reservations[jid] = dict(destination=destination, gateway_input=j['input_bytes'], edge_input=j['input_bytes'])
             j['destination'] = destination
             self.command_status[jid] = dict(destination=destination, issued_ms=self.t,
                                             device_receipt_ms=None, ack_received_ms=None, result_ack_ms=None)
             self._enqueue('downlink', 'command', self.cfg['encoding']['grant_bytes'], j['user'], jid)
-        self.active_payload = a['uplink_job_id'] if self._eligible(a['uplink_job_id']) else None
+        self.active_payload = a['uplink_job_id']
 
     def _invoke(self, policy):
-        if self.pending_action is not None and self.pending_action[0] <= self.t:
-            self._apply(self.pending_action[1])
-            self.pending_action = None
-        if self.pending_action is not None or self.t % self.cfg['decision_interval_ms']:
+        public = self.t % self.cfg['decision_interval_ms'] == 0
+        if public:self.public_opportunities += 1
+        if self.pending_action is not None and self.pending_action['ready_ms'] <= self.t:
+            pending=self.pending_action
+            if pending['prepared'] is None:
+                wall0,cpu0=time.monotonic_ns(),time.process_time_ns()
+                pending['prepared']=self._prepare(pending['action'])
+                late_wall_ns=time.monotonic_ns()-wall0
+                late_cpu_ns=time.process_time_ns()-cpu0
+                pending['record']['wall_ns']+=late_wall_ns
+                pending['record']['cpu_ns']+=late_cpu_ns
+                fixed=self.cfg.get('fixed_decision_latency_ms')
+                if fixed is None:
+                    # Fresh-state validity starts now; earlier rounding slack
+                    # cannot prepay computation performed after this boundary.
+                    late_delay=self.d*math.ceil(F(late_wall_ns,1000000)/self.d)
+                    pending['record']['initial_rounded_delay_ms']=self.t-pending['record']['start_ms']
+                    pending['record']['late_rounded_delay_ms']=late_delay
+                    pending['ready_ms']=self.t+late_delay
+                    delay=pending['ready_ms']-pending['record']['start_ms']
+                else:
+                    delay=fixed
+                    pending['ready_ms']=pending['record']['start_ms']+fixed
+                pending['record'].update(apply_ms=pending['ready_ms'],applied_delay_ms=delay,
+                    late_validation_ms=self.t,late_validation_wall_ns=late_wall_ns,
+                    late_validation_cpu_ns=late_cpu_ns,validated_action=pending['prepared'])
+            if pending['ready_ms'] <= self.t:
+                self._commit(pending['prepared']);self.pending_action=None
+                if public:self.skipped_public_opportunities += 1
+                return  # next invocation is at a strictly later public opportunity
+        if self.pending_action is not None:
+            if public:self.skipped_public_opportunities += 1
+            return
+        if not public:
             return
         wall0, cpu0 = time.monotonic_ns(), time.process_time_ns()
         obs = self.observation()
@@ -489,13 +577,19 @@ class Kernel:
         delay = self.d * math.ceil(F(wall_ns, 1000000) / self.d) if fixed is None else fixed
         if delay % self.d:
             raise ValueError('decision latency off grid')
-        self.decisions.append(dict(start_ms=self.t, apply_ms=self.t + delay, wall_ns=wall_ns,
-                                   cpu_ns=cpu_ns, applied_delay_ms=delay))
-        self.history.append(obs)
+        record=dict(start_ms=self.t, apply_ms=self.t + delay, wall_ns=wall_ns,cpu_ns=cpu_ns,
+                    applied_delay_ms=delay,proposed_action=action)
+        self.decisions.append(record)
+        # Controllers retain their own allowed bounded histories; no redundant
+        # unbounded evaluator-side copy of every online snapshot is required.
         if delay == 0:
-            self._apply(action)
+            wall0,cpu0=time.monotonic_ns(),time.process_time_ns()
+            prepared=self._prepare(action)
+            record['wall_ns']+=time.monotonic_ns()-wall0;record['cpu_ns']+=time.process_time_ns()-cpu0
+            record['validated_action']=prepared
+            self._commit(prepared)
         else:
-            self.pending_action = (self.t + delay, action)
+            self.pending_action=dict(ready_ms=self.t+delay,action=action,prepared=None,record=record)
 
     def run(self, policy):
         if self.started:
@@ -529,13 +623,22 @@ class Kernel:
             restricted_mean_lower_bound_ms=F(self.holding, len(self.jobs)) if workload_closed else None,
             per_job=[dict(job_id=jid, user=j['user'], release_ms=j['release_ms'], destination=j['destination'],
                 usable_ms=j['usable_ms'], cpu_complete_ms=j['cpu_complete_ms'], edge_ready_ms=j['edge_ready_ms'],
+                cpu_start_ms=j['cpu_start_ms'],cpu_consumed_ms=j['consumed_cpu'],actual_work_ms=j['actual_work_ms'],
+                first_payload_ms=j['first_payload_ms'],last_payload_end_ms=j['last_payload_end_ms'],
+                payload_positive_slots=j['positive_sequence'],uploaded_bytes=j['upload'],
                 local_ready_ms=j['local_ready_ms'], flow_ms=flows.get(jid), state=j['owner']) for jid, j in sorted(self.jobs.items())],
             workers=[dict(worker_kind=k[0], worker_id=k[1], usage_cpu_ms=w['usage'], job_cpu_ms=w['job_cpu'],
                 report_cpu_ms=w['report_cpu'], quantization_waste_ms=w['waste'], own_throttle_ms=w['throttle_ms'],
+                app_occupied_slots=w['app_occupied_slots'],report_occupied_slots=w['report_occupied_slots'],
+                app_positive_cpu_slots=w['app_positive_cpu_slots'],report_positive_cpu_slots=w['report_positive_cpu_slots'],
+                app_quantization_waste_ms=w['app_waste'],report_quantization_waste_ms=w['report_waste'],
+                reset_discarded_cpu_ms=w['reset_discarded_cpu'],
                 own_throttle_count=w['throttle_count'], completed_period_cpu_ms=w['completed_periods']) for k,w in sorted(self.workers.items())],
             report_snapshots=self.reports, bytes_created=self.bytes_created, bytes_serialized=self.bytes_served,
             resource_airtime_ms=self.airtime, decisions=self.decisions, trace=self.trace,
+            public_opportunities=self.public_opportunities,skipped_public_opportunities=self.skipped_public_opportunities,
+            timing_definition='practical: separately ceil snapshot/policy/schema and later fresh-state validity wall; fixed structural delay separate; physical commit has no search',
             invariants=dict(exact_fraction_arithmetic=True, conservation_checked_each_boundary=True,
                             holding_identity_checked=workload_closed, observation_allowlist=True),
             execution_contract=dict(physical_evaluation_count=1, reset_count=0, branch_replays=0,
-                model_contract_sha256=MODEL_SHA256, internal_planning_transitions=0)))
+                model_contract_sha256=MODEL_SHA256, kernel_internal_planning_transitions=0)))

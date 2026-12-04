@@ -1,0 +1,17 @@
+{
+  "schema":"v5-BC1-P1-source-proposal-v2", "proposal_only":true, "execution_approved":false,
+  "model_contract_sha256":"3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+  "baseline_contract_sha256":"9e0d248af1eb22f83e6f7ffce89ade1182fc46a7683e8d3c5a88350bb1ec7941",
+  "files":{
+    "simulator/v5_kernel.py":"6e196e0bbf937d37c9a11afc5b4a48cba47b8331732b972a142d194c24e6c093",
+    "simulator/v5_workload.py":"b2740a9bba830ff385273b1591883e95f3feae8838ba0d715f5783c69a196534",
+    "baselines/v5_forecast.py":"1f34ce85d335c40c258b90cd3236db82b7d322fc74fbe304ffb9c18d9ef1d4fd",
+    "baselines/v5_controls.py":"42987e2fbd4c3c26fee561350a2af347faa42d0f2b6463f566b3b9a880f97efe",
+    "scripts/v5_study_entry.py":"9b11a67943df85ceccf4a8707bef96e22aa4c46c1612afe525d52b3edb8c3871",
+    "simulator/__init__.py":"d4b555e0ec297c500d3946f9b7da35ed24c785cef761f636c79b89cea3bc0a82",
+    "baselines/__init__.py":"513327d75370bf281ec96525261a422502f514c5fda8684eca7716f83ce323f1"
+  },
+  "config":{"configs/v5_study/P1_MATURE_CALENDAR.json":"a712510ae6b779edb7bf011cc1419a92aa153a29df1c4a25b9d4efd24d8b49b2"},
+  "source_only_review_items":["floor counter interval clarification","two separately rounded practical timing stages; fresh-state validation starts at its actual boundary","conservative unknown remote report/result transport reconstruction","main only: E1 conditional filter and causal exact unavailable"],
+  "runner_scope":"Director owns original runner full-manifest/resource/ledger gate"
+}
