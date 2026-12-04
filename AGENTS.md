@@ -67,3 +67,7 @@ Private new phase on research/v4-final-triage from cc2e745c401fc5a8f3275d45c0334
 
 ## V4 final inactive archive
 DecisionB INACTIVE ARCHIVE B2-B2/INCONCLUSIVE.0newtargetruns/0newmechanisms; onequestioncontractanalyticallyresolved, notsimulatorvalidated. Do not revive oldRollout/A1/QECT orstartquery/reliability/newDAG parametersearch. No autoB2-B3 experiments; NEXT_TOPIC is evidenceverificationpriorityonly.151/200,49remain,>=16reserve, originalDec6deadline. AllnewV4PRIVATE/noGitHubpush; V3publicscopehistoricalonly. ReadFINAL_TRIAGE/NEXT_TOPIC/state; preserveallnegativeevidence andinitialreports/conditionaladmission/scopeerrata. Excludeallreserved_confirmationpayloads frombroadresearchreads; noneusedinV4.
+
+
+## Explicit authorization and completed V4 publication
+On2026-12-04 user explicitly requested pushing the completed V4 project to GitHub. This supersedes V4 default-private/no-public-push for this checkpoint only. First V4 publication54ac864c6c283e30cfd0a3b50be99adcedac02f4 on research/v4-final-triage successfully pushed and git ls-remote verified. Follow-up status metadata may fast-forward; final receipt records verified final head. No forcepush/oldbranchchanges/researchgatechanges. Research remains inactivearchived,151units,executionholdtrue; no automatic newtopic/experiments or publication of future unpublished results.

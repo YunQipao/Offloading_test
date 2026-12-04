@@ -2,7 +2,7 @@
 
 **当前主线停止活动，研究价值标记为 INCONCLUSIVE。** 没有获得 GO-CONFIRM 或 GO-SCALE，也不自动开展新的算法搜索。归档保留日后凭具体新证据重新评估的可能，不承诺继续投入。
 
-继承提交：`cc2e745c401fc5a8f3275d45c0334c081a21986e`。V4 在私有分支 `research/v4-final-triage` 执行，未公开推送。原 Rollout、A1、QECT、其他旧源码和原始结果全部冻结。旧确认条件未查看或用于本轮研究。
+继承提交：`cc2e745c401fc5a8f3275d45c0334c081a21986e`。V4 最初在私有分支 `research/v4-final-triage` 执行；随后用户明确授权，封存成果已推送至指定 GitHub 仓库。原 Rollout、A1、QECT、其他旧源码和原始结果全部冻结。旧确认条件未查看或用于本轮研究。
 
 ## 实际完成了什么
 
@@ -57,4 +57,4 @@ GO-CONFIRM 需要一个具有可信初步证据、值得冻结后拿未见条件
 
 下一步最值得做事实复核的是 **B2-B3：quota 时间结构感知卸载**，优先查真实边缘部署是否存在相关限额，以及租户是否能看到有用信号。它尚未证明创新或性能优势。I0-C、B1-M1、I0-A 的否定证据、剩余空间与次序见 `NEXT_TOPIC.md`。本轮不切换课题、不启动新课题实验。
 
-完整审计：`MODEL_AUDIT.md`、`RESIDUAL_OPPORTUNITIES.md`、`research/v4/admission_review_a.md`、`research/v4/admission_review_b.md`。全部 V4 新成果仅作授权目录私有备份和本地 Git 版本管理。
+完整审计：`MODEL_AUDIT.md`、`RESIDUAL_OPPORTUNITIES.md`、`research/v4/admission_review_a.md`、`research/v4/admission_review_b.md`。全部 V4 封存成果已按后续明确授权公开备份；后续未发表新成果仍需单独授权。

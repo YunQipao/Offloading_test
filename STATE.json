@@ -162,7 +162,7 @@
   ],
   "remote_used_for_experiments": true,
   "github_visibility": "public",
-  "github_push_permitted": false,
+  "github_push_permitted": true,
   "resume_next": [
     "Read FINAL_TRIAGE.md, MODEL_AUDIT.md, RESIDUAL_OPPORTUNITIES.md and NEXT_TOPIC.md",
     "No automatic B2-B2 algorithm search, old method repair, confirmation or scaling",
@@ -402,7 +402,7 @@
     "max_admitted_hypotheses": 2,
     "max_mechanisms_per_hypothesis": 1,
     "max_scientific_revisions": 1,
-    "new_results_private_only": true,
+    "new_results_private_only": false,
     "old_confirmation_must_not_open": true,
     "frozen_routes": [
       "Rollout",
@@ -462,7 +462,17 @@
       "I0-A"
     ],
     "next_topic_experiments_authorized": false,
-    "archive_prepared_at_utc": "2026-12-04T05:35:54.474104+00:00"
+    "archive_prepared_at_utc": "2026-12-04T05:35:54.474104+00:00",
+    "publication_scope": "Completed V4 checkpoint explicitly authorized; future unpublished research still requires separate authorization"
   },
-  "github_v4_publication": "NOT_AUTHORIZED_NEW_RESULTS_PRIVATE_ONLY"
+  "github_v4_publication": "PUSHED_AND_REMOTE_VERIFIED",
+  "v4_publication_authorization": {
+    "at_utc": "2026-12-04T07:37:55.841373+00:00",
+    "explicit_user_request": "Push completed V4 to GitHub",
+    "repository": "YunQipao/Offloading_test",
+    "branch": "research/v4-final-triage",
+    "scope": "Completed V4 reports, independent reviews, model/analytical findings and preserved history only; research execution remains held"
+  },
+  "github_v4_first_verified_commit": "54ac864c6c283e30cfd0a3b50be99adcedac02f4",
+  "github_v4_verified_at_utc": "2026-12-04T07:37:55.841373+00:00"
 }
