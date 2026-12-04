@@ -1,0 +1,14 @@
+{
+  "budget_run_units": 1,
+  "command": [
+    "/luot/luotao/Offloading_TMC_Research/.venv/bin/python",
+    "scripts/run_experiment.py",
+    "configs/v5_study/P1_MATURE_CALENDAR.json"
+  ],
+  "created_at": "2026-12-04T09:29:28.589347+00:00",
+  "cwd": "/luot/luotao/Offloading_TMC_Research",
+  "runner_pid": 183474,
+  "status": "LAUNCHED_NOT_YET_CONFIRMED",
+  "stdout_log": "/luot/luotao/Offloading_TMC_Research/logs/v5_P1_v2_20261204_runner.log",
+  "task": "P1_V2_ONLY"
+}

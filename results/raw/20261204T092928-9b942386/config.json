@@ -1,0 +1,26 @@
+{
+  "accounting_contract": "v5-physical-v1",
+  "budget_run_units": 1,
+  "cpu_limit_seconds": 600,
+  "data_version": "none",
+  "entry": "scripts/v5_study_entry.py",
+  "hypothesis_id": "V5-MODEL-COUPLING",
+  "idea_id": "V5-A-QN1",
+  "kind": "experiment",
+  "memory_mib": 1024,
+  "payload": {
+    "baseline_contract_sha256": "9e0d248af1eb22f83e6f7ffce89ade1182fc46a7683e8d3c5a88350bb1ec7941",
+    "execution_approved": false,
+    "law": "main-law-v1",
+    "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+    "policy": "MATURE_CALENDAR",
+    "proposal_only": true,
+    "role": "P1_MATURE_CALENDAR_COST",
+    "scope": "one main20/3/N40 public-law cost evaluation; full required-job drain; no reset, fit, checkpoint or extra trace",
+    "service": "ideal_bucket"
+  },
+  "seed": 3819525115838345977,
+  "single_process_reviewed": true,
+  "v5_operation": "probe",
+  "wall_limit_seconds": 600
+}

@@ -1,0 +1,498 @@
+{
+  "evidence": [
+    {
+      "config": {
+        "accounting_contract": "v5-physical-v1",
+        "budget_run_units": 1,
+        "cpu_limit_seconds": 600,
+        "data_version": "none",
+        "entry": "scripts/v5_study_entry.py",
+        "hypothesis_id": "V5-MODEL-COUPLING",
+        "idea_id": "V5-A-QN1",
+        "kind": "experiment",
+        "memory_mib": 1024,
+        "payload": {
+          "baseline_contract_sha256": "9e0d248af1eb22f83e6f7ffce89ade1182fc46a7683e8d3c5a88350bb1ec7941",
+          "execution_approved": false,
+          "law": "main-law-v1",
+          "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+          "policy": "MATURE_CALENDAR",
+          "proposal_only": true,
+          "role": "P1_MATURE_CALENDAR_COST",
+          "scope": "one main20/3/N40 public-law cost evaluation; full required-job drain; no reset, fit, checkpoint or extra trace",
+          "service": "ideal_bucket"
+        },
+        "seed": 3819525115838345977,
+        "single_process_reviewed": true,
+        "v5_operation": "probe",
+        "wall_limit_seconds": 600
+      },
+      "controller": {
+        "approximate_known_frontier": true,
+        "calibrated_posterior": false,
+        "counters": {
+          "cache_hits": 839,
+          "calendar_events": 148418,
+          "calendar_terminal_events": 331166,
+          "explicit_world_slots": 20000001,
+          "filter_updates": 0,
+          "generated_messages": 9941921,
+          "generated_reports": 9213846,
+          "history_bytes": 795266,
+          "inconsistent_anchors": 0,
+          "positive_evidence_corrections": 0,
+          "quadrature_branches": 2529,
+          "radio_inconsistencies": 0,
+          "score_calls": 1472,
+          "stale_measurements": 0,
+          "terminal_events": 182748,
+          "worker_rebuilds": 552
+        },
+        "decision_summaries": [
+          {
+            "applied_delay_forecast_ms": 3,
+            "forecast_sum_remaining_ms": 72.0,
+            "known_frontier": 1,
+            "known_ready": 0,
+            "known_unbound": 1,
+            "projected_mean_ms": {
+              "20": 72.0
+            },
+            "search_counts": {
+              "cache_hits": 20,
+              "calendar_events": 208,
+              "calendar_terminal_events": 244,
+              "explicit_world_slots": 3538,
+              "filter_updates": 0,
+              "generated_messages": 3068,
+              "generated_reports": 1616,
+              "history_bytes": 0,
+              "inconsistent_anchors": 0,
+              "positive_evidence_corrections": 0,
+              "quadrature_branches": 36,
+              "radio_inconsistencies": 0,
+              "score_calls": 29,
+              "stale_measurements": 0,
+              "terminal_events": 36,
+              "worker_rebuilds": 0
+            },
+            "snapshot_ms": 20,
+            "uncalibrated_p90_ms": {
+              "20": 85.0
+            }
+          },
+          {
+            "applied_delay_forecast_ms": 72,
+            "forecast_sum_remaining_ms": 543.5204081632656,
+            "known_frontier": 3,
+            "known_ready": 0,
+            "known_unbound": 2,
+            "projected_mean_ms": {
+              "4": 241.01020408163282,
+              "20": 61.0,
+              "21": 241.51020408163282
+            },
+            "search_counts": {
+              "cache_hits": 42,
+              "calendar_events": 480,
+              "calendar_terminal_events": 948,
+              "explicit_world_slots": 18006,
+              "filter_updates": 0,
+              "generated_messages": 14633,
+              "generated_reports": 8973,
+              "history_bytes": 0,
+              "inconsistent_anchors": 0,
+              "positive_evidence_corrections": 0,
+              "quadrature_branches": 68,
+              "radio_inconsistencies": 0,
+              "score_calls": 59,
+              "stale_measurements": 0,
+              "terminal_events": 468,
+              "worker_rebuilds": 0
+            },
+            "snapshot_ms": 100,
+            "uncalibrated_p90_ms": {
+              "20": 74.0,
+              "21": 274.04081632653134,
+              "4": 274.04081632653134
+            }
+          },
+          {
+            "applied_delay_forecast_ms": 272,
+            "forecast_sum_remaining_ms": 2502.8384353741512,
+            "known_frontier": 7,
+            "known_ready": 0,
+            "known_unbound": 5,
+            "projected_mean_ms": {
+              "0": 542.0680272108857,
+              "4": 161.0,
+              "16": 441.0102040816328,
+              "21": 161.0,
+              "22": 415.75,
+              "26": 441.0102040816328,
+              "34": 341.0
+            },
+            "search_counts": {
+              "cache_hits": 116,
+              "calendar_events": 3564,
+              "calendar_terminal_events": 6482,
+              "explicit_world_slots": 107616,
+              "filter_updates": 0,
+              "generated_messages": 80286,
+              "generated_reports": 51824,
+              "history_bytes": 0,
+              "inconsistent_anchors": 0,
+              "positive_evidence_corrections": 0,
+              "quadrature_branches": 228,
+              "radio_inconsistencies": 0,
+              "score_calls": 173,
+              "stale_measurements": 0,
+              "terminal_events": 2918,
+              "worker_rebuilds": 0
+            },
+            "snapshot_ms": 380,
+            "uncalibrated_p90_ms": {
+              "0": 596.4897959183693,
+              "16": 474.0408163265313,
+              "21": 194.0,
+              "22": 441.0,
+              "26": 474.0408163265313,
+              "34": 354.0,
+              "4": 194.0
+            }
+          },
+          {
+            "applied_delay_forecast_ms": 1501,
+            "forecast_sum_remaining_ms": 16067.157122639162,
+            "known_frontier": 13,
+            "known_ready": 1,
+            "known_unbound": 8,
+            "projected_mean_ms": {
+              "0": 260.0,
+              "1": 1670.0102040816328,
+              "16": 160.0,
+              "22": 1642.25,
+              "23": 1771.0680272108862,
+              "24": 1670.0102040816328,
+              "25": 1791.6622246799734,
+              "26": 160.0,
+              "28": 1771.0680272108857,
+              "30": 1670.0102040816328,
+              "34": 60.0,
+              "35": 1670.0102040816328,
+              "38": 1771.0680272108862
+            },
+            "search_counts": {
+              "cache_hits": 198,
+              "calendar_events": 15432,
+              "calendar_terminal_events": 45193,
+              "explicit_world_slots": 1102248,
+              "filter_updates": 0,
+              "generated_messages": 646492,
+              "generated_reports": 505626,
+              "history_bytes": 0,
+              "inconsistent_anchors": 0,
+              "positive_evidence_corrections": 0,
+              "quadrature_branches": 648,
+              "radio_inconsistencies": 0,
+              "score_calls": 360,
+              "stale_measurements": 0,
+              "terminal_events": 29761,
+              "worker_rebuilds": 0
+            },
+            "snapshot_ms": 1890,
+            "uncalibrated_p90_ms": {
+              "0": 313.0,
+              "1": 1703.0408163265315,
+              "16": 193.0,
+              "22": 1671.0,
+              "23": 1825.4897959183695,
+              "24": 1703.0408163265315,
+              "25": 1819.4400024577508,
+              "26": 193.0,
+              "28": 1825.489795918369,
+              "30": 1703.0408163265315,
+              "34": 73.0,
+              "35": 1703.0408163265315,
+              "38": 1825.48979591837
+            }
+          }
+        ],
+        "definition": "BC1",
+        "exact_optimum": false,
+        "family": "MATURE_CALENDAR",
+        "fitted_artifacts": false,
+        "limitations": [
+          "four correlated quadrature atoms",
+          "stationary mean host",
+          "known-frontier only",
+          "report-anchored remote queue reconstruction",
+          "finite explicit horizon and fluid terminal approximation"
+        ]
+      },
+      "failure": "ForecastLimit: explicit_world_slots ceiling reached",
+      "implementation": "v5-BC1-public-law",
+      "partial_prefix": {
+        "holding_job_ms": 365759,
+        "mean_flow_ms": null,
+        "required_jobs": 40,
+        "restricted_mean_lower_bound_ms": 9143.975,
+        "status": "FAILED_INCOMPLETE_BASELINE",
+        "time_ms": 13800,
+        "unfinished": [
+          {
+            "age_ms": 12259,
+            "job_id": 1,
+            "release_ms": 1541,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 11410,
+            "job_id": 2,
+            "release_ms": 2390,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 8980,
+            "job_id": 3,
+            "release_ms": 4820,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 10076,
+            "job_id": 5,
+            "release_ms": 3724,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 11550,
+            "job_id": 6,
+            "release_ms": 2250,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 11155,
+            "job_id": 7,
+            "release_ms": 2645,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 9826,
+            "job_id": 8,
+            "release_ms": 3974,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 8898,
+            "job_id": 9,
+            "release_ms": 4902,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 11703,
+            "job_id": 10,
+            "release_ms": 2097,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 8802,
+            "job_id": 11,
+            "release_ms": 4998,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 11337,
+            "job_id": 12,
+            "release_ms": 2463,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 10698,
+            "job_id": 13,
+            "release_ms": 3102,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 11393,
+            "job_id": 14,
+            "release_ms": 2407,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 9586,
+            "job_id": 15,
+            "release_ms": 4214,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 9976,
+            "job_id": 17,
+            "release_ms": 3824,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 11901,
+            "job_id": 18,
+            "release_ms": 1899,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 9620,
+            "job_id": 19,
+            "release_ms": 4180,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 13669,
+            "job_id": 22,
+            "release_ms": 131,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 12438,
+            "job_id": 23,
+            "release_ms": 1362,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 13222,
+            "job_id": 24,
+            "release_ms": 578,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 12908,
+            "job_id": 25,
+            "release_ms": 892,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 10361,
+            "job_id": 27,
+            "release_ms": 3439,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 12090,
+            "job_id": 28,
+            "release_ms": 1710,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 8952,
+            "job_id": 29,
+            "release_ms": 4848,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 12689,
+            "job_id": 30,
+            "release_ms": 1111,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 9559,
+            "job_id": 31,
+            "release_ms": 4241,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 10403,
+            "job_id": 32,
+            "release_ms": 3397,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 9062,
+            "job_id": 33,
+            "release_ms": 4738,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 12732,
+            "job_id": 35,
+            "release_ms": 1068,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 9145,
+            "job_id": 36,
+            "release_ms": 4655,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 9137,
+            "job_id": 37,
+            "release_ms": 4663,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 12434,
+            "job_id": 38,
+            "release_ms": 1366,
+            "released": true,
+            "state": "device_input"
+          },
+          {
+            "age_ms": 9270,
+            "job_id": 39,
+            "release_ms": 4530,
+            "released": true,
+            "state": "device_input"
+          }
+        ]
+      },
+      "passed_execution": false
+    }
+  ],
+  "execution_contract": {
+    "branch_replays": 0,
+    "checkpoint_evaluations": 0,
+    "checkpoint_writes": 0,
+    "config_sha256": "39dc450fe0b959153d95dcbffd266910c1ad33535ea33125713d6a02dd2911fc",
+    "environment_reset_count": 0,
+    "gradient_updates": 0,
+    "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+    "physical_evaluation_count": 1,
+    "physical_evaluations": [
+      {
+        "policy": "MATURE_CALENDAR",
+        "purpose": "cost_probe",
+        "seed": 3819525115838345977
+      }
+    ],
+    "validation_evaluations": 0
+  },
+  "schema": "v5-one-public-law-trace-v1"
+}

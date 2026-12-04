@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "ACTIVE_V5_CONDITIONAL_GO_RESEARCH",
-  "stage": "V5_BASELINE_GENERATOR_AUTHORING_AFTER_TWO_CORRECTNESS_PASSES",
+  "status": "ACTIVE_V5_BASELINE_COST_RELIABILITY_REVIEW",
+  "stage": "V5_ONE_SHARED_PREFIX_IMPLEMENTATION_REPAIR_SOURCE_ONLY",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -29,23 +29,23 @@
     "resource_wait_hours_limit": 24
   },
   "usage": {
-    "experiment_runs": 153,
-    "cpu_seconds": 17.00139,
+    "experiment_runs": 154,
+    "cpu_seconds": 217.552374,
     "gpu_seconds": 0,
     "batches_generated": 3,
     "candidate_revisions": {
       "I0-A": 1,
       "B2-B2": 2
     },
-    "launch_count": 129,
-    "experiment_run_units": 153,
-    "peak_experiment_rss_bytes": 28237824,
-    "experiment_wall_seconds": 24.369366503320634,
+    "launch_count": 130,
+    "experiment_run_units": 154,
+    "peak_experiment_rss_bytes": 44957696,
+    "experiment_wall_seconds": 225.37014649622142,
     "failed_pre_runner_attempts": 1,
     "unmeasured_cpu_reservation_seconds": 69248,
-    "cpu_budget_accounted_seconds": 69266.85132399996,
+    "cpu_budget_accounted_seconds": 69467.40611199997,
     "cpu_measurement_caveat": "PREP actualCPU remains null;69248s is conservative single-host541s capacity envelope, replaces10s provisional; firstprobe0.056230s included, not double-charged",
-    "recorded_analysis_cpu_seconds": 1.9061640000000002,
+    "recorded_analysis_cpu_seconds": 1.909968,
     "cpu_budget_accounting_scope": "controlled experiment wait4 CPU plus69248s historical capacity envelope(notmeasured) minuscoveredfirstprobe plus explicitlytimedanalysisportions; otherread-only/editor/toolCPUunmetered/providerinferenceunobservable",
     "capacity_envelope_cpu_seconds": 69248
   },
@@ -219,7 +219,7 @@
     "history": "research/history/recovery_20261203",
     "batch3_authorized_only_if_existing_exhausted": true
   },
-  "accounting_extra_cpu_seconds": 1.9061640000000002,
+  "accounting_extra_cpu_seconds": 1.909968,
   "accounting_summary": {
     "registered_attempts": 128,
     "controlled_launches": 127,
@@ -510,7 +510,7 @@
       "confirmation": 16
     },
     "provided_seven_pdf_hashes_verified": true,
-    "current_new_units": 2,
+    "current_new_units": 3,
     "initial_sealed_reports": {
       "scientist_a": "970872f1bf3821445c73aefeaa2e9535f3d5efb0862475c35a0001478e5e9231",
       "scientist_b": "a6ff11cbbdf9563dcde8c7e51a13b74c0f9e61e548c289f5732eda153985e34c",
@@ -565,17 +565,49 @@
       "20261204T085924-ea2c7c86",
       "20261204T085950-f5083ae8"
     ],
-    "remaining_units": 47,
-    "remaining_nonreserved_units": 31,
+    "remaining_units": 46,
+    "remaining_nonreserved_units": 30,
     "correctness_status": "C1/C2 actual all assertions passed; new generators/rates/baselines not yet validated",
     "e1_exact_status": "INCONCLUSIVE/unimplemented/unapproved; independent theory4fb64ac8 confirms H400 sufficiency invalid for expected objective. Conditional pmin(H-25)>180 bound, product prior not fully frozen. No exact call.",
     "correctness_runtime_review": "c322bf50a0fbb0e5cacec9a2b0bef56ecfe50cca7042f4bbff55f3ff5eebac35 PASS onlyC1C2",
-    "model_study_amendment_sha256": "d6499ba8fffdf914191a914371c3a804db0d5fb2bdbbe06a7e32aa3dbcdeec6b"
+    "model_study_amendment_sha256": "d6499ba8fffdf914191a914371c3a804db0d5fb2bdbbe06a7e32aa3dbcdeec6b",
+    "p1_launch_approval": {
+      "units": 1,
+      "seed": 3819525115838345977,
+      "code": "f81f8052f182de8145c36e2362a5bd0ef1264eab1f3a06e6df3c55498e9c095e",
+      "A": "894eab399caf82b65bcb635870def1d492cbaa8d8e3cd0043cd1615d2f84aa64",
+      "B": "5f85f2d12cfc97ab1dbe9d333a438a2162c30b0862aa88634d7f247d8b9a4ebf",
+      "scope": "ONE COST DIAGNOSTIC, not E2 adequacy/performance; v1 GO void; v2 separately quantized causal late check"
+    },
+    "active_run": null,
+    "spent_or_reserved_units": 154,
+    "uncommitted_confirmation_reserved_units": 16,
+    "p1_result": "FAILED explicit_world_slots20,000,001 ceiling; no completed mean; no gain/novelty inference",
+    "timed_analysis_charges": [
+      {
+        "id": "P1_ANALYSIS_706fd1947278c0d5a0dfb35d5af50e0addeb8a218e429a4b7bfa965dbe8bdcc6",
+        "cpu_seconds": 0.003804,
+        "wall_seconds": 0.007253416,
+        "peak_rss_bytes": 14483456,
+        "scope": "raw-only JSON stats afterimports before metrics write; otheranalysis/provider unmetered",
+        "not_experiment_run_units": true
+      }
+    ],
+    "baseline_implementation_cost_repairs_limit": 1,
+    "baseline_implementation_cost_repairs_used": 1,
+    "prefix_repair_proposed_max_units": 3,
+    "prefix_repair_allocation": {
+      "analytic_reference_and_shared": 2,
+      "one_development_P1_retry": 1,
+      "from": "2repair+1contingency, nonreserved only",
+      "no_automatic_calls": true
+    },
+    "new_method_supplemental_rounds_used": 0
   },
   "active_agents": [
     "v5_shared_kernel_engineer",
     "v5_baseline_review_a",
     "v5_baseline_review_b"
   ],
-  "updated_at_utc": "2026-12-04T09:05:16.013047+00:00"
+  "updated_at_utc": "2026-12-04T09:49:46.594411+00:00"
 }
