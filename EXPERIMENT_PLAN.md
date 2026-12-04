@@ -37,3 +37,11 @@ B首次执行前修正：原instant receipt版本从未执行B；正时长source
 
 ## 恢复最终检查点（2026-12-04）
 24封存确认已完成，当前累计140/200，无活动/待运行配置。恢复目标达到限定研究候选，停止自动追加实验；剩60/原截止不重置。任何后续必须新冻结主张、强近邻/成本/失败判据与精确code/config审查，先执行SCALE-PLAN的零实验分析。
+
+
+## V5 P1 prefix retry and prospective E2 amendment (2026-12-04)
+Raw `20261204T101108-2313cd18` completed all40 required jobs: mean13710.2 synthetic ms, end29007ms; CPU66.153053s/wall66.595771s/RSS104820736B. 38 jobs stayed local and2 used edge3. This is one already-seen development cost diagnostic, not comparative gain or independent confirmation. The previous failed run remains preserved and its partial lower bound cannot be ranked against this completed mean. Controller cost dominated admissions: summed local creation-to-ready512846job-ms.
+
+Independent A/B adequacy review requires essential cheap ALL_LOCAL and AVG_QUEUE_EFT in addition to SEPARATE/MATURE_CALENDAR/ACTION_CONDITIONED_PREDICTOR_ZF. EPA1 prospectively reserves10 practical cells (5families×2 unopened exploration streams); at most10 matched hypothetical fixed5ms cells only after complete practical raw review and a separate conditional release. Fixed costs use fresh-state causal4+1ms stages and cannot rescue a failed practical net-benefit claim. Seeds stay closed until five-family source/design freeze and independent reviews. Each cell is1 physical call/1unit, failures included. No fitted model, training, new original algorithm or scale/confirmation gate has been approved.
+
+Budget now157/200,43remaining including16reserved confirmation; measured controlled CPU286.250966s. Historical69248s capacity envelope remains explicitly unmeasured. Latest separately timed raw-analysis CPU0.028388s is charged once; accounted total69536.133092s. Exact E2 execution gates remain CLOSED.

@@ -1,0 +1,15 @@
+{
+  "analytic_parent": "20261204T100446-fcacf6c4",
+  "budget_run_units": 1,
+  "command": [
+    "/luot/luotao/Offloading_TMC_Research/.venv/bin/python",
+    "scripts/run_experiment.py",
+    "configs/v5_study/P1_MATURE_CALENDAR_PREFIX_RETRY.json"
+  ],
+  "created_at": "2026-12-04T10:11:08.300163+00:00",
+  "cwd": "/luot/luotao/Offloading_TMC_Research",
+  "runner_pid": 184155,
+  "status": "LAUNCHED_NOT_YET_CONFIRMED",
+  "stdout_log": "/luot/luotao/Offloading_TMC_Research/logs/v5_P1_PREFIX_RETRY_20261204_runner.log",
+  "task": "ONE_P1_PREFIX_DEVELOPMENT_RETRY"
+}

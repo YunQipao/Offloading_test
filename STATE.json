@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "ACTIVE_V5_BASELINE_COST_RELIABILITY_REVIEW",
-  "stage": "V5_ONE_SHARED_PREFIX_IMPLEMENTATION_REPAIR_SOURCE_ONLY",
+  "status": "ACTIVE_V5_E2_PRESEED_SOURCE_REVIEW",
+  "stage": "V5_FULL_P1_RETRY_RAW_AND_BASELINE_ADEQUACY_REVIEW",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -29,23 +29,23 @@
     "resource_wait_hours_limit": 24
   },
   "usage": {
-    "experiment_runs": 154,
-    "cpu_seconds": 217.552374,
+    "experiment_runs": 157,
+    "cpu_seconds": 286.25096599999995,
     "gpu_seconds": 0,
     "batches_generated": 3,
     "candidate_revisions": {
       "I0-A": 1,
       "B2-B2": 2
     },
-    "launch_count": 130,
-    "experiment_run_units": 154,
-    "peak_experiment_rss_bytes": 44957696,
-    "experiment_wall_seconds": 225.37014649622142,
+    "launch_count": 132,
+    "experiment_run_units": 157,
+    "peak_experiment_rss_bytes": 104820736,
+    "experiment_wall_seconds": 294.58931490872055,
     "failed_pre_runner_attempts": 1,
     "unmeasured_cpu_reservation_seconds": 69248,
-    "cpu_budget_accounted_seconds": 69467.40611199997,
+    "cpu_budget_accounted_seconds": 69536.13309199997,
     "cpu_measurement_caveat": "PREP actualCPU remains null;69248s is conservative single-host541s capacity envelope, replaces10s provisional; firstprobe0.056230s included, not double-charged",
-    "recorded_analysis_cpu_seconds": 1.909968,
+    "recorded_analysis_cpu_seconds": 1.9383560000000002,
     "cpu_budget_accounting_scope": "controlled experiment wait4 CPU plus69248s historical capacity envelope(notmeasured) minuscoveredfirstprobe plus explicitlytimedanalysisportions; otherread-only/editor/toolCPUunmetered/providerinferenceunobservable",
     "capacity_envelope_cpu_seconds": 69248
   },
@@ -219,7 +219,7 @@
     "history": "research/history/recovery_20261203",
     "batch3_authorized_only_if_existing_exhausted": true
   },
-  "accounting_extra_cpu_seconds": 1.909968,
+  "accounting_extra_cpu_seconds": 1.9383560000000002,
   "accounting_summary": {
     "registered_attempts": 128,
     "controlled_launches": 127,
@@ -510,7 +510,7 @@
       "confirmation": 16
     },
     "provided_seven_pdf_hashes_verified": true,
-    "current_new_units": 3,
+    "current_new_units": 6,
     "initial_sealed_reports": {
       "scientist_a": "970872f1bf3821445c73aefeaa2e9535f3d5efb0862475c35a0001478e5e9231",
       "scientist_b": "a6ff11cbbdf9563dcde8c7e51a13b74c0f9e61e548c289f5732eda153985e34c",
@@ -565,8 +565,8 @@
       "20261204T085924-ea2c7c86",
       "20261204T085950-f5083ae8"
     ],
-    "remaining_units": 46,
-    "remaining_nonreserved_units": 30,
+    "remaining_units": 43,
+    "remaining_nonreserved_units": 27,
     "correctness_status": "C1/C2 actual all assertions passed; new generators/rates/baselines not yet validated",
     "e1_exact_status": "INCONCLUSIVE/unimplemented/unapproved; independent theory4fb64ac8 confirms H400 sufficiency invalid for expected objective. Conditional pmin(H-25)>180 bound, product prior not fully frozen. No exact call.",
     "correctness_runtime_review": "c322bf50a0fbb0e5cacec9a2b0bef56ecfe50cca7042f4bbff55f3ff5eebac35 PASS onlyC1C2",
@@ -580,7 +580,7 @@
       "scope": "ONE COST DIAGNOSTIC, not E2 adequacy/performance; v1 GO void; v2 separately quantized causal late check"
     },
     "active_run": null,
-    "spent_or_reserved_units": 154,
+    "spent_or_reserved_units": 157,
     "uncommitted_confirmation_reserved_units": 16,
     "p1_result": "FAILED explicit_world_slots20,000,001 ceiling; no completed mean; no gain/novelty inference",
     "timed_analysis_charges": [
@@ -590,6 +590,14 @@
         "wall_seconds": 0.007253416,
         "peak_rss_bytes": 14483456,
         "scope": "raw-only JSON stats afterimports before metrics write; otheranalysis/provider unmetered",
+        "not_experiment_run_units": true
+      },
+      {
+        "id": "P1_RETRY_ANALYSIS_359fa8ede709ec00738e49d8da8bb311987dab5cda5ca408f7562e58dfe8562b",
+        "cpu_seconds": 0.028388000000000007,
+        "peak_rss_bytes": 41664512,
+        "scope": "one raw-only stdlib process; RUSAGE_SELF CPU delta and monotonic wall after imports through metrics assembly before output serialization; RSS process lifetime high water; startup/imports and writing/provider CPU unmetered; no child wait4",
+        "wall_seconds": 0.031379042,
         "not_experiment_run_units": true
       }
     ],
@@ -602,12 +610,43 @@
       "from": "2repair+1contingency, nonreserved only",
       "no_automatic_calls": true
     },
-    "new_method_supplemental_rounds_used": 0
+    "new_method_supplemental_rounds_used": 0,
+    "analytic_launch_scope": {
+      "units": 2,
+      "physical_evaluations": 0,
+      "analytic_implementations": [
+        "FROZEN_REFERENCE",
+        "SHARED_PREFIX"
+      ],
+      "A": "cc4707e84d003f728e4f4bd1e263c22ca936cc272fe2bd6bf8e32c423dc9959b",
+      "B": "6b0bb6455c1ea335aa5db14328ca78329839aad6b4d38e928d68935bd15c6d9c",
+      "retry_still_held": true
+    },
+    "analytic_completed_run": "20261204T100446-fcacf6c4",
+    "pending_registry_import_units": 0,
+    "analytic_equivalence_status": "PASS one artificial public function input; raw20261204T100446-fcacf6c4 twoanalyticimpls zero physical, not general or population evidence",
+    "prefix_retry_launch_scope": {
+      "units": 1,
+      "seed": 3819525115838345977,
+      "reviews": {
+        "prefix_equivalence_runtime_review_a.md": "dbc56143e91ea4b00b7f0a4d89eaf12baf9ba0c64e2be05b6c3d6155d4306243",
+        "prefix_equivalence_runtime_review_b.md": "acd1f129e57df6cb0656ff4d66ae4d84553a949c9d64fd7d53a0dabab46838c5"
+      },
+      "analytic_parent": "20261204T100446-fcacf6c4",
+      "same_seed_development_not_confirmation": true,
+      "only_one_retry": true
+    },
+    "prefix_retry_status": "COMPLETE40/40 development cost diagnostic, no comparative performance claim; independent reviews require cheap baselines",
+    "e2_status": "PRESEED SOURCE/DESIGN REVIEW: five frozen control families, practical10 then conditional fixed10; no seeds opened or target authorized",
+    "e2_amendment_sha256": "5e52d24799cab3d55a0d4270f6afdc683717fdf5ff1609fa7596192e2af80cb4",
+    "e2_cheap_contract_sha256": "6df7af545d7b09d915350b755cc90364bd2f15e17b7bcd680b1940e40c1d9ba6"
   },
   "active_agents": [
     "v5_shared_kernel_engineer",
     "v5_baseline_review_a",
     "v5_baseline_review_b"
   ],
-  "updated_at_utc": "2026-12-04T09:49:46.594411+00:00"
+  "updated_at_utc": "2026-12-04T10:18:12.019902+00:00",
+  "phase": "V5 representative joint-model five-controller comparison source/design gate",
+  "next_action": "Freeze cheap/E2/timing source and obtain independent preseed A/B; only then resolve existing exploration seeds, exact config gate. No confirmation or launch now."
 }
