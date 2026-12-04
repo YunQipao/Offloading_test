@@ -44,3 +44,17 @@ recovery_policy:
   reassess_existing_candidates: 19
   exploration_shortlist: [2, 4]
   reset_budgets: false
+
+v3_phase:
+  inherited_checkpoint: aa7d854c35b2901457b457f2f51410110cf706c4
+  research_topic: B2-B2_computation_unlocking_reliable_input_CPU_joint_scheduling
+  frozen_rollout_revision: 2/2
+  first_method_batch: {max_candidates: 8, max_tested: 3}
+  second_method_batch: {conditional: true, max_candidates: 4, max_tested: 2}
+  third_method_batch: forbidden
+  substantive_revisions_per_new_method: 1
+  final_max_methods: 2
+  confirmation_reserved_units: 16
+  inherited_charged_units: 140
+  no_budget_reset: true
+  publication: private_only_new_scope_requires_explicit_authorization

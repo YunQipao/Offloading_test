@@ -1,0 +1,28 @@
+{
+  "actual_environments": 0,
+  "ast_parse_only": true,
+  "author_not_approval": true,
+  "base_sha256": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+  "cpu_scope": "this preparation process only; excludes tool/shell/LLM overhead; no experimental work",
+  "executor_call_sites": 1,
+  "frozen_confirmation_sha256": "fc12d68b17635e219dfa20e4141de8e9e8f9ce8247d643f0691c423376463038",
+  "functions_and_classes": [
+    "integer_list",
+    "unique_object",
+    "validate",
+    "rational",
+    "new_stats",
+    "WorkMeter",
+    "Planner",
+    "resource_evidence",
+    "physical_metrics",
+    "main"
+  ],
+  "new_source_sha256": "a0798144648b86b22d300578076a651f3c0cd7fef9d927c28f8fa54af35969fc",
+  "old_source_unchanged": true,
+  "static_cpu_seconds": 0.010852,
+  "target_compiles": 0,
+  "target_imports_executed": 0,
+  "target_model_calls": 0,
+  "target_tests": 0
+}

@@ -1,0 +1,33 @@
+{
+  "author_only_not_approval": true,
+  "data_files": [],
+  "data_version": "none",
+  "files": {
+    "code_manifest.json": "003dbf5d458a5a6323312dfe548a62fe135dc644ff45cd2b80b76cadc1419ab9",
+    "config_manifest.json": "0ce17fdcb95c820350677f392fb8c38b81fc7d751453e1743c6f75eb5e0ef503",
+    "configs/C1-DENSE-1-calendar_individual_completion.json": "f43e42d23941a66f7c4bcefdb0b04022eddf85e091077e316aec2da6c4b46a29",
+    "configs/C1-DENSE-1-queue_expected_sum_lists.json": "caa7b5aaf87d3cc13a7b47bbb2233dcc586264960a6a92431b3e524aa0a6dd32",
+    "configs/C2-DENSE-2-calendar_individual_completion.json": "95f88ef46cc86bee6ed9c793c3b405937a36c6e7b7506e34934b62d26d2b9a20",
+    "configs/C2-DENSE-2-queue_expected_sum_lists.json": "a006b3f1e75dcdfb6f69d73d3410546da27c4fe28a298a27f4048ddc2754ba0e",
+    "configs/C3-GAP-1-calendar_individual_completion.json": "e7c3a017c366a5f2f295b3bb7b18ed40e67ce9395309e41ce036116560591060",
+    "configs/C3-GAP-1-queue_expected_sum_lists.json": "6585fa5be0887c2cf5329e7c28808b86ad12ffb333caec9d559a851a95052cf1",
+    "configs/C4-NOLOSS-calendar_individual_completion.json": "7ae4822590d8f95560bc78482b2f5568c36b06ca0bd6fa78df21ee789406c97e",
+    "configs/C4-NOLOSS-queue_expected_sum_lists.json": "dfe593cf15f087c25b3e4d994fd42decc402da929592317532fb3bdbda81d126",
+    "handoff.md": "40970761027a923bc5d4c4f36daa5f50c4c05860172661d56726ec1a8d5c1895",
+    "implementation_fixes.md": "907ea57da35c6588a8696570533dd7d756add4478886f3a0c1144abb4663ee4e",
+    "paper_fixtures.md": "53c973217dea4f7957dc0a655e7ef9bab46e52f140a3f1b836960e4744ed5477",
+    "prepare_static.py": "90f2f47bcc697232ce7ab3f265d492f9e039b7b2326ca27c652166dfc041eee9",
+    "prototypes/recovery_b_rev2.py": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+    "prototypes/v3_mature_baselines.py": "a0798144648b86b22d300578076a651f3c0cd7fef9d927c28f8fa54af35969fc",
+    "spec.md": "e883c528d37caba5c7bce01956a729e4d1c7014b7ffc0e8f050accd170160aaf",
+    "static_audit.json": "1e5d9af2ae5efbeabafc6212f22ed632d2a726f32f94acd0bd37dfd5d023692b"
+  },
+  "read_only_provenance": {
+    "outputs/Offloading_TMC_Research/AGENTS.md": "0d99bd5f3ed32e2ab00d1eb3cee9113c15414469c91370c2fcfa5072f8b8937c",
+    "outputs/Offloading_TMC_Research/prototypes/recovery_b_confirmation.py": "fc12d68b17635e219dfa20e4141de8e9e8f9ce8247d643f0691c423376463038",
+    "outputs/Offloading_TMC_Research/prototypes/recovery_b_rev2.py": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+    "outputs/Offloading_TMC_Research/scripts/run_experiment.py": "b85e4fc66718b7906f7b92db6a9da07ec576afbd91cf1e44e576584726852a85",
+    "work/v3/baseline_prereg.md": "7d802a460d6e82bdd7ecc78835a6169eaa12cf79b09a449263482d108ed29ac0"
+  },
+  "target_execution_count": 0
+}

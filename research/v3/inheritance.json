@@ -1,0 +1,200 @@
+{
+  "checkpoint": "aa7d854c35b2901457b457f2f51410110cf706c4",
+  "verified_at_utc": "2026-12-04T03:22:08.606062+00:00",
+  "accounting": {
+    "registered_attempts": 117,
+    "controlled_launches": 116,
+    "experiment_run_units": 140,
+    "measured_cpu_seconds": 15.384253,
+    "capacity_envelope_cpu_seconds": 69248,
+    "accounted_cpu_seconds": 69265.21849499996,
+    "extra_recorded_analysis_cpu_seconds": 1.8904720000000002,
+    "unknown_actual_cpu_ids": [
+      "PREP-0001-missing-runner"
+    ],
+    "unreconciled_unknown_cpu_ids": [],
+    "covered_measured_runs": {
+      "20261203T131615-542c2a10": "PREP-0001-missing-runner"
+    },
+    "unreconciled_started": []
+  },
+  "original_start": "2026-12-03T13:07:16Z",
+  "original_deadline": "2026-12-06T13:07:16Z",
+  "seconds_until_deadline": 207907.393938,
+  "frozen_hashes": {
+    "base": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+    "simple": "4e069a493c49be92bcdb8ead55615ff6c901edcd67099ef83573cd980f4138d8",
+    "confirmation": "fc12d68b17635e219dfa20e4141de8e9e8f9ce8247d643f0691c423376463038"
+  },
+  "C1_C4_raw_reverified": [
+    {
+      "run_id": "20261203T155656-a35275cd",
+      "case": "C1-DENSE-1",
+      "policy": "causal_reference",
+      "prior": 22.0,
+      "actual": 22
+    },
+    {
+      "run_id": "20261203T155656-93ef340e",
+      "case": "C1-DENSE-1",
+      "policy": "causal_two_step",
+      "prior": 22.0,
+      "actual": 22
+    },
+    {
+      "run_id": "20261203T155657-0b34c141",
+      "case": "C1-DENSE-1",
+      "policy": "criticality_recovery",
+      "prior": 22.0,
+      "actual": 22
+    },
+    {
+      "run_id": "20261203T155657-e4f6a6a2",
+      "case": "C1-DENSE-1",
+      "policy": "expected_remaining_cpu_srpt",
+      "prior": 24.0,
+      "actual": 26
+    },
+    {
+      "run_id": "20261203T155657-947086a8",
+      "case": "C1-DENSE-1",
+      "policy": "expected_remaining_total_work",
+      "prior": 24.0,
+      "actual": 26
+    },
+    {
+      "run_id": "20261203T155658-9ee183f0",
+      "case": "C1-DENSE-1",
+      "policy": "last_block_first",
+      "prior": 22.0,
+      "actual": 22
+    },
+    {
+      "run_id": "20261203T155658-352add5f",
+      "case": "C2-DENSE-2",
+      "policy": "causal_reference",
+      "prior": 28.5,
+      "actual": 32
+    },
+    {
+      "run_id": "20261203T155659-62728f22",
+      "case": "C2-DENSE-2",
+      "policy": "causal_two_step",
+      "prior": 30.5,
+      "actual": 29
+    },
+    {
+      "run_id": "20261203T155659-f3a0c8e6",
+      "case": "C2-DENSE-2",
+      "policy": "criticality_recovery",
+      "prior": 32.0,
+      "actual": 36
+    },
+    {
+      "run_id": "20261203T155659-cba5713a",
+      "case": "C2-DENSE-2",
+      "policy": "expected_remaining_cpu_srpt",
+      "prior": 31.0,
+      "actual": 34
+    },
+    {
+      "run_id": "20261203T155700-48cc561f",
+      "case": "C2-DENSE-2",
+      "policy": "expected_remaining_total_work",
+      "prior": 30.0,
+      "actual": 32
+    },
+    {
+      "run_id": "20261203T155700-0aa6d81a",
+      "case": "C2-DENSE-2",
+      "policy": "last_block_first",
+      "prior": 32.0,
+      "actual": 36
+    },
+    {
+      "run_id": "20261203T155701-35c35cec",
+      "case": "C3-GAP-1",
+      "policy": "causal_reference",
+      "prior": 18.5,
+      "actual": 19
+    },
+    {
+      "run_id": "20261203T155701-31c0dd29",
+      "case": "C3-GAP-1",
+      "policy": "causal_two_step",
+      "prior": 20.5,
+      "actual": 23
+    },
+    {
+      "run_id": "20261203T155702-36835a44",
+      "case": "C3-GAP-1",
+      "policy": "criticality_recovery",
+      "prior": 24.0,
+      "actual": 29
+    },
+    {
+      "run_id": "20261203T155702-994cfd29",
+      "case": "C3-GAP-1",
+      "policy": "expected_remaining_cpu_srpt",
+      "prior": 24.0,
+      "actual": 31
+    },
+    {
+      "run_id": "20261203T155702-5a270b7d",
+      "case": "C3-GAP-1",
+      "policy": "expected_remaining_total_work",
+      "prior": 24.0,
+      "actual": 31
+    },
+    {
+      "run_id": "20261203T155703-6f1ce9a3",
+      "case": "C3-GAP-1",
+      "policy": "last_block_first",
+      "prior": 24.0,
+      "actual": 29
+    },
+    {
+      "run_id": "20261203T155703-07873d54",
+      "case": "C4-NOLOSS",
+      "policy": "causal_reference",
+      "prior": 15.0,
+      "actual": 15
+    },
+    {
+      "run_id": "20261203T155704-c9050f3a",
+      "case": "C4-NOLOSS",
+      "policy": "causal_two_step",
+      "prior": 15.0,
+      "actual": 15
+    },
+    {
+      "run_id": "20261203T155704-a59b65a9",
+      "case": "C4-NOLOSS",
+      "policy": "criticality_recovery",
+      "prior": 20.0,
+      "actual": 20
+    },
+    {
+      "run_id": "20261203T155704-a1cf7322",
+      "case": "C4-NOLOSS",
+      "policy": "expected_remaining_cpu_srpt",
+      "prior": 15.0,
+      "actual": 15
+    },
+    {
+      "run_id": "20261203T155705-4919f4e3",
+      "case": "C4-NOLOSS",
+      "policy": "expected_remaining_total_work",
+      "prior": 15.0,
+      "actual": 15
+    },
+    {
+      "run_id": "20261203T155705-8a937ef3",
+      "case": "C4-NOLOSS",
+      "policy": "last_block_first",
+      "prior": 20.0,
+      "actual": 20
+    }
+  ],
+  "new_experiments": 0
+}

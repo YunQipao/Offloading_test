@@ -1,0 +1,34 @@
+{
+  "configs/v3_mature_baselines/C1-DENSE-1-calendar_individual_completion.json": {
+    "sha256": "77dfb25aac59f4f33df8c0700eab512fb258f771d34f73817ca7c17a3bdceba6",
+    "gate_hash": "b9ece03d4ab261e0ce738a73fe37484c0deb70a4a141b48bdfc7785d3ad02219"
+  },
+  "configs/v3_mature_baselines/C1-DENSE-1-queue_expected_sum_lists.json": {
+    "sha256": "fb8caf38543c5ab3dcf4f86fec027412c719b330568e0fd1dd8e01b98bce75b9",
+    "gate_hash": "cefd902b466b036ccba2d4edbd95548c456b3b36717e5b700bd0c5153e6de8b7"
+  },
+  "configs/v3_mature_baselines/C2-DENSE-2-calendar_individual_completion.json": {
+    "sha256": "19032daf9118da08611ae10f2cbcbce7a7e51d36533aee888290572066f25b69",
+    "gate_hash": "0f60aec085522b7692bfc2e755bf1427783b6d20a79afeb05bf0a1fcd827ef7e"
+  },
+  "configs/v3_mature_baselines/C2-DENSE-2-queue_expected_sum_lists.json": {
+    "sha256": "92ec279a974a70eb1a90873b01fe1fc788b406e1be6a68b9dcacc4f24c7bae5d",
+    "gate_hash": "b1a6fe37346bd9ffcabff62aa528eec330c9ff577586db294d400dca0be8d681"
+  },
+  "configs/v3_mature_baselines/C3-GAP-1-calendar_individual_completion.json": {
+    "sha256": "a19acd1a5c074970d76935107d3766951fbddc9b26bceb71dd9402212f4de0ec",
+    "gate_hash": "934ec8b19ab7d7874edd94c7fe19c4c0ce9ac2d429d740374454d84118419a59"
+  },
+  "configs/v3_mature_baselines/C3-GAP-1-queue_expected_sum_lists.json": {
+    "sha256": "12149609f96c83b022597b9992601aa7beec7e7b3824a1910ecf0df737857ba1",
+    "gate_hash": "dae4a230c6c41db58986f8bffa2dc6cc4b8f94f81f57842c4c816f1b21bd51af"
+  },
+  "configs/v3_mature_baselines/C4-NOLOSS-calendar_individual_completion.json": {
+    "sha256": "ac363ecbd0fa6104b458314a2320326d3842d5d8552713c765cc0b2166b8683a",
+    "gate_hash": "7e5ac6e6e16bade8af3db1bad784289f35a1e0f08f6469973a07028bb6504bf5"
+  },
+  "configs/v3_mature_baselines/C4-NOLOSS-queue_expected_sum_lists.json": {
+    "sha256": "44fa7d34c604c3009d70bfb32ca998c26f2ec9d348e8f430fdfda1f2f4fbc90f",
+    "gate_hash": "daa9bb06d8a53e685d0a43897f38ff48adba91a3d80bbd0005a20d35a1a314be"
+  }
+}

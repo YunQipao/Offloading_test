@@ -1,0 +1,10 @@
+{
+  "sealed_before_new_method_designs_utc": "2026-12-04T03:31:55.784999+00:00",
+  "sha256": "e7fc09282ed42f7c2d2365078013de39a02d7b0221af6192672d99a969d66d75",
+  "case_count": 4,
+  "reserved_units": 16,
+  "distribution": "two two-stage workflows,6packets,CPU1..4,dense or gap calendar,0..2initial losses,ACK2or4",
+  "status": "SEALED_NOT_FOR_METHOD_DESIGN",
+  "private_seal_path": "work/v3/sealed_confirmation/conditions.json",
+  "no_performance_query": true
+}

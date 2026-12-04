@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "project": "Offloading_TMC_Research",
+  "status": "RECOVERY_COMPLETE_GO_RESEARCH_SCOPED",
+  "stage": "GATE2_CONDITIONAL_CANDIDATE_RETAINED",
+  "started_at_utc": "2026-12-03T13:07:16Z",
+  "deadline_utc": "2026-12-06T13:07:16Z",
+  "timezone": "Asia/Shanghai",
+  "working_root": "/Users/palma/Documents/Codex/2026-12-03/agent-ieee-tmc-computation-offloading-task/outputs/Offloading_TMC_Research",
+  "requested_local_root": "/Users/palma/Offloading/Offloading_TMC_Research",
+  "remote_root": "/luot/luotao/Offloading_TMC_Research",
+  "budgets": {
+    "wall_hours_limit": 72,
+    "cpu_core_hours_limit": 96,
+    "gpu_hours_limit": 0,
+    "experiment_runs_limit": 200,
+    "batches_limit": 3,
+    "candidates_per_batch": [
+      8,
+      12
+    ],
+    "max_minimal_validation_per_batch": 3,
+    "revisions_per_idea_limit": 2,
+    "concurrent_subagents_limit": 4,
+    "actual_total_agent_slots": 4,
+    "concurrent_primary_experiments_limit": 2,
+    "logical_cpu_limit": 8,
+    "memory_gib_limit": 16,
+    "resource_wait_hours_limit": 24
+  },
+  "usage": {
+    "experiment_runs": 140,
+    "cpu_seconds": 15.384253,
+    "gpu_seconds": 0,
+    "batches_generated": 2,
+    "candidate_revisions": {
+      "I0-A": 1,
+      "B2-B2": 2
+    },
+    "launch_count": 116,
+    "experiment_run_units": 140,
+    "peak_experiment_rss_bytes": 28237824,
+    "experiment_wall_seconds": 21.994424728676677,
+    "failed_pre_runner_attempts": 1,
+    "unmeasured_cpu_reservation_seconds": 69248,
+    "cpu_budget_accounted_seconds": 69265.21849499996,
+    "cpu_measurement_caveat": "PREP actualCPU remains null;69248s is conservative single-host541s capacity envelope, replaces10s provisional; firstprobe0.056230s included, not double-charged",
+    "recorded_analysis_cpu_seconds": 1.8904720000000002,
+    "cpu_budget_accounting_scope": "controlled experiment wait4 CPU plus69248s historical capacity envelope(notmeasured) minuscoveredfirstprobe plus explicitlytimedanalysisportions; otherread-only/editor/toolCPUunmetered/providerinferenceunobservable",
+    "capacity_envelope_cpu_seconds": 69248
+  },
+  "experiments_allowed": false,
+  "gates": {
+    "literature_review": "2 batches independently screened;30 core sources with read tiers",
+    "problem_validation": "ConditionalE1 coupled ordering supported; realpopulation unverified; Aonlineage/mechanism claim remainsREVISE/INCONCLUSIVE",
+    "simulator_review": "GO limited C01 raw24 evaluations; broader coverage INCONCLUSIVE",
+    "baseline_review": "Fourfirsttier simple challengers+causalref, no officialfullpaper reproduction",
+    "correctness_C01": "GO: runtime passed and independently raw-verified",
+    "novelty": "IndependentA narrowGO-RESEARCH, broadclaimsREVISE; originalitynotcertified",
+    "scale": "CLOSED",
+    "submission": "CLOSED",
+    "I0-A_E1": "GO-EXPLORE exact12 A; known-batch subproblem only",
+    "B2-B2_E1": "GO-EXPLORE exact12 physical-timing subset only; singleton degeneration disclosed",
+    "I0_A": "GO-EXPLORE next online E2 proposal; noGate2",
+    "B2_B2": "REVISE currentone_step; rev2 proposal pending, not approved",
+    "A_online_source": "GO-EXPLORE exact49306ff; first8 required, not Gate2",
+    "A_online_results": "REVISE/INCONCLUSIVE: H nonharm fails; D/N bindings/completionsidentical; noGate2",
+    "B2_B2_rev2": "GO-EXPLORE source d0ab6493 finalrevision2/2; frozen12E1diagnostic, notGate2",
+    "A_matched_control": "one narrow feedback-dependent CPU-flow effect, oldH failurestands, REVISE/INCONCLUSIVE",
+    "B2_B2_rev2_results": "passesE1prekill; GO-EXPLORE essentialSRPT/simpletotalworkchallenge, notGate2",
+    "B_strong_simple": "D1tie15.5,N0tie10; retainedD2candidate24vsbest27; GO-EXPLORE only",
+    "B_confirmation": "literalboundedpreregister criterionpasses, all-foursimpledense superiority notconfirmed; C2 priorregression retained",
+    "final_value_A": "GO-RESEARCH_SCOPED",
+    "theory": "IndependentclassicJensen/own-tailpolicyimprovement verified; no newtheorem",
+    "final_reliability_B": "GO-RESEARCH_SCOPED; no invalidatingraw/source defect"
+  },
+  "agents": [
+    {
+      "task": "literature_lifecycle",
+      "status": "completed",
+      "report": "research/literature_lifecycle.md"
+    },
+    {
+      "task": "literature_mobility",
+      "status": "completed",
+      "report": "research/literature_mobility.md"
+    },
+    {
+      "task": "tmc_audit",
+      "status": "completed",
+      "report": "research/tmc_audit.md"
+    },
+    {
+      "task": "review_inherited",
+      "status": "completed",
+      "report": "reviews/inherited_a.md"
+    },
+    {
+      "task": "review_infra_b",
+      "status": "completed",
+      "report": "reviews/infrastructure_b.md"
+    },
+    {
+      "task": "model_design",
+      "status": "completed",
+      "report": "research/model_and_prereg.md"
+    },
+    {
+      "task": "experiment_engineer",
+      "status": "completed",
+      "report": "agents/engineer_handoff.md"
+    },
+    {
+      "task": "science_batch2a",
+      "status": "completed",
+      "report": "research/ideas_batch2a.md"
+    },
+    {
+      "task": "science_batch2b",
+      "status": "completed",
+      "report": "research/ideas_batch2b.md"
+    },
+    {
+      "task": "review_batch2_a",
+      "status": "completed",
+      "report": "reviews/batch2_a.md"
+    },
+    {
+      "task": "result_analyst",
+      "status": "completed",
+      "report": "research/result_analysis.md"
+    },
+    {
+      "task": "final_reliability_b",
+      "status": "completed",
+      "report": "reviews/final_reliability_b.md"
+    },
+    {
+      "task": "recovery_final_value_a",
+      "status": "completed",
+      "report": "reviews/recovery_final_value_a.md"
+    },
+    {
+      "task": "recovery_final_reliability_b",
+      "status": "completed",
+      "report": "reviews/recovery_final_reliability_b.md"
+    },
+    {
+      "task": "planned_window_context",
+      "status": "completed",
+      "report": "research/PLANNED_WINDOW_CONTEXT.md"
+    }
+  ],
+  "remote_used_for_experiments": true,
+  "github_visibility": "public",
+  "github_push_permitted": true,
+  "resume_next": [
+    "Read DASHBOARD/REASSESSMENT/FINDING and both final scoped reviews before any new work",
+    "Do zero-unit structural/exchange analysis of C3 gap scheduling and C2 prior regression; nearest calendar-aware comparator mapping first",
+    "B2-B2 revision2/2 exhausted: analyze/verify frozenmethod only; no newtail/horizon/repair renamed as newmethod",
+    "Any further experiment needs new preregisteredclaim+exactsource/config+independentreview under original60remainingunits anddeadline; no automaticrandomgrid",
+    "Do not restart batchgeneration/re-runvalidC01; do not treat scopedGate2 as scale/submissionGO"
+  ],
+  "continuation_guarantee": false,
+  "infrastructure_validation": "GO v3 for reviewed nonforking stdlib synthetic tasks only; four v3 regression probes verified",
+  "candidate_count": 16,
+  "inherited_decisions": {
+    "I0-A": "REVISE, pending narrowed evidence",
+    "I0-B": "NO-GO broad innovation; narrow variants INCONCLUSIVE",
+    "I0-C": "REVISE, pending narrowed evidence"
+  },
+  "worktree_tool_status": "created and registered; source commit1d76df7",
+  "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research",
+  "approved_config_hashes": [],
+  "agents_active": [],
+  "batch2_status": "Historicaloriginalscreening8/8 withoutGO; recovery B2-B2 revision2 nowconditionalGO-RESEARCH; no batch3",
+  "approved_code_hashes": [],
+  "last_run_id": "20261203T155705-8a937ef3",
+  "last_run_status": "SUCCEEDED",
+  "stopped_at_utc": "2026-12-03T16:19:49.030759+00:00",
+  "elapsed_wall_seconds": 11553.030759,
+  "stop_reason": "Latest recovery objective reached: scoped B2-B2 rev2 merits deeper research after independent confirmation and two fresh reviews; not a paper contribution certificate. No more experiments automatically.",
+  "scientific_mainlines_approved": 1,
+  "submission_ready": false,
+  "implementation_worktree_status": "ARCHIVED and registered; implementation commits preserved in main and recoverable archive",
+  "cpu_reconciliation_approved": true,
+  "archive_consistency_review": "CLOSED by fresh final Reviewer B; caveats retained",
+  "last_verified_at_utc": "2026-12-03T16:19:49.030759+00:00",
+  "delivery_prepared_at_utc": "2026-12-03T16:26:21.476973+00:00",
+  "total_session_wall_seconds_at_archive": 3412.621384,
+  "active_experiment_tasks": 0,
+  "github_publication_authorization": {
+    "repository": "YunQipao/Offloading_test",
+    "visibility": "public",
+    "explicit_user_confirmation": "确认将项目推送到github",
+    "recorded_at_utc": "2026-12-03T14:10:18.190478+00:00"
+  },
+  "execution_hold": true,
+  "recovery_authorization": {
+    "at_utc": "2026-12-03T14:33:18.022482+00:00",
+    "prior_status": "STOPPED_NO_RELIABLE_NOVELTY_AFTER_TWO_BATCHES",
+    "scope": "User explicitly authorizes recalibrated Gate1/2/3 and E1/E2 exploration of existing19 candidates; original deadline/CPU/run limits unchanged",
+    "history": "research/history/recovery_20261203",
+    "batch3_authorized_only_if_existing_exhausted": true
+  },
+  "accounting_extra_cpu_seconds": 1.8904720000000002,
+  "accounting_summary": {
+    "registered_attempts": 117,
+    "controlled_launches": 116,
+    "experiment_run_units": 140,
+    "measured_cpu_seconds": 15.384253,
+    "capacity_envelope_cpu_seconds": 69248,
+    "accounted_cpu_seconds": 69265.21849499996,
+    "extra_recorded_analysis_cpu_seconds": 1.8904720000000002,
+    "unknown_actual_cpu_ids": [
+      "PREP-0001-missing-runner"
+    ],
+    "unreconciled_unknown_cpu_ids": [],
+    "covered_measured_runs": {
+      "20261203T131615-542c2a10": "PREP-0001-missing-runner"
+    },
+    "unreconciled_started": []
+  },
+  "accounting_policy": "per-ID BUDGET_RECONCILIATIONS; measured vs charged separate, firstprobe covered once",
+  "exploration_shortlist": [
+    {
+      "idea": "I0-A",
+      "revision": 1,
+      "gate": "GO-EXPLORE",
+      "scope": "fixed submitted-batch E1 subproblem first; full asynchronous interval-state untested"
+    },
+    {
+      "idea": "B2-B2",
+      "revision": 1,
+      "gate": "GO-EXPLORE",
+      "scope": "causal reliable-input E1; hidden loss branch not revealed"
+    },
+    {
+      "idea": "B2-B3",
+      "gate": "GO-EXPLORE_CANDIDATE",
+      "scope": "third optional E1; not yet run"
+    },
+    {
+      "idea": "I0-C",
+      "gate": "REVISE",
+      "scope": "candidate not denied by lack of real data"
+    }
+  ],
+  "pending_configs": [],
+  "current_stop_reason": "Recovery checkpoint completed; transition to claim-driven structural analysis, empirical gates held",
+  "unmetered_analysis_scopes": [
+    "Brev2 read-onlyaudit scripts; editor/tool/shell overheadnotfullyretained; providerinferenceunobservable"
+  ],
+  "historical_stop": {
+    "status": "STOPPED_NO_RELIABLE_NOVELTY_AFTER_TWO_BATCHES",
+    "stopped_at_utc": "2026-12-03T13:52:32.671874+00:00",
+    "stop_reason": "Two independently screened batches produced no defensible original TMC research mainline; L4 only reproduced known lifecycle accounting; do not generate third batch or scale without new problem evidence.",
+    "elapsed_wall_seconds": 2716.671874,
+    "batch2_status": "COMPLETE:8 independently screened,0 GO for validation/mainline/submission",
+    "history_directory": "research/history/recovery_20261203"
+  },
+  "budget_remaining": {
+    "experiment_run_units": 60,
+    "cpu_core_hours": 76.75966152916668,
+    "wall_seconds": 247646.969241,
+    "gpu_hours": 0
+  },
+  "current_local_date": "2026-12-04T00:05:28.750089+08:00",
+  "research_candidate": {
+    "idea_id": "B2-B2",
+    "revision": 2,
+    "decision": "GO-RESEARCH_SCOPED",
+    "current_evidence_novelty": 2,
+    "potential_novelty": 3,
+    "novelty_score_scope": "retained independentGate1 score, no automatic upgrade from performance",
+    "scope": "reliable input-object ordering and fixed downstream CPU contention under delayed sender information, known send calendar and exact finite prior",
+    "broad_necessity": "REVISE",
+    "net_deployment_gain": "INCONCLUSIVE",
+    "scale": "CLOSED",
+    "submission": "CLOSED"
+  },
+  "inherited_decisions_current": {
+    "I0-A": "REVISE/INCONCLUSIVE aftervalidE1/E2 andmatchedcontrol; noGate2",
+    "I0-B": "broadreuseNO-GO, narrowvariantsINCONCLUSIVE",
+    "I0-C": "REVISE retained, notfailedbylackoflaunch"
+  },
+  "candidate_count_including_inherited": 19,
+  "recovery_checkpoint_at_utc": "2026-12-03T16:19:49.030759+00:00",
+  "recovery_checkpoint_local": "2026-12-04T00:19:49.030759+08:00",
+  "github_recovery_branch": "research/recalibrated-exploration",
+  "disk_observations": {
+    "local_project_kib_before_delivery_manifest": 93300,
+    "remote_project_kib_before_final_docs_sync": 141500,
+    "scope": "du snapshot includes eachhostmetadata/venv/archive differences, not experimental raw disk totals",
+    "recorded_at_utc": "2026-12-03T16:22:59.877296+00:00"
+  },
+  "elapsed_at_delivery_seconds": 11743.877451,
+  "github_recovery_push_status": "PUSHED_AND_REMOTE_VERIFIED",
+  "github_recovery_push_requires_explicit_new_scope_confirmation": false,
+  "github_recovery_push_block": {
+    "at_utc": "2026-12-03T16:26:21.476973+00:00",
+    "action": "git push -u origin research/recalibrated-exploration",
+    "executed": false,
+    "source": "automatic approval review",
+    "reason": "Prior project backup authorization was judged insufficiently explicit for public disclosure of newly recovered unpublished research. Do not bypass or retry without explicit scope confirmation.",
+    "independent_git_configuration_observation": "Artifact checkout has no origin remote; no remote was added or changed."
+  },
+  "github_recovery_publication_authorization": {
+    "at_utc": "2026-12-04T01:51:28.610045+00:00",
+    "user_confirmation": "授权推送到GitHub",
+    "scope": "New recovered reports, code, configurations and raw results to public YunQipao/Offloading_test recovery branch",
+    "branch": "research/recalibrated-exploration",
+    "supersedes": "prior automatic approval rejection; original block retained as history"
+  },
+  "github_first_verified_recovery_commit": "e89068c44b166621dc4465fb1847ff7573aaeb08",
+  "github_first_verified_recovery_at_utc": "2026-12-04T01:52:45.294785+00:00",
+  "github_recovery_branch_url": "https://github.com/YunQipao/Offloading_test/tree/research/recalibrated-exploration"
+}
