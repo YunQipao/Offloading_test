@@ -21,3 +21,7 @@ A12源3f103e4（仅A执行），B12正时长源22ea4209；raw-first独立Analyst
 
 ## 恢复最终检查点（2026-12-04）
 终审对24确认的456raw哈希、源依赖/身份、全部事件与封存设计/原registry字节前缀复核通过；初始模型/算法函数冻结。共同transition的ref不是独立第二个最优求解器证明。GO仅有限域，实际冷规划/控制/硬件接口尚未验证。
+
+
+## V3 targeted inheritance and adapter review
+Frozen D0 physical kernel hash unchanged. Existing infrastructure/physics checks inherited; no unrelated infrastructure reruns. Two fresh static exact-source reviews verified new CAL/QECT adapter causal branching, global legality, same uniform posterior, cost accounting, strict whitelist, one actual executor and total caps. Eight scientific diagnostics provide completed self-consistency checks between exact charge and per-branch physical completion, not independent proof of arbitrary new simulator models. Raw-first independent reliability review remains required for conclusions.

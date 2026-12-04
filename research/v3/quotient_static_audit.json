@@ -1,0 +1,26 @@
+{
+  "all_configs_single_process_reviewed": false,
+  "analysis_tool_cpu": "unmetered; not measured zero",
+  "ast_call_sites": {
+    "b.execute": [
+      312
+    ],
+    "b.transition": [
+      172
+    ],
+    "planner.value": [
+      301
+    ]
+  },
+  "configs": 3,
+  "model_test_calls": 0,
+  "planner_constructor_call_sites": [
+    296
+  ],
+  "preregistered_total_solver_units": 3,
+  "scope": "AST/JSON/bytes/hash only; no approval, no experimental results",
+  "static_utility_cpu_seconds": 0.0048400000000000006,
+  "target_compile_count": 0,
+  "target_execution_count": 0,
+  "target_import_count": 0
+}

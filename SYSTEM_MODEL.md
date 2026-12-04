@@ -12,3 +12,9 @@ A下一online模型见research/recovery_A_e2_proposal.md，当前未执行。信
 
 ## 恢复最终检查点（2026-12-04）
 最终B确认只扩严格输入whitelist，base/六选择器/transition/hash冻结，no revision3；四case参数由未读结果Designer封存。Known installed发送calendar仅提供机会，未来loss/receiver状态仍隐藏；未知未来无线机会场景中给该calendar会变oracle，当前结论不适用。
+
+
+## V3 M0 freeze and fairness boundary
+All eight mature diagnostics retained D0 source d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee and C1-C4 physical payloads, altering only policy. No CPU control, active idle, new placement, oracle loss or new feedback signal. Legal packet actions and all input availability remain unchanged. CAL/QECT forecast the same known installed calendar and common public posterior; future actual losses remain private.
+
+Any future CPU-calendar control extension must be M1 with equally capable matched baselines; none is approved here. Exact finite prior, guaranteed-success retries, immediate application event generation plus fixed delay, free control messages and tiny workflow/packet counts limit generality. Static packet permutation affects only identical packets within one input object, never CPU stage IDs or priority discipline.

@@ -1,0 +1,33 @@
+{
+  "author_only_not_approval": true,
+  "data_files": [],
+  "data_version": "none",
+  "files": {
+    "code_manifest.json": "96dab9f941074c1e5f318dec69538c005def3f797c2d6744dcc9e81aeb01b2c8",
+    "config_manifest.json": "2cda7195e66864c0c29274bb964544a5a2e133ceb6a5601ccdcf60b765f4b601",
+    "configs/C2-DENSE-2-exact_action_only.json": "ffac1ba8e599888f86e7ac742c1e089f60b3caece40505cd0a1416c4130cd68f",
+    "configs/C2-DENSE-2-exact_full.json": "7c4b0772db9e7669e9966c51de88838695feac6cd13f17472bd6d42938d38c1f",
+    "configs/C2-DENSE-2-exact_joint_quotient.json": "fce25558833abd55342646b1b839a62aab1c57c725d52671382be25e547b180f",
+    "handoff.md": "209f87a502f045215bd9ef1d383eb556935585bf04621821d10aa1b3a236eabf",
+    "paper_fixtures.md": "911fbf1760db94ef59edabdfd996e3e0ed808b835e2e29e7fa6d6e7deb32a59a",
+    "prepare_static.py": "9b8c07159ac22607d6bf8ba8a4f21f32ab193235df151c794d3042dc2f67d03b",
+    "prototypes/recovery_b_rev2.py": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+    "prototypes/v3_exact_quotient.py": "490133a2d524a88cd333536544fba9b267457e4f38ecf330e5d0f3d9e0cbea1f",
+    "spec.md": "1d70f804935b8162451f7b73c12dae83ba73052caa07d206698dd15315caa5f6",
+    "static_audit.json": "8e6c81cec0711e5beb5bad5d67b2cf510570a809dbba7ed40e7806ad926e8d39"
+  },
+  "preregistered_solver_units": 3,
+  "read_only_provenance": {
+    "outputs/Offloading_TMC_Research/AGENTS.md": "0d99bd5f3ed32e2ab00d1eb3cee9113c15414469c91370c2fcfa5072f8b8937c",
+    "outputs/Offloading_TMC_Research/prototypes/recovery_b_rev2.py": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+    "outputs/Offloading_TMC_Research/scripts/run_experiment.py": "b85e4fc66718b7906f7b92db6a9da07ec576afbd91cf1e44e576584726852a85",
+    "work/v3/baseline_engineering/configs/C2-DENSE-2-queue_expected_sum_lists.json": "a006b3f1e75dcdfb6f69d73d3410546da27c4fe28a298a27f4048ddc2754ba0e",
+    "work/v3/baseline_engineering/handoff.md": "40970761027a923bc5d4c4f36daa5f50c4c05860172661d56726ec1a8d5c1895",
+    "work/v3/baseline_engineering/prototypes/v3_mature_baselines.py": "a0798144648b86b22d300578076a651f3c0cd7fef9d927c28f8fa54af35969fc",
+    "work/v3/baseline_engineering/spec.md": "e883c528d37caba5c7bce01956a729e4d1c7014b7ffc0e8f050accd170160aaf",
+    "work/v3/method_review_a.md": "059cfe34dcb208daae53ffbb17bcbecf3b5fdb54f61e199393c7a70ace2246b2",
+    "work/v3/method_theory_review_b.md": "18337526c3a5236c9f1aafc027aecfc66296dd0072eafbe7e762fe6273aad35f",
+    "work/v3/scientist_a.md": "2d0ebe02fd44ace4224ad0adfe07db11d1a094c8d80a48cd752fde72e854a392"
+  },
+  "target_execution_count": 0
+}

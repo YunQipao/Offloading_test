@@ -1,0 +1,14 @@
+{
+  "configs/v3_exact_quotient/C2-DENSE-2-exact_action_only.json": {
+    "sha256": "8e99ef552273ed52b11743f6e84614cb804ea85e98aa876131ae96fd3a379652",
+    "gate_hash": "71650d137fc2ca690d217e2ae45ecc9160a2a66be48fea42a096ee8d63812cde"
+  },
+  "configs/v3_exact_quotient/C2-DENSE-2-exact_full.json": {
+    "sha256": "d8f65946a01c8de153dd9a039e5db935975dc84b4799eb456dbdb6bca9cf31a1",
+    "gate_hash": "b691c4ddae255df59fd742b51ea6349a0678a900bf13e09643425b5f04fff014"
+  },
+  "configs/v3_exact_quotient/C2-DENSE-2-exact_joint_quotient.json": {
+    "sha256": "4711ad3062ccc34591d050ed6c35a0440c77cedd90c21f8a2932fc0a384bdcb4",
+    "gate_hash": "fab2d9c44c8daecc119e8d2f0986f9e37227a14dfddadf583103a8a57365063a"
+  }
+}

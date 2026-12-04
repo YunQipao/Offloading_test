@@ -100,3 +100,18 @@ D1期望优势消失：简单策略无损14对候选15，而选中loss分支17�
 字面预登记bounded数值条件满足（C1胜两objective-aligned、设计均值22胜最好固定simple23.25）；密集场景胜四simple的更强主张不成立，C2期望回归保留，C3是唯一新全简单分离。参考优化共同prior而不是选中branch，所以C2候选actual29<ref32不意味着“胜最优”。此表无CI/人口均值，四条件平均只描述封存设计，不是真实频率。
 
 全新Reviewer A/B均从raw/source开始，实际读近邻/模型后再看他人分析，支持条件GO-RESEARCH，广泛必要性/净系统收益/规模/投稿保持REVISE或INCONCLUSIVE。B核456新raw_hashes＋1394旧项、所有24事件与旧registry字节前缀，无失效缺陷。完整证据reviews/recovery_final_value_a.md、recovery_final_reliability_b.md。
+
+
+## V3 eight seen mature-baseline diagnostics (2026-12-04; preliminary raw extraction)
+All eight completed; source/config/raw manifest-bound, one physical executor per unit. Values below are finite-prior exact model expectations in dimensionless ticks, not measured wireless latency. C1-C4 are development conditions and cannot count as independent confirmation.
+
+|Case|Old best simple|Frozen rollout|CAL|QECT|Frozen causal exact|
+|---|---:|---:|---:|---:|---:|
+|C1|22|22|24|22|22|
+|C2|30|30.5|31|31|28.5|
+|C3|24|20.5|23|18.5|18.5|
+|C4|15|15|15|15|15|
+
+QECT meets the predeclared C3 threshold and exact reference, removing that condition's evidence for complex rollout necessity. This does not prove every calendar/list heuristic optimal in general; C2 residual remains. Independent raw/event analysis is pending. Cold timer fields include zeros and must not be presented as zero online cost; old warmed timings cannot provide a speedup denominator. No model tick/host-second net benefit claim.
+
+Eight new controlled runs: child CPU0.768984s; raw records20261204T034757-9d606452,034758-f7b2d42a,034759-37f5f003,034759-b808ebd0,034800-f9cd5981,034800-d8d5c1e6,034801-218ddda9,034801-2101d988 (all date20261204). Cumulative148/200 units; no automatic replay, confirmation or scale.

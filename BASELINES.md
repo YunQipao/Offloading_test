@@ -30,3 +30,7 @@ P/G用公开Markov当前速率的孤立传输条件平均 hitting time，插入�
 
 ## 恢复最终检查点（2026-12-04）
 最终四simple＋同信息因果参考完整保留；每行最佳simple是描述包络，非可部署第5策略。候选C1仅追平normal，C2逊totalwork0.5，C3胜全部simple3.5，C4追平SRPT/totalwork。官方近邻算法数值复现/真正calendar-aware最强规则尚缺，不能把本first-tier对手称完整论文SOTA。
+
+
+## V3 mature matched-information controls (private)
+CAL and QECT are custom adaptations of mature list/calendar/policy-switching scheduling, not official reproductions or original methods. Exact source a0798144648b86b22d300578076a651f3c0cd7fef9d927c28f8fa54af35969fc; frozen D0 unchanged. CAL forecasts each target workflow under a fixed global block list; QECT forecasts four fixed block/interleaved global lists against expected sum completion and replans after real feedback. Both obey the same finite prior, observations, transmission eligibility, CPU law and calendar. Protocol and exact config seals: research/v3/baseline_prereg.md and baseline_approved_configs.json; fresh code reviews in reviews/v3_baseline_code_*.md. Eight units actually executed, no old control reruns.

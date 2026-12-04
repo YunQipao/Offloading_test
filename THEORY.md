@@ -24,3 +24,9 @@ B的N0独立下界3+5=8，普通策略达到、one_step为9；D2两隐藏分支�
 
 ## 恢复最终检查点（2026-12-04）
 终审B独立重证有限properbelief下Vrollout≤Vcriticality尾，forcedtick上TπR1=R1而非R2；与先前独立证明一致。无对更强SRPT或reference的一般近似界、无新复杂度/稳定性定理。未来结构命题先推导后独立复核，不能把待证明agenda写为贡献。
+
+
+## V3 independently reviewed structural inquiry
+Sealed source-based admission theory: research/v3/theory_admission.md. Computation unlock is an ordinary precedence readiness/resource state in M0; no independent new state theorem is established. C3 hand exchange compares final-input recovery now versus one more upstream input under the same legal actions, explaining a conditional scheduling difference. It does not prove novelty or general optimality.
+
+A1 proposed full joint weighted future-law plus one global within-object packet permutation quotient; the separate method Theory Reviewer found no value-preservation defect in the written definition. Absolute time, pending law, CPU identity and public observation partition must remain. Generic symmetry/belief-abstraction principles are mature. The technical pass is not a new general theorem or scalable-solver claim; exact code and incremental cost remain to be checked. Counterexamples to independent per-atom permutations and unsafe clock deletion are preserved in research/v3/method_theory_review_b.md.

@@ -1,0 +1,5982 @@
+{
+  "actual_evaluation_calls": 1,
+  "application_feedback_drain_ticks": 2,
+  "base_code_sha256": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+  "cache_entries": {
+    "exact_prior": {
+      "choice": 32,
+      "expected": 32,
+      "forecast": 160
+    },
+    "online": {
+      "choice": 19,
+      "expected": 0,
+      "forecast": 151
+    }
+  },
+  "case": "C1-DENSE-1",
+  "code_identity": {
+    "base": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+    "harness": "a0798144648b86b22d300578076a651f3c0cd7fef9d927c28f8fa54af35969fc"
+  },
+  "code_sha256": "a0798144648b86b22d300578076a651f3c0cd7fef9d927c28f8fa54af35969fc",
+  "combined_new_forecast_expected_states": 343,
+  "combined_prediction_filter_transitions": 398,
+  "completion": [
+    9,
+    17
+  ],
+  "config_sha256": "77dfb25aac59f4f33df8c0700eab512fb258f771d34f73817ca7c17a3bdceba6",
+  "control_bytes": 0,
+  "cpu_idle_through_physical_completion": 5,
+  "cpu_idle_through_public_termination": 7,
+  "cpu_service": 12,
+  "data_bytes": 7,
+  "data_identity": {
+    "data_files": [],
+    "data_version": "none"
+  },
+  "evaluation_identity": "172f7e1412a7540dbaee450bd61efba9c8a8c0b34edc49c65a9f5ab982abcfa1",
+  "events": [
+    {
+      "action": 0,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        0,
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 0,
+          "weight": 0.5
+        },
+        {
+          "scenario": 1,
+          "weight": 0.5
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 0
+    },
+    {
+      "byte_units": 1,
+      "finish": 1,
+      "kind": "packet",
+      "lost": false,
+      "object": 0,
+      "packet": 0,
+      "receiver_receipt_at": 1,
+      "recovery": false,
+      "start": 0,
+      "tick": 0
+    },
+    {
+      "kind": "receiver_packet",
+      "object": 0,
+      "packet": 0,
+      "tick": 1
+    },
+    {
+      "action": 1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        1,
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 0,
+          "weight": 0.5
+        },
+        {
+          "scenario": 1,
+          "weight": 0.5
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 1
+    },
+    {
+      "byte_units": 1,
+      "finish": 2,
+      "kind": "packet",
+      "lost": false,
+      "object": 0,
+      "packet": 1,
+      "receiver_receipt_at": 2,
+      "recovery": false,
+      "start": 1,
+      "tick": 1
+    },
+    {
+      "kind": "receiver_packet",
+      "object": 0,
+      "packet": 1,
+      "tick": 2
+    },
+    {
+      "kind": "ack",
+      "packet": 0,
+      "tick": 2
+    },
+    {
+      "action": 2,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        2,
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 0,
+          "weight": 0.5
+        },
+        {
+          "scenario": 1,
+          "weight": 0.5
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 2
+    },
+    {
+      "byte_units": 1,
+      "finish": 3,
+      "kind": "packet",
+      "lost": true,
+      "object": 0,
+      "packet": 2,
+      "receiver_receipt_at": null,
+      "recovery": false,
+      "start": 2,
+      "tick": 2
+    },
+    {
+      "kind": "ack",
+      "packet": 1,
+      "tick": 3
+    },
+    {
+      "action": 3,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        3,
+        [
+          2,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 0,
+          "weight": 0.5
+        },
+        {
+          "scenario": 1,
+          "weight": 0.5
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 3
+    },
+    {
+      "byte_units": 1,
+      "finish": 4,
+      "kind": "packet",
+      "lost": false,
+      "object": 1,
+      "packet": 3,
+      "receiver_receipt_at": 4,
+      "recovery": false,
+      "start": 3,
+      "tick": 3
+    },
+    {
+      "kind": "receiver_packet",
+      "object": 1,
+      "packet": 3,
+      "tick": 4
+    },
+    {
+      "kind": "receiver_object_ready",
+      "object": 1,
+      "tick": 4
+    },
+    {
+      "kind": "loss",
+      "packet": 2,
+      "tick": 4
+    },
+    {
+      "action": 2,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        4,
+        [
+          2,
+          2,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 4
+    },
+    {
+      "byte_units": 1,
+      "finish": 5,
+      "kind": "packet",
+      "lost": false,
+      "object": 0,
+      "packet": 2,
+      "receiver_receipt_at": 5,
+      "recovery": true,
+      "start": 4,
+      "tick": 4
+    },
+    {
+      "kind": "receiver_packet",
+      "object": 0,
+      "packet": 2,
+      "tick": 5
+    },
+    {
+      "kind": "receiver_object_ready",
+      "object": 0,
+      "tick": 5
+    },
+    {
+      "kind": "ack",
+      "packet": 3,
+      "tick": 5
+    },
+    {
+      "finish": 7,
+      "kind": "cpu_start",
+      "stage": 0,
+      "tick": 5
+    },
+    {
+      "action": 4,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        5,
+        [
+          2,
+          2,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 5
+    },
+    {
+      "byte_units": 1,
+      "finish": 6,
+      "kind": "packet",
+      "lost": false,
+      "object": 2,
+      "packet": 4,
+      "receiver_receipt_at": 6,
+      "recovery": false,
+      "start": 5,
+      "tick": 5
+    },
+    {
+      "kind": "receiver_packet",
+      "object": 2,
+      "packet": 4,
+      "tick": 6
+    },
+    {
+      "kind": "receiver_object_ready",
+      "object": 2,
+      "tick": 6
+    },
+    {
+      "kind": "ack",
+      "packet": 2,
+      "tick": 6
+    },
+    {
+      "action": 5,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        6,
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 6
+    },
+    {
+      "byte_units": 1,
+      "finish": 7,
+      "kind": "packet",
+      "lost": false,
+      "object": 3,
+      "packet": 5,
+      "receiver_receipt_at": 7,
+      "recovery": false,
+      "start": 6,
+      "tick": 6
+    },
+    {
+      "kind": "cpu_finish",
+      "stage": 0,
+      "tick": 7
+    },
+    {
+      "kind": "receiver_packet",
+      "object": 3,
+      "packet": 5,
+      "tick": 7
+    },
+    {
+      "kind": "receiver_object_ready",
+      "object": 3,
+      "tick": 7
+    },
+    {
+      "kind": "ack",
+      "packet": 4,
+      "tick": 7
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 0,
+      "status": 1,
+      "tick": 7
+    },
+    {
+      "finish": 9,
+      "kind": "cpu_start",
+      "stage": 1,
+      "tick": 7
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        7,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 7
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 7
+    },
+    {
+      "kind": "ack",
+      "packet": 5,
+      "tick": 8
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        8,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 8
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 8
+    },
+    {
+      "kind": "cpu_finish",
+      "stage": 1,
+      "tick": 9
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 0,
+      "status": 2,
+      "tick": 9
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 1,
+      "status": 1,
+      "tick": 9
+    },
+    {
+      "finish": 13,
+      "kind": "cpu_start",
+      "stage": 2,
+      "tick": 9
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        9,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          9,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 9
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 9
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        10,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          9,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          10,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ]
+      ],
+      "tick": 10
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 10
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 1,
+      "status": 2,
+      "tick": 11
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 2,
+      "status": 1,
+      "tick": 11
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        11,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          1,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          9,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          10,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          11,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ]
+      ],
+      "tick": 11
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 11
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        12,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          1,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          9,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          10,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          11,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          12,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ]
+      ],
+      "tick": 12
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 12
+    },
+    {
+      "kind": "cpu_finish",
+      "stage": 2,
+      "tick": 13
+    },
+    {
+      "finish": 17,
+      "kind": "cpu_start",
+      "stage": 3,
+      "tick": 13
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        13,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          1,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          9,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          10,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          11,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          12,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          13,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ]
+      ],
+      "tick": 13
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 13
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        14,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          1,
+          0
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          9,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          10,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          11,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          12,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          13,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          14,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ]
+      ],
+      "tick": 14
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 14
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 2,
+      "status": 2,
+      "tick": 15
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 3,
+      "status": 1,
+      "tick": 15
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        15,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          1
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          9,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          10,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          11,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          12,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          13,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          14,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          15,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ]
+      ],
+      "tick": 15
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 15
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        16,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          1
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          9,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          10,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          11,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          12,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          13,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          14,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          15,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        [
+          16,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ]
+      ],
+      "tick": 16
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 16
+    },
+    {
+      "kind": "cpu_finish",
+      "stage": 3,
+      "tick": 17
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        17,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          1
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          9,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          10,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          11,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          12,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          13,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          14,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          15,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        [
+          16,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        [
+          17,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ]
+      ],
+      "tick": 17
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 17
+    },
+    {
+      "action": -1,
+      "candidate_remaining_completion_costs": [],
+      "kind": "decision",
+      "observation": [
+        18,
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          1
+        ]
+      ],
+      "posterior": [
+        {
+          "scenario": 1,
+          "weight": 1.0
+        }
+      ],
+      "public_history": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          9,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          10,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          11,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          12,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          13,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          14,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        [
+          15,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        [
+          16,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        [
+          17,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        [
+          18,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ]
+      ],
+      "tick": 18
+    },
+    {
+      "kind": "opportunity_idle",
+      "tick": 18
+    },
+    {
+      "kind": "application_feedback",
+      "stage": 3,
+      "status": 2,
+      "tick": 19
+    }
+  ],
+  "evidence_level": "seen dimensionless synthetic diagnostic; mature custom list adaptation",
+  "expected_planner": {
+    "actual_decision_cpu_seconds": 0.0,
+    "belief_filter_cpu_seconds": 0.0,
+    "cache_hits": {
+      "choice": 0,
+      "expected": 0,
+      "forecast": 14
+    },
+    "cache_misses": {
+      "choice": 32,
+      "expected": 34,
+      "forecast": 169
+    },
+    "decision_records": [
+      {
+        "action": 0,
+        "belief_sha256": "358315b33c70ef37834bf895c08065c2dd362bf98b0d002e3af5d4946b04fd78",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 8,
+              "value": 8.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 11,
+              "value": 11.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": 0,
+        "tick": 0
+      },
+      {
+        "action": 1,
+        "belief_sha256": "4634cd05a546ce20ef5737ec9f6dcea6631227230b434e43c37edb95616a937d",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 7,
+              "value": 7.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 13,
+              "value": 13.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": 0,
+        "tick": 1
+      },
+      {
+        "action": 2,
+        "belief_sha256": "a40fd1a36a737414cbecb71ddb5edc31b59e0828c8d5f9e36352c8450189ea58",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 6,
+              "value": 6.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 14,
+              "value": 14.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": 0,
+        "tick": 2
+      },
+      {
+        "action": 3,
+        "belief_sha256": "5fc69d310062b52ff4bff392f4d2979318376f6ae5467bf7b470838c4a3d9d03",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 5,
+              "value": 5.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 2,
+              "numerator": 25,
+              "value": 12.5
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": 0,
+        "tick": 3
+      },
+      {
+        "action": 4,
+        "belief_sha256": "9cfa8bb7a3f2fc9b754164b387d8a7ea2a8ee2f7076e0e9796252336635e0354",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 3,
+              "value": 3.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 11,
+              "value": 11.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          4,
+          [
+            2,
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": 0,
+        "tick": 4
+      },
+      {
+        "action": 5,
+        "belief_sha256": "932d70d33e7139d7ba657d9b337c4d30615e3f8f761046c83b4cf7954631bda3",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 2,
+              "value": 2.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 10,
+              "value": 10.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          5,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": 0,
+        "tick": 5
+      },
+      {
+        "action": -1,
+        "belief_sha256": "2883a7c900c4b10c3fbc83c41abb4a23f079d46eb65008aad18cf986a7df8479",
+        "list_forecasts": [],
+        "observation": [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 6
+      },
+      {
+        "action": -1,
+        "belief_sha256": "5c185f5e44971e344a8067df6d705d1ba1f129fb05bdb566071d89105f733c63",
+        "list_forecasts": [],
+        "observation": [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 7
+      },
+      {
+        "action": -1,
+        "belief_sha256": "be946faecd4f566f2c626e57f446882f86ae95c2944f36d1df454cf03e4bcf76",
+        "list_forecasts": [],
+        "observation": [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 8
+      },
+      {
+        "action": -1,
+        "belief_sha256": "7c87bddbeb4173ba0a88af35e0b873a4c0fb7cfb402003da6e25c125971246e6",
+        "list_forecasts": [],
+        "observation": [
+          9,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 9
+      },
+      {
+        "action": -1,
+        "belief_sha256": "eed14769818a9273c04c36ed951863a4e1559e0475595fb8b6e4ada6d6c0554d",
+        "list_forecasts": [],
+        "observation": [
+          10,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 10
+      },
+      {
+        "action": -1,
+        "belief_sha256": "9e6e0507d5c1058d7feb629eeaee975925a98d67e00777caab3a4dfb7d73f9f5",
+        "list_forecasts": [],
+        "observation": [
+          11,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 11
+      },
+      {
+        "action": -1,
+        "belief_sha256": "07ec57498c44cd2bcae8b111888f2422b219b2876ee89610ef951f601edca78f",
+        "list_forecasts": [],
+        "observation": [
+          12,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 12
+      },
+      {
+        "action": -1,
+        "belief_sha256": "8b7ab41d566fd85bbee536191b3de0e3ac7015a07081e147c713e5adbbfd89f2",
+        "list_forecasts": [],
+        "observation": [
+          13,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 13
+      },
+      {
+        "action": -1,
+        "belief_sha256": "a0fd6734a303375eff55831a4d19778b52737a54a9765e7287fcb3f48f8a759a",
+        "list_forecasts": [],
+        "observation": [
+          14,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 14
+      },
+      {
+        "action": -1,
+        "belief_sha256": "1ba90d9525f763f5aa2e0edf9fc53d4d5e841535b39f5d33bab8ae229332fd4c",
+        "list_forecasts": [],
+        "observation": [
+          15,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 15
+      },
+      {
+        "action": -1,
+        "belief_sha256": "3513593471f122bfc8619cf60c11a4fdc22f0b9764bef9bc6a14c61e748d67f5",
+        "list_forecasts": [],
+        "observation": [
+          16,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 16
+      },
+      {
+        "action": 2,
+        "belief_sha256": "c0fed77553c6a8a995b9566d63f1f144037b5277700357944ac6cfaf0fd9c4db",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 5,
+              "value": 5.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 13,
+              "value": 13.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": 0,
+        "tick": 4
+      },
+      {
+        "action": 4,
+        "belief_sha256": "21508b8c7d499f64cb4afe72a04a37b1bd92ba7d68f44bf14960898be61eeac8",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 4,
+              "value": 4.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 12,
+              "value": 12.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": 0,
+        "tick": 5
+      },
+      {
+        "action": 5,
+        "belief_sha256": "e51ab75c8087f1cc17419327fc91a46a2fbcd994ddde314638aa497d72a2bec2",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 3,
+              "value": 3.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 11,
+              "value": 11.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": 0,
+        "tick": 6
+      },
+      {
+        "action": -1,
+        "belief_sha256": "9fcf8830747a7952b957e3b6a40d129595512b458b2feeccbd4580f89281ed17",
+        "list_forecasts": [],
+        "observation": [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 7
+      },
+      {
+        "action": -1,
+        "belief_sha256": "35f6dc9f444cb504152979ab3bce0e644d3429ffe3d85881ffb0ac807e41a92c",
+        "list_forecasts": [],
+        "observation": [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 8
+      },
+      {
+        "action": -1,
+        "belief_sha256": "0d18e2a3670084c61833a524b52832ffe642a881be6be188a3c613b3528e8004",
+        "list_forecasts": [],
+        "observation": [
+          9,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 9
+      },
+      {
+        "action": -1,
+        "belief_sha256": "4d6a3bebb17f3a1cef60a7dbdf12d8043d9a23a6f00a68ce347911a2a9be4649",
+        "list_forecasts": [],
+        "observation": [
+          10,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 10
+      },
+      {
+        "action": -1,
+        "belief_sha256": "d5f4328305aafa3a7de0e9cdd01f2fcc5f60a9eb8f029a4489afe2800c921b4c",
+        "list_forecasts": [],
+        "observation": [
+          11,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 11
+      },
+      {
+        "action": -1,
+        "belief_sha256": "4be5cbb22e9241d57eec7773673f1417ae41f8083673a22c504fefb9ac6cfa53",
+        "list_forecasts": [],
+        "observation": [
+          12,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 12
+      },
+      {
+        "action": -1,
+        "belief_sha256": "fb813f20ed71cad77605542f4b9c8997bc9b08977fec29b1f7ea0837284c3346",
+        "list_forecasts": [],
+        "observation": [
+          13,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 13
+      },
+      {
+        "action": -1,
+        "belief_sha256": "5b34333bfe9936d76c88e3ccf4796ec5ade76a9da89f58954809a541464c56d2",
+        "list_forecasts": [],
+        "observation": [
+          14,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 14
+      },
+      {
+        "action": -1,
+        "belief_sha256": "6a030d8c99460abfd6e86e08973aee3a5321bbb5895bf9df90d4c88d6ef5eb02",
+        "list_forecasts": [],
+        "observation": [
+          15,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 15
+      },
+      {
+        "action": -1,
+        "belief_sha256": "eb66060c3b62c4d158efd7b928c229e57a69aa5e1e77d9be1ec7a2e3afb506cf",
+        "list_forecasts": [],
+        "observation": [
+          16,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 16
+      },
+      {
+        "action": -1,
+        "belief_sha256": "68d9ef39cf58f7d2d8c1bcfc0a091279b9c10cf95733c1c6b4ea592a0d53b109",
+        "list_forecasts": [],
+        "observation": [
+          17,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 17
+      },
+      {
+        "action": -1,
+        "belief_sha256": "bedb9a2e538caccc8c5c4b2c64ee78fc8d6182dbe9143f7c127d2ed9eb11b4de",
+        "list_forecasts": [],
+        "observation": [
+          18,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        "phase": "exact_prior",
+        "selected_list_id": null,
+        "tick": 18
+      }
+    ],
+    "forecast_cpu_seconds": 0.0,
+    "horizon_cap": 48,
+    "model_transition_cpu_seconds": {
+      "belief_filter": 0.0,
+      "fixed_policy_expectation": 0.003996057999999997,
+      "forecast": 0.0
+    },
+    "model_transitions": {
+      "belief_filter": 0,
+      "fixed_policy_expectation": 36,
+      "forecast": 174,
+      "reference": 0,
+      "rollout": 0
+    },
+    "physical_tick_transitions": 0,
+    "prior_prediction_cpu_seconds": 0.003996057999999997,
+    "reference_state_cap": 150000,
+    "selection_cpu_seconds": 0.0,
+    "states": {
+      "fixed_policy_expectation": 32,
+      "forecast": 160,
+      "reference": 0,
+      "rollout": 0,
+      "selector": 32
+    }
+  },
+  "final_received": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "final_sender_transport": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "full_calendar_capacity": 20,
+  "full_calendar_unused_capacity": 13,
+  "full_calendar_unused_capacity_legacy": 13,
+  "horizon": 19,
+  "idea": "B2-B2-rev2",
+  "input_sha256": "eff3582eef5744843d2deb913d4a7346a4d6a332fff2e44fc0a3991ca42fe68d",
+  "miss": 0,
+  "online_timing": {
+    "comparison_caveat": "old replay decision times were warm; no speedup claim",
+    "first_cold_decision_cpu_seconds": 0.0,
+    "number_decisions": 19,
+    "subsequent_decision_max_cpu_seconds": 0.0031218570000000057,
+    "subsequent_decisions_cpu_seconds": 0.0031218570000000057
+  },
+  "opportunities_used": 7,
+  "opportunity_capacity": 20,
+  "opportunity_capacity_before_physical_completion": 17,
+  "ordering": "one actual D0 executor first; exact prior second in separate fresh planner",
+  "parameter_generation_seed_provenance_only": 202612031,
+  "peak_rss_bytes": 22417408,
+  "per_prior_branch_physical_completions": {
+    "0": [
+      7,
+      15
+    ],
+    "1": [
+      9,
+      17
+    ]
+  },
+  "physical_last_completion": 17,
+  "planner": {
+    "actual_decision_cpu_seconds": 0.0031218570000000057,
+    "belief_filter_cpu_seconds": 0.0,
+    "cache_hits": {
+      "choice": 0,
+      "expected": 0,
+      "forecast": 10
+    },
+    "cache_misses": {
+      "choice": 19,
+      "expected": 0,
+      "forecast": 160
+    },
+    "decision_records": [
+      {
+        "action": 0,
+        "belief_sha256": "358315b33c70ef37834bf895c08065c2dd362bf98b0d002e3af5d4946b04fd78",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 8,
+              "value": 8.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 11,
+              "value": 11.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          0,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": 0,
+        "tick": 0
+      },
+      {
+        "action": 1,
+        "belief_sha256": "4634cd05a546ce20ef5737ec9f6dcea6631227230b434e43c37edb95616a937d",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 7,
+              "value": 7.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 13,
+              "value": 13.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          1,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": 0,
+        "tick": 1
+      },
+      {
+        "action": 2,
+        "belief_sha256": "a40fd1a36a737414cbecb71ddb5edc31b59e0828c8d5f9e36352c8450189ea58",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 6,
+              "value": 6.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 14,
+              "value": 14.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          2,
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": 0,
+        "tick": 2
+      },
+      {
+        "action": 3,
+        "belief_sha256": "5fc69d310062b52ff4bff392f4d2979318376f6ae5467bf7b470838c4a3d9d03",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 5,
+              "value": 5.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 2,
+              "numerator": 25,
+              "value": 12.5
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          3,
+          [
+            2,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": 0,
+        "tick": 3
+      },
+      {
+        "action": 2,
+        "belief_sha256": "c0fed77553c6a8a995b9566d63f1f144037b5277700357944ac6cfaf0fd9c4db",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 5,
+              "value": 5.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 13,
+              "value": 13.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          4,
+          [
+            2,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": 0,
+        "tick": 4
+      },
+      {
+        "action": 4,
+        "belief_sha256": "21508b8c7d499f64cb4afe72a04a37b1bd92ba7d68f44bf14960898be61eeac8",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 4,
+              "value": 4.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 12,
+              "value": 12.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          5,
+          [
+            2,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": 0,
+        "tick": 5
+      },
+      {
+        "action": 5,
+        "belief_sha256": "e51ab75c8087f1cc17419327fc91a46a2fbcd994ddde314638aa497d72a2bec2",
+        "list_forecasts": [
+          {
+            "list_id": 0,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 3,
+              "value": 3.0
+            },
+            "target_workflow": 0
+          },
+          {
+            "list_id": 1,
+            "metric": "remaining_individual_final_delay",
+            "score": {
+              "denominator": 1,
+              "numerator": 11,
+              "value": 11.0
+            },
+            "target_workflow": 1
+          }
+        ],
+        "observation": [
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": 0,
+        "tick": 6
+      },
+      {
+        "action": -1,
+        "belief_sha256": "9fcf8830747a7952b957e3b6a40d129595512b458b2feeccbd4580f89281ed17",
+        "list_forecasts": [],
+        "observation": [
+          7,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": null,
+        "tick": 7
+      },
+      {
+        "action": -1,
+        "belief_sha256": "35f6dc9f444cb504152979ab3bce0e644d3429ffe3d85881ffb0ac807e41a92c",
+        "list_forecasts": [],
+        "observation": [
+          8,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": null,
+        "tick": 8
+      },
+      {
+        "action": -1,
+        "belief_sha256": "0d18e2a3670084c61833a524b52832ffe642a881be6be188a3c613b3528e8004",
+        "list_forecasts": [],
+        "observation": [
+          9,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": null,
+        "tick": 9
+      },
+      {
+        "action": -1,
+        "belief_sha256": "4d6a3bebb17f3a1cef60a7dbdf12d8043d9a23a6f00a68ce347911a2a9be4649",
+        "list_forecasts": [],
+        "observation": [
+          10,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            0,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": null,
+        "tick": 10
+      },
+      {
+        "action": -1,
+        "belief_sha256": "d5f4328305aafa3a7de0e9cdd01f2fcc5f60a9eb8f029a4489afe2800c921b4c",
+        "list_forecasts": [],
+        "observation": [
+          11,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": null,
+        "tick": 11
+      },
+      {
+        "action": -1,
+        "belief_sha256": "4be5cbb22e9241d57eec7773673f1417ae41f8083673a22c504fefb9ac6cfa53",
+        "list_forecasts": [],
+        "observation": [
+          12,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": null,
+        "tick": 12
+      },
+      {
+        "action": -1,
+        "belief_sha256": "fb813f20ed71cad77605542f4b9c8997bc9b08977fec29b1f7ea0837284c3346",
+        "list_forecasts": [],
+        "observation": [
+          13,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": null,
+        "tick": 13
+      },
+      {
+        "action": -1,
+        "belief_sha256": "5b34333bfe9936d76c88e3ccf4796ec5ade76a9da89f58954809a541464c56d2",
+        "list_forecasts": [],
+        "observation": [
+          14,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": null,
+        "tick": 14
+      },
+      {
+        "action": -1,
+        "belief_sha256": "6a030d8c99460abfd6e86e08973aee3a5321bbb5895bf9df90d4c88d6ef5eb02",
+        "list_forecasts": [],
+        "observation": [
+          15,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": null,
+        "tick": 15
+      },
+      {
+        "action": -1,
+        "belief_sha256": "eb66060c3b62c4d158efd7b928c229e57a69aa5e1e77d9be1ec7a2e3afb506cf",
+        "list_forecasts": [],
+        "observation": [
+          16,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": null,
+        "tick": 16
+      },
+      {
+        "action": -1,
+        "belief_sha256": "68d9ef39cf58f7d2d8c1bcfc0a091279b9c10cf95733c1c6b4ea592a0d53b109",
+        "list_forecasts": [],
+        "observation": [
+          17,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": null,
+        "tick": 17
+      },
+      {
+        "action": -1,
+        "belief_sha256": "bedb9a2e538caccc8c5c4b2c64ee78fc8d6182dbe9143f7c127d2ed9eb11b4de",
+        "list_forecasts": [],
+        "observation": [
+          18,
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            1
+          ]
+        ],
+        "phase": "actual_online",
+        "selected_list_id": null,
+        "tick": 18
+      }
+    ],
+    "forecast_cpu_seconds": 0.0031218570000000057,
+    "horizon_cap": 48,
+    "model_transition_cpu_seconds": {
+      "belief_filter": 0.0,
+      "fixed_policy_expectation": 0.0,
+      "forecast": 0.0031218570000000057
+    },
+    "model_transitions": {
+      "belief_filter": 23,
+      "fixed_policy_expectation": 0,
+      "forecast": 165,
+      "reference": 0,
+      "rollout": 0
+    },
+    "physical_tick_transitions": 19,
+    "prior_prediction_cpu_seconds": 0.0,
+    "reference_state_cap": 150000,
+    "selection_cpu_seconds": 0.0031218570000000057,
+    "states": {
+      "fixed_policy_expectation": 0,
+      "forecast": 151,
+      "reference": 0,
+      "rollout": 0,
+      "selector": 19
+    }
+  },
+  "policy": "calendar_individual_completion",
+  "prior_expected_sum_completion": 24.0,
+  "prior_expected_sum_completion_exact": {
+    "denominator": 1,
+    "numerator": 24,
+    "value": 24.0
+  },
+  "prior_expected_workflow_completion_exact": [
+    {
+      "denominator": 1,
+      "numerator": 8,
+      "value": 8.0
+    },
+    {
+      "denominator": 1,
+      "numerator": 16,
+      "value": 16.0
+    }
+  ],
+  "process_cpu_seconds": 0.0075753800000000066,
+  "process_wall_seconds": 0.011290554888546467,
+  "resource_enforcement": {
+    "affinity": [
+      0
+    ],
+    "gpu_visible": "",
+    "pid": 163068,
+    "rlimit_as": [
+      1073741824,
+      1073741824
+    ],
+    "rlimit_cpu": [
+      60,
+      60
+    ],
+    "thread_environment": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "retransmission_bytes": 1,
+  "schema": "v3-mature-baselines-v1",
+  "status": "COMPLETE",
+  "sum_completion": 26,
+  "time_units": "model ticks; host CPU reported separately",
+  "unique_delivered_bytes": 6,
+  "unused_opportunities_before_physical_completion": 10
+}

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
   "status": "ACTIVE_V3_SCIENTIFIC_ADMISSION",
-  "stage": "V3_BASELINE_PREREG_AND_INDEPENDENT_METHOD_DESIGN",
+  "stage": "V3_MATURE_BASELINES_EXECUTED_PENDING_ANALYSIS",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -29,21 +29,21 @@
     "resource_wait_hours_limit": 24
   },
   "usage": {
-    "experiment_runs": 140,
-    "cpu_seconds": 15.384253,
+    "experiment_runs": 148,
+    "cpu_seconds": 16.153237,
     "gpu_seconds": 0,
     "batches_generated": 2,
     "candidate_revisions": {
       "I0-A": 1,
       "B2-B2": 2
     },
-    "launch_count": 116,
-    "experiment_run_units": 140,
+    "launch_count": 124,
+    "experiment_run_units": 148,
     "peak_experiment_rss_bytes": 28237824,
     "experiment_wall_seconds": 21.994424728676677,
     "failed_pre_runner_attempts": 1,
     "unmeasured_cpu_reservation_seconds": 69248,
-    "cpu_budget_accounted_seconds": 69265.21849499996,
+    "cpu_budget_accounted_seconds": 69265.98747899997,
     "cpu_measurement_caveat": "PREP actualCPU remains null;69248s is conservative single-host541s capacity envelope, replaces10s provisional; firstprobe0.056230s included, not double-charged",
     "recorded_analysis_cpu_seconds": 1.8904720000000002,
     "cpu_budget_accounting_scope": "controlled experiment wait4 CPU plus69248s historical capacity envelope(notmeasured) minuscoveredfirstprobe plus explicitlytimedanalysisportions; otherread-only/editor/toolCPUunmetered/providerinferenceunobservable",
@@ -173,9 +173,8 @@
   "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research",
   "approved_config_hashes": [],
   "agents_active": [
-    "v3_baseline_code_a",
-    "v3_baseline_code_b",
-    "v3_quotient_engineer"
+    "v3_quotient_engineer",
+    "v3_baseline_analyst"
   ],
   "batch2_status": "Historicaloriginalscreening8/8 withoutGO; recovery B2-B2 revision2 nowconditionalGO-RESEARCH; no batch3",
   "approved_code_hashes": [],
@@ -209,12 +208,12 @@
   },
   "accounting_extra_cpu_seconds": 1.8904720000000002,
   "accounting_summary": {
-    "registered_attempts": 117,
-    "controlled_launches": 116,
-    "experiment_run_units": 140,
-    "measured_cpu_seconds": 15.384253,
+    "registered_attempts": 125,
+    "controlled_launches": 124,
+    "experiment_run_units": 148,
+    "measured_cpu_seconds": 16.153237,
     "capacity_envelope_cpu_seconds": 69248,
-    "accounted_cpu_seconds": 69265.21849499996,
+    "accounted_cpu_seconds": 69265.98747899997,
     "extra_recorded_analysis_cpu_seconds": 1.8904720000000002,
     "unknown_actual_cpu_ids": [
       "PREP-0001-missing-runner"
@@ -264,9 +263,9 @@
     "history_directory": "research/history/recovery_20261203"
   },
   "budget_remaining": {
-    "experiment_run_units": 60,
-    "cpu_core_hours": 76.75966152916668,
-    "wall_seconds": 247646.969241,
+    "experiment_run_units": 52,
+    "cpu_core_hours": 76.75944792250002,
+    "wall_seconds": 206304.939402,
     "gpu_hours": 0
   },
   "current_local_date": "2026-12-04T00:05:28.750089+08:00",
@@ -351,7 +350,9 @@
     "validated_new_methods": 0,
     "method_revisions": {
       "A1": 0
-    }
+    },
+    "approved_baseline_units": 8,
+    "baseline_results": "8 COMPLETE; QECT C3=18.5 exact, C2=31 vs oldsimple30/reference28.5; independent analysis pending"
   },
   "github_v3_publication": "NOT_AUTHORIZED_NEW_RESULTS_PRIVATE_ONLY",
   "working_branch": "research/v3-scientific-admission"
