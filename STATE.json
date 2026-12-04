@@ -295,7 +295,7 @@
     "recorded_at_utc": "2026-12-03T16:22:59.877296+00:00"
   },
   "elapsed_at_delivery_seconds": 11743.877451,
-  "github_recovery_push_status": "EXPLICITLY_AUTHORIZED_READY_TO_PUSH",
+  "github_recovery_push_status": "PUSHED_AND_REMOTE_VERIFIED",
   "github_recovery_push_requires_explicit_new_scope_confirmation": false,
   "github_recovery_push_block": {
     "at_utc": "2026-12-03T16:26:21.476973+00:00",
@@ -311,5 +311,8 @@
     "scope": "New recovered reports, code, configurations and raw results to public YunQipao/Offloading_test recovery branch",
     "branch": "research/recalibrated-exploration",
     "supersedes": "prior automatic approval rejection; original block retained as history"
-  }
+  },
+  "github_first_verified_recovery_commit": "e89068c44b166621dc4465fb1847ff7573aaeb08",
+  "github_first_verified_recovery_at_utc": "2026-12-04T01:52:45.294785+00:00",
+  "github_recovery_branch_url": "https://github.com/YunQipao/Offloading_test/tree/research/recalibrated-exploration"
 }
