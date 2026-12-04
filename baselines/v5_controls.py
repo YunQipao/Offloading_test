@@ -22,6 +22,11 @@ class SnapshotForecast:
         self.descriptors={r['id']:r for r in observation['descriptors']}
         self.delay=(observation['previous_decision_delay_ms'] if observation['previous_decision_delay_ms'] is not None
                     else self.law['decision_interval_ms'])
+        if self.law.get('declared_controller_cost_regime') == 'COMMON_FIXED_5MS':
+            stages = self.law.get('fixed_reference_stage_budgets_ms')
+            if stages != [4, 1]:
+                raise ValueError('unreviewed structural decision clock')
+            self.delay = sum(stages)
         self.previous_payload=controller.previous_payload
         self.frontier={}
         for jid,j in self.descriptors.items():

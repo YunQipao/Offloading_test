@@ -45,6 +45,12 @@ class Kernel:
         if self.cfg['model_contract_sha256'] != MODEL_SHA256:
             raise ValueError('model contract identity mismatch')
         self.d = int(self.cfg['delta_ms'])
+        fixed_late = self.cfg.get('fixed_late_validation_latency_ms', 0)
+        fixed_first = self.cfg.get('fixed_decision_latency_ms')
+        if type(fixed_late) is not int or fixed_late < 0 or fixed_late % self.d:
+            raise ValueError('fixed late-validation budget must be a nonnegative grid integer')
+        if fixed_late and (type(fixed_first) is not int or fixed_first <= 0 or fixed_first % self.d):
+            raise ValueError('positive fixed late budget requires positive fixed first stage')
         self.users = int(self.cfg['users'])
         self.t = 0
         self.started = False
@@ -555,8 +561,11 @@ class Kernel:
                     pending['ready_ms']=self.t+late_delay
                     delay=pending['ready_ms']-pending['record']['start_ms']
                 else:
-                    delay=fixed
-                    pending['ready_ms']=pending['record']['start_ms']+fixed
+                    fixed_late=self.cfg.get('fixed_late_validation_latency_ms',0)
+                    delay=fixed+fixed_late
+                    pending['record']['initial_rounded_delay_ms']=fixed
+                    pending['record']['late_rounded_delay_ms']=fixed_late
+                    pending['ready_ms']=pending['record']['start_ms']+delay
                 pending['record'].update(apply_ms=pending['ready_ms'],applied_delay_ms=delay,
                     late_validation_ms=self.t,late_validation_wall_ns=late_wall_ns,
                     late_validation_cpu_ns=late_cpu_ns,validated_action=pending['prepared'])
@@ -637,7 +646,8 @@ class Kernel:
             report_snapshots=self.reports, bytes_created=self.bytes_created, bytes_serialized=self.bytes_served,
             resource_airtime_ms=self.airtime, decisions=self.decisions, trace=self.trace,
             public_opportunities=self.public_opportunities,skipped_public_opportunities=self.skipped_public_opportunities,
-            timing_definition='practical: separately ceil snapshot/policy/schema and later fresh-state validity wall; fixed structural delay separate; physical commit has no search',
+            timing_definition='practical: separately ceil snapshot/policy/schema and later fresh-state validity wall; fixed reference uses declared first+late nominal budgets, actual wall remains recorded; physical commit has no search',
+            fixed_reference_stage_budgets_ms=[self.cfg.get('fixed_decision_latency_ms'),self.cfg.get('fixed_late_validation_latency_ms',0)],
             invariants=dict(exact_fraction_arithmetic=True, conservation_checked_each_boundary=True,
                             holding_identity_checked=workload_closed, observation_allowlist=True),
             execution_contract=dict(physical_evaluation_count=1, reset_count=0, branch_replays=0,

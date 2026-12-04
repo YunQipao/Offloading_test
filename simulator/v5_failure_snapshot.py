@@ -29,7 +29,8 @@ def capture(kernel):
     closed=kernel.t>=kernel.cfg['arrival_window_ms']
     result=plain(dict(status='FAILED_INCOMPLETE_BASELINE',time_ms=kernel.t,required_jobs=len(kernel.jobs),
         mean_flow_ms=None,holding_job_ms=kernel.holding,
-        restricted_mean_lower_bound_ms=kernel.holding/len(kernel.jobs) if closed else None,
+        restricted_mean_lower_bound_ms=None,
+        holding_boundary_caveat='exception may occur within an uncommitted slot; stored holding is diagnostic only, not a ranked restricted mean or certified lower bound',
         per_job=jobs,workers=workers,decisions=kernel.decisions,report_snapshots=kernel.reports,
         bytes_created=kernel.bytes_created,bytes_serialized=kernel.bytes_served,
         resource_airtime_ms=kernel.airtime,public_opportunities=kernel.public_opportunities,
