@@ -90,3 +90,11 @@ V4: all3 independentfirstreports nominate0 hypotheses; model/literature/admissio
 V4 final: corrected earlyquestion/methodgatemixing; legitimateCmodelquestion clarified and independentlyresolved byordinarycalendar proof, notsimulated. A/B scopeerrata preserveuserC=currenttopicstop, notfieldwideimpossibility. Director B dormantarchiveINCONCLUSIVE; no newmechanism oradmittedexperimentalresidual;0targetunits,151total49left16reserved. Recompared4oldtopics; B3 onlynextfactualverificationpriority, noautostart. AllV4private, holdsclosed, originaldeadline unchanged.
 
 User explicitly authorized V4 publication;33changedfiles checked for privatekey/PDFcandidates (none). New research/v4-final-triage pushed withoutforce; remote54ac864c6c283e30cfd0a3b50be99adcedac02f4 verifiedexact. ScientificdecisionB/151units/closedexecutionunchanged.
+
+V5 authorized joint-topic reselection beyondarchivedB2-B2; inheritexactfe81cd4 and151units/49remaining/76.759262CPUh, originaldeadline. ThreeindependentScientiststopics thenOptimization/Learning/Hybrid competition ifadmitted; CPUlearningallowedwitholdbillinggates,16reserve. Newprivatebranchcreated, no targetcalls ornewbudget.
+
+V5 first topicreportssealed independently:1each A-QN1/B-V5-1/C-WSC (3total). Countsas originalthirdtopicselectionbatch after2historicbatches, noreset/extra fourth. Reports/appendix bytehashessaved; Cauthor turnendedaftersealedartifact tohonor4totalslots. FreshA/B andindependentliterature nowaudittopicadmission, fairinitialrepresentativeplatform, costmatrix andlearningbilling.0newtargetcalls,16confirmationreserveintact.
+
+V5 freshtopicA/B+independentlit conditionalA-QN1priority/C-WSCdormantreserve/B-V5-1defer, no exactjoint+corecollisionproved andno noveltycertificate. DirectorselectsAmodel/benchmarkpreregfocus; oldpercomponentveto/small-model-only trap rejected, initial20user3edgeE2preparedaftercorrectnessneednotawaitformalGO-SCALE. Only33nonreserveunits: authorceilingsnotadditive. Modelcontractauthoringactive, no targetcalls.
+
+V5 paper model and independent Designer freeze accepted by two native reviewers (A485a8e13/B2c99f762). Public manifest e4e86301. All initial consistency defects closed. Proceed to three independent method authors only; no target authorization,151units unchanged;16confirmation reserved.

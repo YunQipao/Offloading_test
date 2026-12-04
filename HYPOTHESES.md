@@ -47,3 +47,10 @@ A1 cost triage: original sealed Scientist A and both independent method reviews 
 
 ## V4 scientific question and evidence boundary
 C1 question: when does sharedlocalproduction of a particular mapversion move its encodedrelease across a sendcutoff? No newmechanism submitted. Scope/fixedhandwitness in research/v4/dynamic_question_contract.md, sealedauthorclarification afterinitialthreeindependentreports; it is notmethodrevision or originalrollout/A1repair. Ordinarycausalcalendar predicts releasecutoff effect directly. Proofreview canresolve preciselythisquestion with0targetunits; no claimgenericfamilyoptimality or TMCnovelty. Any differentfuturequestion needs newcontract/admission, notposthocparametersearch. Oldsealedconfirmationpayloads neverread.
+# V5 prospective hypotheses (no results yet)
+
+H-V5-COUPLING: destination and upload ordering interact with finite temporal CPU allowance through other queued jobs' flow times. Test against factor-A/factor-B diagnostic restrictions, strong separate optimization, quota-aware marginal calendar, action-conditioned completion predictor and a justified small causal reference. An optimum-versus-heuristic gap alone is not innovation evidence.
+
+H-V5-USEFULNESS: an independently designed practical joint mechanism may improve all-job flow after its own control/decision cost, or preserve performance with independently demonstrated lower cost. CPU-cap/network factors have explicit absence-of-factor boundaries. Mature controls explaining the observations is a useful negative outcome, not permission to repair old Rollout/A1.
+
+Both hypotheses remain CONDITIONAL-ADMIT for design. Designer freezes laws, actual paired calls, meaningful-effect/censor rules and untouched confirmation before method authors work. Concrete method hypotheses and accounting must be registered before their calls. Original hypotheses and failures below remain unchanged.

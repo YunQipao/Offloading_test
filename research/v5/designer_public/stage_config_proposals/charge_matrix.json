@@ -1,0 +1,342 @@
+{
+  "actual_new_target_calls": 0,
+  "confirmation": "confirmation_reservation.json; full payload private; 4x(<=2 methods+2 controls)<=16",
+  "duplicate_rule": "one seed/trace/policy evaluation per cell; independent replays/fit resets/checkpoint validation charged separately; duplicate equivalent method/control may only be removed after pre-result equivalence review",
+  "exploratory_ceiling": 33,
+  "global_max": 200,
+  "initial_charged": 151,
+  "not_additive": "author ceilings not separate entitlements; optional/failing route cells remain unspent; no forced49 spending",
+  "reserved_confirmation": 16,
+  "rows": [
+    {
+      "budget_run_units": 1,
+      "condition": "C1",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "C1",
+      "policy": "SCRIPTED_HAND_TRACE",
+      "seed_or_reservation": 5514928345821699786,
+      "stage": "correctness",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "C2",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "C2",
+      "policy": "SCRIPTED_HAND_TRACE",
+      "seed_or_reservation": 1297934912687296509,
+      "stage": "correctness",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E1-CAP",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "E1-CAP-A_NETWORK",
+      "policy": "A_NETWORK",
+      "seed_or_reservation": 7589275876475274608,
+      "stage": "E1",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E1-CAP",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "E1-CAP-B_CPU",
+      "policy": "B_CPU",
+      "seed_or_reservation": 7589275876475274608,
+      "stage": "E1",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E1-CAP",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "E1-CAP-SEPARATE",
+      "policy": "SEPARATE",
+      "seed_or_reservation": 7589275876475274608,
+      "stage": "E1",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E1-CAP",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "E1-CAP-MATURE_CALENDAR",
+      "policy": "MATURE_CALENDAR",
+      "seed_or_reservation": 7589275876475274608,
+      "stage": "E1",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E1-CAP",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "E1-CAP-ANALYTIC_ACTION_PREDICTOR",
+      "policy": "ANALYTIC_ACTION_PREDICTOR",
+      "seed_or_reservation": 7589275876475274608,
+      "stage": "E1",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E1-CAP",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "E1-CAP-CAUSAL_EXACT",
+      "policy": "CAUSAL_EXACT",
+      "seed_or_reservation": 7589275876475274608,
+      "stage": "E1",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E1-SMOOTH",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "E1-SMOOTH-A_NETWORK",
+      "policy": "A_NETWORK",
+      "seed_or_reservation": 7589275876475274608,
+      "stage": "E1",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E1-SMOOTH",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "E1-SMOOTH-B_CPU",
+      "policy": "B_CPU",
+      "seed_or_reservation": 7589275876475274608,
+      "stage": "E1",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E1-SMOOTH",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "E1-SMOOTH-SEPARATE",
+      "policy": "SEPARATE",
+      "seed_or_reservation": 7589275876475274608,
+      "stage": "E1",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E1-SMOOTH",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "E1-SMOOTH-MATURE_CALENDAR",
+      "policy": "MATURE_CALENDAR",
+      "seed_or_reservation": 7589275876475274608,
+      "stage": "E1",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E1-SMOOTH",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "E1-SMOOTH-ANALYTIC_ACTION_PREDICTOR",
+      "policy": "ANALYTIC_ACTION_PREDICTOR",
+      "seed_or_reservation": 7589275876475274608,
+      "stage": "E1",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E1-SMOOTH",
+      "gate": "two fresh independent exact A/B GO; Director launch release",
+      "id": "E1-SMOOTH-CAUSAL_EXACT",
+      "policy": "CAUSAL_EXACT",
+      "seed_or_reservation": 7589275876475274608,
+      "stage": "E1",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "one fresh main-law-v1 trace",
+      "gate": "concrete admitted method+no additional internal environment replay; exact code/config/count gate",
+      "id": "P1",
+      "policy": "one admitted Optimization/controller implementation",
+      "seed_or_reservation": 3819525115838345977,
+      "stage": "cost_probe",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "one bounded continuous trajectory",
+      "gate": "LearningAgent exact plan including every call/reset/step/checkpoint and accounting approval BEFORE probe",
+      "id": "P2",
+      "policy": "one admitted Learning design",
+      "seed_or_reservation": 5414367355402305596,
+      "stage": "cost_probe",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "one fixed continuous training/data trajectory",
+      "gate": "concrete plan, honest old-rule accounting, CPU fit, package availability and artifact provenance approved",
+      "id": "FIT-LEARNING",
+      "policy": "LEARNING",
+      "seed_or_reservation": 5591170802684374290,
+      "stage": "fit",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "one fixed continuous training/data trajectory",
+      "gate": "concrete plan, honest old-rule accounting, CPU fit, package availability and artifact provenance approved",
+      "id": "FIT-HYBRID",
+      "policy": "HYBRID",
+      "seed_or_reservation": 2881247622608571675,
+      "stage": "fit",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "one fixed continuous training/data trajectory",
+      "gate": "concrete plan, honest old-rule accounting, CPU fit, package availability and artifact provenance approved",
+      "id": "FIT-PREDICTIVE_EFT",
+      "policy": "PREDICTIVE_EFT",
+      "seed_or_reservation": 9209077107107318185,
+      "stage": "fit",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E2-1",
+      "gate": "all method/source/weights/control freeze, initial representative E2 approval; no prior GO-SCALE needed",
+      "id": "E2-1-PRESELECTED_ROUTE_1",
+      "policy": "PRESELECTED_ROUTE_1",
+      "seed_or_reservation": "sealed_exploration/e2_seeds.json:E2-1",
+      "stage": "E2",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E2-1",
+      "gate": "all method/source/weights/control freeze, initial representative E2 approval; no prior GO-SCALE needed",
+      "id": "E2-1-PRESELECTED_ROUTE_2",
+      "policy": "PRESELECTED_ROUTE_2",
+      "seed_or_reservation": "sealed_exploration/e2_seeds.json:E2-1",
+      "stage": "E2",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E2-1",
+      "gate": "all method/source/weights/control freeze, initial representative E2 approval; no prior GO-SCALE needed",
+      "id": "E2-1-STRONG_SEPARATE",
+      "policy": "STRONG_SEPARATE",
+      "seed_or_reservation": "sealed_exploration/e2_seeds.json:E2-1",
+      "stage": "E2",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E2-1",
+      "gate": "all method/source/weights/control freeze, initial representative E2 approval; no prior GO-SCALE needed",
+      "id": "E2-1-MATURE_CALENDAR",
+      "policy": "MATURE_CALENDAR",
+      "seed_or_reservation": "sealed_exploration/e2_seeds.json:E2-1",
+      "stage": "E2",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E2-1",
+      "gate": "all method/source/weights/control freeze, initial representative E2 approval; no prior GO-SCALE needed",
+      "id": "E2-1-PREDICTIVE_EFT",
+      "policy": "PREDICTIVE_EFT",
+      "seed_or_reservation": "sealed_exploration/e2_seeds.json:E2-1",
+      "stage": "E2",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E2-2",
+      "gate": "all method/source/weights/control freeze, initial representative E2 approval; no prior GO-SCALE needed",
+      "id": "E2-2-PRESELECTED_ROUTE_1",
+      "policy": "PRESELECTED_ROUTE_1",
+      "seed_or_reservation": "sealed_exploration/e2_seeds.json:E2-2",
+      "stage": "E2",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E2-2",
+      "gate": "all method/source/weights/control freeze, initial representative E2 approval; no prior GO-SCALE needed",
+      "id": "E2-2-PRESELECTED_ROUTE_2",
+      "policy": "PRESELECTED_ROUTE_2",
+      "seed_or_reservation": "sealed_exploration/e2_seeds.json:E2-2",
+      "stage": "E2",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E2-2",
+      "gate": "all method/source/weights/control freeze, initial representative E2 approval; no prior GO-SCALE needed",
+      "id": "E2-2-STRONG_SEPARATE",
+      "policy": "STRONG_SEPARATE",
+      "seed_or_reservation": "sealed_exploration/e2_seeds.json:E2-2",
+      "stage": "E2",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E2-2",
+      "gate": "all method/source/weights/control freeze, initial representative E2 approval; no prior GO-SCALE needed",
+      "id": "E2-2-MATURE_CALENDAR",
+      "policy": "MATURE_CALENDAR",
+      "seed_or_reservation": "sealed_exploration/e2_seeds.json:E2-2",
+      "stage": "E2",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "E2-2",
+      "gate": "all method/source/weights/control freeze, initial representative E2 approval; no prior GO-SCALE needed",
+      "id": "E2-2-PREDICTIVE_EFT",
+      "policy": "PREDICTIVE_EFT",
+      "seed_or_reservation": "sealed_exploration/e2_seeds.json:E2-2",
+      "stage": "E2",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "not automatically allocated",
+      "gate": "one bounded substantive revision per method; any supplemental round requires new evidence/admission; no third round",
+      "id": "R1",
+      "policy": "CONDITIONAL_ONE_REPLAY",
+      "seed_or_reservation": "new explicit seed/config BEFORE call",
+      "stage": "repair_or_supplement",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "not automatically allocated",
+      "gate": "one bounded substantive revision per method; any supplemental round requires new evidence/admission; no third round",
+      "id": "R2",
+      "policy": "CONDITIONAL_ONE_REPLAY",
+      "seed_or_reservation": "new explicit seed/config BEFORE call",
+      "stage": "repair_or_supplement",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "failure/indispensable fit/reference/factor check only",
+      "gate": "exact reallocation and fresh independent gate before call; no reserve transfer",
+      "id": "U1",
+      "policy": "UNALLOCATED",
+      "seed_or_reservation": "not selected",
+      "stage": "contingency",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "budget_run_units": 1,
+      "condition": "failure/indispensable fit/reference/factor check only",
+      "gate": "exact reallocation and fresh independent gate before call; no reserve transfer",
+      "id": "U2",
+      "policy": "UNALLOCATED",
+      "seed_or_reservation": "not selected",
+      "stage": "contingency",
+      "status": "PROPOSED_NOT_APPROVED"
+    }
+  ]
+}

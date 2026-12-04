@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "STOPPED_V4_ARCHIVED_B2_B2_INCONCLUSIVE",
-  "stage": "V4_FINAL_TRIAGE_DECISION_B_INACTIVE_ARCHIVE",
+  "status": "ACTIVE_V5_CONDITIONAL_GO_RESEARCH",
+  "stage": "V5_INDEPENDENT_METHOD_DESIGN",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -32,7 +32,7 @@
     "experiment_runs": 151,
     "cpu_seconds": 16.806111,
     "gpu_seconds": 0,
-    "batches_generated": 2,
+    "batches_generated": 3,
     "candidate_revisions": {
       "I0-A": 1,
       "B2-B2": 2
@@ -81,7 +81,13 @@
     "v4_execution": "CLOSED: no unresolved admitted target",
     "v4_confirmation": "CLOSED",
     "v4_scale": "CLOSED",
-    "v4_final": "Decision B inactivearchive; broaderopportunitiesINCONCLUSIVE"
+    "v4_final": "Decision B inactivearchive; broaderopportunitiesINCONCLUSIVE",
+    "v5_topic": "A-QN1 CONDITIONAL-ADMIT;C-WSC dormantreserve;B-V5-1defer",
+    "v5_model": "DRAFT_PENDING_REVIEW",
+    "v5_execution": "CLOSED exactcode/config/model/count gates pending",
+    "v5_methods": "Independent3-route design after shared model freeze",
+    "v5_confirmation": "CLOSED",
+    "v5_scale": "CLOSED"
   },
   "agents": [
     {
@@ -162,12 +168,12 @@
   ],
   "remote_used_for_experiments": true,
   "github_visibility": "public",
-  "github_push_permitted": true,
+  "github_push_permitted": false,
   "resume_next": [
-    "Read FINAL_TRIAGE.md, MODEL_AUDIT.md, RESIDUAL_OPPORTUNITIES.md and NEXT_TOPIC.md",
-    "No automatic B2-B2 algorithm search, old method repair, confirmation or scaling",
-    "B2-B3 is only next factual-verification candidate; do not start a new topic or runs from this archival handoff",
-    "Preserve151 charges/49remaining/16reserve, original deadline and V4 private-only publication scope"
+    "Independent three-topic Scientists A quota/network Bsemanticreuse/resources C workflow/serviceplacement; <=2each<=6total",
+    "Read supplied7TMC body and primarylatestneighbors; freshA/B question admission permits incrementalcoupling E1/E2",
+    "Selecttopic then independentOptimization/Learning/Hybrid design; no targets before exact gates/accounting",
+    "Preserve16confirmationunits/originaldeadline, no oldmethodrepair/noV5publicpush"
   ],
   "continuation_guarantee": false,
   "infrastructure_validation": "GO v3 for reviewed nonforking stdlib synthetic tasks only; four v3 regression probes verified",
@@ -180,15 +186,17 @@
   "worktree_tool_status": "created and registered; source commit1d76df7",
   "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research",
   "approved_config_hashes": [],
-  "agents_active": [],
+  "agents_active": [
+    "v5_model_contract"
+  ],
   "batch2_status": "Historicaloriginalscreening8/8 withoutGO; recovery B2-B2 revision2 nowconditionalGO-RESEARCH; no batch3",
   "approved_code_hashes": [],
   "last_run_id": "20261204T035229-ed89b4cf",
   "last_run_status": "SUCCEEDED",
-  "stopped_at_utc": "2026-12-04T05:32:57.067500+00:00",
+  "stopped_at_utc": null,
   "elapsed_wall_seconds": 59141.0675,
-  "stop_reason": "Decision B inactive archive: clarified generated-input/localCPU cutoff contract resolved analytically by ordinary causal calendars; no residual new mechanism or discrimination target. Other info/reliability/application contracts remain unresolved. No automatic search or topic switch.",
-  "scientific_mainlines_approved": 0,
+  "stop_reason": null,
+  "scientific_mainlines_approved": 1,
   "submission_ready": false,
   "implementation_worktree_status": "ARCHIVED and registered; implementation commits preserved in main and recoverable archive",
   "cpu_reconciliation_approved": true,
@@ -200,7 +208,7 @@
   "github_publication_authorization": {
     "repository": "YunQipao/Offloading_test",
     "visibility": "public",
-    "explicit_user_confirmation": "\u786e\u8ba4\u5c06\u9879\u76ee\u63a8\u9001\u5230github",
+    "explicit_user_confirmation": "确认将项目推送到github",
     "recorded_at_utc": "2026-12-03T14:10:18.190478+00:00"
   },
   "execution_hold": true,
@@ -255,7 +263,7 @@
     }
   ],
   "pending_configs": [],
-  "current_stop_reason": "B2-B2 dormant archive / INCONCLUSIVE, no GO-CONFIRM or GO-SCALE",
+  "current_stop_reason": null,
   "unmetered_analysis_scopes": [
     "Brev2 read-onlyaudit scripts; editor/tool/shell overheadnotfullyretained; providerinferenceunobservable",
     "V3 native inference, browsing/tools, director/admin and read-only reviews/analysis not comprehensively metered; two author utility portions recorded separately",
@@ -272,20 +280,18 @@
   "budget_remaining": {
     "experiment_run_units": 49,
     "cpu_core_hours": 76.75926220972224,
-    "wall_seconds": 199881.525896,
+    "wall_seconds": 191402.427398,
     "gpu_hours": 0
   },
   "current_local_date": "2026-12-04T00:05:28.750089+08:00",
   "research_candidate": {
-    "idea_id": "B2-B2",
-    "revision": 2,
-    "decision": "ARCHIVED_INCONCLUSIVE_V4",
+    "idea_id": "A-QN1",
+    "decision": "GO-RESEARCH_CONDITIONAL_TOPIC_ONLY",
+    "scope": "joint destination and causal ingress scheduling for fixed-quota edge replicas with variable links and partial service observations",
     "current_evidence_novelty": 2,
     "potential_novelty": 3,
-    "novelty_score_scope": "retained independentGate1 score, no automatic upgrade from performance",
-    "scope": "reliable input-object ordering and fixed downstream CPU contention under delayed sender information, known send calendar and exact finite prior",
-    "broad_necessity": "NO-GO C3 rollout necessity; general question INCONCLUSIVE",
-    "net_deployment_gain": "INCONCLUSIVE",
+    "mechanism_effectiveness": "UNTESTED",
+    "confirmation": "CLOSED",
     "scale": "CLOSED",
     "submission": "CLOSED"
   },
@@ -317,7 +323,7 @@
   },
   "github_recovery_publication_authorization": {
     "at_utc": "2026-12-04T01:51:28.610045+00:00",
-    "user_confirmation": "\u6388\u6743\u63a8\u9001\u5230GitHub",
+    "user_confirmation": "授权推送到GitHub",
     "scope": "New recovered reports, code, configurations and raw results to public YunQipao/Offloading_test recovery branch",
     "branch": "research/recalibrated-exploration",
     "supersedes": "prior automatic approval rejection; original block retained as history"
@@ -381,10 +387,10 @@
     "publication_scope": "Completed V3 checkpoint explicitly authorized; future unpublished research still requires separate authorization"
   },
   "github_v3_publication": "PUSHED_AND_REMOTE_VERIFIED",
-  "working_branch": "research/v4-final-triage",
+  "working_branch": "research/v5-joint-optimization",
   "v3_publication_authorization": {
     "at_utc": "2026-12-04T04:15:13.222540+00:00",
-    "user_confirmation": "\u63a8\u9001\u5230github\uff0c\u5e76\u4e14\u901a\u4fd7\u6613\u61c2\u5730\u89e3\u91ca\u4e3a\u4ec0\u4e48\u6ca1\u6709\u83b7\u5f97 GO-CONFIRM \u6216 GO-SCALE",
+    "user_confirmation": "推送到github，并且通俗易懂地解释为什么没有获得 GO-CONFIRM 或 GO-SCALE",
     "scope": "Publish completed V3 reports, source, configs and preserved raw records to YunQipao/Offloading_test research/v3-scientific-admission",
     "supersedes": "V3 default-private rule for these completed results only; no research or resource gate change"
   },
@@ -474,5 +480,73 @@
     "scope": "Completed V4 reports, independent reviews, model/analytical findings and preserved history only; research execution remains held"
   },
   "github_v4_first_verified_commit": "54ac864c6c283e30cfd0a3b50be99adcedac02f4",
-  "github_v4_verified_at_utc": "2026-12-04T07:37:55.841373+00:00"
+  "github_v4_verified_at_utc": "2026-12-04T07:37:55.841373+00:00",
+  "v5": {
+    "inherited_checkpoint": "fe81cd4cb45ee20020e82e5b4a991f7eb2de2679",
+    "authorized_at_utc": "2026-12-04T07:57:13.572602+00:00",
+    "initial_units": 151,
+    "initial_remaining": 49,
+    "confirmation_reserved_units": 16,
+    "topic_selection_rounds_limit": 1,
+    "max_topics": 6,
+    "max_selected_topics": 2,
+    "main_method_rounds_limit": 1,
+    "max_methods": 6,
+    "max_tested_methods": 3,
+    "substantive_revisions_per_method": 1,
+    "conditional_supplemental_max_proposed": 3,
+    "conditional_supplemental_max_tested": 1,
+    "third_search_forbidden": true,
+    "cpu_learning_permitted": true,
+    "gpu_permitted": false,
+    "learning_counting": "inherit existing per-config/seed/subevaluation contract; resolve before any training, do not batch episodes to bypass charges",
+    "new_results_private_only": true,
+    "old_methods_frozen": true,
+    "budget_reset": false,
+    "suggested_allocation": {
+      "coupling_baselines": 8,
+      "method_routes": 18,
+      "repair_supplement": 7,
+      "confirmation": 16
+    },
+    "provided_seven_pdf_hashes_verified": true,
+    "current_new_units": 0,
+    "initial_sealed_reports": {
+      "scientist_a": "970872f1bf3821445c73aefeaa2e9535f3d5efb0862475c35a0001478e5e9231",
+      "scientist_b": "a6ff11cbbdf9563dcde8c7e51a13b74c0f9e61e548c289f5732eda153985e34c",
+      "scientist_c": "276c3fd704a242439111fd99634ea2e9d531c4768922bb730047c9343200773b"
+    },
+    "topic_selection_rounds_used": 1,
+    "original_topic_batches_before_v5": 2,
+    "original_topic_batch_this_phase": 3,
+    "proposed_topics": [
+      "A-QN1",
+      "B-V5-1",
+      "C-WSC"
+    ],
+    "first_contexts_independent": true,
+    "author_c_completion": "Report plus same-independent-stage SITOff reading appendix sealed; Director ended author turn after artifact completion to free native review slot; no peer read, no target calls",
+    "selected_topic": "A-QN1",
+    "dormant_reserve_topic": "C-WSC",
+    "deferred_topic": "B-V5-1",
+    "topic_admission": "CONDITIONAL-ADMIT question/model only, no execution approval",
+    "current_evidence_novelty": 2,
+    "potential_novelty": 3,
+    "novelty_not_certified": true,
+    "main_method_rounds_used": 1,
+    "selected_topics_count": 2,
+    "topic_decision_evidence": "Native freshA/Bandindependentliterature technicalcomparison agree; focusA bynaturalcoupling,specificscope,lowersemanticimplementationcost under49units; notvotingproof",
+    "confirmation_seal_sha256": "976d224d7dbaf198e189aa36c5aec3887f77f63de5711802dcb991d8195d1d6e",
+    "confirmation_payload_unread_by_director": true,
+    "representative_candidate_slots": 2,
+    "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+    "public_benchmark_manifest_sha256": "e4e8630127ca8ed9b3e3fd8ab03c9cb31044c6d245e577b7514b76d3f60e75bd",
+    "model_paper_reviews": "A485a8e13 / B2c99f762 GO independent method design; no launch"
+  },
+  "active_agents": [
+    "v5_method_optimization",
+    "v5_method_learning",
+    "v5_method_hybrid"
+  ],
+  "updated_at_utc": "2026-12-04T08:39:01.478151+00:00"
 }

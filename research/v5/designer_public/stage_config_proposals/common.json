@@ -1,0 +1,20 @@
+{
+  "applied_decision_delay": "monotonic wall, snapshot construction through validated serialized action completion; ceil(elapsed/delta)*delta; CPU separately metered",
+  "baseline_ties": "Expected objective score, then lower projected paid control cost, then smallest job/user/destination stable ID; local destination ID0, edges1..3; idle last unless strictly better objective",
+  "execution_approved": false,
+  "feedback_and_counter_encoding": "parameter_sources.md final progress/command/delivery ACK semantics and own-throttle definition",
+  "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+  "objective": "unweighted all-job mean usable-result flow time; full drain; censored is lower-bound only",
+  "observation_interface": "final model \u00a76; no latent phase/bucket/host/actual work/future path; same history64MiB/4096 observations",
+  "proposal_only": true,
+  "resources": {
+    "cpu": 1,
+    "cpu_seconds_max": 600,
+    "gpu": 0,
+    "rss_gib": 1,
+    "subprocess_workers": 0,
+    "wall_seconds_max": 600
+  },
+  "seed_rule": "one evaluator RNG seed per invocation; fixed tagged component substreams indexed by exogenous physical time and stable ID; no draws indexed by packet/action/event count",
+  "units_per_independent_policy_seed_trace": 1
+}

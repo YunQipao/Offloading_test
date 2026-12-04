@@ -1,0 +1,33 @@
+{
+  "arrival_window_ms": 5000,
+  "constant_N_reward": "-live_job_count*delta/40 each slot; unchanged denominator before first descriptor and throughout drain",
+  "control_selection": "All THREE strong separate, mature marginal-flow calendar and action-conditioned predictor are compulsory on both E2 streams; no unproved dominance deletion",
+  "controllers_max": [
+    "PRESELECTED_ROUTE_1",
+    "PRESELECTED_ROUTE_2",
+    "STRONG_SEPARATE",
+    "MATURE_CALENDAR",
+    "PREDICTIVE_EFT"
+  ],
+  "drain_seconds_max": 60,
+  "edges": 3,
+  "events_max": 2000000,
+  "full_law": "main-law-v1 as parameter_sources.md; not a seed-only specification",
+  "history": {
+    "all_finite_job_records": true,
+    "controller_history_mib": 64,
+    "delivered_observation_records": 4096
+  },
+  "law": "parameter_sources.md main-law-v1",
+  "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+  "no_seed_open_until": "concrete methods, controls, code, weights, reporting and timing frozen independently",
+  "online_delay": "monotonic wall elapsed from snapshot construction through completed output validation/serialization, rounded up to1ms; CPU measured separately only; stale action persists; no retry",
+  "required_jobs": 40,
+  "route_selection": "All Optimization/Learning/Hybrid receive independent proposal opportunity; <=3 main methods ever tested; choose<=2 practical routes for E2 before seed opening by exact feasibility, dedup and paper review; no target reward ranking on hidden E2",
+  "schema": "v5-e2-v1",
+  "sealed_seed_payload_sha256": "9b07cc84c64b328054b7d612879faed5ea01e745fc34129a5b626c72f9bef699",
+  "streams": 2,
+  "termination": "last arrival window closed and all40 usable results; pending periodic telemetry not required to finish",
+  "units_ceiling": 10,
+  "users": 20
+}

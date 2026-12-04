@@ -1,0 +1,36 @@
+{
+  "charges": {
+    "contingency": 2,
+    "correctness": 2,
+    "e1": 12,
+    "e2": 10,
+    "exploration": 33,
+    "fits": 3,
+    "probes": 2,
+    "repair": 2,
+    "reserved_confirmation": 16
+  },
+  "initialization": "cold fullQ; no physics amendment; final public law linkage preserves original private seal bytes",
+  "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+  "private_confirmation_sha256": "976d224d7dbaf198e189aa36c5aec3887f77f63de5711802dcb991d8195d1d6e",
+  "public_files": {
+    "confirmation_reservation.json": "6a0d1908bf35b5d5300939f2b0fd9276e7f8c537b1e482c148042c790a10d22f",
+    "parameter_sources.md": "4acb3d4fc57b891a8e9b5d1d6386ca86e96bcc3b54fcded1e348ddd3b1435f02",
+    "preregistration.md": "46322fc5fd2791941ae8cf8c66784713a4f86edba7d8c0a00f1e280f240bcce9",
+    "stage_config_proposals/charge_matrix.json": "bb7f3c801935864c945244663b6b3e7a53ba804cbb96bbfed4d1d226b846b239",
+    "stage_config_proposals/common.json": "a2003268709f98a0b9f1b3ab6431853fde48851ac21a70d7a57f42e99fba9076",
+    "stage_config_proposals/correctness.json": "7c5af44889d9a11461240a00d5b10642d4b81c0e44e47e6f40fd227b48dcf6a7",
+    "stage_config_proposals/e1_conditions.json": "dec318bcec05010414bd0ec87b86f55f9366928e96ac231168819c8439fc3fd3",
+    "stage_config_proposals/e2_panel.json": "60172ff38be9cc843b9c8dff20154551c3637bbdaf930e4a5e43eca697023fce"
+  },
+  "schema": "v5-designer-public-freeze-v1",
+  "status": "PROSPECTIVE_PAPER_FREEZE_AWAIT_FRESH_A_B; target_calls0; no launch approval",
+  "unresolved_gates": [
+    "fresh independent final A/B paper review",
+    "concrete baseline/method source+ties",
+    "E1 terminal all-local certificate and complete exact implementation",
+    "LearningAgent concrete per-call/reset/checkpoint accounting and artifact provenance",
+    "immutable source/config/data approvals and Director release",
+    "fresh resources/lock/enforcement before every call"
+  ]
+}

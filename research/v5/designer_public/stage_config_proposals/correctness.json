@@ -1,0 +1,26 @@
+{
+  "schema": "v5-correctness-v1",
+  "kind": "correctness",
+  "proposal_only": true,
+  "fixtures": [
+    {
+      "id": "C1",
+      "budget_run_units": 1,
+      "physical_trace_count": 1,
+      "evidence_rows": 1,
+      "specification": "preregistration.md Correctness C1; nested assertions within same evidence row",
+      "expected_mean_flow_ms": 19.5,
+      "expected_holding_job_ms": 39
+    },
+    {
+      "id": "C2",
+      "budget_run_units": 1,
+      "physical_trace_count": 1,
+      "evidence_rows": 1,
+      "specification": "preregistration.md Correctness C2; nested assertions within same evidence row",
+      "expected_mean_flow_ms": "31/3",
+      "expected_holding_job_ms": 31
+    }
+  ],
+  "additional_trace_rule": "any replay, implementation comparison, hidden-state twin, alternate resolution or seed separately charged before execution; no target fixture has run"
+}

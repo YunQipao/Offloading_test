@@ -1,0 +1,15 @@
+{
+  "schema": "v5-confirmation-reservation-v1",
+  "sealed_payload_sha256": "976d224d7dbaf198e189aa36c5aec3887f77f63de5711802dcb991d8195d1d6e",
+  "created_utc": "2026-12-04T08:26:42.561251+00:00",
+  "private_payload_relative": "sealed_confirmation/conditions.json",
+  "reserved_units": 16,
+  "traces": 4,
+  "methods_max": 2,
+  "controls_per_trace": 2,
+  "charges": "4 traces x (<=2 retained methods + 2 controls) <=16; one method yields12; no unused unit release by inference",
+  "access": "Do not read private payload before frozen independent confirmation gate; same filesystem, procedural access separation only",
+  "status": "SEALED_UNUSED; no model/solver/target call; not execution authorization",
+  "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+  "link_note": "Author-final physics contract linked after original seed/condition seal; private payload bytes unchanged; public law finalized before methods."
+}

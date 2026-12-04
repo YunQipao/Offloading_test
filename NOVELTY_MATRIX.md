@@ -134,3 +134,16 @@ Sealed independently before receiving peer V3 reports. External literature statu
 Freshindependent literature report research/v4/literature_check.md compares >=3nearestprimaryworks per feedback/reliability/dynamicinputroute, plusfull8assumptionaudit; scientistfirstreports andmodelaudit preserved. RequiredHe arxiv2610.29337 remainspreprint,SDTS TMC2024 authorbodypartial,PODPA DOI10.1016/j.adhoc.2026.104179 staysABSTRACT/INTRO_PREVIEW despitelegalretrievalattempts. Missingbodyprovesneithernoveltynorcompletecollision.
 Newcloseanchors includeRPTOCL2025/paidprobing,MARPLE2026/passivehistory,sparsefeedbackqueues/VoI; HARQ-computejointcontrol,dependencyprotection,C3P receipt+computedACK,Nuberu; actualTMCedgeSLAM2 andjointSLAMscheduling. Exactmetadata/bodysections/access inreports, notallFULL_TEXT.
 Initialno-mechanism screenwasnotusedasGate3veto: one C applicationquestionallowedfinitecontractstep, thenindependentanalyticalcalendarproofresolvesitsdeclaredphenomenon. NooriginalmethodorGO-CONFIRM/SCALE claimed. AllV4PRIVATE; oldpublicV3 unchanged.
+# V5 joint-topic audit (private, prospective)
+
+The current phase is A-QN1, externally imposed CPU-cap temporal service jointly with causal radio ingress and destination choice. Independent audit: research/v5/literature_novelty.md; native scientist proposals and A/B topic reports are adjacent. These contain actual source-access labels and selected body sections from all seven supplied TMC papers. Earlier B2-B2 findings below remain historical and valid within their original scope.
+
+|Nearest work|Already covered|Specific prospective difference; unresolved risk|
+|---|---|---|
+|PRAISE, DOI10.1109/TMC.2024.3360978, supplied body|DAG placement, CPU/bandwidth/calendar allocation|Imposed short-period cap and uncertain actual service; standard calendar may suffice.|
+|Kim UARA, DOI10.1109/TMC.2024.3458185, supplied body|Association, bandwidth/core allocation, latency|Online ingress externality under temporal service; generic joint association is covered.|
+|SDTS, DOI10.1109/TMC.2023.3238868, author body|Dependent scheduling, download/startup/CPU insertion|Causal uncertain service rather than known list insertion; adapt strong calendar fairly.|
+|CPU-Limits kill Performance, DOI10.1145/3772052.3772219, author body|Throttling latency and configuration alternatives|No new throttling claim; external limits must be justified against removing limits.|
+|HarvestContainers, NSDI2026, official body|Platform resource harvesting/isolation and monitoring|Application-only fixed-cap scope; lack of platform privilege is not novelty itself.|
+
+Current supported novelty2/5 and prospective3/5 are separate. CONDITIONAL-ADMIT authorizes model/method design only. No method, empirical advantage, Linux fidelity, GO-CONFIRM or GO-SCALE is established. DODQ/DGMA and PODPA body gaps remain unresolved; absent abstract keywords do not clear collisions. C-WSC is dormant reserve; B-V5-1 deferred for semantics/cost, not disproved. Do not launch either without renewed exact approval.

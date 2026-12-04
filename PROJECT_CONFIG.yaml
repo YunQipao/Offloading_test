@@ -71,3 +71,20 @@ v4_phase:
   publication: private_only_requires_new_explicit_authorization
   old_confirmation_conditions: do_not_open
   no_budget_reset: true
+
+v5_phase:
+  inherited_checkpoint: fe81cd4cb45ee20020e82e5b4a991f7eb2de2679
+  scope: offloading_natural_joint_optimization_not_fixed_B2_B2
+  inherited_units: 151
+  max_topics: 6
+  max_selected_topics: 2
+  topic_selection_rounds: 1
+  max_method_proposals: 6
+  max_tested_methods: 3
+  revisions_per_method: 1
+  conditional_supplement: {max_proposed: 3, max_tested: 1}
+  confirmation_reserve: 16
+  cpu_light_learning: allowed_subject_to_reviewed_accounting
+  gpu: forbidden
+  publication: private_only_new_explicit_authorization_required
+  reset_budgets: false

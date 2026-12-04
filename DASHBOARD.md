@@ -1,19 +1,11 @@
-# V4：B2-B2 暂时归档，INCONCLUSIVE
+# V5 joint optimization: model and benchmark review
 
-**决策 B：停止当前活动，保留证据，不继续算法搜索。** 没有 GO-CONFIRM、GO-SCALE 或自动新课题许可。V4 封存成果随后获用户明确授权，已推送 GitHub；首个发布提交 `54ac864` 已核验。
+User authorizes offloading/MEC/device-edge-cloud topicreselection; B2-B2 archiveandalloldnegativeevidence frozen. Newprivatebranchresearch/v5-joint-optimization inheritsactualfe81cd4. Three independentScientists quota/network,semanticreuse/resources,dynamicworkflow/serviceplacement each<=2topics, firstreportssealedbeforepeerread. SuppliedsevenTMCsourcePDFhashesandbodytextsverified.
 
-三名独立 Scientist、独立模型与文献 Agent、两位新上下文 Reviewer 完成复核。早期问题／方法准入混淆得到纠正：动态输入方向允许先澄清一个真实应用支持的模型问题，随后其窄契约由普通因果日历解析解释。没有留下需要实验区分的新机制。
+151/200units49remaining,>=16confirmationreserved,~76.7593CPUhremaining inclhistoricalcapacityenvelopeaccounting. Originaldeadline2026-12-06 21:07:16Beijing;GPU0. Serverready/holdclosed, noV5targetcalls. CPUlearningpermitted subjecttosource/config/resource/countinggates; no packagespresentinoldisolatedenv; newenvironmentonlyifneeded. No newpublicpush.
 
-|方向|当前结论|
-|---|---|
-|反馈获取|付费查询有真实接口与近邻；具体报告／资源契约和差异尚未明确，REVISE／INCONCLUSIVE。|
-|可靠性保障|已有重传、反馈错误、编码及计算协同；具体对象保障契约未成立，REVISE／INCONCLUSIVE。|
-|动态输入|一个版本的生成跨发送空档效应手算成立，成熟就绪／资源日历已解释该窄现象；无新算法或部署效果。|
+Three independent scientists each proposed one joint topic. Independent literature and A/B reviews conditionally prioritize A-QN1: external CPU-cap timing with causal radio conditions, joint destination and ingress scheduling. C-WSC is a dormant reserve; semantic reuse is deferred, not refuted. No novelty or performance claim is established.
 
-**实际执行：** 本轮新增仿真／原型／算法实验 **0**，一个手工分析契约经独立复核。它不是仿真数据或新定理。12 单位辨别上限未动用，确认条件未用于本轮研究。
+Paper model and prospective complete charge matrix are under final independent consistency review. Main objective is all-job end-to-end mean flow. Three strong controls (calendar, completion predictor, separate optimization) remain on representative20-user/3-replica conditions, leaving at most2 tested candidate routes. Optimization/Learning/Hybrid authors will still design independently.
 
-**累计预算：151/200，剩余49，至少16保留确认；CPU约余76.7593 core-hours，GPU0。** 原截止仍为 **2026-12-06 21:07:16（北京时间）**。历史69,248秒是非实测容量包络；分析、工具与Agent推理开销未完整计量，不声称为零。当前无运行中实验，执行门关闭。
-
-**下一候选：** 优先只读复核 B2-B3 的真实边缘配额配置及租户信号可见性；其创新性与有效性尚未证实。I0-C、B1-M1、I0-A 依次作为后备事实核查对象，不自动切换或运行实验。
-
-[完整裁决](FINAL_TRIAGE.md) · [模型审查](MODEL_AUDIT.md) · [剩余机会](RESIDUAL_OPPORTUNITIES.md) · [下一课题比较](NEXT_TOPIC.md)。原 Rollout、A1、QECT、失败结果及旧审查均保留。V3 已公开的历史分支不变。
+Independent Designer sealed4 fresh confirmation conditions before method design; Director has not read their content. At least16 units remain reserved. Execution gates closed, zeroV5 scientific calls, no GO-CONFIRM/SCALE. New results PRIVATE.

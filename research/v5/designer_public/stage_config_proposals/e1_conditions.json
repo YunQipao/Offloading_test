@@ -1,0 +1,153 @@
+{
+  "buffers": "same main finite capacities;3-job maximum; hand-check nonbinding",
+  "claims": "conditional interaction plus one smooth-service boundary; no full factorial interaction estimate or uncertain-host deployment claim",
+  "commands": {
+    "command_receipt_ack_bytes": 32,
+    "delivery_ack_bytes": 32,
+    "descriptor_bytes": 128,
+    "feedback_charged_direction": "shared downlink; delivered to controller after serialization plus fixed feedback delay",
+    "grant_bytes": 64,
+    "positive_payload_slot_progress_feedback_bytes": 32
+  },
+  "conditions": [
+    {
+      "id": "E1-CAP",
+      "service": "ideal_bucket"
+    },
+    {
+      "id": "E1-SMOOTH",
+      "service": "smooth_Q_over_P_times_same_host"
+    }
+  ],
+  "cpu": {
+    "P_ms": [
+      40,
+      40
+    ],
+    "Q_ms": [
+      10,
+      20
+    ],
+    "host": 1,
+    "initial_bucket_rule": "Cold B(0)=Q for all phases; empty app queues, zero study counters, no earlier emulator work; final model default, hidden actual phase never supplied",
+    "local_host": 1,
+    "local_speed": 0.5,
+    "phase_prior_ms": {
+      "probabilities": [
+        0.5,
+        0.5
+      ],
+      "support": [
+        0,
+        20
+      ]
+    },
+    "speed": [
+      1,
+      1
+    ]
+  },
+  "decision_interval_ms": 5,
+  "delta_ms": 5,
+  "edges": 2,
+  "exact": {
+    "certificate_required": "derive a feasible all-local policy with pathwise summed flow upper bound<375ms (earliest bound H-max_release=375ms); certify every policy leaving any job unfinished at400ms is worse by holding cost alone; otherwise do not call reference exact",
+    "cpu_seconds_max": 600,
+    "finite_latent_worlds": "enumerate support/probabilities, condition by identical observation histories; do not choose policy by realized branch",
+    "on_exhaustion": "INCONCLUSIVE exact, no optimum claim; one scoped simplification only if prospectively reviewed and charged; do not tune for gain",
+    "state_ceiling": 250000,
+    "terminal_horizon_ms": 400
+  },
+  "fabric": {
+    "forward_Mbit_s": 1000,
+    "propagation_ms": 0,
+    "reverse_Mbit_s": 1000
+  },
+  "fixed_equal_decision_latency_ms": 5,
+  "job_mark_law": {
+    "actual_mark_known_only_after_descriptor": true,
+    "classes": [
+      {
+        "actual_and_estimated_work_ms": 10,
+        "input_bytes": 12500,
+        "probability": 0.5,
+        "result_bytes": 250
+      },
+      {
+        "actual_and_estimated_work_ms": 20,
+        "input_bytes": 50000,
+        "probability": 0.5,
+        "result_bytes": 1000
+      }
+    ],
+    "independent_each_job": true
+  },
+  "jobs": 3,
+  "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+  "paired_seed": 7589275876475274608,
+  "policies": [
+    "A_NETWORK",
+    "B_CPU",
+    "SEPARATE",
+    "MATURE_CALENDAR",
+    "ANALYTIC_ACTION_PREDICTOR",
+    "CAUSAL_EXACT"
+  ],
+  "predictor_note": "dedicated paid zero-fit conditional-distribution insertion evaluator; expectation/marginal-total-flow primary, p90 reported diagnostic; not assumed identical to calendar; no fitting or evaluation-seed calibration",
+  "radio": {
+    "ack_feedback_ms": 5,
+    "downlink_Mbit_s": 100,
+    "hidden_periodic_pattern": "alternate rate every10ms; global phase uniform{0,10}ms; public law only",
+    "radio_propagation_ms": 0,
+    "uplink_rate_Mbit_s_support": [
+      10,
+      20
+    ]
+  },
+  "release_law": [
+    {
+      "probabilities": [
+        1
+      ],
+      "release_ms_support": [
+        0
+      ],
+      "user": 0
+    },
+    {
+      "probabilities": [
+        0.5,
+        0.5
+      ],
+      "release_ms_support": [
+        10,
+        15
+      ],
+      "user": 1
+    },
+    {
+      "probabilities": [
+        0.5,
+        0.5
+      ],
+      "release_ms_support": [
+        20,
+        25
+      ],
+      "user": 2
+    }
+  ],
+  "reports": {
+    "base_bytes": 128,
+    "bytes_per_id": 8,
+    "clock_quantum_ms": 5,
+    "counter_quantum_us": 1,
+    "cpu_ms": 0.1,
+    "period_ms": 40,
+    "start_generation_ms": 0
+  },
+  "schema": "v5-e1-v1",
+  "target_calls_per_condition": 6,
+  "termination": "all3 usable results after last possible arrival; no need to drain periodic telemetry",
+  "users": 3
+}
