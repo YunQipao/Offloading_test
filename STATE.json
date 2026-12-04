@@ -157,7 +157,7 @@
   ],
   "remote_used_for_experiments": true,
   "github_visibility": "public",
-  "github_push_permitted": false,
+  "github_push_permitted": true,
   "resume_next": [
     "Do not rerun completed diagnostics or open sealed confirmation payloads",
     "Read V3_REPORT.md, both final independent reviews and author stop assessment",
@@ -195,7 +195,7 @@
   "github_publication_authorization": {
     "repository": "YunQipao/Offloading_test",
     "visibility": "public",
-    "explicit_user_confirmation": "\u786e\u8ba4\u5c06\u9879\u76ee\u63a8\u9001\u5230github",
+    "explicit_user_confirmation": "确认将项目推送到github",
     "recorded_at_utc": "2026-12-03T14:10:18.190478+00:00"
   },
   "execution_hold": true,
@@ -311,7 +311,7 @@
   },
   "github_recovery_publication_authorization": {
     "at_utc": "2026-12-04T01:51:28.610045+00:00",
-    "user_confirmation": "\u6388\u6743\u63a8\u9001\u5230GitHub",
+    "user_confirmation": "授权推送到GitHub",
     "scope": "New recovered reports, code, configurations and raw results to public YunQipao/Offloading_test recovery branch",
     "branch": "research/recalibrated-exploration",
     "supersedes": "prior automatic approval rejection; original block retained as history"
@@ -373,6 +373,12 @@
     "unused_confirmation_payload": "research/v3/reserved_confirmation/conditions.json",
     "payload_private_recovery_copy": "Copied after method/reviewer completion; authors did not access during V3"
   },
-  "github_v3_publication": "NOT_AUTHORIZED_NEW_RESULTS_PRIVATE_ONLY",
-  "working_branch": "research/v3-scientific-admission"
+  "github_v3_publication": "EXPLICITLY_AUTHORIZED_PUSH_PENDING",
+  "working_branch": "research/v3-scientific-admission",
+  "v3_publication_authorization": {
+    "at_utc": "2026-12-04T04:15:13.222540+00:00",
+    "user_confirmation": "推送到github，并且通俗易懂地解释为什么没有获得 GO-CONFIRM 或 GO-SCALE",
+    "scope": "Publish completed V3 reports, source, configs and preserved raw records to YunQipao/Offloading_test research/v3-scientific-admission",
+    "supersedes": "V3 default-private rule for these completed results only; no research or resource gate change"
+  }
 }

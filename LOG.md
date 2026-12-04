@@ -78,3 +78,5 @@
 V3: two fresh exact code reviews approved8 mature controls; all8 completed, QECT C3 expected18.5 equals causal reference and invalidates seen-C3 rollout necessity. No broader gate opened. Administrative prelaunch hash typo and archive minute filter each refused before mutation/packaging; corrected using actual byte/code seals, no extra scientific launch. Cumulative148 units.
 
 V3 final:11actualunits, allcomplete; QECT closesC3exactgap; A1jointworkreductions do notbeat actiononlyCPU/memory. FreshfinalA/B denyGO-CONFIRM/SCALE. Author zero-unitassessment finds no substantiverevision;0/1. DirectorSTOP boundedmethodsearch, no secondbatch/newopportunity, broaderproblemINCONCLUSIVE.151/200,49remain,16confirmationreserved; privatebranch only, holdsclosed, originaldeadline unchanged.
+
+User explicitly authorized publication of completedV3 results and requested a plain-language explanation. Branch/clean status/remote heads verified; no existingV3 remote branch, recovery branchaa7d854 unchanged. Publication scan found no tracked private-key material or PDF/key files. No research execution or gate change.
