@@ -4,3 +4,10 @@ __pycache__/
 .DS_Store
 locks/
 *.sock
+
+# V6 isolated environments and procedural private custody
+.venv_v6/
+.cache_v6_pip/
+.tmp_v6_pip/
+work/
+**/sealed_confirmation/

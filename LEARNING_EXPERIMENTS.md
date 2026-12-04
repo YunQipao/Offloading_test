@@ -1,11 +1,18 @@
-# V5 CPU learning route — designed, not executed
+# V6：真实学习实验状态
 
-Three method authors worked in independent native contexts before cross-reading. The Learning author's complete proposal and primary-source discussion are in `research/v5/method_learning.md`; independent admission findings are in `research/v5/method_admission_review_a.md` and `method_admission_review_b.md`.
+**当前状态：实现草稿已形成，尚未拟合、训练或做运行成本探针。** 不以源码中的Adam/backward语句充当实际训练证据，不把服务器不可达当作强化学习无效。
 
-L-PG1 is an ordinary masked linear REINFORCE baseline with40 parameters and one terminal trajectory update. A legal shared observation/action/reward interface was specified, but no competitive trained policy or substantive new learning mechanism was established. One40-job episode cannot establish learning stability or generalization. Training episodes, checkpoint tests and independent seeds must each follow the inherited accounting contract; many episodes cannot be concealed inside one command.
+监督路线：同一公开24维路线特征，小型32/16 ReLU MLP、20轮Adam，与均值、EWMA、ridge及零拟合EFT比较。标签只取实际选中且物理提交路线的“决策快照至可用结果”时长；未选路线没有反事实标签，未完成标签为null。完整轨迹按外生随机流分割，不能按相关任务随机拆分。部署使用NumPy冻结前向；真实成本必须包含特征构建、候选评分及共同上传规则。
 
-No learning probe, environment reset, training episode, fit, gradient update, checkpoint or learned weight has been executed. Interaction/episode/training CPU and memory costs are therefore **not measured**. The existing P1 cost diagnostic concerns the mature calendar controller and cannot substitute for a learning-training cost measurement. There is no learning curve, inference benchmark or RL performance result.
+强化学习路线：标准Masked PPO，24维路线共享64×64网络、独立16维全局critic，按批次自回归绑定全部合法待分配任务；所有对照同样可批量绑定。训练采用固定4+1模型毫秒；每episode完整排空后才更新，gamma=1，奖励为负未完成任务数积分除以40。零动作步也计交互，内部1ms微步另记，不把episode当成一步。训练要保留真实optimizer计数、参数变化、曲线和成本；探针权重不可冒充最终模型。
 
-CPU learning remains allowed. The route is deferred because its competitive training/test design is incomplete within the finite remaining accounting allowance, rather than because policy gradients are mature or GPU is unavailable. Any later training must first obtain an exact count/source/config gate for a small cost measurement, then a fair nonlearning comparison with separate training and unseen tests. If a credible plan exceeds the original allowance, preserve the old ledger and seek explicit additional budget before training. No request to enlarge resources is made by this document.
+混合路线：用实际拟合的完成时间预测替代昂贵队列推演，再用共同argmin与合法性检查；预测误差小不等于系统流时间改善。不会模仿已失败的旧复杂日历并包装创新。
 
-HDC's proposed interval-residence fit is likewise unexecuted. The current mandatory action-conditioned predictor is explicitly zero-fit public-law forecasting; it is not called learned or calibrated.
+独立A/B审查支持这些成熟算法作为实际工具，不要求探针前完成论文原创性认证；但发现训练seed与四格轮换、零拟合离线接口需在数据采集前修复。脚本未经运行正确性认证。先核对Linux安装回执与资源，再做6个必要物理检查、1个旧仪器分析及真实训练成本探针。详见research/v6/{deep_learning,rl_learning,hybrid,preflight_review_a,preflight_review_b}.md。
+
+新增预算单独见TRAINING_BUDGET.json；旧177/200保持不变。监督数据生成、每模型每离线场景、所有失败启动、独立seed均明确计数，训练配置、启动、episode与累计交互另计。封存确认未打开。
+
+配置计费补充：PPO两episode探针与64episode完整训练的计划长度不同，按运行器逻辑应计为两配置。均值/EWMA/ridge/MLP加这两项共6配置，不能宣称还留有第7配置用于修订。实际训练长度须由成本探针决定并在正式启动前冻结；未用训练预算不是自动加额许可。
+
+
+V6源码收尾：A/B已验证报告的接口/源码安全缺口修复；实际成本探针和学习训练仍0。普通数据轨迹关闭全微步trace以控制文件/内存，但保留完整决策、任务、workers、reports和进度；不改变物理机制。

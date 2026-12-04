@@ -116,3 +116,13 @@ V5 P1 raw20261204T092928-9b942386 FAILED at predeclared20,000,001forecastslots;4
 - User explicitly authorized publishing completed V5 to the designated GitHub research branch; publication preparation only. Research stop/gates/budget remain unchanged. Remote verification pending.
 
 - Completed V5 first public commit16b89e7e50e28fe9e1a4a047c48025fb107e7fca pushed and remote-verified on research/v5-joint-optimization. Scientific stop and177-unit ledger unchanged; no confirmation payload published/opened.
+
+- V6 explicitly authorized independent72h/24CPUh/160eval/6configs18starts1msteps stage,25percentconfirmationreserved. Old177/200+CPUledger retained. Native independent diagnosis/simulator/literature started; no V6 target launched.
+
+- V6 preflight: source drafts plus independent A/B support genuine standard MLP/PPO probes conditionally; schedule/regime and zero-fit interface gaps pending correction. Three bounded SSH timeouts; installer PID226251 unreconciled, WAITING_RESOURCE, no duplicate install or targets. Local Darwin fallback fails unchanged hard-resource guard verification. All target counters remain0;2400CPU pending reservation NOT measured.
+
+- V6 installer capacity reservation corrected prospectively2400→3300CPU seconds: inheritedonecore,3sequential900s childwall envelopes plus600s parentCPU. This remains a conservative unknown-actual bound, NOT measured CPU, and not an increase to24hbudget. Original pendingvalue preserved.
+
+- V6 prospective reserve protection:48ordinary calls locked for declared6policies×8unseenconditions (above userminimum40);104preconfirmation+48confirmation=152maximumplanned,8failuremargin. PPOprobe2vsfull64 isdistinctlogicalconfiguration, six-slotplanfullyallocated, no spare claimed. No target/fit occurred.
+
+- V6 checkpoint WAITING_RESOURCE:6boundedSSHtimeouts, installerPID226251actualCPUunknown3300capacityreserve retained; no safeDarwin/Dockerfallback. Independent A/B final SOURCE-READYconditional;11newASTparsePASS actual0.017269CPU(notexperiment),29oldPYbyteidentical/177ledgerhashunchanged.40-file source sealb0544d26.0physical/0training/0steps,48confirmationunopened. Allworkersfinished, allgatesclosed, noV6publicpush; safeprivatecheckpoint insteadofassumingunattendedcontinuation.

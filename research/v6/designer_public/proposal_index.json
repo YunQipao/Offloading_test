@@ -1,0 +1,254 @@
+{
+  "counts": {
+    "correctness": 6,
+    "eval": 32,
+    "profile": 1
+  },
+  "files": [
+    {
+      "normal_units": 1,
+      "operation": "correctness",
+      "path": "configs/v6/proposals/V6_CORRECTNESS_PATH_LEGACY.json",
+      "sha256": "fc38cd7cdfb2e850eb5349e31ad02f04c79fd70f17400e998581dc02ce641846"
+    },
+    {
+      "normal_units": 1,
+      "operation": "correctness",
+      "path": "configs/v6/proposals/V6_CORRECTNESS_PATH_STEPPER.json",
+      "sha256": "fec2c8469f5b517eb9d0ba7a3d7d52a69b577585d2ef48c776ce315377862351"
+    },
+    {
+      "normal_units": 1,
+      "operation": "correctness",
+      "path": "configs/v6/proposals/V6_CORRECTNESS_STALL_LEGACY.json",
+      "sha256": "c0694c75418e25fe4145611d973a3e3c9da3bf431897e44265987553f5a4b30a"
+    },
+    {
+      "normal_units": 1,
+      "operation": "correctness",
+      "path": "configs/v6/proposals/V6_CORRECTNESS_STALL_STEPPER.json",
+      "sha256": "fa5a427641f482154da37d8c95b44160e97a429bb14798d912f5dd710e7e96d9"
+    },
+    {
+      "normal_units": 1,
+      "operation": "correctness",
+      "path": "configs/v6/proposals/V6_CORRECTNESS_CENSORED_LEGACY.json",
+      "sha256": "f64ef05f6ac0c8a5ab4376bc35c6085b6812dff31e592ccab08b67a4877bdcb2"
+    },
+    {
+      "normal_units": 1,
+      "operation": "correctness",
+      "path": "configs/v6/proposals/V6_CORRECTNESS_CENSORED_STEPPER.json",
+      "sha256": "767c294000f31484c9f4d1fa418d7a2423dfcfab835b6cc87797f848dcf0c113"
+    },
+    {
+      "normal_units": 1,
+      "operation": "profile",
+      "path": "configs/v6/proposals/V6_PROFILE_LEGACY_MATURE_CALENDAR.json",
+      "sha256": "a72272b9f2432caafc18fe3cda55a4578ea302e795914653e8d6f55426039672"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_A_ALL_LOCAL.json",
+      "sha256": "03f2b691ad6fa1d116af4f074c744867354e28ce9cdcc966a7d2eee0cf293109"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_A_AVG_EFT.json",
+      "sha256": "307b551ae49b5c893b41be1fb85f0e07e709f0b3c3fb7d85f436b51cd831dc0a"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_A_CPU_ONLY.json",
+      "sha256": "bed5430e94f85489211db4afb4b3396be7d857b6874b522c5a0a52ecc228e689"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_A_SEPARATE.json",
+      "sha256": "82cf36c7892ab8e6480819eedcbbc1265b139671012f36f2cfed448caa02e8b8"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_B_ALL_LOCAL.json",
+      "sha256": "40fa7f834366ea43f12f369b454ab26ed3c27a531bf014d287cfa67f6893d0af"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_B_AVG_EFT.json",
+      "sha256": "571d4a0232365f1dac15869e482310b029449311494a917a6199e3cf0674a84c"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_B_CPU_ONLY.json",
+      "sha256": "d5a856fc9c2961f5b465dc62920bb126ad98242772e12f3994c5f15837a7c8dd"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_B_SEPARATE.json",
+      "sha256": "4e511d0042d792f3bef8289fdfeedbd273401e60dcc3ba9a9af1767b4f745916"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_C_ALL_LOCAL.json",
+      "sha256": "9230a6bc6dc7cea13c8ca2f00b89ef466dd57ff97b83a3b0cea83e4fefd73c12"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_C_AVG_EFT.json",
+      "sha256": "8a17027f899fc989dce48ed3d6ff4c23c5669e1165af3e6effe658c007852605"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_C_CPU_ONLY.json",
+      "sha256": "f9871489b6e1a8f08640766735effc9843e876ba18ea6a45aa883e08e37e9c21"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_C_SEPARATE.json",
+      "sha256": "250f4bfb9f8a0712d3b8383e196673884784cab467c770f7911c681f329d7b62"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_D_ALL_LOCAL.json",
+      "sha256": "aecd993847702964a0edef142809583b31203b1d22ee709f318d0d9d88a94960"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_D_AVG_EFT.json",
+      "sha256": "c606f2d573675454601bf370fe1db8b7036b3dd5928cf2f795b6e83c427b7eea"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_D_CPU_ONLY.json",
+      "sha256": "6516ebb7fc08907f5909739bf65ae3bd1e3f30fe69a7753a54441605da87e2ee"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_D_SEPARATE.json",
+      "sha256": "c3bfb74a94812fd00df395407f2171c44325eddecd3d0d69089e6cbecd08de57"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_A_ALL_LOCAL.json",
+      "sha256": "142c0a16fe2d56beec970f4f33567cfddd3c53a7967246f1515b87798a1d10f2"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_A_AVG_EFT.json",
+      "sha256": "4f27b6bbf790bada0e50de1028b80d91f5a0a614af61cad2a49e7db946d27fed"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_A_CPU_ONLY.json",
+      "sha256": "29e03295bea7264c54c8ec38234afa5cb2cd4cbcaaac38cd0c7676e786d566fb"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_A_SEPARATE.json",
+      "sha256": "b214f67a7a6a9ff710e5e35fd962f1555498dbf1420f011dda9330084a6707a7"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_B_ALL_LOCAL.json",
+      "sha256": "af1ce0f5ee1985c02748ced3a0fdcef74594de92dfc19de0f596110320f10902"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_B_AVG_EFT.json",
+      "sha256": "221ba558b07d288b25a8a50a2975b1be504a212d6aa3fce27b747b99433e9937"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_B_CPU_ONLY.json",
+      "sha256": "b0744918d67bdacab0bb0571d15971ca62d9d5583bcb63def725d8a9b465b525"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_B_SEPARATE.json",
+      "sha256": "cbc03a91608b3311845481005ace17ebdf5ee79bb65520b9f1c489d97acf0c0b"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_C_ALL_LOCAL.json",
+      "sha256": "fd8dae4d8ca736b0893666258cfe474fbece6f2473c570e1dd9a1f22f8c515e3"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_C_AVG_EFT.json",
+      "sha256": "c472253bb158e9d3ee7bb82350ff028d3be7bb9268f671c167e59cde4f2c8812"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_C_CPU_ONLY.json",
+      "sha256": "d1d78ec7f003fc57782c1f2fc2cc3f47a88788b68b86927562866a674efc9482"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_C_SEPARATE.json",
+      "sha256": "365928ab3bbbed8c98f8ae8b7feb22a7c16b278e504baf3e4ce76cdb829e4efb"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_D_ALL_LOCAL.json",
+      "sha256": "a3b694b21fb5cfc7fbf84509bcb2e9f8e30cba42791d3e166a2f60e6120053eb"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_D_AVG_EFT.json",
+      "sha256": "c70631ff5aa3dc0c1bb43931d67d54a8da601c2395b8af5f991ae0fc01950391"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_D_CPU_ONLY.json",
+      "sha256": "5afd66f0c6ff80fee4429fe496f8241eb3ea55fc5d994250491eaf7e2d9b1df7"
+    },
+    {
+      "normal_units": 1,
+      "operation": "eval",
+      "path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_2_D_SEPARATE.json",
+      "sha256": "1dc60f8306c14d93d575bfadbf77ba28a6a740159a7ed63f812179870ebd8790"
+    }
+  ],
+  "launch_authorized": false,
+  "ordinary_units": 39,
+  "phase": "V6",
+  "restrictions": [
+    "No execution authorized",
+    "Source hashes remain PENDING",
+    "No confirmation seed values included",
+    "Any model contract amendment requires provenance revalidation before exact freeze"
+  ],
+  "schema": "v6-proposal-index-v1",
+  "status": "PENDING_EXACT_SOURCE_CONFIG_INDEPENDENT_REVIEW"
+}

@@ -88,3 +88,20 @@ v5_phase:
   gpu: forbidden
   publication: private_only_new_explicit_authorization_required
   reset_budgets: false
+
+v6_phase:
+  inherited_checkpoint: 43e418a1fa7bf117035e90c54a3206cbaa5b4c6b
+  budget: TRAINING_BUDGET.json
+  started_at_utc: 2026-12-04T12:53:05Z
+  deadline_utc: 2026-12-07T12:53:05Z
+  cpu_core_hours: 24
+  gpu_hours: 0
+  ordinary_evaluations: 160
+  training_configurations: 6
+  training_starts: 18
+  aggregate_training_environment_steps: 1000000
+  confirmation_reserve_fraction: 0.25
+  training_start_confirmation_reserve: 5
+  original_177_unit_ledger: immutable
+  publication: PRIVATE_NEW_EXPLICIT_AUTH_REQUIRED
+  old_enhanced_calendar: frozen_no_rescue

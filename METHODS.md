@@ -23,3 +23,8 @@ Question/model exploration remains conditional GO-RESEARCH. Familiar solvers alo
 Zero distinct original methods implemented/validated; five mature controls tested. Pair-additivity exact screen has a counterexample, not a general approximation impossibility. L-PG1 untrained/untested; HDC unimplemented/unfitted with unresolved labels/endogeneity/remaining time. CPU learning allowed; no training-failure claim. FinalA/B find no clear different evidence-grounded supplemental mechanism; zero supplemental round. Prefix implementation repair is not new method or Rollout/A1 revision.
 
 Earlier entries above are preserved history; old launch plans do not authorize new calls.
+
+
+## V6 进行中补充
+
+V6新增（源码草稿，未运行）：实际小MLP路线完成时间预测、标准Masked PPO全批次位置决策、预测+共同合法argmin混合。成熟算法名不算原创贡献，但允许实际训练。每种至多一次科学修正；当前接口缺口修复发生于任何目标结果之前，不作为事后调参。各稿及独立审查见research/v6/。

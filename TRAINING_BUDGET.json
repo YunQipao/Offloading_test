@@ -1,0 +1,84 @@
+{
+  "schema": "v6-budget-v1",
+  "phase": "V6",
+  "authorization": "Explicit user V6 directive; listed caps adopted as upper limits, not spend targets",
+  "started_at_utc": "2026-12-04T12:53:05+00:00",
+  "deadline_utc": "2026-12-07T12:53:05+00:00",
+  "timezone": "Asia/Shanghai",
+  "limits": {
+    "cpu_seconds": 86400,
+    "gpu_seconds": 0,
+    "ordinary_evaluations": 160,
+    "training_configurations": 6,
+    "training_starts": 18,
+    "training_environment_steps": 1000000,
+    "substantive_revisions_per_method": 1,
+    "max_active_children": 3,
+    "max_active_main_tasks": 2,
+    "aggregate_logical_cpus": 8,
+    "aggregate_memory_gib": 16
+  },
+  "confirmation_reserve": {
+    "cpu_seconds": 21600,
+    "ordinary_evaluations": 48,
+    "training_starts": 5,
+    "training_environment_steps": 250000,
+    "release_requires": "Independent GO-CONFIRM and exact frozen code/config approval",
+    "minimum_user_fraction_units": 40,
+    "planned_scope": "One retained family x3traininginitializations +3strongcontrols,8newphysicalconditions =48calls; all remain reserved until GO-CONFIRM"
+  },
+  "usage": {
+    "cpu_seconds": 3300.017269,
+    "gpu_seconds": 0,
+    "ordinary_evaluations": 0,
+    "training_configuration_ids": [],
+    "training_starts": 0,
+    "training_environment_steps": 0,
+    "training_episodes": 0,
+    "measured_target_cpu_seconds": 0,
+    "administration_measured_cpu_seconds": 0.017269000000000007,
+    "pending_administration_cpu_seconds": 3300,
+    "ordinary_environment_steps": 0,
+    "scope": "No V6targets/fit;3300pendingcapacity reservation NOT measured. InstalleractualCPU unknown; editor/tool/provider scopes unmetered.",
+    "registry_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "updated_at_utc": "2026-12-04T14:08:23.546937+00:00"
+  },
+  "accounting_rules": {
+    "legacy": "Immutable177/200 and historicalCPU ledger; V6 does not charge/overwrite that phase",
+    "normal": "Each separate physical simulation/evaluation/reference/seed/failed attempt counted; data-generation traces count ordinary evals",
+    "training": "One unique configuration+trainingseed per launch; every launch/failure/repeat counts. Episodes/steps logged within that launch, not counted as legacy200units. No hidden extra runs/checkpoint evals.",
+    "step": "1000000 ceiling applies to actual training-kind public-control transition attempts inclPPOempty/NOP; ordinary data-generation/evaluation calls have separate160ordinary ceiling and their public steps/resets/internal1ms ticks are fully logged and reported separately, not hidden inside trainingcount. No episode relabeled1step.",
+    "supervised": "Each parameter-fitting start including linear/MLP records configuration/seed/data hashes/CPU. Data-generation trajectories separately counted; reused data not regenerated free.",
+    "failure": "Incremental durable step/episode progress. Unknown post-crash tail conservatively bounded by predeclared reservation, never called measured.",
+    "cpu": "wait4 target+children and explicitly measured project administration; do not doublecount. Other provider/editor/tool scopes unmetered, never zero.",
+    "dataset": "Each supervisedlogging trajectory/seed isoneordinary evaluation with complete normal-step/tick telemetry; model-fittingstartseparate; data-generation isnotclaimedRLtraining orfreehiddenepisode."
+  },
+  "execution": {
+    "hold": true,
+    "approved_code_hashes": [],
+    "approved_config_hashes": [],
+    "confirmation_open": false,
+    "publication_allowed": false
+  },
+  "legacy_registry_sha256": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
+  "pending_administration": [
+    {
+      "id": "V6_CPU_ENV_PREPARATION_1",
+      "reserved_cpu_seconds": 3300,
+      "purpose": "Isolated CPU-only NumPy/PyTorch setup;0training/0physicaleval",
+      "record": "logs/v6/environment_setup.json",
+      "previous_reservation_seconds": 2400,
+      "measurement_status": "UNRECONCILED_RESERVATION_NOT_MEASURED",
+      "bound_reason": "Installer inherits one CPU affinity; three sequential children each wall<=900s plus parentCPU<=600s => conservative3300s. Per-process600s is not aggregate descendantCPU. Previous2400 reservation corrected before any target."
+    }
+  ],
+  "administration": [
+    {
+      "id": "V6_STATIC_AST_PARSE_20261204",
+      "cpu_seconds": 0.017269000000000007,
+      "measurement": "process_rusage",
+      "scope": "single stdlib process_time afterimports through sourceASTparse beforewrites; NO reviewedmodule imports, bytecodeexecution, physicalenvcall, testepisode, training or packageoperation; startup/writes/tool/providerCPUunmetered",
+      "receipt": "research/v6/static_syntax_check.json"
+    }
+  ]
+}

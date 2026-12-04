@@ -1,0 +1,25 @@
+{
+  "budget_class": "exploration",
+  "cpu_limit_seconds": 120,
+  "entry": "scripts/v6_entry.py",
+  "inputs": {},
+  "kind": "normal",
+  "label": "V6 operational V6_DEV_2 regime D CPU_ONLY",
+  "launch_authorized": false,
+  "memory_mib": 1024,
+  "normal_units": 1,
+  "operation": "eval",
+  "payload": {
+    "mode": "ACTUAL_WALL",
+    "policy": "CPU_ONLY",
+    "regime": "D"
+  },
+  "phase": "V6",
+  "provenance": {
+    "contract_sha256": "9feac21dc8b1c35ea05da5f0bcbee7d04f780eac6f4052801e730ad6f3a651df",
+    "seed_manifest_sha256": "a76b806ceb9a6f0c12b1d9fa2ef73b8c39be9d86fac15c6e978078a21a6edbfe"
+  },
+  "seed": 277380394495669183,
+  "source_sha256": "PENDING",
+  "wall_limit_seconds": 180
+}

@@ -1,0 +1,34 @@
+{
+  "phase": "V6",
+  "kind": "normal",
+  "operation": "dataset",
+  "normal_units": 1,
+  "seed": 94600229398984987,
+  "run_id": "V6_TRAIN_B_2_DATA",
+  "max_environment_steps": 6000,
+  "single_process_reviewed": false,
+  "launch_authorized": false,
+  "gate_status": "PENDING_RESOURCE_AND_EXACT_SOURCE_REVIEW",
+  "source_sha256": "PENDING",
+  "inputs": {},
+  "payload": {
+    "regime": "B",
+    "mode": "FIXED_5MS",
+    "split": "train",
+    "episode_id": "V6_TRAIN_B_2",
+    "uniform_probability": 0.5,
+    "simulation_cap_ms": 60000,
+    "record_trace": false
+  },
+  "cpu_limit_seconds": 120,
+  "wall_limit_seconds": 180,
+  "memory_mib": 2048,
+  "file_limit_mib": 128,
+  "budget_class": "exploration",
+  "provenance": {
+    "contract_sha256": "78c35f205b3bc87abf8a7cfc8dadf8cc3ee934a3872415b7bceaa35d0f3f3fae",
+    "seed_manifest_sha256": "a76b806ceb9a6f0c12b1d9fa2ef73b8c39be9d86fac15c6e978078a21a6edbfe",
+    "data_manifest_sha256": "5918f9ab0b2678e8b18bc36a335329c7309524c2c7c5a4914ad0147866d9a96b"
+  },
+  "trace_contract": "Allcommitteddecisions/per_job/workers/reports+progress/counters retained; omit full1msCPU/networktrace toavoidmemory/outputrisk. Smallcorrectnessfixturesretainfulltrace. No physicschange."
+}

@@ -1,0 +1,29 @@
+{
+  "parent_manifest_sha256": "a76b806ceb9a6f0c12b1d9fa2ef73b8c39be9d86fac15c6e978078a21a6edbfe",
+  "phase": "V6",
+  "schema": "v6-development-seeds-v1",
+  "streams": [
+    {
+      "regimes": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "seed": 284141004807626508,
+      "split": "devtest",
+      "stream_id": "V6_DEV_1"
+    },
+    {
+      "regimes": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "seed": 277380394495669183,
+      "split": "devtest",
+      "stream_id": "V6_DEV_2"
+    }
+  ]
+}

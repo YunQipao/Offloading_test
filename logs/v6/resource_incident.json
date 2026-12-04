@@ -1,0 +1,30 @@
+{
+  "phase": "V6",
+  "status": "WAITING_RESOURCE",
+  "recorded_at_utc": "2026-12-04T13:56:02.200290+00:00",
+  "authorized_endpoint": "10.30.121.100:30772",
+  "bounded_ssh_read_attempts_failed": 6,
+  "error": "Operation timed out",
+  "installer_pid": 226251,
+  "installer_started_utc": "2026-12-04T13:15:06Z",
+  "installer_scope": "isolated CPU dependencies only; no model import/fit/physicaleval",
+  "expected_remote_receipt": "/luot/luotao/Offloading_TMC_Research/logs/v6/environment_setup.json",
+  "receipt_retrieved": false,
+  "pending_cpu_upper_seconds": 3300,
+  "actual_cpu_seconds": null,
+  "local_macos": "Independent resource review: hard affinity/address-space enforcement unverified; no model execution.",
+  "docker": "Client exists, daemon socket absent; metadata command only; no start/reconfigure/pull.",
+  "next_action": "Read existing installer receipt/PID first after connectivity returns; never duplicate launch or report pending as measured.",
+  "target_training_starts": 0,
+  "target_ordinary_evaluations": 0,
+  "unmetered_scope": "SSH/tool/provider/editor/local metadata CPU not measured, not zero",
+  "local_metadata": {
+    "physical_memory_bytes": 17179869184,
+    "logical_cpu_count": 10,
+    "source": "read-only sysctl and vm_stat, no model call",
+    "caveat": "affinity/hardmemory enforcement still unavailable; no safe container daemon"
+  },
+  "docker_settings_read": "Known settings-store read blocked; own read task interrupted, no config content obtained or modified.",
+  "last_verified_at_utc": "2026-12-04T14:08:23.546937+00:00",
+  "checkpoint_reason": "Cannot reliably continue physical/model work with authorized server unreachable; save rather than assume unattended operation."
+}

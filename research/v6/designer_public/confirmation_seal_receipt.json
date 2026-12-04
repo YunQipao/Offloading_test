@@ -1,0 +1,19 @@
+{
+  "access_model": "procedural custody only; native agents share filesystem identity; mode 0600 is not identity isolation",
+  "minimum_reserved_ordinary_evaluations": 40,
+  "opened": false,
+  "payload_path": "/Users/palma/Documents/Codex/2026-12-03/agent-ieee-tmc-computation-offloading-task/work/v6/designer/sealed_confirmation/seeds.json",
+  "payload_sha256": "03960471e0333ff7dd63df0f40fce3f95ffc0eff663c9fe506d230aa0e46907a",
+  "phase": "V6",
+  "physical_conditions": 8,
+  "prospective_ordinary_evaluations": 48,
+  "prospective_policies": 6,
+  "prospective_policy_roles": "one retained family with three initialization seeds plus three strong controls",
+  "public_seed_manifest_sha256": "a76b806ceb9a6f0c12b1d9fa2ef73b8c39be9d86fac15c6e978078a21a6edbfe",
+  "regimes_per_stream": 4,
+  "restrictions": "No open/read/hash-from-disk until separately approved frozen confirmation; current receipt hash computed from in-memory bytes at initial seal",
+  "schema": "v6-confirmation-seal-receipt-v1",
+  "stream_count": 2,
+  "two_family_case": "requires independent budget review; potentially 72 calls, not allocated",
+  "values_disclosed": false
+}

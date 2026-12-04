@@ -1,0 +1,164 @@
+{
+  "accuracy_validation_episodes": [
+    {
+      "episode_id": "V6_ACCURACY_A_1",
+      "regime": "A",
+      "seed": 202127693245039030,
+      "split": "accuracyval"
+    },
+    {
+      "episode_id": "V6_ACCURACY_B_1",
+      "regime": "B",
+      "seed": 208607812178402153,
+      "split": "accuracyval"
+    },
+    {
+      "episode_id": "V6_ACCURACY_C_1",
+      "regime": "C",
+      "seed": 198901299301420174,
+      "split": "accuracyval"
+    },
+    {
+      "episode_id": "V6_ACCURACY_D_1",
+      "regime": "D",
+      "seed": 160076018642577716,
+      "split": "accuracyval"
+    }
+  ],
+  "custody": "new V6 allocation; no old confirmation or unseen V5 payload read",
+  "development_streams": [
+    {
+      "regimes": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "seed": 284141004807626508,
+      "split": "devtest",
+      "stream_id": "V6_DEV_1"
+    },
+    {
+      "regimes": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "seed": 277380394495669183,
+      "split": "devtest",
+      "stream_id": "V6_DEV_2"
+    }
+  ],
+  "disjointness": "stage prefix bits [62:56]; unique draws within stage; disjoint 2**20 training blocks",
+  "generated_with": "Python standard-library secrets.randbits; no source execution",
+  "initialization_seeds": [
+    {
+      "initialization_id": "V6_INIT_1",
+      "seed": 318598166326112495
+    },
+    {
+      "initialization_id": "V6_INIT_2",
+      "seed": 351280963647471030
+    },
+    {
+      "initialization_id": "V6_INIT_3",
+      "seed": 330362984358903917
+    }
+  ],
+  "phase": "V6",
+  "restrictions": [
+    "No reseeding after outcomes",
+    "Seeds and hashes are runner metadata, never policy observations",
+    "Namespace capacity is not a step/episode allocation",
+    "No launch authorization; source/config/resource/independence gates remain closed"
+  ],
+  "schema": "v6-designer-public-seeds-v1",
+  "seed_domain": "nonnegative integers below 2**63",
+  "stage_prefixes": {
+    "accuracy_validation": 2,
+    "development": 3,
+    "initialization": 4,
+    "train_data": 1,
+    "training_environment": 5
+  },
+  "training_data_episodes": [
+    {
+      "episode_id": "V6_TRAIN_A_1",
+      "regime": "A",
+      "seed": 142371727519519936,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_A_2",
+      "regime": "A",
+      "seed": 137259396027494559,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_B_1",
+      "regime": "B",
+      "seed": 122197000171307588,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_B_2",
+      "regime": "B",
+      "seed": 94600229398984987,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_C_1",
+      "regime": "C",
+      "seed": 99931555826249289,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_C_2",
+      "regime": "C",
+      "seed": 142511522221190837,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_D_1",
+      "regime": "D",
+      "seed": 113999065769118252,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_D_2",
+      "regime": "D",
+      "seed": 113501180714572242,
+      "split": "train"
+    }
+  ],
+  "training_environment_namespaces": [
+    {
+      "episode_index_max_exclusive": 1048576,
+      "episode_index_min": 0,
+      "formula": "environment_seed = seed_base + episode_index",
+      "initialization_id": "V6_INIT_1",
+      "regime_formula": "A,B,C,D repeated by episode_index modulo 4",
+      "seed_base": 430095256755634176,
+      "status": "namespace only; exact finite episode count must be frozen before launch"
+    },
+    {
+      "episode_index_max_exclusive": 1048576,
+      "episode_index_min": 0,
+      "formula": "environment_seed = seed_base + episode_index",
+      "initialization_id": "V6_INIT_2",
+      "regime_formula": "A,B,C,D repeated by episode_index modulo 4",
+      "seed_base": 423841365391048704,
+      "status": "namespace only; exact finite episode count must be frozen before launch"
+    },
+    {
+      "episode_index_max_exclusive": 1048576,
+      "episode_index_min": 0,
+      "formula": "environment_seed = seed_base + episode_index",
+      "initialization_id": "V6_INIT_3",
+      "regime_formula": "A,B,C,D repeated by episode_index modulo 4",
+      "seed_base": 432023750319276032,
+      "status": "namespace only; exact finite episode count must be frozen before launch"
+    }
+  ]
+}

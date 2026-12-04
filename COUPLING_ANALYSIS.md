@@ -19,3 +19,8 @@ Allthreearecandidatecouplingswithprimary/sourcegrounding,notalreadyprovednovelco
 Actual calendar loses to separate and cheap controls on both streams. Fixed5ms calendar/separate/predictor have identical complete actions, jobs, workers and report histories. This rejects added joint-search value on these histories, not physical coupling generally. Clock intervention is not a CPU-by-radio environmental factorial; sparse effective choices and approximate known-frontier forecasts limit interpretation.
 
 Earlier entries above are preserved history; old launch plans do not authorize new calls.
+
+
+## V6 进行中补充
+
+V6新增：旧固定时钟样本就绪上传竞争为0；不构成一般解耦定理。初始四格统一host=1以移除配额容量混淆；32次ACTUAL_WALL主对照尚未执行，其交互只能解释为包含内生控制成本的运行效应。见PROBLEM_DIAGNOSIS.md及research/v6/model_contract.md。

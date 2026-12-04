@@ -1,0 +1,75 @@
+{
+  "status": "PROPOSALS_ONLY_NOT_APPROVED_OR_EXECUTED",
+  "dataset_ordinary_units": 12,
+  "training_starts": 1,
+  "training_step_upper_reservation": 12000,
+  "files": [
+    {
+      "path": "configs/v6/proposals/V6_TRAIN_A_1_DATA.json",
+      "normal_units": 1,
+      "sha256": "964bab7392b87f93f032d74b38d49b22a4418ce80fdd1039364dbd9aeb516c3f"
+    },
+    {
+      "path": "configs/v6/proposals/V6_TRAIN_A_2_DATA.json",
+      "normal_units": 1,
+      "sha256": "583ef5f87f2c5f6e2a168f23af8c9c0410b2194b48eb954ba1a880f448cdda26"
+    },
+    {
+      "path": "configs/v6/proposals/V6_TRAIN_B_1_DATA.json",
+      "normal_units": 1,
+      "sha256": "f53f4afaffbbf7193f214f8c91b90f23a83c19af45ceccdd31fa167116543b87"
+    },
+    {
+      "path": "configs/v6/proposals/V6_TRAIN_B_2_DATA.json",
+      "normal_units": 1,
+      "sha256": "edbfeda644af7ae8cf106d441e6e695082e475123d86580412fd240ea4a49653"
+    },
+    {
+      "path": "configs/v6/proposals/V6_TRAIN_C_1_DATA.json",
+      "normal_units": 1,
+      "sha256": "82f8be66346cb12f0d76fb715bcc1160efdbada8d3f92125ee1686c8072404fc"
+    },
+    {
+      "path": "configs/v6/proposals/V6_TRAIN_C_2_DATA.json",
+      "normal_units": 1,
+      "sha256": "54b1270f5d26cdc02059d80bcbba9fb2c82f108cb03ea23a5cbf1bbb040af747"
+    },
+    {
+      "path": "configs/v6/proposals/V6_TRAIN_D_1_DATA.json",
+      "normal_units": 1,
+      "sha256": "2095debfc434559f556098e22acfa1acae8839476c552051172b9e52e399f531"
+    },
+    {
+      "path": "configs/v6/proposals/V6_TRAIN_D_2_DATA.json",
+      "normal_units": 1,
+      "sha256": "7ed31597bb768aabf56ec99c9cd11585bf6348c660271db48971f4fe8593d375"
+    },
+    {
+      "path": "configs/v6/proposals/V6_ACCURACY_A_1_DATA.json",
+      "normal_units": 1,
+      "sha256": "caa436bd419ed2a287102ace24aa228bd9d4ca7dbe92d79934a8486abed17e49"
+    },
+    {
+      "path": "configs/v6/proposals/V6_ACCURACY_B_1_DATA.json",
+      "normal_units": 1,
+      "sha256": "b371bb559f61894688d8de998ec51ca64b2a7bba430aabc2dea058ded0287c24"
+    },
+    {
+      "path": "configs/v6/proposals/V6_ACCURACY_C_1_DATA.json",
+      "normal_units": 1,
+      "sha256": "4c84ce89adbd1f1782bbf0b6e3e327133fd742542e1b24262bc6edb8d8a0fa03"
+    },
+    {
+      "path": "configs/v6/proposals/V6_ACCURACY_D_1_DATA.json",
+      "normal_units": 1,
+      "sha256": "3d6e47921996b7f2919fc07c9785b9d2396a3eb8f33d167daad73bc91d4381bc"
+    },
+    {
+      "path": "configs/v6/proposals/V6_PPO_PROBE_INIT_1.json",
+      "sha256": "72415c8c91ee90776326c3efd49f044152c108b53516c5ef940ad68f39ee587d",
+      "normal_units": 0,
+      "training_starts": 1
+    }
+  ],
+  "no_confirmation_opened": true
+}

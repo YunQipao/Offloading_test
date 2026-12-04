@@ -1,0 +1,7 @@
+{
+  "inherited_commit": "43e418a1fa7bf117035e90c54a3206cbaa5b4c6b",
+  "legacy_python_files_checked": 29,
+  "legacy_python_changed": [],
+  "legacy_registry_sha256": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
+  "scope": "text/byte comparison only, no imports/tests/targets; no sealed payload access"
+}

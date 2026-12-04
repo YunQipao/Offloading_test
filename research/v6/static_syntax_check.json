@@ -1,0 +1,26 @@
+{
+  "id": "V6_STATIC_AST_PARSE_20261204",
+  "at_utc": "2026-12-04T14:06:02.410353+00:00",
+  "status": "PASS",
+  "files": [
+    "scripts/run_v6_experiment.py",
+    "scripts/v6_budget_accounting.py",
+    "scripts/v6_checks.py",
+    "scripts/v6_entry.py",
+    "simulator/v6_env.py",
+    "simulator/v6_workload.py",
+    "baselines/v6_policies.py",
+    "methods/v6_features.py",
+    "methods/v6_hybrid.py",
+    "methods/v6_ppo.py",
+    "methods/v6_supervised.py"
+  ],
+  "errors": [],
+  "cpu_seconds": 0.017269000000000007,
+  "wall_seconds": 0.019875333000000002,
+  "peak_process_rss_bytes": 17203200,
+  "measurement": "process_rusage",
+  "scope": "single stdlib process_time afterimports through sourceASTparse beforewrites; NO reviewedmodule imports, bytecodeexecution, physicalenvcall, testepisode, training or packageoperation; startup/writes/tool/providerCPUunmetered",
+  "ordinary_evaluations": 0,
+  "training_starts": 0
+}

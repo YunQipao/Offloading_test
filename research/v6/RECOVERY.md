@@ -1,0 +1,13 @@
+# V6恢复交接
+
+当前分支research/v6-learning-diagnosis，继承43e418a1fa7bf117035e90c54a3206cbaa5b4c6b；新成果私有。先读V6_REPORT.md、STATE.json、TRAINING_BUDGET.json及两份最终preflight报告。所有角色已结束，源代码及配置仅静态审查，尚无训练或物理运行。
+
+第一步仅从已授权root@10.30.121.100:30772项目/luot/luotao/Offloading_TMC_Research读取logs/v6/environment_setup.json和原launcher。使用授权lt100路径，不读取私钥正文，不改网络/系统配置。核对既有PID226251属于原项目任务；查验回执、日志、实际CPU与安装产物。若不可达保持WAITING_RESOURCE，不能重建覆盖或假定安装成功。3300秒为待核容量上界，另0.017269秒是已测静态AST分析，不可合并为训练CPU。
+
+依赖仅在项目隔离环境。新源码40文件封印见source_seal.json，未含尚未取得的依赖锁；加入requirements锁后重新封印审查。复用旧29文件物理实现，旧177注册表不能改写。注意新runner需要CPU-only回执schema，原installer回执尚未确认，不能凭空补成已验证。
+
+配置proposals全部未获执行批准。先生成完整精确运行配置：run_id、single_process_reviewed、max_environment_steps、源/输入/契约哈希、环境Python与限制；两个独立Reviewer检查后Director仅开放具体SHA。不要把SOURCE-READY当GO-CONFIRM或全局运行许可。禁止调用旧runner/队列或给hold字段直接全开。
+
+6次小物理校验分别legacy/stepper，结果还要与独立手工job1时序27/37/27核对；1次固定时钟旧instrument profile仅解释成本，不修改救活旧算法。之后尽早真正执行PPO两completeepisode训练探针，再做预登记12轨迹与MLP探针，按实际CPU/吞吐冻结有限长训练。禁把只有源码的Adam视为训练。PPOprobe与长schedule是两个配置，总6配置上限，无自动第7配置。训练步数与普通轨迹全部分列记录。
+
+32成熟控制四格与学习测试采用相同ACTUAL_WALL契约；训练固定4+1仅训练假设，不称真实执行5ms。104前期+48确认计划最多152普通调用，失败需计数。48封存确认、6CPUh/5starts/25万trainingsteps预留不提前侵占；先独立GO-CONFIRM再开封。资源等待窗口保守至2026-12-05T13:15:06Z，阶段截止2026-12-07T12:53:05Z，不能静默重计时或跨截止运行。后台自动续跑没有保证。

@@ -70,3 +70,11 @@ One legit question+paperresolution,0newmethods/0runs/0newchargedunits;151/20049r
 Final freshA research/v5/final_value_review_a.md SHA3b1807c1052099248e248cd25fdedf18c020e396b358d72290a723b04cdd98ba; B final_reliability_review_b.md SHA3fa5dd26d9997e636df12e067e77793bb350b56cb3e3be98970dff4539e8dba9. Own raw/source/primary findings sealed before Analyst crosscheck. A disclosed prior practical-stage STATE metadata exposure; no current structural peer report before own recomputation. Both archive current claims/broadmodelINCONCLUSIVE, no GO-CONFIRM/SCALE or supplemental mechanism. No invalidating source/physics/count defect. B stale151/49 display issue corrected by Director, old values retained under STATE.v5.pre_final_display_metadata_preserved; ledger/raw unchanged.
 
 Earlier entries above are preserved history; old launch plans do not authorize new calls.
+
+
+## V6 进行中补充
+
+V6新上下文Reviewer A/B均已完成源码优先审查。科学上条件允许必要6正确性+1分析调用及后续真正MLP/PPO探针；没有因成熟算法而拒绝训练。运行权限仍HOLD：最终运行器/配置哈希未审、训练seed与四格轮换不符、零拟合离线路径缺失、手工时序与参数变化证据待补。服务器不可达，本机硬资源约束无法验证，因此Linux资源恢复前不运行。无GO-CONFIRM/SCALE。报告research/v6/preflight_review_a.md、preflight_review_b.md保留。
+
+
+V6检查点最终A/B均SOURCE-READY, CONDITIONAL，原始发现和修复过程追加保留；并非运行批准。六次SSH超时，安装CPU未核，仍需Linux资源/依赖/精确配置及运行正确性。无训练、无GO-CONFIRM/SCALE。

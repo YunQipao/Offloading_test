@@ -1,0 +1,55 @@
+{
+  "episodes": [
+    {
+      "episode_id": "V6_TRAIN_A_1",
+      "regime": "A",
+      "seed": 142371727519519936,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_A_2",
+      "regime": "A",
+      "seed": 137259396027494559,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_B_1",
+      "regime": "B",
+      "seed": 122197000171307588,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_B_2",
+      "regime": "B",
+      "seed": 94600229398984987,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_C_1",
+      "regime": "C",
+      "seed": 99931555826249289,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_C_2",
+      "regime": "C",
+      "seed": 142511522221190837,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_D_1",
+      "regime": "D",
+      "seed": 113999065769118252,
+      "split": "train"
+    },
+    {
+      "episode_id": "V6_TRAIN_D_2",
+      "regime": "D",
+      "seed": 113501180714572242,
+      "split": "train"
+    }
+  ],
+  "parent_manifest_sha256": "a76b806ceb9a6f0c12b1d9fa2ef73b8c39be9d86fac15c6e978078a21a6edbfe",
+  "phase": "V6",
+  "schema": "v6-training-data-seeds-v1"
+}

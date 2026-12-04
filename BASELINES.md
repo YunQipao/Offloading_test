@@ -56,3 +56,8 @@ Budget now157/200,43remaining including16reserved confirmation; measured control
 Five mature adapted controls completed both streams under both clocks; no official reproduction/exact-optimum claim. ALL_LOCAL pays lawful commands/reports. AVG_QUEUE_EFT is a competent scalar shared-debt/full-result reference. SEPARATE uses individual association plus full-known-flow radio; predictor full-flow association/fixed rank; calendar adds rank insertion. Fixed strong controls have identical realized schedules on both streams. See RESULTS/V5_REPORT and actual sources; shared forecast is approximate, not calibrated/exact.
 
 Earlier entries above are preserved history; old launch plans do not authorize new calls.
+
+
+## V6 进行中补充
+
+V6新增（未执行）：ALL_LOCAL、AVG_EFT、CPU_ONLY均值CPU/队列且忽略无线、SEPARATE公开配额历史与共同上传；CPU_ONLY不是时间日历基线。实际拟合均值/EWMA/ridge/MLP以及标准Masked PPO计划纳入。同信息小规模精确参考仅为待审方案，未实现/求解，不称最优对照已经完成。

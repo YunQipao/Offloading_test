@@ -190,3 +190,13 @@ The ten targets used230.911394 measured CPU seconds; queue administrative CPU3.6
 All40jobs complete in each cell. All3BC1 controls have identical complete committed proposed/validated actions/timestamps, job arrays, workers and reports within each stream. Principalgain0/0 FAIL; cheapguardPASS. Fixed5ms is artificial4+1ms, not measured5msexecution, and cannot rescue actual failure. Newtarget199.465034CPU/200.913724585wall seconds. All source/raw/config/clock/pairing checks pass. E2total20cells=only2independentstreams, no confirmation.
 
 Final177/200,23remainincluding16reserved; controlledCPU716.627394s; historical69248s capacity(notmeasured), extra9.475137703s; accounted69974.046301703s. No GO-CONFIRM/SCALE. Allraw IDs inSTATE.v5, independent Analysts/finalA-B inresearch/v5, fullscope V5_REPORT.md.
+
+
+## V6 进行中补充
+
+V6新增状态：目标物理评估0、训练启动0、环境交互0、GPU0；这些0仅指未启动的目标任务，不表示管理/编辑CPU为0。隔离CPU环境安装已启动，2400CPU秒暂预留，其真实回执因服务器连接超时未取回。未产生新预测误差、学习曲线、任务性能或净收益数据。历史177账本及原结果不变。
+
+V6资源核对补充：隔离安装未知CPU容量包络已由2400秒纠正至3300秒（并非实测）；4次SSH超时。本机Docker仅发现客户端，Linux守护进程未运行，未启动或重配虚拟机。源码级手工时序新增path/local job1：release10、ready/start27、usable37、flow27模型ms，尚未经过运行数据验证。
+
+
+V6最终：11新文件AST语法通过，仅静态解析CPU0.017269秒实测入新账；0目标仿真、0训练启动、0训练环境步。安装未知CPU容量预留3300秒与静态实测分列；不得合称实测训练成本。旧177注册表SHA、29继承Python源保持原样。

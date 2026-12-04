@@ -1,0 +1,17 @@
+{
+  "phase": "V6",
+  "id": "V6_CPU_ENV_PREPARATION_1",
+  "observed_launcher_pid": 226251,
+  "reported_start_at_utc": "2026-12-04T13:15:06Z",
+  "authority": "Root tool launch result in current chat; remote receipt NOT retrieved",
+  "remote_script": "logs/v6/install_environment.py",
+  "remote_log": "logs/v6/install_supervisor.log",
+  "expected_receipt": "logs/v6/environment_setup.json",
+  "local_source_copy": "research/v6/environment_setup_source.py.txt",
+  "source_sha256": "a16e4acd1c82852ba539c97bcc12acd1d0c4579b159c537a87c148e0b6cb1b18",
+  "execution_scope": "Isolated environment preparation only, no model imports/fit/training/physicalsimulation",
+  "actual_cpu_seconds": null,
+  "capacity_envelope_seconds": 3300,
+  "cpu_is_measurement": false,
+  "recovery_rule": "Inspect existing receipt and matching PID first, never overwrite/relaunch blindly"
+}
