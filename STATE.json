@@ -342,7 +342,7 @@
       "conditional_batch2": 6,
       "confirmation_mechanism": 16
     },
-    "new_results_private_only": true,
+    "new_results_private_only": false,
     "budget_reset": false,
     "scientific_admission": "CONDITIONAL-ADMIT",
     "confirmation_seal_sha256": "e7fc09282ed42f7c2d2365078013de39a02d7b0221af6192672d99a969d66d75",
@@ -371,14 +371,18 @@
     "tested_new_hypotheses": 1,
     "final_retained_methods": 0,
     "unused_confirmation_payload": "research/v3/reserved_confirmation/conditions.json",
-    "payload_private_recovery_copy": "Copied after method/reviewer completion; authors did not access during V3"
+    "payload_private_recovery_copy": "Copied after method/reviewer completion; authors did not access during V3",
+    "publication_scope": "Completed V3 checkpoint explicitly authorized; future unpublished research still requires separate authorization"
   },
-  "github_v3_publication": "EXPLICITLY_AUTHORIZED_PUSH_PENDING",
+  "github_v3_publication": "PUSHED_AND_REMOTE_VERIFIED",
   "working_branch": "research/v3-scientific-admission",
   "v3_publication_authorization": {
     "at_utc": "2026-12-04T04:15:13.222540+00:00",
     "user_confirmation": "推送到github，并且通俗易懂地解释为什么没有获得 GO-CONFIRM 或 GO-SCALE",
     "scope": "Publish completed V3 reports, source, configs and preserved raw records to YunQipao/Offloading_test research/v3-scientific-admission",
     "supersedes": "V3 default-private rule for these completed results only; no research or resource gate change"
-  }
+  },
+  "github_v3_first_verified_commit": "96898e44679aa1b75e0ec8beaab8f52bb3b7b594",
+  "github_v3_verified_at_utc": "2026-12-04T04:16:48.245751+00:00",
+  "github_v3_branch_url": "https://github.com/YunQipao/Offloading_test/tree/research/v3-scientific-admission"
 }

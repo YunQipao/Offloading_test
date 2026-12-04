@@ -16,7 +16,7 @@ tick 属于无量纲小型合成模型，CPU 秒是单次主机测量，两者�
 
 原截止 **2026-12-06 21:07:16（北京时间）** 不变。停止原因是缺少值得继续投入的具体方法主张，不是预算耗尽。未经新的科学准入，不自动恢复搜索或消耗剩余预算。
 
-**保存：** 继承 aa7d854；原 Rollout rev2/2 字节冻结。V3 分支 `research/v3-scientific-admission` 已获用户明确公开授权，正在推送至指定 GitHub 仓库。旧公开恢复分支不变；科研执行门和预算不变。
+**保存：** 继承 aa7d854；原 Rollout rev2/2 字节冻结。V3 分支 `research/v3-scientific-admission` 已获用户明确公开授权并完成推送，远程首个发布提交 `96898e4` 已核验一致。旧公开恢复分支不变；科研执行门和预算不变。
 
 详细报告：[V3_REPORT.md](V3_REPORT.md)；原始机制：[MECHANISM_ANALYSIS.md](MECHANISM_ANALYSIS.md)；审稿与停止裁决：[REVIEW.md](REVIEW.md)。失败、负面结果、历史状态和原始数据均保留。
 
