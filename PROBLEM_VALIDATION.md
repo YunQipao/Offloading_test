@@ -34,3 +34,7 @@ B修订有合理技术依据但D2为结果启发结构诊断，现有成熟rollo
 
 ## V3 current disposition
 The observed C3 alignment effect remains physically real within synthetic M0, but mature matched QECT achieves exact18.5; it cannot establish new unlocking/Rollout necessity. C2 residual remains, without a newly admitted distinct hypothesis. Broad B2-B2 not disproved or proved fully solved; current method search stops without confirmed original method. Details V3_REPORT.md and final reviews.
+
+
+## V4 final problem/model audit
+Realgeneratedmapversions/localCPUsharing areprimary-supported, buttriggersmayselectexistingbytes. Explicitversionmaterialization and fixedresourcecontract yields hand-checkablecutoffamplification; maturecausalcalendarfullyexplains THIS instance. No newpolicyadvantageorapplicationfrequencyestablished. Broaderquery/reliability/producerdecisioncontractsremainINCONCLUSIVE; currentB2-B2inactivearchive.0newtargetexperiments.

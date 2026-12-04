@@ -15,3 +15,7 @@ All new V3 findings PRIVATE ONLY. Inherit140/200 units and original deadline. Or
 
 ## Final V3 disposition after admitted evidence collection
 Initial CONDITIONAL-ADMIT correctly permitted8 matched mature-control units and3 A1 attribution units. Evidence withdraws C3 rollout necessity; A1 extra work reduction fails incremental CPU/memory claim. No distinct method survives final review; author declines substantive revision. Stop bounded search, no automatic batch2, broad B2-B2 remains INCONCLUSIVE/scopedGO-RESEARCH only. No confirmation or scale. This final decision does not retroactively alter preregistration or classify lack of final-paper evidence as initial Gate1 failure.
+
+
+## V4 final (supersedes active-research interpretation)
+No oldalgorithm reopened. C application/modelquestion admittedconditionally forfinitepapercontract clarification despite absenceofnewalgorithm. Correctedprematuremature-superiority requirement. Contractresolved analytically bycausalcalendar, no targetdiscriminator/retainednewmechanism. A/BwidercontractsREVISE/INCONCLUSIVE; no topic-wideimpossibilityclaim. DecisionB dormantarchive,0newruns, noGO-CONFIRM/SCALE. DetailsFINAL_TRIAGE andindependentV4reports.

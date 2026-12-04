@@ -119,3 +119,13 @@ Eight new controlled runs: child CPU0.768984s; raw records20261204T034757-9d6064
 
 ### V3 A1 three-way C2 cost triage
 All three separately charged solvers complete exact value28.5. Full/action-only/joint: expanded states5411/1856/1269; transitions10216/2753/2073; cold-root CPU0.228755718/0.063995878/0.091710642s. Joint saves work beyond action-only but is slower and uses more peak RSS in this single diagnostic. No incremental runtime/online latency claim, no repetitions/CI, no confirmation. Details MECHANISM_ANALYSIS.md; raw IDs20261204T035228-1f0ba18f,20261204T035228-380dabdb,20261204T035229-ed89b4cf. Cumulative151/200;49 remain,16reserved.
+
+
+## V4 private analytical model result (not an executed experiment)
+One application-backed generated-input/sharedlocalCPU question was clarified after independent reviewers corrected initial question/method gate mixing. Fixed-order reducedcontract maps local M/D service to encoderK, materialization r, nextinstalledsend n(r), thenidleedgeCPU. Hand arithmetic: residualpriorlocaljob0or1, pM=pD=k=u=1,pE=2, starts0..3then7+: r3or4, upload3or7, edgecompletion6or10. C(r)=n(r)+u+pE; this is ordinary resourcecalendarcomposition, no new theorem/algorithm. No stochasticsamples/realCPU/networkmeasurement/populationfrequency.
+
+Primaryapp supports real localgenerated map versions and sharedCPU work; an eventtrigger mayselect alreadyexistingbytes, so newmaterialization must use explicitversionedprovenance. ToyoneeffectiveCPU/encoder/calendar is notedgeSLAM2hardware reconstruction. Allmethods must obey physicalrelease; an advancecopy/copyauthorization at0 is a separately labeled counterfactual, notcausalbaseline.
+
+No V4 targetcalls/implementations/simulatorcorrectness runs have occurred. Historical151units/49remaining/16reserve unchanged; finalindependent analyticalreviewpending. Do not count this paperwitness as simulation or independentconfirmation.
+
+V4 finalA/B source/paper reviewconfirms handwitness andordinaryearliestcalendar bound under itsdeclared fixedcontract. No empiricalcounterexample/reference run needed; no newmethod validated. FinalDecisionB INACTIVE ARCHIVE,0newexperimentalunits,151total. Old empiricalresults andCPUledger unchanged.

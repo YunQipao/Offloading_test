@@ -128,3 +128,9 @@ Ablations must distinguish at least known calendar versus no useful gap, instant
 |Current-stage decision|**CONDITIONAL-ADMIT**, limited to resolving the narrow hypothesis; **REVISE** broad novelty framing. **NO-GO for claiming a novel mechanism from C3 alone.** Permit a scientifically valid stop if mature methods cover it. No Gate3 readiness claim.|
 
 Sealed independently before receiving peer V3 reports. External literature status checked on 2026-12-04; search crawl timestamps were not treated as publication dates. Full-text gaps and U cells are unresolved work, not invented negative findings.
+
+
+## V4 private final targeted-check index
+Freshindependent literature report research/v4/literature_check.md compares >=3nearestprimaryworks per feedback/reliability/dynamicinputroute, plusfull8assumptionaudit; scientistfirstreports andmodelaudit preserved. RequiredHe arxiv2610.29337 remainspreprint,SDTS TMC2024 authorbodypartial,PODPA DOI10.1016/j.adhoc.2026.104179 staysABSTRACT/INTRO_PREVIEW despitelegalretrievalattempts. Missingbodyprovesneithernoveltynorcompletecollision.
+Newcloseanchors includeRPTOCL2025/paidprobing,MARPLE2026/passivehistory,sparsefeedbackqueues/VoI; HARQ-computejointcontrol,dependencyprotection,C3P receipt+computedACK,Nuberu; actualTMCedgeSLAM2 andjointSLAMscheduling. Exactmetadata/bodysections/access inreports, notallFULL_TEXT.
+Initialno-mechanism screenwasnotusedasGate3veto: one C applicationquestionallowedfinitecontractstep, thenindependentanalyticalcalendarproofresolvesitsdeclaredphenomenon. NooriginalmethodorGO-CONFIRM/SCALE claimed. AllV4PRIVATE; oldpublicV3 unchanged.

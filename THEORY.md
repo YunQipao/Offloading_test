@@ -33,3 +33,7 @@ A1 proposed full joint weighted future-law plus one global within-object packet 
 
 
 V3 final: restricted exact equivalence accepted by source/theory reviewers; no novel general theorem established. Additional memo reuse is real on C2, with no live atom-support compression or net incremental CPU/memory benefit. Author declines substantive revision; preserve theory mapping as reference engineering, no scale or complexity guarantee.
+
+
+## V4 independently checked elementary model boundary
+OnefixedFIFOlocalproduction+encoder,oneupload,knownstarts,idleedge: r=bB+pM+pD+k; n(r)=first legalstart>=r; C=n(r)+u+pE. Anylawfulstart>=n(r); earlieststartattainsbound forstatedsingleobject/no-loss/noCPU-controlcontract. Handinstance r3/4 n3/7 C6/10. Withfixedpriorbusyedgeuntilq, C=max(n(r)+u,q)+pE; notageneralhiddenqueueformula. ReviewedindependentlyA/B. Ordinaryprecedence/calendar algebra, notnewtheorem/TMCinnovation, no softwareexperimentorworkflowfrequencyproof. Advancecopycounterfactual alsoadvancesauthorization, notpuregenerationcausality orfairbaseline.

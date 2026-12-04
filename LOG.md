@@ -82,3 +82,9 @@ V3 final:11actualunits, allcomplete; QECT closesC3exactgap; A1jointworkreduction
 User explicitly authorized publication of completedV3 results and requested a plain-language explanation. Branch/clean status/remote heads verified; no existingV3 remote branch, recovery branchaa7d854 unchanged. Publication scan found no tracked private-key material or PDF/key files. No research execution or gate change.
 
 V3 GitHub push succeeded; git ls-remote exactly matches first publication96898e44679aa1b75e0ec8beaab8f52bb3b7b594. Plain-language explanation saved WHY_NO_CONFIRM_OR_SCALE.md. Research state and151unit accounting unchanged.
+
+V4 formally authorized within original deadline/resources: inheritcc2e745 exact,151units/49remaining, CPUreconciled,12unit discriminationcap and16reserve. Freeze allV3methods/evidence, privatebranch created, experimenthold remains closed; start independent three-direction opportunity investigation.
+
+V4: all3 independentfirstreports nominate0 hypotheses; model/literature/admission reviewers explicitly flag requiring matureinsufficiency proof beforeE1 as too strong. Independentmodel six-fieldaudit sealed beforepeerread, accepts grounded syntheticE1/E2. AuthorC asked for zero-target concrete application/provenance contract; initialnativecapacity refusal preserved, taskdispatchedonlyafter4-total-slotcapacityfree. No targetcalls/executiongate.
+
+V4 final: corrected earlyquestion/methodgatemixing; legitimateCmodelquestion clarified and independentlyresolved byordinarycalendar proof, notsimulated. A/B scopeerrata preserveuserC=currenttopicstop, notfieldwideimpossibility. Director B dormantarchiveINCONCLUSIVE; no newmechanism oradmittedexperimentalresidual;0targetunits,151total49left16reserved. Recompared4oldtopics; B3 onlynextfactualverificationpriority, noautostart. AllV4private, holdsclosed, originaldeadline unchanged.

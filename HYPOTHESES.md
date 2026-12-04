@@ -43,3 +43,7 @@ H1改善、H2超过非伤害线，D/N年龄归因不成立；原正信号整体�
 ## V3 preregistration additions (before new results)
 Mature controls: sealed research/v3/baseline_prereg.md existed before all eight runs and lists threshold C3 expected sum<=20.5 withdraws rollout necessity; equality18.5 closes its exact gap. Negative/tied C1/C2/C4 are mandatory. Lists/ties were not altered after results.
 A1 cost triage: original sealed Scientist A and both independent method reviews exist before authoring/execution. Compare three separately charged C2 solver configurations only, same exact value28.5 and causal/legal actions. Report incremental work and cold cost beyond action-only; no meaningful additional reduction or dominant canonicalization rejects efficiency claim. Code-level gate remains closed until exact new source reviewed.
+
+
+## V4 scientific question and evidence boundary
+C1 question: when does sharedlocalproduction of a particular mapversion move its encodedrelease across a sendcutoff? No newmechanism submitted. Scope/fixedhandwitness in research/v4/dynamic_question_contract.md, sealedauthorclarification afterinitialthreeindependentreports; it is notmethodrevision or originalrollout/A1repair. Ordinarycausalcalendar predicts releasecutoff effect directly. Proofreview canresolve preciselythisquestion with0targetunits; no claimgenericfamilyoptimality or TMCnovelty. Any differentfuturequestion needs newcontract/admission, notposthocparametersearch. Oldsealedconfirmationpayloads neverread.
