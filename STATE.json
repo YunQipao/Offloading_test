@@ -143,7 +143,7 @@
   ],
   "remote_used_for_experiments": true,
   "github_visibility": "public",
-  "github_push_permitted": false,
+  "github_push_permitted": true,
   "resume_next": [
     "Read V5_REPORT/DASHBOARD/STATE and final independent reports; preserve177unit ledger and original deadline.",
     "No more current-instrument targets or tuning; confirmation remains unopened16units.",
@@ -889,7 +889,19 @@
     "registry_sha256": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5"
   },
   "active_agents": [],
-  "updated_at_utc": "2026-12-04T11:33:44.696619+00:00",
+  "updated_at_utc": "2026-12-04T12:01:29.288652+00:00",
   "phase": "V5 bounded joint-model comparison and independent review COMPLETE",
-  "next_action": "Private report/version/backup delivery only. Current scientific work archived; no pending experiment."
+  "next_action": "Private report/version/backup delivery only. Current scientific work archived; no pending experiment.",
+  "github_v5_publication": {
+    "status": "AUTHORIZED_PENDING_PUSH",
+    "user_instruction": "推送到github",
+    "authorized_at_utc": "2026-12-04T12:01:29.288652+00:00",
+    "repository": "YunQipao/Offloading_test",
+    "visibility": "public",
+    "branch": "research/v5-joint-optimization",
+    "research_checkpoint": "b187ae61c06f0b0003915a21da1fccbf885c0b89",
+    "scope": "Completed V5 reports, source, configs, append-only registry and raw results/failures plus publication metadata; no sealed unused confirmation payload, licensed PDF or credentials",
+    "research_execution_authorized": false,
+    "future_unpublished_results_authorized": false
+  }
 }

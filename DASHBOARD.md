@@ -1,3 +1,5 @@
+> Publication update: the user has now authorized GitHub publication of this completed V5 checkpoint. Earlier PRIVATE/no-push statements below describe its historical state before this authorization. Push verification is pending; research gates and conclusions remain unchanged.
+
 # V5 科研总览
 
 本轮结束：归档当前增强联合搜索方案，广义配额与动态网络卸载问题仍未决。**未获得 GO-CONFIRM 或 GO-SCALE。** 完整说明见 V5_REPORT.md。

@@ -81,3 +81,8 @@ Aftertopicadmission: independentOptimization/Learning/HybridAgents <=2methods ea
 V5 STOPPED_V5_NO_CONFIRMED_JOINT_CONTRIBUTION:177/200,23left=16unusedconfirmation+7nonreserve, originalDec6UTC13:07:16/GPU0 unchanged.20E2 complete/source5f53frozen; actualprincipal+cheapFAIL, structuralprincipal0/0 with exact mature schedule equality. Archive current instrument, broad model INCONCLUSIVE; no supplemental nomination/GO-CONFIRM/SCALE. All experiment/training/confirmation/scale/publication holds CLOSED; no active task. Never rerun old queues/P1/exactE1 or retune frozenRollout/A1/currentinstrument. C dormant/B deferred, no automatic new batch/reserve use. V5 PRIVATE/noGitHubpush. Current STATE/ledger supersedes preserved old151/49 metadata; future concrete scope requires independent gates and original remaining budgets, explicit user authorization for expansions/publication.
 
 Earlier entries above are preserved history; old launch plans do not authorize new calls.
+
+
+## Explicit user authorization to publish completed V5
+
+The user now explicitly instructed pushing the completed V5 project to GitHub. This supersedes V5 default-private/no-push ONLY for checkpoint b187ae61c06f0b0003915a21da1fccbf885c0b89 and its publication metadata on YunQipao/Offloading_test branch research/v5-joint-optimization. Preserve source, raw failures and negative scientific conclusions. Exclude credentials, licensed PDFs and unused sealed V5 confirmation payloads. No force push/other branch/visibility changes. Research remains STOPPED,177units,all experiment/confirmation/scale gates closed. Future unpublished research is not covered. Actual push/remote head must be verified separately.

@@ -112,3 +112,5 @@ V5 P1 raw20261204T092928-9b942386 FAILED at predeclared20,000,001forecastslots;4
 - EPA1 fixed10 executed only after fresh raw-firstA/B trigger/scientific-value review. All10complete; strongcontrols sameactions/jobs bothstreams, jointgain0/0; actualfailure preserved.
 - Final freshA/B scopedNO-GO instrument/inactivearchive, broadmodelINCONCLUSIVE; no qualifying supplemental mechanism/GO-CONFIRM/SCALE. Holdout unopened,23units retained16reserved.
 - Director corrected inherited151/49/agent/gate displays from177-unit ledger; preserved originals underSTATE.v5.pre_final_display_metadata_preserved. Allholdsclosed; private version/backup delivery only.
+
+- User explicitly authorized publishing completed V5 to the designated GitHub research branch; publication preparation only. Research stop/gates/budget remain unchanged. Remote verification pending.

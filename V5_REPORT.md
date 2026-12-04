@@ -1,3 +1,5 @@
+> Publication update: the user has now authorized GitHub publication of this completed V5 checkpoint. Earlier PRIVATE/no-push statements below describe its historical state before this authorization. Push verification is pending; research gates and conclusions remain unchanged.
+
 # V5 联合优化研究结题报告
 
 2026-12-04；PRIVATE。目标仍为 IEEE TMC，研究领域未改变。原累计预算和截止时间均未重置。
