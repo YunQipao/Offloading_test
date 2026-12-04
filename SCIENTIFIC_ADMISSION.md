@@ -11,3 +11,7 @@ First admission allowance: at most8 mature comparator evaluations (two times see
 Evidence: research/v3/{literature,failure,theory_admission,admission_review_a,admission_review_b}.md. Reports sealed independently; reviewers saw paper/model/source/config/raw before others' analysis. This is evidence-based agreement, not majority-vote dismissal of a defect. NO-GO for claiming current C3 alone is a new mechanism; no general topic NO-GO established.
 
 All new V3 findings PRIVATE ONLY. Inherit140/200 units and original deadline. Original rolloutD0 revision2/2 frozen. No GO-CONFIRM/GO-SCALE yet.
+
+
+## Final V3 disposition after admitted evidence collection
+Initial CONDITIONAL-ADMIT correctly permitted8 matched mature-control units and3 A1 attribution units. Evidence withdraws C3 rollout necessity; A1 extra work reduction fails incremental CPU/memory claim. No distinct method survives final review; author declines substantive revision. Stop bounded search, no automatic batch2, broad B2-B2 remains INCONCLUSIVE/scopedGO-RESEARCH only. No confirmation or scale. This final decision does not retroactively alter preregistration or classify lack of final-paper evidence as initial Gate1 failure.

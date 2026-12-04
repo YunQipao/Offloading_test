@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "ACTIVE_V3_SCIENTIFIC_ADMISSION",
-  "stage": "V3_MATURE_BASELINES_EXECUTED_PENDING_ANALYSIS",
+  "status": "STOPPED_V3_NO_CONFIRMED_DISTINCT_METHOD",
+  "stage": "V3_FINAL_REVIEW_SAVED",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -29,23 +29,23 @@
     "resource_wait_hours_limit": 24
   },
   "usage": {
-    "experiment_runs": 148,
-    "cpu_seconds": 16.153237,
+    "experiment_runs": 151,
+    "cpu_seconds": 16.806111,
     "gpu_seconds": 0,
     "batches_generated": 2,
     "candidate_revisions": {
       "I0-A": 1,
       "B2-B2": 2
     },
-    "launch_count": 124,
-    "experiment_run_units": 148,
+    "launch_count": 127,
+    "experiment_run_units": 151,
     "peak_experiment_rss_bytes": 28237824,
-    "experiment_wall_seconds": 21.994424728676677,
+    "experiment_wall_seconds": 24.025649439543486,
     "failed_pre_runner_attempts": 1,
     "unmeasured_cpu_reservation_seconds": 69248,
-    "cpu_budget_accounted_seconds": 69265.98747899997,
+    "cpu_budget_accounted_seconds": 69266.65604499997,
     "cpu_measurement_caveat": "PREP actualCPU remains null;69248s is conservative single-host541s capacity envelope, replaces10s provisional; firstprobe0.056230s included, not double-charged",
-    "recorded_analysis_cpu_seconds": 1.8904720000000002,
+    "recorded_analysis_cpu_seconds": 1.9061640000000002,
     "cpu_budget_accounting_scope": "controlled experiment wait4 CPU plus69248s historical capacity envelope(notmeasured) minuscoveredfirstprobe plus explicitlytimedanalysisportions; otherread-only/editor/toolCPUunmetered/providerinferenceunobservable",
     "capacity_envelope_cpu_seconds": 69248
   },
@@ -74,7 +74,9 @@
     "theory": "IndependentclassicJensen/own-tailpolicyimprovement verified; no newtheorem",
     "final_reliability_B": "GO-RESEARCH_SCOPED; no invalidatingraw/source defect",
     "v3_admission": "CONDITIONAL-ADMIT independentA/B; broadnoveltyREVISE",
-    "v3_methods": "Design permitted in admitted scopes; exact execution CLOSED"
+    "v3_methods": "No GO-CONFIRM; no retained original method",
+    "v3_final_A": "NO-GO C3 rollout necessity; INCONCLUSIVE mainline",
+    "v3_final_B": "NO-GO tested heavy-quotient incremental CPU superiority; no scale"
   },
   "agents": [
     {
@@ -157,9 +159,10 @@
   "github_visibility": "public",
   "github_push_permitted": false,
   "resume_next": [
-    "Obtain exact baseline A/B source/config reviews then run8 approved diagnostic units",
-    "Review A1 exact implementation before <=3 separately charged C2 solver units",
-    "Review raw evidence; no automatic confirmation, second batch or scale"
+    "Do not rerun completed diagnostics or open sealed confirmation payloads",
+    "Read V3_REPORT.md, both final independent reviews and author stop assessment",
+    "Resume only if a genuinely distinct B2-B2 opportunity satisfies conditional batch2 scientific gates within unchanged deadline and budgets; no automatic new batch",
+    "Preserve151 charged units,49 remaining,16 confirmation reserve, frozen Rollout2/2 and private-only V3 status"
   ],
   "continuation_guarantee": false,
   "infrastructure_validation": "GO v3 for reviewed nonforking stdlib synthetic tasks only; four v3 regression probes verified",
@@ -172,23 +175,20 @@
   "worktree_tool_status": "created and registered; source commit1d76df7",
   "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research",
   "approved_config_hashes": [],
-  "agents_active": [
-    "v3_quotient_engineer",
-    "v3_baseline_analyst"
-  ],
+  "agents_active": [],
   "batch2_status": "Historicaloriginalscreening8/8 withoutGO; recovery B2-B2 revision2 nowconditionalGO-RESEARCH; no batch3",
   "approved_code_hashes": [],
-  "last_run_id": "20261203T155705-8a937ef3",
+  "last_run_id": "20261204T035229-ed89b4cf",
   "last_run_status": "SUCCEEDED",
-  "stopped_at_utc": null,
-  "elapsed_wall_seconds": 11553.030759,
-  "stop_reason": null,
+  "stopped_at_utc": "2026-12-04T04:00:10.756073+00:00",
+  "elapsed_wall_seconds": 53574.756073,
+  "stop_reason": "Seen C3 benefit covered by matched mature QECT; A1 extra work reduction fails incremental CPU/memory claim; author finds no substantive revision; conditional batch2 prerequisites unmet. Broader B2-B2 remains inconclusive, not proved solved.",
   "scientific_mainlines_approved": 1,
   "submission_ready": false,
   "implementation_worktree_status": "ARCHIVED and registered; implementation commits preserved in main and recoverable archive",
   "cpu_reconciliation_approved": true,
   "archive_consistency_review": "CLOSED by fresh final Reviewer B; caveats retained",
-  "last_verified_at_utc": "2026-12-03T16:19:49.030759+00:00",
+  "last_verified_at_utc": "2026-12-04T04:00:10.756073+00:00",
   "delivery_prepared_at_utc": "2026-12-03T16:26:21.476973+00:00",
   "total_session_wall_seconds_at_archive": 3412.621384,
   "active_experiment_tasks": 0,
@@ -206,15 +206,15 @@
     "history": "research/history/recovery_20261203",
     "batch3_authorized_only_if_existing_exhausted": true
   },
-  "accounting_extra_cpu_seconds": 1.8904720000000002,
+  "accounting_extra_cpu_seconds": 1.9061640000000002,
   "accounting_summary": {
-    "registered_attempts": 125,
-    "controlled_launches": 124,
-    "experiment_run_units": 148,
-    "measured_cpu_seconds": 16.153237,
+    "registered_attempts": 128,
+    "controlled_launches": 127,
+    "experiment_run_units": 151,
+    "measured_cpu_seconds": 16.806111,
     "capacity_envelope_cpu_seconds": 69248,
-    "accounted_cpu_seconds": 69265.98747899997,
-    "extra_recorded_analysis_cpu_seconds": 1.8904720000000002,
+    "accounted_cpu_seconds": 69266.65604499997,
+    "extra_recorded_analysis_cpu_seconds": 1.9061640000000002,
     "unknown_actual_cpu_ids": [
       "PREP-0001-missing-runner"
     ],
@@ -250,9 +250,10 @@
     }
   ],
   "pending_configs": [],
-  "current_stop_reason": null,
+  "current_stop_reason": "V3 bounded method search complete; no GO-CONFIRM or GO-SCALE",
   "unmetered_analysis_scopes": [
-    "Brev2 read-onlyaudit scripts; editor/tool/shell overheadnotfullyretained; providerinferenceunobservable"
+    "Brev2 read-onlyaudit scripts; editor/tool/shell overheadnotfullyretained; providerinferenceunobservable",
+    "V3 native inference, browsing/tools, director/admin and read-only reviews/analysis not comprehensively metered; two author utility portions recorded separately"
   ],
   "historical_stop": {
     "status": "STOPPED_NO_RELIABLE_NOVELTY_AFTER_TWO_BATCHES",
@@ -263,21 +264,21 @@
     "history_directory": "research/history/recovery_20261203"
   },
   "budget_remaining": {
-    "experiment_run_units": 52,
-    "cpu_core_hours": 76.75944792250002,
-    "wall_seconds": 206304.939402,
+    "experiment_run_units": 49,
+    "cpu_core_hours": 76.75926220972224,
+    "wall_seconds": 205625.243927,
     "gpu_hours": 0
   },
   "current_local_date": "2026-12-04T00:05:28.750089+08:00",
   "research_candidate": {
     "idea_id": "B2-B2",
     "revision": 2,
-    "decision": "GO-RESEARCH_SCOPED",
+    "decision": "GO-RESEARCH_SCOPED_ONLY; V3 method search stopped",
     "current_evidence_novelty": 2,
     "potential_novelty": 3,
     "novelty_score_scope": "retained independentGate1 score, no automatic upgrade from performance",
     "scope": "reliable input-object ordering and fixed downstream CPU contention under delayed sender information, known send calendar and exact finite prior",
-    "broad_necessity": "REVISE",
+    "broad_necessity": "NO-GO C3 rollout necessity; general question INCONCLUSIVE",
     "net_deployment_gain": "INCONCLUSIVE",
     "scale": "CLOSED",
     "submission": "CLOSED"
@@ -322,7 +323,7 @@
     "authorized_at_utc": "2026-12-04T03:24:16.829865+00:00",
     "inherited_checkpoint": "aa7d854c35b2901457b457f2f51410110cf706c4",
     "branch": "research/v3-scientific-admission",
-    "status": "BASELINE_CODE_REVIEW_AND_A1_TRIAGE_AUTHORING",
+    "status": "STOPPED_BOUNDED_SEARCH_NO_CONFIRMED_METHOD",
     "frozen_rollout_revision": "2/2",
     "frozen_rollout_sha256": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
     "new_method_batches_generated": 1,
@@ -352,7 +353,25 @@
       "A1": 0
     },
     "approved_baseline_units": 8,
-    "baseline_results": "8 COMPLETE; QECT C3=18.5 exact, C2=31 vs oldsimple30/reference28.5; independent analysis pending"
+    "baseline_results": "QECT C3=18.5 equals exact; CAL23; C2both31 vs simple30/exact28.5",
+    "approved_quotient_units": 3,
+    "actual_new_units": 11,
+    "actual_tested_new_methods": 1,
+    "A1_results": "Allvalue28.5; full5411states/0.228756s,actiononly1856/0.063996s,joint1269/0.091711s; one cold diagnostic each; no incremental speedup",
+    "final_reviews": {
+      "A": "REVISE practicalvalue / NO-GO C3 necessity / INCONCLUSIVE TMC mainline",
+      "B": "NO-GO tested joint CPU superiority and automatic advancement / INCONCLUSIVE broader value"
+    },
+    "final_scientific_status": "GO-RESEARCH_SCOPED_ONLY; no surviving distinct method",
+    "author_revision_assessment": "STOP distinct-method claim; no substantive design submitted,0/1 consumed",
+    "batch2_started": false,
+    "batch2_reason": "No new distinct substantive scientific opportunity/design meets required independent admission",
+    "confirmation_executed": false,
+    "scale_executed": false,
+    "tested_new_hypotheses": 1,
+    "final_retained_methods": 0,
+    "unused_confirmation_payload": "research/v3/reserved_confirmation/conditions.json",
+    "payload_private_recovery_copy": "Copied after method/reviewer completion; authors did not access during V3"
   },
   "github_v3_publication": "NOT_AUTHORIZED_NEW_RESULTS_PRIVATE_ONLY",
   "working_branch": "research/v3-scientific-admission"

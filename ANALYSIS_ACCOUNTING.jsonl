@@ -10,3 +10,4 @@
 {"entry": "B_confirmation_harness_static_authoring", "cpu_seconds": 0.006259, "scope": "measuredAST/JSONauthoringprocessonly", "new_experiment_units": 0}
 {"entry": "Director_confirmation24_rawhash_summary", "cpu_seconds": 0.023685, "scope": "timedrawread/hash/summarybodyonly", "new_experiment_units": 0}
 {"entry": "final_reliability_B_readonly_audit", "cpu_seconds": 0.14981, "components": [0.019105, 0.028319, 0.073079, 0.023505, 0.005802], "scope": "distincttimedscriptportionsonly;failedscript/startup/source/tool/editor/reasoningCPUunmetered", "new_experiment_units": 0}
+{"entry": "V3_author_static_AST_JSON_manifest_processes", "cpu_seconds": 0.015692, "scope": "two narrowly measured author utilities only; all other reasoning/tool/admin/analysis unmetered", "new_experiment_units": 0, "source_reports": ["research/v3/baseline_static_audit.json", "research/v3/quotient_static_audit.json"]}

@@ -1,3 +1,13 @@
+# V3 current finding supersedes earlier broad necessity claims
+
+Private V3 completed11 new units. Mature QECT reaches C3 exact18.5 versus frozen rollout20.5, so C3 rollout necessity is NO-GO. A1 joint exact representation preserves C2 value28.5 and saves states but costs more CPU/RSS than action-only in one matched diagnostic. Author stops distinct-method claim after zero-run assessment; no substantive revision. Two final independent reviews grant no GO-CONFIRM/SCALE.
+
+Bounded method exploration stops with zero retained original methods; broad B2-B2 remains scopedGO-RESEARCH/INCONCLUSIVE, not proved solved. No batch2 prerequisite opportunity established; no confirmation condition opened.151/200 units,49remaining including16reserved; originaldeadline unchanged, no publicpush. Chinese three-level explanation and nearest work: V3_REPORT.md.
+
+---
+
+# Preserved earlier recovery findings (historical)
+
 # 保留的研究候选：窗口、可靠输入与CPU进度的联合调度
 
 状态：B2-B2 rev2/2，限定GO-RESEARCH；独立确认部分有效，尚无GO-SCALE/GO-SUBMISSION或原创性证书。

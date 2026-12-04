@@ -115,3 +115,7 @@ All eight completed; source/config/raw manifest-bound, one physical executor per
 QECT meets the predeclared C3 threshold and exact reference, removing that condition's evidence for complex rollout necessity. This does not prove every calendar/list heuristic optimal in general; C2 residual remains. Independent raw/event analysis is pending. Cold timer fields include zeros and must not be presented as zero online cost; old warmed timings cannot provide a speedup denominator. No model tick/host-second net benefit claim.
 
 Eight new controlled runs: child CPU0.768984s; raw records20261204T034757-9d606452,034758-f7b2d42a,034759-37f5f003,034759-b808ebd0,034800-f9cd5981,034800-d8d5c1e6,034801-218ddda9,034801-2101d988 (all date20261204). Cumulative148/200 units; no automatic replay, confirmation or scale.
+
+
+### V3 A1 three-way C2 cost triage
+All three separately charged solvers complete exact value28.5. Full/action-only/joint: expanded states5411/1856/1269; transitions10216/2753/2073; cold-root CPU0.228755718/0.063995878/0.091710642s. Joint saves work beyond action-only but is slower and uses more peak RSS in this single diagnostic. No incremental runtime/online latency claim, no repetitions/CI, no confirmation. Details MECHANISM_ANALYSIS.md; raw IDs20261204T035228-1f0ba18f,20261204T035228-380dabdb,20261204T035229-ed89b4cf. Cumulative151/200;49 remain,16reserved.

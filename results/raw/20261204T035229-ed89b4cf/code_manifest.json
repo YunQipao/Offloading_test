@@ -1,0 +1,18 @@
+{
+  "baselines/__init__.py": "513327d75370bf281ec96525261a422502f514c5fda8684eca7716f83ce323f1",
+  "baselines/simple.py": "352ebd3ff9ccef2e28c1efb125411b842616b163fee26ad8ffd3395c36489e63",
+  "prototypes/a_e2.py": "49306ff48939194ba6680f20521a5d9e039f5da0f27f0e5d330f7fee12b1abbb",
+  "prototypes/recovery_b_confirmation.py": "fc12d68b17635e219dfa20e4141de8e9e8f9ce8247d643f0691c423376463038",
+  "prototypes/recovery_b_rev2.py": "d0ab6493a0de58fae1357fa9f81e51978c3c1c09934e3ae20a68301e11ff68ee",
+  "prototypes/recovery_b_rev2_baselines.py": "4e069a493c49be92bcdb8ead55615ff6c901edcd67099ef83573cd980f4138d8",
+  "prototypes/recovery_e1.py": "22ea4209c095b857372acc21c05f3d8d745d52893fb7673236fd4035f5110a52",
+  "prototypes/v3_exact_quotient.py": "490133a2d524a88cd333536544fba9b267457e4f38ecf330e5d0f3d9e0cbea1f",
+  "prototypes/v3_mature_baselines.py": "a0798144648b86b22d300578076a651f3c0cd7fef9d927c28f8fa54af35969fc",
+  "scripts/budget_accounting.py": "ffdfc784932a8069748396b4b014903485b221b63d4ec3b845030ec9b39f7b23",
+  "scripts/run_experiment.py": "b85e4fc66718b7906f7b92db6a9da07ec576afbd91cf1e44e576584726852a85",
+  "simulator/__init__.py": "d4b555e0ec297c500d3946f9b7da35ed24c785cef761f636c79b89cea3bc0a82",
+  "simulator/run.py": "d6378af1ac35fbb5bc8ddecbd03bf22f14349c104047f652ab8fe070abeda81a",
+  "tests/check_correctness.py": "9f462ac2108a61c37280ef7bec430f10b6210816418a14e56ed5c577b645c5a6",
+  "tests/cpu_tick_reference.py": "d49e55ccf4a106d23f19e051d1054400d6d3a0349dbdffddcae43463ce42e894",
+  "tests/infra_probe.py": "f1d2dde86407141efdd96bd7fb8d9e693c136d83dc658641030e43ab61a651e3"
+}

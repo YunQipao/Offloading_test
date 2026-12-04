@@ -26,3 +26,7 @@ B2-B2冻结rev2/2获限定GO-RESEARCH。探索恢复检查点已完成；规模�
 
 ## 继续价值与退出
 条件性模型/分析方向值得投入，而非已具投稿潜力。若结构分析只剩通用rollout在六packet定制先验上的重述，或成熟简单方法在同信息/成本下解释全部残差，应停止复杂方法主张；保留负面结果及条件知识。没有GO-SCALE/GO-SUBMISSION，不给录用概率。
+
+
+## V3 superseding scale decision
+No GO-CONFIRM/SCALE: do not execute older proposed scale plans automatically. C3 necessity is covered by QECT; A1 extra reduction loses CPU/memory to action-only in one seen C2. No retained distinct method or current full-paper plan is supported. Unresolved: C2 policy gap, robust feedback/contact/loss modeling, CPU-discipline dependence and general scales. Before any future scale, establish a specifically new B2-B2 hypothesis and nearest-work distinction, fair necessary controls, source/proof gates, frozen independent confirmation and positive confirmation. Current49units/76.7593CPUh/originalDec6deadline remain; later work past deadline requires new phase budget, never reset. Real trace/protocol needs depend on future contribution; none claimed now.

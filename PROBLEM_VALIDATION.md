@@ -30,3 +30,7 @@ B修订有合理技术依据但D2为结果启发结构诊断，现有成熟rollo
 
 ## 恢复最终检查点（2026-12-04）
 问题存在性仅在条件模型获得可信支持：新封存gap例胜全部四simple，非只旧结果知情D2；密集tie/loss与无损成熟规则等价保留。已知机会与实际成功不同，普通app是否可获calendar/控制chunk尚未核，不能叫真实移动部署发生率验证。
+
+
+## V3 current disposition
+The observed C3 alignment effect remains physically real within synthetic M0, but mature matched QECT achieves exact18.5; it cannot establish new unlocking/Rollout necessity. C2 residual remains, without a newly admitted distinct hypothesis. Broad B2-B2 not disproved or proved fully solved; current method search stops without confirmed original method. Details V3_REPORT.md and final reviews.

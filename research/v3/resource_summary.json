@@ -1,0 +1,22 @@
+{
+  "new_units": 11,
+  "new_measured_child_cpu_seconds": 1.421858,
+  "new_summed_wall_seconds": 2.031224710866809,
+  "new_peak_rss_bytes": 27697152,
+  "new_raw_disk_bytes_before_final_records": 2842583,
+  "gpu_seconds": 0,
+  "new_run_ids": [
+    "20261204T034757-9d606452",
+    "20261204T034758-f7b2d42a",
+    "20261204T034759-b808ebd0",
+    "20261204T034759-37f5f003",
+    "20261204T034800-f9cd5981",
+    "20261204T034800-d8d5c1e6",
+    "20261204T034801-218ddda9",
+    "20261204T034801-2101d988",
+    "20261204T035228-380dabdb",
+    "20261204T035228-1f0ba18f",
+    "20261204T035229-ed89b4cf"
+  ],
+  "scope": "11 separately charged runs; does not measure provider inference/tool/admin overhead"
+}
