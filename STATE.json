@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "ACTIVE_V5_E2_PRESEED_SOURCE_REVIEW",
+  "status": "ACTIVE_V5_E2_PRACTICAL_EXACT10",
   "stage": "V5_FULL_P1_RETRY_RAW_AND_BASELINE_ADEQUACY_REVIEW",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
@@ -49,7 +49,7 @@
     "cpu_budget_accounting_scope": "controlled experiment wait4 CPU plus69248s historical capacity envelope(notmeasured) minuscoveredfirstprobe plus explicitlytimedanalysisportions; otherread-only/editor/toolCPUunmetered/providerinferenceunobservable",
     "capacity_envelope_cpu_seconds": 69248
   },
-  "experiments_allowed": false,
+  "experiments_allowed": true,
   "gates": {
     "literature_review": "2 batches independently screened;30 core sources with read tiers",
     "problem_validation": "ConditionalE1 coupled ordering supported; realpopulation unverified; Aonlineage/mechanism claim remainsREVISE/INCONCLUSIVE",
@@ -185,12 +185,25 @@
   },
   "worktree_tool_status": "created and registered; source commit1d76df7",
   "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research",
-  "approved_config_hashes": [],
+  "approved_config_hashes": [
+    "2aedfef2e3a47759a611e582b42a702582dcdcf6335bcd3a0dace871666136e4",
+    "12947be020f9020b7108a238464928ee655460954e1e802ceb0f97ccf0baaf00",
+    "ab5be83064fd0307ac60a3dfb63a655f57a38329ba215e014f2d29ddb8eff6e5",
+    "d60a03a34c692a8886fdd44d74931febb1911c760bf0079973b9e26fc5eca840",
+    "e35f291c4cdd80447d9614ee8f0fc6abccaaeb886104010fd2e68c8f8d44c29d",
+    "8bc6e935bceb25f388fd2c72295330618670c677c65a15bcf63f7da9361b1ed7",
+    "dec0d9dfc2d956ca1e091818bfb11429156511cb3554c15103a7bff4e7796b79",
+    "ee13441965a74852008e330bd828869b88e58d38cc69f0b574f9e8a0b7e06fea",
+    "d40b3acec0cdff280266ba24eaf370fc61550911048a02ec0e4f580bd2021a55",
+    "63154fab8c47c2e172fc414bfee0475a3e37bb686a23418fa5a5ecba0a0f849b"
+  ],
   "agents_active": [
     "v5_model_contract"
   ],
   "batch2_status": "Historicaloriginalscreening8/8 withoutGO; recovery B2-B2 revision2 nowconditionalGO-RESEARCH; no batch3",
-  "approved_code_hashes": [],
+  "approved_code_hashes": [
+    "5f53fbefceb5ddf6fa6778c2f992dea408440fc4118e4d1eca4c345469bdc0a3"
+  ],
   "last_run_id": "20261204T035229-ed89b4cf",
   "last_run_status": "SUCCEEDED",
   "stopped_at_utc": null,
@@ -211,7 +224,7 @@
     "explicit_user_confirmation": "确认将项目推送到github",
     "recorded_at_utc": "2026-12-03T14:10:18.190478+00:00"
   },
-  "execution_hold": true,
+  "execution_hold": false,
   "recovery_authorization": {
     "at_utc": "2026-12-03T14:33:18.022482+00:00",
     "prior_status": "STOPPED_NO_RELIABLE_NOVELTY_AFTER_TWO_BATCHES",
@@ -579,7 +592,7 @@
       "B": "5f85f2d12cfc97ab1dbe9d333a438a2162c30b0862aa88634d7f247d8b9a4ebf",
       "scope": "ONE COST DIAGNOSTIC, not E2 adequacy/performance; v1 GO void; v2 separately quantized causal late check"
     },
-    "active_run": null,
+    "active_run": "V5_E2_PRACTICAL_20261204",
     "spent_or_reserved_units": 157,
     "uncommitted_confirmation_reserved_units": 16,
     "p1_result": "FAILED explicit_world_slots20,000,001 ceiling; no completed mean; no gain/novelty inference",
@@ -637,9 +650,44 @@
       "only_one_retry": true
     },
     "prefix_retry_status": "COMPLETE40/40 development cost diagnostic, no comparative performance claim; independent reviews require cheap baselines",
-    "e2_status": "PRESEED SOURCE/DESIGN REVIEW: five frozen control families, practical10 then conditional fixed10; no seeds opened or target authorized",
+    "e2_status": "EXACT10 PRACTICAL RELEASED; serial durable queue; fixed10 and confirmation CLOSED",
     "e2_amendment_sha256": "5e52d24799cab3d55a0d4270f6afdc683717fdf5ff1609fa7596192e2af80cb4",
-    "e2_cheap_contract_sha256": "6df7af545d7b09d915350b755cc90364bd2f15e17b7bcd680b1940e40c1d9ba6"
+    "e2_cheap_contract_sha256": "6df7af545d7b09d915350b755cc90364bd2f15e17b7bcd680b1940e40c1d9ba6",
+    "e2_preseed_reviews": {
+      "a": "09e93faf90cf95dc1b1f8d75618af9ff36f9643364b24f929ccc5037fc3ef631",
+      "b": "151e002c93a68bfced504d22fa5dea7022d2bafa210aa748d376903d47ff462f"
+    },
+    "e2_source_manifest_sha256": "5f53fbefceb5ddf6fa6778c2f992dea408440fc4118e4d1eca4c345469bdc0a3",
+    "e2_seed_custody_release_utc": "2026-12-04T10:53:00.619507+00:00",
+    "e2_seed_custody_scope": "ONLYoriginaltwoE2explorationseeds for20fixedmetadata configs aftercode/designtworeviews; confirmationnotopened; actualexecutionstillheld",
+    "e2_exploration_seeds_opened_after_source_seal": true,
+    "e2_seed_pair_sha256": "9b07cc84c64b328054b7d612879faed5ea01e745fc34129a5b626c72f9bef699",
+    "e2_matrix_sha256": "a810dae42922dca7b9c262bf1837823704c427b0abcc5a8e046a41aa73725ad7",
+    "e2_launch_scope": {
+      "units": 10,
+      "rows": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "reviews": {
+        "a": "4c5c13f5cb32e76da49df4cf3748b32be8829e750cdb93bfb9bba09b8b91ef1e",
+        "b": "06e43a38293b983a8ca71c7e29d3b74b435a9a7d48d5f6d73152c527995a5cb7"
+      },
+      "mode": "ACTUAL_WALL",
+      "max_total_units": 167,
+      "structural_held": true,
+      "confirmation_held": true,
+      "source_unchanged_after_seeds": true,
+      "release_utc": "2026-12-04T10:58:17.407820+00:00"
+    }
   },
   "active_agents": [
     "v5_shared_kernel_engineer",
