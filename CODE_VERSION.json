@@ -1,5 +1,5 @@
 {
-  "git_commit": "bb7303ffe4841cbaca25614767fa39f184c40ec8",
+  "git_commit": "42c8050a464a4929f1b18b5c6828b51fbd6ba1a7",
   "source_manifest_sha256": "5f53fbefceb5ddf6fa6778c2f992dea408440fc4118e4d1eca4c345469bdc0a3",
-  "scope": "PRIVATE_V5_E2_SOURCE_FREEZE_NO_LAUNCH"
+  "scope": "PRIVATE_V5_E2_EXACT10_PRACTICAL_ONLY"
 }

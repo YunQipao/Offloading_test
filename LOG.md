@@ -106,3 +106,5 @@ V5 two exact approved scripted physics calls SUCCEEDED; raw IDs20261204T085924-e
 V5 P1 raw20261204T092928-9b942386 FAILED at predeclared20,000,001forecastslots;40required/33unfinished, fullmeanNULL, onlyrestrictedlowerbound. CPU200.550984s/wall201.000779993s/RSS44,957,696B,1unit retained;154total46remain16reserve. Independent raw-only Analyst and separateA/B source/raw assessments support ONE semantics-preserving shared-preapply-prefix implementation attempt, no newmethod/search/ceiling/law change. Proposedmax3units fromnonreserve (2analyticold/new+1separatelygatedP1retry); alltargetsheld. AnalystCPU0.003804s addedonce; source/report/providerotherCPUunmetered.
 
 - V5 P1 prefix retry completes40 jobs but decision cost dominates; fresh reviews require cheap local/EFT controls. EPA1 frozen before seed opening:10 practical+conditional10 structural,16 confirmation reserved.157units; all execution held.
+
+- E2 ten actual-cost comparisons all complete,167units. Calendar fails principal and cheap-control safeguards on both streams; independent raw-first triage underway. All gates closed; optional structural panel and16 confirmation units unused.

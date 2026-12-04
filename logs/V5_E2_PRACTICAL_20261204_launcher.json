@@ -1,0 +1,26 @@
+{
+  "status": "LAUNCHED",
+  "queue_pid": 197617,
+  "command": [
+    "/luot/luotao/Offloading_TMC_Research/.venv/bin/python",
+    "/luot/luotao/Offloading_TMC_Research/logs/v5_e2_practical_queue.py"
+  ],
+  "source_manifest": "5f53fbefceb5ddf6fa6778c2f992dea408440fc4118e4d1eca4c345469bdc0a3",
+  "queue_sha256": "97a4cce3badad2298b2c734ac77f96c2013489703fb4743bbbe79a205ef6510a",
+  "allowed_rows": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "units": 10,
+  "structural_permission": false,
+  "confirmation_permission": false,
+  "at_utc": "2026-12-04T11:00:21.013104+00:00"
+}

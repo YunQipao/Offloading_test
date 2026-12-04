@@ -54,3 +54,7 @@ H-V5-COUPLING: destination and upload ordering interact with finite temporal CPU
 H-V5-USEFULNESS: an independently designed practical joint mechanism may improve all-job flow after its own control/decision cost, or preserve performance with independently demonstrated lower cost. CPU-cap/network factors have explicit absence-of-factor boundaries. Mature controls explaining the observations is a useful negative outcome, not permission to repair old Rollout/A1.
 
 Both hypotheses remain CONDITIONAL-ADMIT for design. Designer freezes laws, actual paired calls, meaningful-effect/censor rules and untouched confirmation before method authors work. Concrete method hypotheses and accounting must be registered before their calls. Original hypotheses and failures below remain unchanged.
+
+
+## V5 actual E2 verdict (supersedes no preregistration)
+The original actual-cost model-support rule in research/v5/model_claim_prereg.md and EPA1 was tested unchanged. MATURE_CALENDAR failed to improve on SEPARATE by>1ms on BOTH complete E2 streams and failed the cheap-control safeguard. Practical support for this frozen instrument is NO-GO. This does not falsify all quota/network coupling; equal-clock structural explanation and nearest-problem space remain pending independent triage. The frozen criteria and negative raw data are retained. No GO-CONFIRM/SCALE.

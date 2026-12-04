@@ -1,0 +1,1 @@
+{"run_id": "20261204T110057-ca28fc6d", "status": "SUCCEEDED", "raw_path": "results/raw/20261204T110057-ca28fc6d", "resources": {"wall_seconds": 15.273231349885464, "cpu_seconds": 15.139047000000001, "cpu_core_hours": 0.004205290833333333, "peak_rss_bytes": 44077056, "disk_bytes": 1934701, "gpu_seconds": 0, "disk_scope": "raw payload before final_record.json and shared registry"}}

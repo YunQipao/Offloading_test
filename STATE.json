@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "ACTIVE_V5_E2_PRACTICAL_EXACT10",
+  "status": "ACTIVE_V5_E2_STRUCTURAL_EXACT10",
   "stage": "V5_FULL_P1_RETRY_RAW_AND_BASELINE_ADEQUACY_REVIEW",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
@@ -29,23 +29,23 @@
     "resource_wait_hours_limit": 24
   },
   "usage": {
-    "experiment_runs": 157,
-    "cpu_seconds": 286.25096599999995,
+    "experiment_runs": 167,
+    "cpu_seconds": 517.1623599999999,
     "gpu_seconds": 0,
     "batches_generated": 3,
     "candidate_revisions": {
       "I0-A": 1,
       "B2-B2": 2
     },
-    "launch_count": 132,
-    "experiment_run_units": 157,
-    "peak_experiment_rss_bytes": 104820736,
-    "experiment_wall_seconds": 294.58931490872055,
+    "launch_count": 142,
+    "experiment_run_units": 167,
+    "peak_experiment_rss_bytes": 130396160,
+    "experiment_wall_seconds": 526.7867918927222,
     "failed_pre_runner_attempts": 1,
     "unmeasured_cpu_reservation_seconds": 69248,
-    "cpu_budget_accounted_seconds": 69536.13309199997,
+    "cpu_budget_accounted_seconds": 69770.87318380797,
     "cpu_measurement_caveat": "PREP actualCPU remains null;69248s is conservative single-host541s capacity envelope, replaces10s provisional; firstprobe0.056230s included, not double-charged",
-    "recorded_analysis_cpu_seconds": 1.9383560000000002,
+    "recorded_analysis_cpu_seconds": 5.767053807999988,
     "cpu_budget_accounting_scope": "controlled experiment wait4 CPU plus69248s historical capacity envelope(notmeasured) minuscoveredfirstprobe plus explicitlytimedanalysisportions; otherread-only/editor/toolCPUunmetered/providerinferenceunobservable",
     "capacity_envelope_cpu_seconds": 69248
   },
@@ -186,16 +186,16 @@
   "worktree_tool_status": "created and registered; source commit1d76df7",
   "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research",
   "approved_config_hashes": [
-    "2aedfef2e3a47759a611e582b42a702582dcdcf6335bcd3a0dace871666136e4",
-    "12947be020f9020b7108a238464928ee655460954e1e802ceb0f97ccf0baaf00",
-    "ab5be83064fd0307ac60a3dfb63a655f57a38329ba215e014f2d29ddb8eff6e5",
-    "d60a03a34c692a8886fdd44d74931febb1911c760bf0079973b9e26fc5eca840",
-    "e35f291c4cdd80447d9614ee8f0fc6abccaaeb886104010fd2e68c8f8d44c29d",
-    "8bc6e935bceb25f388fd2c72295330618670c677c65a15bcf63f7da9361b1ed7",
-    "dec0d9dfc2d956ca1e091818bfb11429156511cb3554c15103a7bff4e7796b79",
-    "ee13441965a74852008e330bd828869b88e58d38cc69f0b574f9e8a0b7e06fea",
-    "d40b3acec0cdff280266ba24eaf370fc61550911048a02ec0e4f580bd2021a55",
-    "63154fab8c47c2e172fc414bfee0475a3e37bb686a23418fa5a5ecba0a0f849b"
+    "5c6400c90a07a3f2432ad2df698092555816eec6a27e201d0aeb5316aaa15361",
+    "0f66aad6cf4ceecf4c36a05225448e0537046e03795d4e450828ac4bbebbb3bb",
+    "4184e866d11473c900cfe8bd37ed502f197f6ed86fb91262a1c2772eb09bae82",
+    "e822a44f24186201aad56906dcdd3ceff40bbd0b413e7487505935402272a5e7",
+    "1a80286c8dabbb4aaa59bf37d71a2414ee09c96e4dfd0b5f5e7fdb2fae48dfdb",
+    "116f0b87632662c2c763fb9785169f1b97b81747bd346e4573262f406ffeabfb",
+    "2ec0b4edc1d67e49621649c02793b407619df92c8b071d042d22f73a82347e8e",
+    "1f0031ad7b7e0aae68e4a5299efb867274d9faa445b11b5c0de19cd53f36b9a4",
+    "e3378c9fc79fdc4a6f5acb78e4c2882b54856d0b179e2f176044ca7b2105046f",
+    "1c8dfd9214f0ca983f32643567e47cc7ff6a0df00bebc0b3dcb9555cfe0388a8"
   ],
   "agents_active": [
     "v5_model_contract"
@@ -232,7 +232,7 @@
     "history": "research/history/recovery_20261203",
     "batch3_authorized_only_if_existing_exhausted": true
   },
-  "accounting_extra_cpu_seconds": 1.9383560000000002,
+  "accounting_extra_cpu_seconds": 5.767053807999988,
   "accounting_summary": {
     "registered_attempts": 128,
     "controlled_launches": 127,
@@ -523,7 +523,7 @@
       "confirmation": 16
     },
     "provided_seven_pdf_hashes_verified": true,
-    "current_new_units": 6,
+    "current_new_units": 16,
     "initial_sealed_reports": {
       "scientist_a": "970872f1bf3821445c73aefeaa2e9535f3d5efb0862475c35a0001478e5e9231",
       "scientist_b": "a6ff11cbbdf9563dcde8c7e51a13b74c0f9e61e548c289f5732eda153985e34c",
@@ -578,8 +578,8 @@
       "20261204T085924-ea2c7c86",
       "20261204T085950-f5083ae8"
     ],
-    "remaining_units": 43,
-    "remaining_nonreserved_units": 27,
+    "remaining_units": 33,
+    "remaining_nonreserved_units": 17,
     "correctness_status": "C1/C2 actual all assertions passed; new generators/rates/baselines not yet validated",
     "e1_exact_status": "INCONCLUSIVE/unimplemented/unapproved; independent theory4fb64ac8 confirms H400 sufficiency invalid for expected objective. Conditional pmin(H-25)>180 bound, product prior not fully frozen. No exact call.",
     "correctness_runtime_review": "c322bf50a0fbb0e5cacec9a2b0bef56ecfe50cca7042f4bbff55f3ff5eebac35 PASS onlyC1C2",
@@ -592,8 +592,8 @@
       "B": "5f85f2d12cfc97ab1dbe9d333a438a2162c30b0862aa88634d7f247d8b9a4ebf",
       "scope": "ONE COST DIAGNOSTIC, not E2 adequacy/performance; v1 GO void; v2 separately quantized causal late check"
     },
-    "active_run": "V5_E2_PRACTICAL_20261204",
-    "spent_or_reserved_units": 157,
+    "active_run": "V5_E2_STRUCTURAL_20261204",
+    "spent_or_reserved_units": 167,
     "uncommitted_confirmation_reserved_units": 16,
     "p1_result": "FAILED explicit_world_slots20,000,001 ceiling; no completed mean; no gain/novelty inference",
     "timed_analysis_charges": [
@@ -611,6 +611,21 @@
         "peak_rss_bytes": 41664512,
         "scope": "one raw-only stdlib process; RUSAGE_SELF CPU delta and monotonic wall after imports through metrics assembly before output serialization; RSS process lifetime high water; startup/imports and writing/provider CPU unmetered; no child wait4",
         "wall_seconds": 0.031379042,
+        "not_experiment_run_units": true
+      },
+      {
+        "id": "E2_PRACTICAL_QUEUE_e0681c7aad94168253179c6411bc6950a09fe0b550815e571dcd1fed97268123",
+        "cpu_seconds": 3.615741807999987,
+        "scope": "POSIX waited-child CPU includes runner descendants; subtract exactly registered target wait4 CPU; queue startup/imports and external SSH unmetered",
+        "already_registered_target_cpu_subtracted": true,
+        "not_experiment_run_units": true
+      },
+      {
+        "id": "E2_PRACTICAL_RAW_ANALYSIS_fd5a90d4f926cde7a1f669130d3c24b8bf2f8aeb41fdc7c1e506ca934d53ac66",
+        "cpu_seconds": 0.212956,
+        "wall_seconds": 0.290656292,
+        "peak_rss_bytes": 80740352,
+        "scope": "one raw-only stats process afterimports beforewrites; later source/boundary checks unmetered",
         "not_experiment_run_units": true
       }
     ],
@@ -650,7 +665,7 @@
       "only_one_retry": true
     },
     "prefix_retry_status": "COMPLETE40/40 development cost diagnostic, no comparative performance claim; independent reviews require cheap baselines",
-    "e2_status": "EXACT10 PRACTICAL RELEASED; serial durable queue; fixed10 and confirmation CLOSED",
+    "e2_status": "ALL10 actual comparison complete; independent raw-first review pending; structural and confirmation held",
     "e2_amendment_sha256": "5e52d24799cab3d55a0d4270f6afdc683717fdf5ff1609fa7596192e2af80cb4",
     "e2_cheap_contract_sha256": "6df7af545d7b09d915350b755cc90364bd2f15e17b7bcd680b1940e40c1d9ba6",
     "e2_preseed_reviews": {
@@ -687,6 +702,56 @@
       "confirmation_held": true,
       "source_unchanged_after_seeds": true,
       "release_utc": "2026-12-04T10:58:17.407820+00:00"
+    },
+    "e2_queue_tracking": {
+      "queue_pid": 197617,
+      "launcher": "logs/V5_E2_PRACTICAL_20261204_launcher.json",
+      "events": "logs/V5_E2_PRACTICAL_20261204_queue_events.jsonl",
+      "authorized_max_new_units": 10,
+      "first_run_id": "20261204T110021-31e6a660",
+      "second_started_id": "20261204T110031-2aa522c1",
+      "registry_import_pending": false,
+      "do_not_relaunch": true,
+      "finished": true
+    },
+    "e2_practical_run_ids": [
+      "20261204T110021-31e6a660",
+      "20261204T110031-2aa522c1",
+      "20261204T110041-f6768430",
+      "20261204T110057-ca28fc6d",
+      "20261204T110113-15a5bdd7",
+      "20261204T110156-413cc975",
+      "20261204T110326-1ff91f2a",
+      "20261204T110342-7be91c15",
+      "20261204T110359-c44131cd",
+      "20261204T110410-c1239b6f"
+    ],
+    "e2_practical_decision": "NO-GO actual-wall frozen calendar net utility bothstreams; broaderquestionINCONCLUSIVE; no newmethod orconfirmation",
+    "e2_structural_release": {
+      "rows": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "units": 10,
+      "source": "5f53fbefceb5ddf6fa6778c2f992dea408440fc4118e4d1eca4c345469bdc0a3",
+      "reviews": {
+        "a": "f1edeef1211a90329f2fbd1855af9b95e4a36cdbcfa437d76a532e77b8192eba",
+        "b": "34caa127c64406b5afbcb7c68b0786578c7a91be4ecc88c17652e478df36e2e4"
+      },
+      "factual_epa1_trigger": "all10completevalid; principal+cheapfailboth; >5mscompletedcalendarand skippedboth; sourcefrozenbeforeseeds",
+      "scientific_value": "isolate same frozen scheduling instrument at common counterfactual clock, retain actual failure; no newmodel/method/tuning",
+      "max_total_units": 177,
+      "reserve_after": 16,
+      "nonreserve_after": 7,
+      "release_utc": "2026-12-04T11:13:42.892867+00:00"
     }
   },
   "active_agents": [

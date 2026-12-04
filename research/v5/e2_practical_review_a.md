@@ -1,0 +1,107 @@
+# V5 E2 practical review A — independent raw-first seal
+
+PRIVATE. 2026-12-04. Reviewer A: scientific value, nearest-work distinction, and current-stage triage. This initial report is sealed before reading any current runtime analyst, Director scientific interpretation, peer review, or source-author analysis. I read the actual ten run configurations, results, final records, prephysical commitments and source manifests named by `STATE.v5.e2_practical_run_ids`; public model/BC1/cheap contracts, original model-claim preregistration and EPA1; selected frozen source; and my own primary-paper body evidence below. STATE was used for run identity, budget and existing gate facts, not as scientific evidence. No confirmation payload was opened. Only this assigned report is written. No target/model/controller/generator execution or import, compile, test, replay, server, package, fit or training call occurred. Read-only stdlib JSON/hash/arithmetic, web/tool/provider CPU are unmetered, not zero. Shared-file procedural independence is not OS isolation.
+
+## Raw integrity and pairing check
+
+All ten final records say SUCCEEDED and each result is COMPLETE with 40 distinct jobs, all usable, one physical evaluation, no reset/replay. I independently recomputed every available final-record raw-file hash, checked the holding identity against the sum of the 40 per-job flows, checked all current 29 source files against the preseed freeze, and recomputed canonical source manifest `5f53fbefceb5ddf6fa6778c2f992dea408440fc4118e4d1eca4c345469bdc0a3`. The source files match. Each stream's five treatments have exactly equal six-component exogenous commitments and equal job IDs/releases/users/actual-work marks; prephysical commitments exist. The two streams differ. Result invariants record boundary conservation, exact fraction arithmetic, holding identity and observation allowlist. This supports interpretation of these completed records; it is not an exhaustive independent simulator verification.
+
+All five algorithms and both clocks are present in the frozen source/config bundle; current matrix byte hash is `a810dae42922dca7b9c262bf1837823704c427b0abcc5a8e046a41aa73725ad7`. Supplied custody facts put source sealing before the original exploration-seed release. Hashes detect mutation, not malicious access. No claim of OS-enforced blinding is made.
+
+## Practical principal comparison and cheap safeguard check
+
+Units below are milliseconds per required job. These are the two independent exogenous streams, not ten independent replications; within-stream jobs share treatment and resources.
+
+|Frozen policy|Stream 1 mean|Stream 2 mean|Local/edge jobs S1|Local/edge jobs S2|
+|---|---:|---:|---:|---:|
+|ALL_LOCAL|179.375|190.300|40/0|40/0|
+|AVG_QUEUE_EFT|179.475|181.450|39/1|37/3|
+|SEPARATE|1043.425|1635.875|34/6|33/7|
+|ACTION_CONDITIONED_PREDICTOR_ZF|996.625|1325.475|34/6|34/6|
+|MATURE_CALENDAR|7813.850|22699.500|36/4|36/4|
+
+The unchanged principal requirement is `J_separate - J_calendar > 1` on BOTH complete practical streams. Actual differences are **−6770.425 and −21063.625**: failure on both, with a large sign margin. Calendar exceeds ALL_LOCAL by 7634.475/22509.200 and AVG_QUEUE_EFT by 7634.375/22518.050. Both cheap controllers dominate calendar on these two observed streams and violate EPA1's per-stream safeguard. No rounding ambiguity or predictor substitution changes this result. Predictor beats separate here, but loses heavily to the cheap references; it is a mandatory alternative, not a nominated new method or replacement principal instrument. The tiny S1 AVG_QUEUE_EFT loss to local (0.1ms) is below the declared one-quantum comparison floor; its S2 improvement over local is 8.85ms. This does not certify population superiority of either cheap control.
+
+Run IDs, in executed order: S1 local `20261204T110021-31e6a660`; average `110031-2aa522c1`; separate `110041-f6768430`; predictor `110057-ca28fc6d`; calendar `110113-15a5bdd7`; S2 calendar `110156-413cc975`; predictor `110326-1ff91f2a`; separate `110342-7be91c15`; average `110359-c44131cd`; local `110410-c1239b6f` (all suffix-only IDs retain prefix `20261204T`).
+
+## Scheduling versus admission/cost check
+
+|Quantity|Calendar S1|Calendar S2|Separate S1|Separate S2|
+|---|---:|---:|---:|---:|
+|Mean release→local/edge CPU-ready|7644.875|22510.150|880.175|1480.075|
+|Mean local queue wait, summed over all40|3.350|15.350|0|0|
+|Mean edge queue wait, summed over all40|6.150|12.525|0|0.525|
+|Completed invocations / recorded invocations|15/16|17/18|35/36|18/19|
+|Maximum completed applied delay|9504|31362|1188|1142|
+|Skipped public opportunities|1880|3831|607|673|
+
+CPU readiness includes admission/control and, for edge work, input delivery; it must not be renamed pure planning delay. Nevertheless nearly all calendar mean flow lies before that readiness. Its snapshot at3760ms returns after9504ms on S1; S2's4920ms snapshot returns after31362ms. Descriptors arriving meanwhile cannot be assigned by that stale proposal. These are lawful costly admissions, with old action held and public opportunities skipped, not proof of useful new resource coupling. Final pending decisions have measured work but no validated action and are not counted above as completed invocations.
+
+This source does contain a real structural coupling: shared uplink order sets complete-input FCFS entry; destination affects bucket use, queue evolution and reports seen by later decisions. Per-job records demonstrate actual shared-worker waiting, but **do not isolate the proposed cross-job counterfactual benefit**. In calendar S2, job15 (user7) reaches edge3 at38136, starts38446 and completes38460; job25 (user12) reaches the same worker38272, starts38463 and completes38480. The latter cannot start while job15 occupies that worker, a concrete cross-user dependency. Much of both waits is earlier telemetry/host/FCFS history. S1's job22 waits1415→1661 despite the preceding application having finished189; calling all246ms another application's congestion would be false. Calendar S2 reports zero own-cap throttle; S1 has49ms, and only four edge applications occur per stream. Thus quota depletion is not an established explanation of the practical losses. Host availability, telemetry queueing, delayed commands and ordinary single-worker contention remain alternatives.
+
+The main generator deliberately sets `record_trace=False`; `trace=[]` in all ten results. There are per-job stages, report snapshots and decision/forecast summaries, but no saved alternate-action execution or complete boundary event trace. These records permit narrower dependency reconstruction, not a causal statement that changing a particular destination/upload improves another known job's waiting. The declared principal rule fails independently of that evidentiary gap. No environmental CPU×radio factorial or exact causal reference has run. Fixed5ms changes the clock only and will not supply either missing design.
+
+## Competence and fairness of all five references
+
+ALL_LOCAL is an essential lawful comparator: descriptor-driven local grants, paid command path, finite local FCFS speed0.3 and reporting, no hidden early starts. AVG_QUEUE_EFT is a competent first-tier average-service/list-EFT adaptation, with shared path debts, virtual reservations, positive-evidence history and a frozen total-flow-oriented radio/idle score. It runs3–6ms invocations on these streams, with no work-limit failure or degenerate-choice counter. It is intentionally approximate and ignores quota phase; it is not an oracle or official reproduction of another paper.
+
+SEPARATE is meaningfully stronger than a straw FIFO opponent: the common causal forecast scores individual job finish times for association, then all-known-job flow for current radio and idle. Calendar starts from that plan, adds full-sum association and complete one-pass rank insertion; predictor uses full-sum association but fixes future rank. All retain WAIT/idle rights, irrevocable assignments, fixed FCFS CPUs and same priors/history/resources. Source review of `v5_controls.py`, `v5_forecast.py`, the E2 entry and kernel invocation path supports those distinctions and two-stage cost handling. None imports the evaluator for forecast scoring. No new algorithm is demonstrated merely by giving calendar a name.
+
+The three BC1 methods share uncalibrated four-atom uncertainty, mean host, report-anchored queues, known-frontier omission of future jobs,200ms explicit horizon and fluid drain approximation. Raw inconsistency counters are zero for calendar; that does not establish calibrated forecasts. Calendar radio-filter updates are0 and1 across streams (cheap compatibility updates0 on both), so actual experiments barely exercise feedback-informed radio adaptation. Absence of a fresh positive service record is not current channel knowledge. Shared forecast error and compulsory Python search overhead constrain what these are instruments for. The practical cost failure is a legitimate frozen implementation finding; it is not a proof that competent joint controls universally fail.
+
+## Primary-body nearest-work and external-validity check
+
+My own access is **PARTIAL_FULL_TEXT**, not blanket full-text clearance. Licensed supplied texts were read from the seven paths indexed by `research/paper_inventory.json` / `work/papers`; no PDF is copied into this report. Exact read regions relevant here:
+
+|Supplied body|Pages / text lines inspected|Concrete relation to this claim|
+|---|---|---|
+|PRAISE, dependency-aware reconfiguration|pp3–5,7–8; lines180–445 and610–720|Online DAG placement plus time-slot CPU/bandwidth allocation, noninterruptible subtasks; benefit objective and reconfiguration. Coupled temporal resource allocation is already central. Our narrower independent-job/all-required-flow model fixes CPU scheduling and bandwidth budget rather than granting arbitrary CPU allocations.|
+|Kim UARA|pp3–5; lines185–420|Full-task local/edge association, nonoverlapping bandwidth and shared core allocation, Amdahl delay model; long-term load balancing. Our FCFS bucket stalls, delayed descriptors/reports and paid controller latency differ materially from simultaneous fractional cores. Generic joint association/resource allocation is already covered.|
+|DGOLB/MECTOS-MU|pp2–4; lines140–185,260–375|Energy, channel and server-load uncertainty; local/MEC/cooperative/drop choices; energy objective. Our required no-drop jobs and time-resolved paid flow accounting differ. Several uncertainties alone are no novelty.|
+|SMDRL/resource-constrained MEC|pp2–4; lines180–300|Atomic local/edge task choice, stochastic slot tasks, energy cap, channel allocation; computation as cycles/capacity. Our stateful cap/FCFS/service accounting is a specific change, not first joint offloading.|
+|LLM/SLM caching and offloading|pp2–4; lines165–275,310–350|Two-timescale model cache plus short-timescale inference, plug-in models; omits result downlink under its assumptions. This validates a substantive joint adaptation precedent, but is a different service/cache action problem.|
+|MobiSplit|pp3–4; lines200–325|Mobility-aware layer partition/association with connection and energy constraints. Our warm independent atomic requests have neither model split nor contact deadline.|
+|SITOff|pp4–5; lines260–375,397–480|Size-insensitive D2D/local/edge partial allocations and power, orthogonal channels, mobile device set. Our single scheduled uplink and three fixed-cap FCFS replicas are different actions/resources; mere multiple users/edges is common ground.|
+
+I separately accessed SDTS author-hosted body **PARTIAL_FULL_TEXT**, pp4–6 (model/constraints/algorithms, plus preceding motivation). It models nonpreemptive DAG tasks, sequential startup downloads, limited virtual cores and cloud clones, using finish-time selection/calendars and schedule refinement. This is direct mature scheduling ancestry. Our difference is causal uncertain bucket/host service, paid reports and per-request all-job flow; using calendars/insertion alone is no distinction. Source: [SDTS author PDF](https://www.zhiqingtang.com/wp-content/uploads/2024/01/TMC2024.pdf), DOI10.1109/TMC.2023.3238868.
+
+I accessed PUMA-Former primary arXiv HTML **PARTIAL_FULL_TEXT**, §§I,III-B–E,IV and opening V (HTML lines54–93,145–214,270–300). It already couples hidden capacity, stale reports, shared-destination congestion and joint destination/resource actions. Its fluid window executor permits split/truncated work and drops, with representative-job delay omitting calendar waiting, return/control delivery and coordinator compute. Our fixed no-drop request-level FCFS flow with imposed reset buckets and paid controller/messages is a defensible narrower model distinction, not proof of significance. Its generic inference/uncertainty/externality story cannot be re-claimed here. Source: [PUMA-Former v1](https://arxiv.org/html/2611.18139v1), arXiv2611.18139.
+
+These comparisons leave a specific incremental question alive, without establishing novelty3 or research depth: **does partial observation of a fixed reset-cap service law change useful causal ingress/destination choices beyond cheap average-capacity queues when every job and all control latency count?** It is not already answered by the inspected models, and it can fail. This report does not certify absence of all other near work.
+
+External validity remains narrow:20 users/3 replicas is only a synthetic topology, with two jobs per user uniformly released over5s, class-correlated bytes/work, ideal local availability and cold full buckets, hidden time-indexed host/radio chains, and an ideal quota emulator. It is not measured Linux/Kubernetes MEC prevalence or a mobile application trace. Plenty of local parallelism and mostly local cheap solutions may make this main law a weak probe of edge admission coupling. N40 is not40 independent replications. There is no confidence interval, deployment-frequency statement, hardware causal claim or submission-readiness claim here.
+
+## EPA1 optional fixed-ten activation and scientific-worth check
+
+1. **Factual eligibility satisfied on inspected evidence:** all ten practical cells attempted and complete, both cheap families valid/uncensored on both streams; no incomplete/unknown-cause row; matched commitments and frozen all-five/two-clock source/configs. No physics/information/accounting defect found in this review. Independent Reviewer B can still identify one; any such defect overrides eligibility.
+2. **Trigger2(a) satisfied:** both principal and cheap safeguard fail valid complete comparisons. Trigger2(b) is unnecessary and inapplicable because no row failed a cost ceiling.
+3. **Exposure3 satisfied:** calendar has completed applied invocations>5ms on both streams and skipped1880/3831 public opportunities while required work remains. These are measured clock exposures, not a quantitative estimate of the scheduling effect.
+4. **Scientific worth: conditional YES for exactly this diagnostic, not an automatic launch.** The practical record does not already show whether full-sum/rank insertion changes useful decisions at a common clock. Delay creates large backlogs, radically different histories and stale forecasts (e.g. forecast1280ms followed by actual9504ms). Subtracting compute from realized flow cannot answer the question. The frozen matched intervention can distinguish three informative outcomes: no calendar advantage even at5ms (stop this instrument); calendar/separate gap but cheap match/win (ordinary methods suffice here); calendar advantage over separate and cheap on both (conditional structural evidence to inspect, practical failure preserved). Each outcome changes the defensibility of keeping a model investigation, not just a scoreboard. The earlier primary-body mapping leaves a narrow unresolved cap-service question; no direct duplication or fatal physical defect is currently established.
+
+The10-unit opportunity cost is substantial:17 nonreserved remain; full Panel S would leave7 nonreserved plus16 untouched reserve (177/200 total). I judge one already frozen cost-disambiguation panel worth that expenditure at GO-EXPLORE, because it can close this instrument decisively and avoids tuning a new law/controller. This judgment would reverse if another independent audit finds a defect, the Director finds no credible path from structural evidence to the scoped cap-service question, or resources/deadline cannot support it. It is not justified by available budget alone. There is no recommendation for a third search, clock sweep, source repair, learning fit or reserve release. More frequent fixed-clock invocations can still hit600s/1GiB/work ceilings: preserve charged incomplete results, never rank their lower bounds, and do not automatically repair/retry.
+
+Conditional scientific acceptance applies ONLY to all rows11–20 below in `configs/v5_e2/`, canonical JSON runner-approval hashes shown; prefix every ID by `EPA1-STRUCTURAL_COMMON_FIXED_5MS-` and suffix `.json`:
+
+|Row|ID suffix|Canonical config SHA256|
+|---|---|---|
+|11|S1-SEPARATE|5c6400c90a07a3f2432ad2df698092555816eec6a27e201d0aeb5316aaa15361|
+|12|S1-MATURE_CALENDAR|0f66aad6cf4ceecf4c36a05225448e0537046e03795d4e450828ac4bbebbb3bb|
+|13|S1-ACTION_CONDITIONED_PREDICTOR_ZF|4184e866d11473c900cfe8bd37ed502f197f6ed86fb91262a1c2772eb09bae82|
+|14|S1-ALL_LOCAL|e822a44f24186201aad56906dcdd3ceff40bbd0b413e7487505935402272a5e7|
+|15|S1-AVG_QUEUE_EFT|1a80286c8dabbb4aaa59bf37d71a2414ee09c96e4dfd0b5f5e7fdb2fae48dfdb|
+|16|S2-AVG_QUEUE_EFT|116f0b87632662c2c763fb9785169f1b97b81747bd346e4573262f406ffeabfb|
+|17|S2-ALL_LOCAL|2ec0b4edc1d67e49621649c02793b407619df92c8b071d042d22f73a82347e8e|
+|18|S2-ACTION_CONDITIONED_PREDICTOR_ZF|1f0031ad7b7e0aae68e4a5299efb867274d9faa445b11b5c0de19cd53f36b9a4|
+|19|S2-MATURE_CALENDAR|e3378c9fc79fdc4a6f5acb78e4c2882b54856d0b179e2f176044ca7b2105046f|
+|20|S2-SEPARATE|1c8dfd9214f0ca983f32643567e47cc7ff6a0df00bebc0b3dcb9555cfe0388a8|
+
+Source must remain canonical `5f53fbefceb5ddf6fa6778c2f992dea408440fc4118e4d1eca4c345469bdc0a3`, model `3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e`, EPA1 `5e52d24799cab3d55a0d4270f6afdc683717fdf5ff1609fa7596192e2af80cb4`. Exact artificial clock is initial4ms + feasibility-only validation at t+4 + final1ms; stale proposal applies t+5 with old action in between. Source exposes5ms forecast assumption from first structural invocation. Actual planner wall/CPU still recorded, not advertised as5ms execution. Keep same physical full-horizon component commitments per stream and all command/report costs. No future revelation, post-result retuning, incomplete-cell selection or seed substitution. **Fresh A/B convergence on documented defects and a NEW Director exact-config/resource/accounting gate are required; this review itself releases no calls.** Original deadline2026-12-06T13:07:16Z, GPU0, per-cell1CPU/1GiB/600s, locks and reserve apply.
+
+## Six requested decision fields
+
+1. **Covered claim:** the frozen actual-wall calendar has no practical net advantage on the two preregistered streams; principal improvement and cheap safeguards both fail. Cheap local/average policies suffice to obtain far lower observed mean flow. This is a valid scoped negative result, not all joint offloading's failure.
+2. **Remaining research space:** conditional value of causal quota-sensitive ingress/destination scheduling under request-level paid flow, beyond ordinary average queues, remains unresolved. No distinct new method is retained, no necessity or CPU×network interaction is established, and primary-body comparisons leave only a specific incremental possibility.
+3. **Technical/model defects:** severe clock/admission domination, shared uncalibrated forecast, sparse feedback updates and few edge applications; absent alternate-action causal evidence and environmental factorial; synthetic law/ideal cap/external validity; n=2. These are substantive limitations. I found no fatal raw/source/pairing defect; correctness counters are not comprehensive proof.
+4. **Resolving evidence:** a common-clock complete all-five contrast can resolve this instrument's cost-versus-scheduling uncertainty; per-job/decision/report reconstruction must identify an actual cross-job chain for any positive claim. Even a positive5ms result would later owe cap-service-specific evidence and nearest-model distinction, plus separately designed confirmation. It cannot resolve practical net benefit or deployment frequency.
+5. **Cheapest valid next step:** seal/reconcile independent raw-first A/B findings; then, only if no unresolved defect and Director accepts scientific worth, the exact frozen ten-row Panel S is the cheapest authorized empirical intervention that answers the clock question. No narrower winning-family subset, overhead subtraction or free replay is valid. A Director choice to stop instead is scientifically defensible given this narrow remaining value; no spending is obligatory.
+6. **Current-stage decision:** **NO-GO for actual-wall practical model support from this frozen instrument/panel; INCONCLUSIVE for the broader scoped model opportunity; CONDITIONAL GO-EXPLORE for EPA1's single frozen fixed-ten diagnostic only. NO GO-RESEARCH, GO-CONFIRM, GO-SCALE, GO-FULL-EVAL or GO-SUBMISSION on this evidence.** Keep confirmation closed, all negative records intact and16-unit reserve untouched. No public publication authorization is inferred.

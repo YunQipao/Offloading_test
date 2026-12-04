@@ -158,3 +158,20 @@ Raw `20261204T101108-2313cd18` completed all40 required jobs: mean13710.2 synthe
 Independent A/B adequacy review requires essential cheap ALL_LOCAL and AVG_QUEUE_EFT in addition to SEPARATE/MATURE_CALENDAR/ACTION_CONDITIONED_PREDICTOR_ZF. EPA1 prospectively reserves10 practical cells (5families×2 unopened exploration streams); at most10 matched hypothetical fixed5ms cells only after complete practical raw review and a separate conditional release. Fixed costs use fresh-state causal4+1ms stages and cannot rescue a failed practical net-benefit claim. Seeds stay closed until five-family source/design freeze and independent reviews. Each cell is1 physical call/1unit, failures included. No fitted model, training, new original algorithm or scale/confirmation gate has been approved.
 
 Budget now157/200,43remaining including16reserved confirmation; measured controlled CPU286.250966s. Historical69248s capacity envelope remains explicitly unmeasured. Latest separately timed raw-analysis CPU0.028388s is charged once; accounted total69536.133092s. Exact E2 execution gates remain CLOSED.
+
+
+## V5 E2 actual-cost comparison — all10 completed (2026-12-04)
+
+Code frozen before exploration seeds:29-file manifest `5f53fbefceb5ddf6fa6778c2f992dea408440fc4118e4d1eca4c345469bdc0a3`. Independent pre-seed and exact-config reviews are in `research/v5/e2_*review_*.md`. Raw IDs are listed in STATE.v5.e2_practical_run_ids. Every cell completed all40 required jobs; full raw/config/source hashes were verified on import. Within-stream time-indexed exogenous commitments match. These are10 paired treatments on only2 independent exploration streams, not10 independent replications or confirmation.
+
+|Controller|Stream1 mean flow (synthetic ms)|Stream2 mean flow (synthetic ms)|
+|---|---:|---:|
+|ALL_LOCAL|179.375|190.3|
+|AVG_QUEUE_EFT|179.475|181.45|
+|SEPARATE|1043.425|1635.875|
+|ACTION_CONDITIONED_PREDICTOR_ZF|996.625|1325.475|
+|MATURE_CALENDAR|7813.85|22699.5|
+
+The preregistered practical principal criterion fails on BOTH streams: calendar minus separate = +6770.425/+21063.625ms per job (positive is worse). The cheap-control safeguard also fails by a large margin. This rejects net-benefit support for the frozen calendar instrument under this synthetic law; it does not establish that every joint optimization method or quota/network regime is useless. No favorable controller is substituted as the principal. No post-result source/method/parameter change, seed replacement or confirmation access occurred.
+
+The ten targets used230.911394 measured CPU seconds; queue administrative CPU3.615741808s was measured separately and charged after subtracting the same already-registered target CPU. Cumulative167/200 units,33remaining including16reserved. All launch gates CLOSED. Independent raw-first Analyst/A/B are assessing timing, causal interpretation, specific novelty and whether the prespecified optional fixed5ms panel is informative. That panel is not authorized or executed by this record.
