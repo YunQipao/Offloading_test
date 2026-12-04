@@ -1,0 +1,21 @@
+# V5 prospective question/model claim, separate from method superiority
+
+PRIVATE. Director proposal before any V5 target call, subject to independent launch review. This appends a claim distinction; it does not change the Designer's laws, seeds, source freeze, reserve, method criterion or old negative evidence. No result, originality clearance or launch approval is supplied.
+
+Question: under the explicitly imposed maximum-CPU-allowance and causal-radio contract, do destination and ingress choices produce consequential cross-job waiting that a competent separate association/radio controller fails to price? A dedicated mature joint calendar is a legitimate study tool. Familiar solvers do not automatically negate a model contribution; a new parameter combination does not automatically establish one either.
+
+## Measurement and reference roles
+
+The principal joint study tool is the operationally frozen MATURE_CALENDAR, not whichever method later wins. STRONG_SEPARATE is the matched decomposed comparator. Action-conditioned PREDICTIVE_EFT is a mandatory strong alternative, reported on both E2 streams regardless of sign; matching it is not an advantage or an independent method contribution. All share causal history, priors, lawful actions, fixed CPU discipline and paid decision/control costs. A/B restrictions are diagnostics. A valid E1 causal exact reference is a structural aid, never a realized-future oracle or an automatically new research opportunity. If its certificate/computation is incomplete, label reference INCONCLUSIVE and do not assert optimality.
+
+Report all paired all-job flow differences and per-job traces. E1 cap/smooth pairs can establish only conditional bucket sensitivity, not a full CPU-by-radio interaction or deployment frequency. Keep expected algebraic certificates separate from sampled physical outcomes. An E1 single path does not prove population superiority. No censored lower bound may be compared as a complete mean.
+
+## Prospective scoped support and failure
+
+Conditional support for further MODEL investigation requires (a) simulator correctness and legal observed decisions; (b) traced evidence that a destination/upload alternative changes another known job's waiting via the proposed shared-resource chain; (c) principal-calendar net mean-flow improvement greater than one main-model quantum (1ms/job) over strong separate on BOTH uncensored E2 streams, with cost already included; (d) no evidence that the observed difference is caused by extra information, actions, missing work/control cost or a weak/deformed comparator; (e) an independently defensible distinction from the nearest actual problem models. Publish the predictive alternative and all factor-boundary results even if stronger or unfavorable.
+
+This is conditional initial evidence, not a universal effect size, a significance claim, new-algorithm success or an automatic GO-CONFIRM. The one-quantum floor prevents resolution artifacts from being promoted as useful net model evidence. A structurally informative boundary can be retained even if practical support fails. If the principal comparison is mixed, below resolution, censored, dependent on a deficient reference, or already directly covered by prior work, classify the particular claim INCONCLUSIVE/NO-GO with scope. Do not substitute the best challenger or tune cases after outcomes.
+
+Any GO-CONFIRM for a MODEL claim needs fresh A/B review of actual raw evidence, specific remaining novelty and a frozen question/solver/claim-specific confirmation plan. The independent Designer's unopened confirmation conditions and at least16 units remain untouched until that gate. If existing reserved conditions cannot discriminate the final question, preserve their unused history and require a new independent prospective design; never open then retune. No scale extension without GO-SCALE.
+
+The original distinct-METHOD criterion remains unchanged: a candidate must satisfy the Designer's meaningful net gain against each of all three mandatory controls on both E2 streams, with other scientific checks. A mature controller cannot beat itself and earns no renamed method claim. No new method round or budget increase follows from this amendment.

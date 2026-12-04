@@ -9,3 +9,8 @@ Batch2 NOT STARTED: no newly evidenced distinct opportunity has passed independe
 Actual execution:2 mature controls x4 seen conditions=8 units; A1 with2 attribution comparators=3 units. One proposed/tested new hypothesis, zero substantive revisions. A1 joint map preserves value and reduces work but does not beat action-only CPU/memory here. Final independent research disposition pending; no automatic second batch.
 
 Final disposition: one hypothesis actually tested, zero retained new methods, no revisions, no batch2 and no batch3. No independent confirmation or scale. Remaining capacity does not justify forced mechanisms. Stop rationale and exact scope in REVIEW.md.
+# V5 finite method-design round (private)
+
+Three native first-design contexts completed independently: Optimization87eea83e, Learning04b33746, Hybrid5ad3685d. Fresh native reviews A deaaba2b/B f2d65b29 preserve conditional model/coupling GO-RESEARCH while granting no distinct-method execution. No additional Optimization method nominated; ordinary one-trajectory Learning deferred; HDC conditional as mature reference pending estimator closure/dedup. No scientific revisions or method tests yet; no supplemental round authorized.
+
+The shared kernel and operational strong baseline contract are being authored separately. Two scripted hand-checkable physics traces are the next proposed exact calls, not algorithm performance results. Root-owned runner delta adds opt-in V5 call auditing; its source is unexecuted and must pass fresh independent review. Experiment gates remain closed,151/200,>=16confirmation reserve, original deadline and no-public-push rule retained. See research/v5/model_claim_prereg.md for the separately proposed model claim; old method criterion is unchanged.

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
   "status": "ACTIVE_V5_CONDITIONAL_GO_RESEARCH",
-  "stage": "V5_INDEPENDENT_METHOD_DESIGN",
+  "stage": "V5_KERNEL_AND_MATURE_BASELINE_AUTHORING",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -541,12 +541,18 @@
     "representative_candidate_slots": 2,
     "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
     "public_benchmark_manifest_sha256": "e4e8630127ca8ed9b3e3fd8ab03c9cb31044c6d245e577b7514b76d3f60e75bd",
-    "model_paper_reviews": "A485a8e13 / B2c99f762 GO independent method design; no launch"
+    "model_paper_reviews": "A485a8e13 / B2c99f762 GO independent method design; no launch",
+    "method_first_designs_sealed": 3,
+    "distinct_methods_approved": 0,
+    "learning_current_decision": "DEFER competitive one-trajectory policy; optional cost-only probe not allocated",
+    "hybrid_current_decision": "CONDITIONAL mature reference; estimator definition/data/provenance not approved",
+    "model_coupling_validation_admitted": true,
+    "model_claim_preregistration": "research/v5/model_claim_prereg.md proposed before targets; independent review pending"
   },
   "active_agents": [
-    "v5_method_optimization",
-    "v5_method_learning",
-    "v5_method_hybrid"
+    "v5_shared_kernel_engineer",
+    "v5_method_optimization(baseline followup)",
+    "v5_kernel_review_b"
   ],
-  "updated_at_utc": "2026-12-04T08:39:01.478151+00:00"
+  "updated_at_utc": "2026-12-04T08:53:07.959520+00:00"
 }

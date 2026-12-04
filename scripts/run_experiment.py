@@ -22,6 +22,37 @@ def current(rows):
  for x in rows: d[x['run_id']]=x
  return d
 
+def v5_evaluation_audit(cfg, result, succeeded):
+ """Additional opt-in audit for NEW V5 calls; no historical ledger rewriting.
+ Source review must establish that the counters instrument actual control flow.
+ This validates reported calls, not a hostile-code security boundary.
+ """
+ contract=result.get('execution_contract')
+ if not isinstance(contract,dict):raise ValueError('V5 execution_contract missing')
+ calls=contract.get('physical_evaluations')
+ if not isinstance(calls,list):raise ValueError('V5 physical call list missing')
+ count=contract.get('physical_evaluation_count')
+ if type(count) is not int or count!=len(calls):raise ValueError('V5 call count mismatch')
+ if count==0 and succeeded:raise ValueError('V5 successful run has no physical evaluation')
+ # A pre-evaluator failure can report zero physical entries. The outer runner
+ # still charges its full reserved attempted-run units, never zero.
+ resets=contract.get('environment_reset_count')
+ if type(resets) is not int or resets!=0:raise ValueError('V5 resets require a separately reviewed contract')
+ for call in calls:
+  if not isinstance(call,dict) or call.get('seed')!=cfg.get('seed'):
+   raise ValueError('V5 call seed differs from exact config')
+  if not isinstance(call.get('policy'),str) or not call['policy']:
+   raise ValueError('V5 call policy missing')
+  if not isinstance(call.get('purpose'),str) or not call['purpose']:
+   raise ValueError('V5 call purpose missing')
+ if cfg.get('v5_operation') in ('fit','probe_learning'):
+  for key in ('gradient_updates','checkpoint_writes','checkpoint_evaluations','validation_evaluations'):
+   if type(contract.get(key)) is not int or contract[key]<0:
+    raise ValueError('V5 training counter missing: '+key)
+  if contract['checkpoint_evaluations'] or contract['validation_evaluations']:
+   raise ValueError('V5 independent checkpoint/validation calls not authorized in this contract')
+ return count
+
 def code_manifest():
  files={}
  for pattern in ('scripts/*.py','simulator/*.py','baselines/*.py','methods/*.py','prototypes/*.py','tests/*.py'):
@@ -180,6 +211,23 @@ def main():
      except Exception as error:
       record['subevaluation_evidence_error']=type(error).__name__+': '+str(error)
       record['status']='INVALID_EVIDENCE';record['failure_reason']='evidence extraction failed; retain reservation and require review'
+    if cfg.get('accounting_contract')=='v5-physical-v1' and (out/'result.json').exists():
+     try:
+      result=json.loads((out/'result.json').read_text())
+      count=v5_evaluation_audit(cfg,result,record.get('returncode')==0)
+      record['v5_execution_contract']=result['execution_contract']
+      record['actual_physical_evaluations']=count
+      if count>units:
+       record['budget_run_units']=max(record['budget_run_units'],count)
+       record['status']='BUDGET_CONTRACT_FAILED'
+       record['failure_reason']='V5 physical evaluations exceed reservation; charge actual and block'
+     except Exception as error:
+      record['v5_audit_error']=type(error).__name__+': '+str(error)
+      record['status']='INVALID_EVIDENCE'
+      record['failure_reason']='V5 evaluation audit failed; preserve reservation and require review'
+    elif cfg.get('accounting_contract')=='v5-physical-v1' and record['status']=='SUCCEEDED':
+     record['status']='INVALID_EVIDENCE'
+     record['failure_reason']='V5 successful target omitted result/audit; preserve reservation and require review'
     record['raw_hashes']={str(p.relative_to(out)):hashlib.sha256(p.read_bytes()).hexdigest() for p in out.rglob('*') if p.is_file()}
     append(record)
     (out/'final_record.json').write_text(json.dumps(record,indent=2,sort_keys=True)+'\n')

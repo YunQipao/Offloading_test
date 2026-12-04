@@ -1,0 +1,39 @@
+{
+  "kind": "correctness", "idea_id": "V5-A-QN1", "hypothesis_id": "V5-SHARED-PHYSICS",
+  "entry": "scripts/v5_entry.py", "seed": 5514928345821699786, "data_version": "none",
+  "single_process_reviewed": true, "budget_run_units": 1,
+  "accounting_contract": "v5-physical-v1", "v5_operation": "correctness",
+  "cpu_limit_seconds": 600, "wall_limit_seconds": 600, "memory_mib": 1024,
+  "payload": {
+    "fixture_id": "C1", "proposal_only": true,
+    "scripted_actions": [
+      {"time_ms":1,"action":{"assignments":[{"job_id":0,"destination":1},{"job_id":1,"destination":1}],"uplink_job_id":null}},
+      {"time_ms":3,"action":{"assignments":[],"uplink_job_id":0}},
+      {"time_ms":4,"action":{"assignments":[],"uplink_job_id":1}}
+    ],
+    "model": {
+      "model_contract_sha256":"3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+      "delta_ms":1,"decision_interval_ms":1,"fixed_decision_latency_ms":0,
+      "users":2,"service":"ideal_bucket","arrival_window_ms":0,"simulation_cap_ms":100,
+      "event_cap":2000000,"record_trace":true,
+      "public_model":{"version":"v5-C1-structural","required_jobs":2,"delta_ms":1,
+        "edge_cap_ms":[3],"edge_period_ms":[10],"edge_speed":[1],"local_speed":1,
+        "prior":"deterministic scripted correctness anchor; no latent evaluator fields"},
+      "edges":[{"speed":1,"Q_ms":3,"P_ms":10,"phase_ms":0,"host":1}],
+      "local":{"speed":1,"host":1},
+      "jobs":[
+        {"id":0,"user":0,"release_ms":0,"input_bytes":1000,"result_bytes":1000,"actual_work_ms":3,"estimated_work_ms":3,"class":"fixture"},
+        {"id":1,"user":1,"release_ms":0,"input_bytes":1000,"result_bytes":1000,"actual_work_ms":4,"estimated_work_ms":4,"class":"fixture"}
+      ],
+      "network":{"uplink_bytes_per_ms":1000,"downlink_bytes_per_ms":1000,
+        "forward_bytes_per_ms":1000,"reverse_bytes_per_ms":1000,
+        "fabric_propagation_ms":1,"radio_propagation_ms":0,"feedback_ms":1},
+      "encoding":{"descriptor_bytes":128,"grant_bytes":64,"command_receipt_ack_bytes":32,
+        "delivery_ack_bytes":32,"progress_feedback_bytes":32},
+      "reports":{"cpu_ms":1,"period_ms":10,"base_bytes":128,"bytes_per_id":8},
+      "buffers":{"jobs_max":40,"device_input_bytes":2097152,"device_result_bytes":1048576,
+        "gateway_input_bytes":33554432,"gateway_output_bytes":8388608,
+        "edge_input_bytes":33554432,"edge_result_bytes":8388608}
+    }
+  }
+}

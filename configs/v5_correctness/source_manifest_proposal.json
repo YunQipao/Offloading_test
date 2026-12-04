@@ -1,0 +1,17 @@
+{
+  "schema":"v5-correctness-source-manifest-proposal-v1",
+  "proposal_only":true,
+  "model_contract_sha256":"3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+  "files":{
+    "simulator/v5_kernel.py":"1ab897f66edf90bb65860f2de17f3c6f434583a9fd845a527d13c9adcb39ff79",
+    "scripts/v5_entry.py":"0f73c03f180a7d8cfecfd3cde9ced445b5678dfe859108d2522b4144444d3664",
+    "simulator/__init__.py":"d4b555e0ec297c500d3946f9b7da35ed24c785cef761f636c79b89cea3bc0a82"
+  },
+  "configs":{
+    "configs/v5_correctness/C1.json":"3d9b9ef18214121a7012c0f8bd166ae6f7a5661df2f28ec3a43ae47aec9d8a30",
+    "configs/v5_correctness/C2.json":"f93d9a23259c88951edbb96397662687e2a5d9549f641bdabab8656a1ce0922c"
+  },
+  "runner_diff_owner":"Director; independent review of scripts/run_experiment.py is additionally required",
+  "unresolved_hand_table_correction":"C2 edge input readiness6/8ms due mandatory local delivery ACK; scalar31job-ms unchanged",
+  "execution_approved":false
+}
