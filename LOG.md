@@ -114,3 +114,5 @@ V5 P1 raw20261204T092928-9b942386 FAILED at predeclared20,000,001forecastslots;4
 - Director corrected inherited151/49/agent/gate displays from177-unit ledger; preserved originals underSTATE.v5.pre_final_display_metadata_preserved. Allholdsclosed; private version/backup delivery only.
 
 - User explicitly authorized publishing completed V5 to the designated GitHub research branch; publication preparation only. Research stop/gates/budget remain unchanged. Remote verification pending.
+
+- Completed V5 first public commit16b89e7e50e28fe9e1a4a047c48025fb107e7fca pushed and remote-verified on research/v5-joint-optimization. Scientific stop and177-unit ledger unchanged; no confirmation payload published/opened.

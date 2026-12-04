@@ -1,4 +1,4 @@
-> Publication update: the user has now authorized GitHub publication of this completed V5 checkpoint. Earlier PRIVATE/no-push statements below describe its historical state before this authorization. Push verification is pending; research gates and conclusions remain unchanged.
+> 发布状态：已按用户明确授权推送至 GitHub，首个公开 V5 提交 `16b89e7e50e28fe9e1a4a047c48025fb107e7fca` 已核验。下文“私有／未推送”描述授权前的历史状态；科研结论、预算和实验关闭状态不变。当前发布记录见 PUBLICATION_V5.md。
 
 # V5 科研总览
 

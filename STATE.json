@@ -62,7 +62,8 @@
     "v5_final_value_A": "NO-GO scoped claims; INACTIVE_ARCHIVE instrument; broader model INCONCLUSIVE",
     "v5_final_reliability_B": "NO invalidating evidence defect; same scoped negative; NO GO-CONFIRM/SCALE",
     "v5_learning": "CPU allowed, no training/fit allocated or performed; no learning-failure claim",
-    "historical_gate_location": "v5.pre_final_display_metadata_preserved.gates and prior reviews/phase records"
+    "historical_gate_location": "v5.pre_final_display_metadata_preserved.gates and prior reviews/phase records",
+    "v5_publication": "PUSHED_REMOTE_VERIFIED_COMPLETED_V5_ONLY"
   },
   "agents": [
     {
@@ -886,14 +887,16 @@
     "final_report": "V5_REPORT.md",
     "final_at_utc": "2026-12-04T11:33:44.696619+00:00",
     "v5_wall_seconds": 12991.124017,
-    "registry_sha256": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5"
+    "registry_sha256": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
+    "completed_results_publication": "PUSHED_AND_REMOTE_VERIFIED_COMPLETED_SCOPE_ONLY",
+    "future_unpublished_results_private_only": true
   },
   "active_agents": [],
-  "updated_at_utc": "2026-12-04T12:01:29.288652+00:00",
+  "updated_at_utc": "2026-12-04T12:03:47.771369+00:00",
   "phase": "V5 bounded joint-model comparison and independent review COMPLETE",
   "next_action": "Private report/version/backup delivery only. Current scientific work archived; no pending experiment.",
   "github_v5_publication": {
-    "status": "AUTHORIZED_PENDING_PUSH",
+    "status": "PUSHED_AND_REMOTE_VERIFIED",
     "user_instruction": "推送到github",
     "authorized_at_utc": "2026-12-04T12:01:29.288652+00:00",
     "repository": "YunQipao/Offloading_test",
@@ -902,6 +905,11 @@
     "research_checkpoint": "b187ae61c06f0b0003915a21da1fccbf885c0b89",
     "scope": "Completed V5 reports, source, configs, append-only registry and raw results/failures plus publication metadata; no sealed unused confirmation payload, licensed PDF or credentials",
     "research_execution_authorized": false,
-    "future_unpublished_results_authorized": false
+    "future_unpublished_results_authorized": false,
+    "first_public_commit": "16b89e7e50e28fe9e1a4a047c48025fb107e7fca",
+    "first_verified_at_utc": "2026-12-04T12:03:47.771369+00:00",
+    "branch_url": "https://github.com/YunQipao/Offloading_test/tree/research/v5-joint-optimization",
+    "commit_url": "https://github.com/YunQipao/Offloading_test/commit/16b89e7e50e28fe9e1a4a047c48025fb107e7fca",
+    "verification": "git ls-remote branch ref plus GitHub connector fetch_commit match; metadata follow-up may fast-forward; final head recorded in delivery receipt"
   }
 }

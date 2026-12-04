@@ -86,3 +86,8 @@ Earlier entries above are preserved history; old launch plans do not authorize n
 ## Explicit user authorization to publish completed V5
 
 The user now explicitly instructed pushing the completed V5 project to GitHub. This supersedes V5 default-private/no-push ONLY for checkpoint b187ae61c06f0b0003915a21da1fccbf885c0b89 and its publication metadata on YunQipao/Offloading_test branch research/v5-joint-optimization. Preserve source, raw failures and negative scientific conclusions. Exclude credentials, licensed PDFs and unused sealed V5 confirmation payloads. No force push/other branch/visibility changes. Research remains STOPPED,177units,all experiment/confirmation/scale gates closed. Future unpublished research is not covered. Actual push/remote head must be verified separately.
+
+
+## Completed V5 publication verified
+
+Completed V5 is now PUSHED_AND_REMOTE_VERIFIED on research/v5-joint-optimization. First complete public commit16b89e7e50e28fe9e1a4a047c48025fb107e7fca was confirmed by git ls-remote and GitHub connector. Publication-status metadata may fast-forward that branch; final head belongs to delivery receipt. Earlier PRIVATE/no-push text is historical for this completed checkpoint. Future unpublished work remains private; no research, confirmation, scale or budget gate is reopened.
