@@ -16,3 +16,5 @@ V6独立上限：24CPU-core-hours、160次普通评估、6训练配置、18训�
 ## Current checkpoint publication - explicit user authorization 2026-12-05
 
 The prior PRIVATE/no-push wording is historical for this current checkpoint. User now explicitly authorizes pushing current V6 checkpoint/source/report/proposals to research/v6-learning-diagnosis. Push/verification pending; see PUBLICATION_V6.md. Unused sealed seeds remain excluded/unread. Future findings default private. Research remains WAITING_RESOURCE,0training/0targeteval; no GO-CONFIRM/SCALE, no budget reset or research-gate release.
+
+Current V6 checkpoint publication: PUSHED_AND_REMOTE_VERIFIED. First verified commit 075b6498714f9fb190421f81a0ce58b34053b6a5; branch https://github.com/YunQipao/Offloading_test/tree/research/v6-learning-diagnosis. Prior private/pending publication text is historical. No training or new experiment was launched; future unpublished findings and sealed confirmation values remain private.

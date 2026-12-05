@@ -70,7 +70,7 @@
     "v6_scale": "CLOSED",
     "v6_source_A": "SOURCE_READY_CONDITIONAL",
     "v6_source_B": "SOURCE_READY_CONDITIONAL",
-    "v6_publication": "AUTHORIZED_CURRENT_CHECKPOINT_ONLY_PENDING_REMOTE_VERIFICATION"
+    "v6_publication": "PUSHED_REMOTE_VERIFIED_CURRENT_CHECKPOINT_ONLY"
   },
   "agents": [
     {
@@ -930,7 +930,7 @@
     "legacy_budget_reset": false,
     "budget_file": "TRAINING_BUDGET.json",
     "registry": "experiments/v6/REGISTRY.jsonl",
-    "private": true,
+    "private": false,
     "priority_topic": "A-QN1",
     "readonly_alternate": "C-WSC",
     "frozen_old_search": true,
@@ -990,11 +990,11 @@
     "static_analysis_receipt": "research/v6/static_syntax_check.json",
     "checkpoint_at_utc": "2026-12-04T14:08:23.546937+00:00",
     "elapsed_wall_seconds_at_checkpoint": 4593.766722,
-    "checkpoint_publication": "AUTHORIZED_PREPARING_PUSH",
+    "checkpoint_publication": "PUSHED_AND_REMOTE_VERIFIED",
     "future_unpublished_results_private_only": true
   },
   "github_v6_publication": {
-    "status": "AUTHORIZED_PREPARING_PUSH",
+    "status": "PUSHED_AND_REMOTE_VERIFIED",
     "user_instruction": "推送到github",
     "authorized_at_utc": "2026-12-05T08:23:25.610729+00:00",
     "repository": "YunQipao/Offloading_test",
@@ -1003,6 +1003,11 @@
     "research_checkpoint": "1e5a7e1ba7e2f4d2d0f28a149a99bfc3ac63979b",
     "scope": "Current V6 source/reports/configproposals/staticchecks/resource-status +publicationmetadata; exclude sealed unused confirmation payloads, credentials, licensed PDFs",
     "research_execution_authorized": false,
-    "future_unpublished_results_authorized": false
+    "future_unpublished_results_authorized": false,
+    "first_public_commit": "075b6498714f9fb190421f81a0ce58b34053b6a5",
+    "first_verified_at_utc": "2026-12-05T08:24:54.536284+00:00",
+    "branch_url": "https://github.com/YunQipao/Offloading_test/tree/research/v6-learning-diagnosis",
+    "commit_url": "https://github.com/YunQipao/Offloading_test/commit/075b6498714f9fb190421f81a0ce58b34053b6a5",
+    "verification": "Git push succeeded; git ls-remote exact branch SHA equals localHEAD; publication status metadata may fast-forward; final delivery receipt records finalverifiedhead."
   }
 }

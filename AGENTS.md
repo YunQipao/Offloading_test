@@ -101,3 +101,6 @@ User explicitly starts independentV6 from43e418a1fa7bf117035e90c54a3206cbaa5b4c6
 ## Explicit V6 checkpoint publication authorization - 2026-12-05
 
 User explicitly requests publishing the current V6 checkpoint to GitHub after receiving its report. Authorizes 1e5a7e1ba7e2f4d2d0f28a149a99bfc3ac63979b plus publication metadata to YunQipao/Offloading_test on research/v6-learning-diagnosis. Supersedes default-private/no-push ONLY for current source/reports/proposals/staticchecks/resource-status. Exclude credentials/licensed PDFs/unused sealed confirmation payloads. No forcepush, visibility changes or other branch mutation. Research remains WAITING_RESOURCE;0V6training/0targeteval, legacy177 unchanged, all research execution/confirmation/scale gates CLOSED. Future unpublished findings remain PRIVATE. Actual push must be separately verified.
+
+
+Completed V6 source checkpoint publication is now PUSHED_AND_REMOTE_VERIFIED. First publiccommit075b6498714f9fb190421f81a0ce58b34053b6a5 on research/v6-learning-diagnosis confirmed by gitls-remote/localHEAD equality. Metadatafollowup mayfastforward. Earlier private/pending descriptions are historical for this checkpoint only. Future unpublished findings stayprivate; WAITING_RESOURCE/0training/0V6targeteval/closedresearchgates and allbudgets remain unchanged. Sealedunusedconfirmation values notpublished/read.
