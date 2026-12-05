@@ -1,0 +1,8 @@
+{
+  "core_evidence_commit": "7f5559b910bfba39df069c624ede880cfef8ce44",
+  "branch": "research/v6-runtime-learning",
+  "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+  "new_findings_publication_authorized": false,
+  "confirmation_conditions_opened": false,
+  "scope": "Core scientific evidence checkpoint; final metadata and byte-verified private backup receipt follow separately."
+}

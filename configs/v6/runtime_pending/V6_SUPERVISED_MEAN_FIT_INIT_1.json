@@ -1,0 +1,46 @@
+{
+  "budget_class": "exploration",
+  "cpu_limit_seconds": 120,
+  "entry": "scripts/v6_entry.py",
+  "environment_python": ".venv_v6/bin/python",
+  "file_limit_mib": 128,
+  "gate_status": "TEMPLATE_ONLY_PENDING_DATA_HASHES_AND_FRESH_EXACT_REVIEW",
+  "gpu": 0,
+  "inputs": {
+    "dataset": {
+      "path": "results/v6/derived/V6_SUPERVISED_TRAIN/dataset.jsonl",
+      "sha256": "7c92875c4c9ce89530fac87651eb24c1a3ff227ed7014e156e4c74d5fb66c379"
+    },
+    "metadata": {
+      "path": "results/v6/derived/V6_SUPERVISED_TRAIN/assembly_manifest.json",
+      "sha256": "3d4681b0757654566e178138e9ecb31539fe17e5983f41b4ffe904b9191c787a"
+    }
+  },
+  "kind": "training",
+  "launch_authorized": false,
+  "max_checkpoint_writes": 1,
+  "max_environment_steps": 0,
+  "max_training_episodes": 0,
+  "memory_mib": 2048,
+  "normal_units": 0,
+  "operation": "fit",
+  "payload": {},
+  "phase": "V6",
+  "provenance": {
+    "contract_sha256": "78c35f205b3bc87abf8a7cfc8dadf8cc3ee934a3872415b7bceaa35d0f3f3fae",
+    "preregistration_amendment": "work/v6/post_probe_design.md; pre-development-results finite110 ordinary plan",
+    "seed_manifest_sha256": "a76b806ceb9a6f0c12b1d9fa2ef73b8c39be9d86fac15c6e978078a21a6edbfe",
+    "single_process_attestation_scope": "Director-authorized proposed true flag, subject to fresh independent exact source/config review; author does not approve or execute"
+  },
+  "purpose": "Fixed arithmetic/statistical fit, not neural epochs; train-only observed selected-route labels.",
+  "run_id": "V6_SUPERVISED_MEAN_FIT_INIT_1",
+  "runner_cpu_reservation_seconds": 30,
+  "seed": 318598166326112495,
+  "single_process_reviewed": true,
+  "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+  "template_only": true,
+  "training_configuration": {
+    "model": "mean"
+  },
+  "wall_limit_seconds": 180
+}

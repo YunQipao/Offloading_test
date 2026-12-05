@@ -1,0 +1,10 @@
+{
+  "at_utc": "2026-12-05T11:02:45.305174+00:00",
+  "administration_receipts": 120,
+  "completed": 119,
+  "refused_before_target": 1,
+  "archive_sha256": "eb9a6e59a7b7954a905e72363c2da413270c9e774336e01c9ac883124e2d0e99",
+  "all_equal_to_registry_latest": true,
+  "no_new_scientific_target": true,
+  "analysis_CPU": "unmetered not zero"
+}

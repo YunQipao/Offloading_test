@@ -1,0 +1,5 @@
+{"event": "STARTED", "run_id": "V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR", "pid": 226996, "at_utc": "2026-12-05T09:12:52.459311+00:00"}
+{"event": "ENDED", "run_id": "V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:14:33.054201+00:00"}
+{"event": "STARTED", "run_id": "V6_RESUME_PPO_PROBE_INIT_1", "pid": 227055, "at_utc": "2026-12-05T09:14:33.082294+00:00"}
+{"event": "ENDED", "run_id": "V6_RESUME_PPO_PROBE_INIT_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:15:07.777047+00:00"}
+{"event": "QUEUE_CLOSED", "error": null, "at_utc": "2026-12-05T09:15:07.788467+00:00"}

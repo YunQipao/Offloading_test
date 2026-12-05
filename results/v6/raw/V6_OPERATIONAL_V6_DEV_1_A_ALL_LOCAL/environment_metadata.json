@@ -1,0 +1,1 @@
+{"cpu_environment_receipt":{"path":"logs/v6/cpu_environment_verified_4.json","sha256":"3df1d61cc4e197885cbc6a1c3f99f99c2701d95b2301586dff19bb66bc3aab3f"},"environment_python":".venv_v6/bin/python","receipt_verified":true,"requirements_lock":{"path":"requirements-v6-lock.txt","sha256":"515c10bcbefc2dbeb5093fdf7e33736109e171cf66a620a14e4127d10fa60ce7"}}

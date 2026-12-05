@@ -1,3 +1,15 @@
+# V6最终运行状态：非活动诊断归档
+
+V6实际六项检查已双独立原始审查通过，三组legacy/stepper投影逐字节相同。PATH本地任务release10/descriptor12/invoke20/apply25/ready与CPU出队27/完成37/flow27/CPU消耗10；奖励holding恒等式与故意截断保留均核验。STALL只覆盖真实任务活动之前的零宿主/零无线路径，非任意执行中断证明。
+
+随后12数据+48基线+23学习物理评价全量任务守恒/完成holding身份与配置来源核验，20准确性调用不另跑物理环境。未发现未来信息/目标/资源阻断。已知统计语义限制：CPU_start是出队前资源检查；smooth reset_discard不代表损失服务；小粒度CPU_ns零值/超过wall不作为精确成本，wall推进/整体wait4分别报告。无新模型修复或无关基础设施重复测试。
+
+详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。
+
+---
+
+以下保留历史阶段记录，其状态不代表当前运行状态。
+
 # 有限核查状态：已执行、局部GO
 
 2026-12-03，C01 raw ID20261203T134356-f6dbe1f0。冻结源码fdbe576（集成main13cbfd5），17event+7CPU-reference=24子评估，11检查入口全部通过。配置hash1c30bddea3a2ab5765f0033057e55bce60fdd2d59895197065a9607a9c8f7a15；实际code manifest174ae068531026435a75a6d52fa07e0c4327e0805c91a3bfa4e7215073613139。完整源码副本、配置、rusage、失败日志和每个子ID在raw/registry中。

@@ -1,0 +1,33 @@
+{
+  "queue_id": "V6_FITS_AND_PPO_1",
+  "configs": [
+    {
+      "path": "configs/v6/runtime_pending/V6_SUPERVISED_MEAN_FIT_INIT_1.json",
+      "byte_sha256": "673bc7ecc307c612b66fe0a3fb9f7ecdd3182c17bd02d4588db56187898a828d"
+    },
+    {
+      "path": "configs/v6/runtime_pending/V6_SUPERVISED_EWMA_FIT_INIT_1.json",
+      "byte_sha256": "8f564bb957150ffc5d8c9d8dc25b8b73a46850c2412aa55f8932a7ee3bdb61f0"
+    },
+    {
+      "path": "configs/v6/runtime_pending/V6_SUPERVISED_RIDGE_FIT_INIT_1.json",
+      "byte_sha256": "b8afc8f43c7d0b740be4280ab0283972d62dd800df79328fc692a4caddacd149"
+    },
+    {
+      "path": "configs/v6/runtime_pending/V6_SUPERVISED_MLP_FIT_INIT_1.json",
+      "byte_sha256": "e515dfcc90202d281fd3e1000ccba88651cddb7bb811868822b63c45a282f704"
+    },
+    {
+      "path": "configs/v6/runtime_pending/V6_PPO_FULL_INIT_1.json",
+      "byte_sha256": "cb6899374c4dfd995a2e4704fc19f57daa3e6ce89da6132a4a955593d59639c4"
+    },
+    {
+      "path": "configs/v6/runtime_pending/V6_PPO_FULL_INIT_2.json",
+      "byte_sha256": "3e82d59ae90a1ae7d532798e65b9be122b292ca2611cd5e1afb8ff6167feb13d"
+    },
+    {
+      "path": "configs/v6/runtime_pending/V6_PPO_FULL_INIT_3.json",
+      "byte_sha256": "df5eb0e824e25eaba2b0eca0aae0826ec7440a7999938808ec400b5ad325367c"
+    }
+  ]
+}

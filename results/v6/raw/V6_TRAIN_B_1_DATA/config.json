@@ -1,0 +1,43 @@
+{
+  "budget_class": "exploration",
+  "cpu_limit_seconds": 120,
+  "entry": "scripts/v6_entry.py",
+  "environment_python": ".venv_v6/bin/python",
+  "file_limit_mib": 128,
+  "gate_status": "PENDING_FRESH_A_B_EXACT_REVIEW_AND_DIRECTOR_ALLOCATION",
+  "gpu": 0,
+  "inputs": {},
+  "kind": "normal",
+  "launch_authorized": false,
+  "max_checkpoint_writes": 0,
+  "max_environment_steps": 6000,
+  "max_training_episodes": 0,
+  "memory_mib": 2048,
+  "normal_units": 1,
+  "operation": "dataset",
+  "payload": {
+    "episode_id": "V6_TRAIN_B_1",
+    "mode": "FIXED_5MS",
+    "record_trace": false,
+    "regime": "B",
+    "simulation_cap_ms": 60000,
+    "split": "train",
+    "uniform_probability": 0.5
+  },
+  "phase": "V6",
+  "provenance": {
+    "contract_sha256": "78c35f205b3bc87abf8a7cfc8dadf8cc3ee934a3872415b7bceaa35d0f3f3fae",
+    "data_manifest_sha256": "5918f9ab0b2678e8b18bc36a335329c7309524c2c7c5a4914ad0147866d9a96b",
+    "preregistration_amendment": "work/v6/post_probe_design.md; pre-development-results finite110 ordinary plan",
+    "proposal_path": "configs/v6/proposals/V6_TRAIN_B_1_DATA.json",
+    "proposal_sha256": "f53f4afaffbbf7193f214f8c91b90f23a83c19af45ceccdd31fa167116543b87",
+    "seed_manifest_sha256": "a76b806ceb9a6f0c12b1d9fa2ef73b8c39be9d86fac15c6e978078a21a6edbfe",
+    "single_process_attestation_scope": "Director-authorized proposed true flag, subject to fresh independent exact source/config review; author does not approve or execute"
+  },
+  "run_id": "V6_TRAIN_B_1_DATA",
+  "runner_cpu_reservation_seconds": 30,
+  "seed": 122197000171307588,
+  "single_process_reviewed": true,
+  "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+  "wall_limit_seconds": 180
+}

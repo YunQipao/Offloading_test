@@ -1,0 +1,3 @@
+{"event": "STARTED", "run_id": "V6_SUPERVISED_MLP_PROBE_INIT_1", "pid": 228038, "at_utc": "2026-12-05T09:32:36.904382+00:00"}
+{"event": "ENDED", "run_id": "V6_SUPERVISED_MLP_PROBE_INIT_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:32:46.575683+00:00"}
+{"event": "QUEUE_CLOSED", "error": null, "at_utc": "2026-12-05T09:32:46.582404+00:00"}

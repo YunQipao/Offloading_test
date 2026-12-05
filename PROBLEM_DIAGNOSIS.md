@@ -1,3 +1,25 @@
+# V6最终裁决
+
+实际MLP与3个PPO80训练及110普通评价已完成；当前方法NO-GO晋级，广义A-QN1 INCONCLUSIVE/非活动归档。无GO-CONFIRM/GO-SCALE，封存确认未打开。详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。
+
+以下保留早期预登记/源码/运行中记录，未执行等字样为当时状态。
+
+---
+
+# V6 运行证据更新（2026-12-05）
+
+A-QN1的两个时间因素在当前合成模型中确实会影响决策结果，但尚未证明存在需要新算法才能取得的联合优化收益。预登记48个基线案例已全部完成；固定时钟AVG的交互为7.225/4.100模型ms/任务，成熟分解的CPU周期格收益因流而异。详见research/v6/factorial_analysis.md及COUPLING_ANALYSIS.md。没有完整同信息精确最优参考，不能推导“强基线接近因果最优”。
+
+V6首次出现多请求同批绑定（两流6/5次、批量最大6），但基线路由仍主要本地/edge3；edge1从未被选择，edge2至多1个任务。只增加设备或批量不等于建立了有代表性的多服务器竞争。eligible-upload和feasible-mask序列没有保存，不能当作零。CPU出队时间不保证实际CPU服务，平滑模式reset-discard统计也不能解释为服务损失。
+
+一次封存旧日历的cProfile诊断已实际完成，仅作成本解释，不修改旧方法。wait4为99.180177CPU秒，独占函数时间合计94.356713秒：copy10.801324、retained-history统计10.324416、forecast arithmetic15.123998、explicit branch7.756899、construction/clone5.725098秒等。累计时间彼此包含，不能相加；profiler开销及Python表示方式也是成本，不能据此认定所有理论日历算法都慢。固定5ms下的该诊断不是实际性能排名。
+
+学习不再停留于方案：MLP已实做20epochs/100updates（320TRAIN观测）；Masked PPO第一个独立训练已完成80episodes/40711steps/1300updates，其余两个按同一配置进行中。训练曲线只能确认训练及学习信号，不能代替开发和封存条件评价。PPO实测回调含critic与记录构造，不是最小actor-only推理成本。所有方法共享同一成熟上传规则，学习的动作仅为卸载位置。
+
+当前限定GO-RESEARCH，尚无GO-CONFIRM/GO-SCALE；新结果私有、确认条件未打开。以下保留先前源码阶段诊断。
+
+---
+
 # V6：课题诊断（源码与历史数据证据）
 
 当前结论为限定 CONDITIONAL-ADMIT / GO-RESEARCH：允许对 A-QN1 进行真实 CPU 学习探针；并未证明联合机制优势。V6尚无目标运行，服务器连接阻断不能视为算法失败。

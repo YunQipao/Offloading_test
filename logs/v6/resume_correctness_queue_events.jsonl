@@ -1,0 +1,13 @@
+{"event": "STARTED", "run_id": "V6_RESUME_CORRECTNESS_CENSORED_LEGACY", "pid": 226812, "at_utc": "2026-12-05T09:08:54.240450+00:00"}
+{"event": "ENDED", "run_id": "V6_RESUME_CORRECTNESS_CENSORED_LEGACY", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:08:55.426890+00:00"}
+{"event": "STARTED", "run_id": "V6_RESUME_CORRECTNESS_CENSORED_STEPPER", "pid": 226815, "at_utc": "2026-12-05T09:08:55.433120+00:00"}
+{"event": "ENDED", "run_id": "V6_RESUME_CORRECTNESS_CENSORED_STEPPER", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:08:56.420512+00:00"}
+{"event": "STARTED", "run_id": "V6_RESUME_CORRECTNESS_PATH_LEGACY", "pid": 226818, "at_utc": "2026-12-05T09:08:56.428365+00:00"}
+{"event": "ENDED", "run_id": "V6_RESUME_CORRECTNESS_PATH_LEGACY", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:08:57.391575+00:00"}
+{"event": "STARTED", "run_id": "V6_RESUME_CORRECTNESS_PATH_STEPPER", "pid": 226821, "at_utc": "2026-12-05T09:08:57.397452+00:00"}
+{"event": "ENDED", "run_id": "V6_RESUME_CORRECTNESS_PATH_STEPPER", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:08:58.400803+00:00"}
+{"event": "STARTED", "run_id": "V6_RESUME_CORRECTNESS_STALL_LEGACY", "pid": 226824, "at_utc": "2026-12-05T09:08:58.407453+00:00"}
+{"event": "ENDED", "run_id": "V6_RESUME_CORRECTNESS_STALL_LEGACY", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:08:59.386332+00:00"}
+{"event": "STARTED", "run_id": "V6_RESUME_CORRECTNESS_STALL_STEPPER", "pid": 226827, "at_utc": "2026-12-05T09:08:59.392446+00:00"}
+{"event": "ENDED", "run_id": "V6_RESUME_CORRECTNESS_STALL_STEPPER", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:09:00.335771+00:00"}
+{"event": "QUEUE_CLOSED", "error": null, "at_utc": "2026-12-05T09:09:00.348995+00:00"}

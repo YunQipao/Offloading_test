@@ -1,0 +1,2196 @@
+{
+  "allocation_caveat": "copy/JSON/builtin categories span all callers; not a causal per-call allocation",
+  "category_exclusive_seconds": {
+    "JSON_and_wire_conversion": 1.4578292680000002,
+    "candidate_score_cache_exclusive": 0.050431434000000004,
+    "controller_timing_driver_exclusive": 0.033988576,
+    "copy": 10.801324297,
+    "forecast_arithmetic_and_event_helpers": 15.123997512999999,
+    "forecast_construction_and_clone_exclusive": 5.725098479000001,
+    "forecast_explicit_branch_exclusive": 7.756899434,
+    "forecast_fluid_terminal_exclusive": 0.230206034,
+    "forecast_prefix_and_clone_control": 0.09420653000000001,
+    "other_and_builtins": 35.13560451800001,
+    "physical_kernel_exclusive": 4.379893862000001,
+    "retained_history_size_accounting": 10.324415973,
+    "schema_and_late_validation": 0.010792524000000001,
+    "search_and_public_forecast_setup": 0.26032919099999996,
+    "snapshot_projection": 2.971695491
+  },
+  "clock_caveat": "profiled fixed4+1ms contract, not actual-cost latency or a practical speedup",
+  "functions": [
+    {
+      "calls": 524,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 9.10074567,
+      "exclusive_seconds": 0.13006562500000002,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "__init__",
+      "line": 15,
+      "primitive_calls": 524
+    },
+    {
+      "calls": 40,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 1.5112e-05,
+      "exclusive_seconds": 1.5112e-05,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "<lambda>",
+      "line": 41,
+      "primitive_calls": 40
+    },
+    {
+      "calls": 758,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 0.00039360500000000005,
+      "exclusive_seconds": 0.000296473,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "<genexpr>",
+      "line": 43,
+      "primitive_calls": 758
+    },
+    {
+      "calls": 128,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 0.002337585,
+      "exclusive_seconds": 0.000127188,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "<lambda>",
+      "line": 48,
+      "primitive_calls": 128
+    },
+    {
+      "calls": 128,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 0.0022103970000000002,
+      "exclusive_seconds": 0.000356594,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "remaining_airtime",
+      "line": 60,
+      "primitive_calls": 128
+    },
+    {
+      "calls": 1415,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 0.021235563000000002,
+      "exclusive_seconds": 0.008249924,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "feasible",
+      "line": 64,
+      "primitive_calls": 1415
+    },
+    {
+      "calls": 9516,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 0.001731546,
+      "exclusive_seconds": 0.001731546,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "<genexpr>",
+      "line": 65,
+      "primitive_calls": 9516
+    },
+    {
+      "calls": 12346,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 0.002531867,
+      "exclusive_seconds": 0.002531867,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "<genexpr>",
+      "line": 66,
+      "primitive_calls": 12346
+    },
+    {
+      "calls": 5660,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 0.00116686,
+      "exclusive_seconds": 0.00116686,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "<genexpr>",
+      "line": 71,
+      "primitive_calls": 5660
+    },
+    {
+      "calls": 2761,
+      "category": "candidate_score_cache_exclusive",
+      "cumulative_seconds": 38.691498934,
+      "exclusive_seconds": 0.050431434000000004,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "score",
+      "line": 72,
+      "primitive_calls": 2761
+    },
+    {
+      "calls": 2567,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 0.0027599570000000004,
+      "exclusive_seconds": 0.002041923,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "trim_forecast_memory",
+      "line": 95,
+      "primitive_calls": 2567
+    },
+    {
+      "calls": 3420,
+      "category": "forecast_prefix_and_clone_control",
+      "cumulative_seconds": 19.535826298,
+      "exclusive_seconds": 0.09420653000000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "calendar_for_plan",
+      "line": 101,
+      "primitive_calls": 3420
+    },
+    {
+      "calls": 5992,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 0.005679956000000001,
+      "exclusive_seconds": 0.003285366,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "<genexpr>",
+      "line": 131,
+      "primitive_calls": 5992
+    },
+    {
+      "calls": 56,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 0.00019505800000000002,
+      "exclusive_seconds": 0.00011658400000000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "encoding",
+      "line": 141,
+      "primitive_calls": 56
+    },
+    {
+      "calls": 112,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 4.5382e-05,
+      "exclusive_seconds": 3.5159e-05,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "<genexpr>",
+      "line": 143,
+      "primitive_calls": 112
+    },
+    {
+      "calls": 634,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 24.26664128,
+      "exclusive_seconds": 0.001336951,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "better",
+      "line": 147,
+      "primitive_calls": 634
+    },
+    {
+      "calls": 1078,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 38.708382795000006,
+      "exclusive_seconds": 0.002354801,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "select",
+      "line": 155,
+      "primitive_calls": 1078
+    },
+    {
+      "calls": 480,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 0.017127767000000002,
+      "exclusive_seconds": 0.0009587220000000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "bind_options",
+      "line": 162,
+      "primitive_calls": 480
+    },
+    {
+      "calls": 415,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 7.301448113,
+      "exclusive_seconds": 0.001647826,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "provisional",
+      "line": 166,
+      "primitive_calls": 415
+    },
+    {
+      "calls": 830,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 9.076657085,
+      "exclusive_seconds": 0.00034758500000000003,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "association",
+      "line": 179,
+      "primitive_calls": 830
+    },
+    {
+      "calls": 830,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 22.030199850000002,
+      "exclusive_seconds": 0.002536341,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "dispatch",
+      "line": 183,
+      "primitive_calls": 830
+    },
+    {
+      "calls": 415,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 38.755880843,
+      "exclusive_seconds": 0.0034719160000000002,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "search",
+      "line": 188,
+      "primitive_calls": 415
+    },
+    {
+      "calls": 128,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 6.4248e-05,
+      "exclusive_seconds": 6.4248e-05,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "<lambda>",
+      "line": 196,
+      "primitive_calls": 128
+    },
+    {
+      "calls": 524,
+      "category": "search_and_public_forecast_setup",
+      "cumulative_seconds": 68.57504368000001,
+      "exclusive_seconds": 0.09759058000000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_controls.py",
+      "function": "__call__",
+      "line": 213,
+      "primitive_calls": 524
+    },
+    {
+      "calls": 20439028,
+      "category": "retained_history_size_accounting",
+      "cumulative_seconds": 24.592982562000003,
+      "exclusive_seconds": 10.324415973,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "retained_size",
+      "line": 19,
+      "primitive_calls": 2982
+    },
+    {
+      "calls": 9697184,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 24.545446305000002,
+      "exclusive_seconds": 4.669486566000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 26,
+      "primitive_calls": 23820
+    },
+    {
+      "calls": 4355229,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 19.388935323000002,
+      "exclusive_seconds": 1.0581010240000002,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 28,
+      "primitive_calls": 811535
+    },
+    {
+      "calls": 1720925,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 1.9214477580000002,
+      "exclusive_seconds": 1.3780445490000002,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "add",
+      "line": 39,
+      "primitive_calls": 1720925
+    },
+    {
+      "calls": 4152,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.007874724000000001,
+      "exclusive_seconds": 0.007874724000000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "inverse",
+      "line": 50,
+      "primitive_calls": 4152
+    },
+    {
+      "calls": 495763,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.6147935560000001,
+      "exclusive_seconds": 0.485425985,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "weights_after",
+      "line": 59,
+      "primitive_calls": 495763
+    },
+    {
+      "calls": 1,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 6.389e-06,
+      "exclusive_seconds": 6.389e-06,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "__init__",
+      "line": 64,
+      "primitive_calls": 1
+    },
+    {
+      "calls": 524,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.012384845,
+      "exclusive_seconds": 0.0043507350000000005,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "update",
+      "line": 69,
+      "primitive_calls": 524
+    },
+    {
+      "calls": 3064,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.001607628,
+      "exclusive_seconds": 0.001069134,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<lambda>",
+      "line": 70,
+      "primitive_calls": 3064
+    },
+    {
+      "calls": 12256,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.00159266,
+      "exclusive_seconds": 0.00159266,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 71,
+      "primitive_calls": 12256
+    },
+    {
+      "calls": 90,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 6.388200000000001e-05,
+      "exclusive_seconds": 6.388200000000001e-05,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 77,
+      "primitive_calls": 90
+    },
+    {
+      "calls": 495763,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 3.0433726940000003,
+      "exclusive_seconds": 1.1736599380000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "rate",
+      "line": 99,
+      "primitive_calls": 495763
+    },
+    {
+      "calls": 1983052,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.25722372,
+      "exclusive_seconds": 0.25722372,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 106,
+      "primitive_calls": 1983052
+    },
+    {
+      "calls": 1983052,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.284238598,
+      "exclusive_seconds": 0.284238598,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 108,
+      "primitive_calls": 1983052
+    },
+    {
+      "calls": 9368,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.005544465,
+      "exclusive_seconds": 0.005544465,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "__init__",
+      "line": 111,
+      "primitive_calls": 9368
+    },
+    {
+      "calls": 239513,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.190831407,
+      "exclusive_seconds": 0.152818017,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "put",
+      "line": 117,
+      "primitive_calls": 239513
+    },
+    {
+      "calls": 12310137,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 1.304265019,
+      "exclusive_seconds": 1.266127972,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "select",
+      "line": 123,
+      "primitive_calls": 12310137
+    },
+    {
+      "calls": 892019,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.5850837950000001,
+      "exclusive_seconds": 0.36416261800000005,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "consume",
+      "line": 127,
+      "primitive_calls": 892019
+    },
+    {
+      "calls": 242851,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.051150467000000005,
+      "exclusive_seconds": 0.045828703000000005,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "finish",
+      "line": 132,
+      "primitive_calls": 242851
+    },
+    {
+      "calls": 1,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 2.068e-06,
+      "exclusive_seconds": 2.068e-06,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "__init__",
+      "line": 144,
+      "primitive_calls": 1
+    },
+    {
+      "calls": 2988,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.007838453,
+      "exclusive_seconds": 0.004132345,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "atom",
+      "line": 148,
+      "primitive_calls": 2988
+    },
+    {
+      "calls": 1164,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.005455065,
+      "exclusive_seconds": 0.001286449,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "phase",
+      "line": 151,
+      "primitive_calls": 1164
+    },
+    {
+      "calls": 9368,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.013885887000000001,
+      "exclusive_seconds": 0.011199474000000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "bucket",
+      "line": 154,
+      "primitive_calls": 9368
+    },
+    {
+      "calls": 9368,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.044011073000000005,
+      "exclusive_seconds": 0.016697956,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "_new",
+      "line": 172,
+      "primitive_calls": 9368
+    },
+    {
+      "calls": 4656,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.001006411,
+      "exclusive_seconds": 0.001006411,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 178,
+      "primitive_calls": 4656
+    },
+    {
+      "calls": 524,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 1.7980749280000001,
+      "exclusive_seconds": 0.7945182630000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "update",
+      "line": 182,
+      "primitive_calls": 524
+    },
+    {
+      "calls": 28089,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.003465136,
+      "exclusive_seconds": 0.003465136,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 195,
+      "primitive_calls": 28089
+    },
+    {
+      "calls": 26209,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.004352498000000001,
+      "exclusive_seconds": 0.004352498000000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 196,
+      "primitive_calls": 26209
+    },
+    {
+      "calls": 1049812,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.140581655,
+      "exclusive_seconds": 0.140581655,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 215,
+      "primitive_calls": 1049812
+    },
+    {
+      "calls": 735,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.00014458800000000002,
+      "exclusive_seconds": 0.00014458800000000002,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 261,
+      "primitive_calls": 735
+    },
+    {
+      "calls": 1712,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 4.227066132,
+      "exclusive_seconds": 0.035245976000000005,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "__init__",
+      "line": 281,
+      "primitive_calls": 1712
+    },
+    {
+      "calls": 573333,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.092696999,
+      "exclusive_seconds": 0.092696999,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "_id",
+      "line": 292,
+      "primitive_calls": 573333
+    },
+    {
+      "calls": 407132,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 1.187969893,
+      "exclusive_seconds": 0.602156761,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "_put",
+      "line": 293,
+      "primitive_calls": 407132
+    },
+    {
+      "calls": 166201,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.363009024,
+      "exclusive_seconds": 0.22401347300000002,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "_event",
+      "line": 297,
+      "primitive_calls": 166201
+    },
+    {
+      "calls": 1712,
+      "category": "forecast_construction_and_clone_exclusive",
+      "cumulative_seconds": 0.043430954,
+      "exclusive_seconds": 0.017008425,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "_construct",
+      "line": 300,
+      "primitive_calls": 1712
+    },
+    {
+      "calls": 7149,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.032562302,
+      "exclusive_seconds": 0.006808255,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "_complete",
+      "line": 348,
+      "primitive_calls": 7149
+    },
+    {
+      "calls": 25627,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.119454476,
+      "exclusive_seconds": 0.031629444,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "_handle",
+      "line": 353,
+      "primitive_calls": 24027
+    },
+    {
+      "calls": 522444,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.227019836,
+      "exclusive_seconds": 0.10976242000000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "_events",
+      "line": 388,
+      "primitive_calls": 522444
+    },
+    {
+      "calls": 402374,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.13019866600000002,
+      "exclusive_seconds": 0.10253616,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "_msg_done",
+      "line": 392,
+      "primitive_calls": 402374
+    },
+    {
+      "calls": 235574,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 1.6709833390000002,
+      "exclusive_seconds": 0.540040686,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "_report",
+      "line": 399,
+      "primitive_calls": 235574
+    },
+    {
+      "calls": 254006,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.036707936000000004,
+      "exclusive_seconds": 0.036707936000000004,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 400,
+      "primitive_calls": 254006
+    },
+    {
+      "calls": 513703,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.884824767,
+      "exclusive_seconds": 0.38845873000000003,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "_payload",
+      "line": 405,
+      "primitive_calls": 513703
+    },
+    {
+      "calls": 488830,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.307448406,
+      "exclusive_seconds": 0.161137,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 408,
+      "primitive_calls": 488830
+    },
+    {
+      "calls": 480569,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.153122865,
+      "exclusive_seconds": 0.153122865,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "_ready",
+      "line": 409,
+      "primitive_calls": 480569
+    },
+    {
+      "calls": 400599,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 1.452624857,
+      "exclusive_seconds": 0.19007658900000002,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "_rate",
+      "line": 411,
+      "primitive_calls": 400599
+    },
+    {
+      "calls": 5132,
+      "category": "forecast_explicit_branch_exclusive",
+      "cumulative_seconds": 18.063207065,
+      "exclusive_seconds": 7.756899434,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "explicit",
+      "line": 418,
+      "primitive_calls": 5132
+    },
+    {
+      "calls": 680172,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.104663795,
+      "exclusive_seconds": 0.104663795,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 420,
+      "primitive_calls": 680172
+    },
+    {
+      "calls": 677912,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.094378471,
+      "exclusive_seconds": 0.094378471,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 422,
+      "primitive_calls": 677912
+    },
+    {
+      "calls": 3420,
+      "category": "forecast_fluid_terminal_exclusive",
+      "cumulative_seconds": 1.320625863,
+      "exclusive_seconds": 0.230206034,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "drain",
+      "line": 468,
+      "primitive_calls": 3420
+    },
+    {
+      "calls": 13680,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.005953092,
+      "exclusive_seconds": 0.005953092,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 471,
+      "primitive_calls": 13680
+    },
+    {
+      "calls": 71820,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.010840944,
+      "exclusive_seconds": 0.010840944,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 472,
+      "primitive_calls": 71820
+    },
+    {
+      "calls": 71820,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.44281623400000003,
+      "exclusive_seconds": 0.045200587,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 473,
+      "primitive_calls": 71820
+    },
+    {
+      "calls": 17100,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.006210646,
+      "exclusive_seconds": 0.004557875,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 479,
+      "primitive_calls": 17100
+    },
+    {
+      "calls": 82080,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.035356615,
+      "exclusive_seconds": 0.028479488,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 480,
+      "primitive_calls": 82080
+    },
+    {
+      "calls": 26512,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.004655153,
+      "exclusive_seconds": 0.004655153,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 482,
+      "primitive_calls": 26512
+    },
+    {
+      "calls": 23665,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 0.005316971,
+      "exclusive_seconds": 0.005316971,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "<genexpr>",
+      "line": 490,
+      "primitive_calls": 23665
+    },
+    {
+      "calls": 3420,
+      "category": "forecast_arithmetic_and_event_helpers",
+      "cumulative_seconds": 18.977274019000003,
+      "exclusive_seconds": 0.012551321,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "score",
+      "line": 535,
+      "primitive_calls": 3420
+    },
+    {
+      "calls": 3420,
+      "category": "forecast_construction_and_clone_exclusive",
+      "cumulative_seconds": 8.949791878000001,
+      "exclusive_seconds": 0.044445226000000004,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "clone_for_plan",
+      "line": 540,
+      "primitive_calls": 3420
+    },
+    {
+      "calls": 5562798,
+      "category": "forecast_construction_and_clone_exclusive",
+      "cumulative_seconds": 7.777409367000001,
+      "exclusive_seconds": 5.663644828000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/baselines/v5_forecast.py",
+      "function": "causal_key_value",
+      "line": 555,
+      "primitive_calls": 524
+    },
+    {
+      "calls": 732928,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 5.726531348,
+      "exclusive_seconds": 0.6398918130000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "rational",
+      "line": 21,
+      "primitive_calls": 732928
+    },
+    {
+      "calls": 3398127,
+      "category": "snapshot_projection",
+      "cumulative_seconds": 6.055996979000001,
+      "exclusive_seconds": 2.929082263,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "plain",
+      "line": 24,
+      "primitive_calls": 147842
+    },
+    {
+      "calls": 8157,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.0018939220000000001,
+      "exclusive_seconds": 0.0018939220000000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_next",
+      "line": 111,
+      "primitive_calls": 8157
+    },
+    {
+      "calls": 147317,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 2.969837423,
+      "exclusive_seconds": 0.297934168,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_audit",
+      "line": 115,
+      "primitive_calls": 147317
+    },
+    {
+      "calls": 3337,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.20495121300000002,
+      "exclusive_seconds": 0.016762096,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_enqueue",
+      "line": 122,
+      "primitive_calls": 3337
+    },
+    {
+      "calls": 4807,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.077331225,
+      "exclusive_seconds": 0.010694424000000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_due",
+      "line": 135,
+      "primitive_calls": 4807
+    },
+    {
+      "calls": 2455,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.022778612,
+      "exclusive_seconds": 0.002618369,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_cpu_enqueue",
+      "line": 139,
+      "primitive_calls": 2455
+    },
+    {
+      "calls": 5238,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.085014927,
+      "exclusive_seconds": 0.033355622,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_release",
+      "line": 146,
+      "primitive_calls": 5238
+    },
+    {
+      "calls": 2409,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.42652436000000005,
+      "exclusive_seconds": 0.023065161,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_report",
+      "line": 165,
+      "primitive_calls": 2409
+    },
+    {
+      "calls": 2449,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.43139893900000004,
+      "exclusive_seconds": 0.002794197,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_finish_cpu",
+      "line": 187,
+      "primitive_calls": 2449
+    },
+    {
+      "calls": 40,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.001543345,
+      "exclusive_seconds": 9.793700000000001e-05,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_usable",
+      "line": 204,
+      "primitive_calls": 40
+    },
+    {
+      "calls": 3349,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.192741404,
+      "exclusive_seconds": 0.009031276000000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_deliver",
+      "line": 212,
+      "primitive_calls": 3349
+    },
+    {
+      "calls": 5238,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.8117866140000001,
+      "exclusive_seconds": 0.015968463000000002,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_boundary",
+      "line": 265,
+      "primitive_calls": 5238
+    },
+    {
+      "calls": 240902,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 2.204936076,
+      "exclusive_seconds": 0.241863192,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_host",
+      "line": 292,
+      "primitive_calls": 240902
+    },
+    {
+      "calls": 3737,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.054250794000000005,
+      "exclusive_seconds": 0.006485081,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_rate",
+      "line": 304,
+      "primitive_calls": 3737
+    },
+    {
+      "calls": 5237,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 6.305361124,
+      "exclusive_seconds": 0.44697413,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_serve_cpu",
+      "line": 314,
+      "primitive_calls": 5237
+    },
+    {
+      "calls": 5761,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.004693846000000001,
+      "exclusive_seconds": 0.002840696,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_eligible",
+      "line": 367,
+      "primitive_calls": 5761
+    },
+    {
+      "calls": 20948,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.16968634300000002,
+      "exclusive_seconds": 0.033653121,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_serialize",
+      "line": 374,
+      "primitive_calls": 20948
+    },
+    {
+      "calls": 5237,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.6785979050000001,
+      "exclusive_seconds": 0.07371205900000001,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_serve_network",
+      "line": 392,
+      "primitive_calls": 5237
+    },
+    {
+      "calls": 10475,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 1.3108953970000001,
+      "exclusive_seconds": 0.319406575,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_buffers",
+      "line": 425,
+      "primitive_calls": 10475
+    },
+    {
+      "calls": 222996,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.287589407,
+      "exclusive_seconds": 0.287589407,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "<genexpr>",
+      "line": 428,
+      "primitive_calls": 222996
+    },
+    {
+      "calls": 414342,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.30722419300000003,
+      "exclusive_seconds": 0.30722419300000003,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "<genexpr>",
+      "line": 430,
+      "primitive_calls": 414342
+    },
+    {
+      "calls": 72067,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.010313284,
+      "exclusive_seconds": 0.010313284,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "<genexpr>",
+      "line": 432,
+      "primitive_calls": 72067
+    },
+    {
+      "calls": 10527,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.01428653,
+      "exclusive_seconds": 0.01428653,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "<genexpr>",
+      "line": 433,
+      "primitive_calls": 10527
+    },
+    {
+      "calls": 93017,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.017874966000000003,
+      "exclusive_seconds": 0.017874966000000003,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "<genexpr>",
+      "line": 435,
+      "primitive_calls": 93017
+    },
+    {
+      "calls": 31477,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.058798194000000005,
+      "exclusive_seconds": 0.058798194000000005,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "<genexpr>",
+      "line": 436,
+      "primitive_calls": 31477
+    },
+    {
+      "calls": 10475,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 12.430197875000001,
+      "exclusive_seconds": 1.163441159,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_invariants",
+      "line": 438,
+      "primitive_calls": 10475
+    },
+    {
+      "calls": 859255,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 1.378693868,
+      "exclusive_seconds": 0.249193557,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "<genexpr>",
+      "line": 445,
+      "primitive_calls": 859255
+    },
+    {
+      "calls": 524,
+      "category": "snapshot_projection",
+      "cumulative_seconds": 2.950003049,
+      "exclusive_seconds": 0.042613228,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "observation",
+      "line": 462,
+      "primitive_calls": 524
+    },
+    {
+      "calls": 1048,
+      "category": "schema_and_late_validation",
+      "cumulative_seconds": 0.037896865,
+      "exclusive_seconds": 0.006901295,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_validate",
+      "line": 483,
+      "primitive_calls": 1048
+    },
+    {
+      "calls": 524,
+      "category": "schema_and_late_validation",
+      "cumulative_seconds": 0.024510872000000003,
+      "exclusive_seconds": 0.0038912290000000004,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_prepare",
+      "line": 505,
+      "primitive_calls": 524
+    },
+    {
+      "calls": 3601,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.000511112,
+      "exclusive_seconds": 0.000511112,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "<genexpr>",
+      "line": 509,
+      "primitive_calls": 3601
+    },
+    {
+      "calls": 4649,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.001000964,
+      "exclusive_seconds": 0.001000964,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "<genexpr>",
+      "line": 510,
+      "primitive_calls": 4649
+    },
+    {
+      "calls": 524,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.0015257460000000001,
+      "exclusive_seconds": 0.000505879,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_commit",
+      "line": 523,
+      "primitive_calls": 524
+    },
+    {
+      "calls": 5237,
+      "category": "controller_timing_driver_exclusive",
+      "cumulative_seconds": 71.613374132,
+      "exclusive_seconds": 0.033988576,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "_invoke",
+      "line": 542,
+      "primitive_calls": 5237
+    },
+    {
+      "calls": 1,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 94.35668052700001,
+      "exclusive_seconds": 0.049900643,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "run",
+      "line": 603,
+      "primitive_calls": 1
+    },
+    {
+      "calls": 17590,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.0035839780000000003,
+      "exclusive_seconds": 0.0035839780000000003,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "<genexpr>",
+      "line": 612,
+      "primitive_calls": 17590
+    },
+    {
+      "calls": 214717,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 0.036623258,
+      "exclusive_seconds": 0.036623258,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "<genexpr>",
+      "line": 618,
+      "primitive_calls": 214717
+    },
+    {
+      "calls": 41,
+      "category": "physical_kernel_exclusive",
+      "cumulative_seconds": 4.436e-06,
+      "exclusive_seconds": 4.436e-06,
+      "filename": "/luot/luotao/Offloading_TMC_Research/results/v6/raw/V6_RESUME_PROFILE_LEGACY_MATURE_CALENDAR/source/simulator/v5_kernel.py",
+      "function": "<genexpr>",
+      "line": 625,
+      "primitive_calls": 41
+    },
+    {
+      "calls": 6738340,
+      "category": "copy",
+      "cumulative_seconds": 15.088565430000001,
+      "exclusive_seconds": 6.7006792630000005,
+      "filename": "/usr/lib/python3.12/copy.py",
+      "function": "deepcopy",
+      "line": 118,
+      "primitive_calls": 66987
+    },
+    {
+      "calls": 5200185,
+      "category": "copy",
+      "cumulative_seconds": 0.393953453,
+      "exclusive_seconds": 0.393953453,
+      "filename": "/usr/lib/python3.12/copy.py",
+      "function": "_deepcopy_atomic",
+      "line": 172,
+      "primitive_calls": 5200185
+    },
+    {
+      "calls": 679612,
+      "category": "copy",
+      "cumulative_seconds": 0.9345872230000001,
+      "exclusive_seconds": 0.343506466,
+      "filename": "/usr/lib/python3.12/copy.py",
+      "function": "_deepcopy_list",
+      "line": 191,
+      "primitive_calls": 679612
+    },
+    {
+      "calls": 253171,
+      "category": "copy",
+      "cumulative_seconds": 1.315063617,
+      "exclusive_seconds": 0.434782975,
+      "filename": "/usr/lib/python3.12/copy.py",
+      "function": "_deepcopy_tuple",
+      "line": 200,
+      "primitive_calls": 253171
+    },
+    {
+      "calls": 228215,
+      "category": "copy",
+      "cumulative_seconds": 14.919538432000001,
+      "exclusive_seconds": 1.519435195,
+      "filename": "/usr/lib/python3.12/copy.py",
+      "function": "_deepcopy_dict",
+      "line": 217,
+      "primitive_calls": 66548
+    },
+    {
+      "calls": 1275455,
+      "category": "copy",
+      "cumulative_seconds": 0.8824202590000001,
+      "exclusive_seconds": 0.57688214,
+      "filename": "/usr/lib/python3.12/copy.py",
+      "function": "_keep_alive",
+      "line": 231,
+      "primitive_calls": 1275455
+    },
+    {
+      "calls": 354108,
+      "category": "copy",
+      "cumulative_seconds": 10.893890013,
+      "exclusive_seconds": 0.648394275,
+      "filename": "/usr/lib/python3.12/copy.py",
+      "function": "_reconstruct",
+      "line": 247,
+      "primitive_calls": 118036
+    },
+    {
+      "calls": 708216,
+      "category": "copy",
+      "cumulative_seconds": 1.092955024,
+      "exclusive_seconds": 0.18369053000000002,
+      "filename": "/usr/lib/python3.12/copy.py",
+      "function": "<genexpr>",
+      "line": 252,
+      "primitive_calls": 708216
+    },
+    {
+      "calls": 118036,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.077352011,
+      "exclusive_seconds": 0.053458237000000006,
+      "filename": "/usr/lib/python3.12/copyreg.py",
+      "function": "__newobj__",
+      "line": 98,
+      "primitive_calls": 118036
+    },
+    {
+      "calls": 236073,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.406290712,
+      "exclusive_seconds": 0.324839737,
+      "filename": "/usr/lib/python3.12/copyreg.py",
+      "function": "_slotnames",
+      "line": 107,
+      "primitive_calls": 236073
+    },
+    {
+      "calls": 1038809,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 5.31948249,
+      "exclusive_seconds": 2.761540923,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "__new__",
+      "line": 186,
+      "primitive_calls": 1038809
+    },
+    {
+      "calls": 960126,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.603724213,
+      "exclusive_seconds": 0.44178552400000004,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "_from_coprime_ints",
+      "line": 317,
+      "primitive_calls": 960126
+    },
+    {
+      "calls": 621519,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.065199859,
+      "exclusive_seconds": 0.065199859,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "numerator",
+      "line": 397,
+      "primitive_calls": 621519
+    },
+    {
+      "calls": 919491,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.08370529900000001,
+      "exclusive_seconds": 0.08370529900000001,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "denominator",
+      "line": 401,
+      "primitive_calls": 919491
+    },
+    {
+      "calls": 959397,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 2.393107774,
+      "exclusive_seconds": 0.562651019,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "forward",
+      "line": 613,
+      "primitive_calls": 959397
+    },
+    {
+      "calls": 729,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.0030185090000000004,
+      "exclusive_seconds": 0.0008857880000000001,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "reverse",
+      "line": 627,
+      "primitive_calls": 729
+    },
+    {
+      "calls": 543724,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.770794415,
+      "exclusive_seconds": 0.36774261,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "_add",
+      "line": 710,
+      "primitive_calls": 543724
+    },
+    {
+      "calls": 40803,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.064146988,
+      "exclusive_seconds": 0.03261373,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "_sub",
+      "line": 726,
+      "primitive_calls": 40803
+    },
+    {
+      "calls": 356686,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.660123435,
+      "exclusive_seconds": 0.337574107,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "_mul",
+      "line": 742,
+      "primitive_calls": 356686
+    },
+    {
+      "calls": 18913,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.039152610000000004,
+      "exclusive_seconds": 0.021844214,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "_div",
+      "line": 758,
+      "primitive_calls": 18913
+    },
+    {
+      "calls": 265732,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.122212203,
+      "exclusive_seconds": 0.08606685700000001,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "__int__",
+      "line": 857,
+      "primitive_calls": 265732
+    },
+    {
+      "calls": 4807,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.0015157380000000002,
+      "exclusive_seconds": 0.0015157380000000002,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "__ceil__",
+      "line": 875,
+      "primitive_calls": 4807
+    },
+    {
+      "calls": 685631,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.815892743,
+      "exclusive_seconds": 0.38428271700000005,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "__eq__",
+      "line": 910,
+      "primitive_calls": 685631
+    },
+    {
+      "calls": 2455953,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 3.171273402,
+      "exclusive_seconds": 1.2077670440000001,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "_richcmp",
+      "line": 931,
+      "primitive_calls": 2455953
+    },
+    {
+      "calls": 38158,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.100065675,
+      "exclusive_seconds": 0.015047427,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "__lt__",
+      "line": 953,
+      "primitive_calls": 38158
+    },
+    {
+      "calls": 10746,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.023955501,
+      "exclusive_seconds": 0.004402414,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "__gt__",
+      "line": 957,
+      "primitive_calls": 10746
+    },
+    {
+      "calls": 1423652,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 2.166030264,
+      "exclusive_seconds": 0.382365236,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "__le__",
+      "line": 961,
+      "primitive_calls": 1423652
+    },
+    {
+      "calls": 983397,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 1.560557229,
+      "exclusive_seconds": 0.27752019,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "__ge__",
+      "line": 965,
+      "primitive_calls": 983397
+    },
+    {
+      "calls": 23049,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.005812633,
+      "exclusive_seconds": 0.005812633,
+      "filename": "/usr/lib/python3.12/fractions.py",
+      "function": "__deepcopy__",
+      "line": 985,
+      "primitive_calls": 23049
+    },
+    {
+      "calls": 8277,
+      "category": "JSON_and_wire_conversion",
+      "cumulative_seconds": 1.364797169,
+      "exclusive_seconds": 0.027441694000000003,
+      "filename": "/usr/lib/python3.12/json/__init__.py",
+      "function": "dumps",
+      "line": 183,
+      "primitive_calls": 8277
+    },
+    {
+      "calls": 1572,
+      "category": "JSON_and_wire_conversion",
+      "cumulative_seconds": 0.106303913,
+      "exclusive_seconds": 0.0030253890000000003,
+      "filename": "/usr/lib/python3.12/json/__init__.py",
+      "function": "loads",
+      "line": 299,
+      "primitive_calls": 1572
+    },
+    {
+      "calls": 1572,
+      "category": "JSON_and_wire_conversion",
+      "cumulative_seconds": 0.10223425000000001,
+      "exclusive_seconds": 0.004116067,
+      "filename": "/usr/lib/python3.12/json/decoder.py",
+      "function": "decode",
+      "line": 332,
+      "primitive_calls": 1572
+    },
+    {
+      "calls": 1572,
+      "category": "JSON_and_wire_conversion",
+      "cumulative_seconds": 0.09314248900000001,
+      "exclusive_seconds": 0.09314248900000001,
+      "filename": "/usr/lib/python3.12/json/decoder.py",
+      "function": "raw_decode",
+      "line": 343,
+      "primitive_calls": 1572
+    },
+    {
+      "calls": 8277,
+      "category": "JSON_and_wire_conversion",
+      "cumulative_seconds": 0.004197777000000001,
+      "exclusive_seconds": 0.004197777000000001,
+      "filename": "/usr/lib/python3.12/json/encoder.py",
+      "function": "__init__",
+      "line": 105,
+      "primitive_calls": 8277
+    },
+    {
+      "calls": 8277,
+      "category": "JSON_and_wire_conversion",
+      "cumulative_seconds": 1.3331576980000002,
+      "exclusive_seconds": 0.018495005000000002,
+      "filename": "/usr/lib/python3.12/json/encoder.py",
+      "function": "encode",
+      "line": 183,
+      "primitive_calls": 8277
+    },
+    {
+      "calls": 8277,
+      "category": "JSON_and_wire_conversion",
+      "cumulative_seconds": 1.307410847,
+      "exclusive_seconds": 1.307410847,
+      "filename": "/usr/lib/python3.12/json/encoder.py",
+      "function": "iterencode",
+      "line": 205,
+      "primitive_calls": 8277
+    },
+    {
+      "calls": 34649,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.033578627,
+      "exclusive_seconds": 0.026770382000000002,
+      "filename": "/usr/lib/python3.12/numbers.py",
+      "function": "__float__",
+      "line": 308,
+      "primitive_calls": 34649
+    },
+    {
+      "calls": 6878077,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 2.8523533150000002,
+      "exclusive_seconds": 1.559220199,
+      "filename": "<frozen abc>",
+      "function": "__instancecheck__",
+      "line": 117,
+      "primitive_calls": 6878077
+    },
+    {
+      "calls": 2,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 7.152e-06,
+      "exclusive_seconds": 1.613e-06,
+      "filename": "<frozen abc>",
+      "function": "__subclasscheck__",
+      "line": 121,
+      "primitive_calls": 2
+    },
+    {
+      "calls": 2120391,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.358436544,
+      "exclusive_seconds": 0.358436544,
+      "filename": "~",
+      "function": "<built-in method __new__ of type object at 0xa43b40>",
+      "line": 0,
+      "primitive_calls": 2120391
+    },
+    {
+      "calls": 6878077,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 1.2931331160000001,
+      "exclusive_seconds": 1.2931259640000001,
+      "filename": "~",
+      "function": "<built-in method _abc._abc_instancecheck>",
+      "line": 0,
+      "primitive_calls": 6878077
+    },
+    {
+      "calls": 2,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 5.539000000000001e-06,
+      "exclusive_seconds": 5.539000000000001e-06,
+      "filename": "~",
+      "function": "<built-in method _abc._abc_subclasscheck>",
+      "line": 0,
+      "primitive_calls": 2
+    },
+    {
+      "calls": 524,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.042442309000000004,
+      "exclusive_seconds": 0.042442309000000004,
+      "filename": "~",
+      "function": "<built-in method _hashlib.openssl_sha256>",
+      "line": 0,
+      "primitive_calls": 524
+    },
+    {
+      "calls": 833497,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.17467879800000002,
+      "exclusive_seconds": 0.17467879800000002,
+      "filename": "~",
+      "function": "<built-in method _heapq.heappop>",
+      "line": 0,
+      "primitive_calls": 833497
+    },
+    {
+      "calls": 837022,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.145283939,
+      "exclusive_seconds": 0.145283939,
+      "filename": "~",
+      "function": "<built-in method _heapq.heappush>",
+      "line": 0,
+      "primitive_calls": 837022
+    },
+    {
+      "calls": 983397,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.118150501,
+      "exclusive_seconds": 0.118150501,
+      "filename": "~",
+      "function": "<built-in method _operator.ge>",
+      "line": 0,
+      "primitive_calls": 983397
+    },
+    {
+      "calls": 10746,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.002019579,
+      "exclusive_seconds": 0.002019579,
+      "filename": "~",
+      "function": "<built-in method _operator.gt>",
+      "line": 0,
+      "primitive_calls": 10746
+    },
+    {
+      "calls": 265732,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.036145346,
+      "exclusive_seconds": 0.036145346,
+      "filename": "~",
+      "function": "<built-in method _operator.index>",
+      "line": 0,
+      "primitive_calls": 265732
+    },
+    {
+      "calls": 1423652,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.156497354,
+      "exclusive_seconds": 0.156497354,
+      "filename": "~",
+      "function": "<built-in method _operator.le>",
+      "line": 0,
+      "primitive_calls": 1423652
+    },
+    {
+      "calls": 38158,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.006348821,
+      "exclusive_seconds": 0.006348821,
+      "filename": "~",
+      "function": "<built-in method _operator.lt>",
+      "line": 0,
+      "primitive_calls": 38158
+    },
+    {
+      "calls": 560167,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 1.7937664750000002,
+      "exclusive_seconds": 0.309691049,
+      "filename": "~",
+      "function": "<built-in method builtins.all>",
+      "line": 0,
+      "primitive_calls": 560167
+    },
+    {
+      "calls": 1072175,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 1.135578317,
+      "exclusive_seconds": 0.6239334350000001,
+      "filename": "~",
+      "function": "<built-in method builtins.any>",
+      "line": 0,
+      "primitive_calls": 1072175
+    },
+    {
+      "calls": 731265,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.133518843,
+      "exclusive_seconds": 0.133518843,
+      "filename": "~",
+      "function": "<built-in method builtins.getattr>",
+      "line": 0,
+      "primitive_calls": 731265
+    },
+    {
+      "calls": 7637466,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.890816444,
+      "exclusive_seconds": 0.890816444,
+      "filename": "~",
+      "function": "<built-in method builtins.hasattr>",
+      "line": 0,
+      "primitive_calls": 7637466
+    },
+    {
+      "calls": 30034477,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 2.8959160620000004,
+      "exclusive_seconds": 2.8959160620000004,
+      "filename": "~",
+      "function": "<built-in method builtins.id>",
+      "line": 0,
+      "primitive_calls": 30034477
+    },
+    {
+      "calls": 41840939,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 9.202459900000001,
+      "exclusive_seconds": 6.350106585000001,
+      "filename": "~",
+      "function": "<built-in method builtins.isinstance>",
+      "line": 0,
+      "primitive_calls": 41840939
+    },
+    {
+      "calls": 377157,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.057618571,
+      "exclusive_seconds": 0.057618571,
+      "filename": "~",
+      "function": "<built-in method builtins.issubclass>",
+      "line": 0,
+      "primitive_calls": 377157
+    },
+    {
+      "calls": 1597504,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.190943427,
+      "exclusive_seconds": 0.190943427,
+      "filename": "~",
+      "function": "<built-in method builtins.len>",
+      "line": 0,
+      "primitive_calls": 1597504
+    },
+    {
+      "calls": 1656145,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.425803456,
+      "exclusive_seconds": 0.425803456,
+      "filename": "~",
+      "function": "<built-in method builtins.max>",
+      "line": 0,
+      "primitive_calls": 1656145
+    },
+    {
+      "calls": 1660758,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.577004061,
+      "exclusive_seconds": 0.49141479800000004,
+      "filename": "~",
+      "function": "<built-in method builtins.min>",
+      "line": 0,
+      "primitive_calls": 1660758
+    },
+    {
+      "calls": 488920,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.489686263,
+      "exclusive_seconds": 0.18217397500000002,
+      "filename": "~",
+      "function": "<built-in method builtins.next>",
+      "line": 0,
+      "primitive_calls": 488920
+    },
+    {
+      "calls": 124320,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.088667272,
+      "exclusive_seconds": 0.084642699,
+      "filename": "~",
+      "function": "<built-in method builtins.sorted>",
+      "line": 0,
+      "primitive_calls": 124320
+    },
+    {
+      "calls": 3915262,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 26.837427435000002,
+      "exclusive_seconds": 2.885321845,
+      "filename": "~",
+      "function": "<built-in method builtins.sum>",
+      "line": 0,
+      "primitive_calls": 1206258
+    },
+    {
+      "calls": 169288,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.035125559,
+      "exclusive_seconds": 0.033609821000000005,
+      "filename": "~",
+      "function": "<built-in method math.ceil>",
+      "line": 0,
+      "primitive_calls": 169288
+    },
+    {
+      "calls": 2864,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.001017709,
+      "exclusive_seconds": 0.001017709,
+      "filename": "~",
+      "function": "<built-in method math.floor>",
+      "line": 0,
+      "primitive_calls": 2864
+    },
+    {
+      "calls": 2102565,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.288418795,
+      "exclusive_seconds": 0.288418795,
+      "filename": "~",
+      "function": "<built-in method math.gcd>",
+      "line": 0,
+      "primitive_calls": 2102565
+    },
+    {
+      "calls": 9658,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.0020582400000000002,
+      "exclusive_seconds": 0.0020582400000000002,
+      "filename": "~",
+      "function": "<built-in method math.isfinite>",
+      "line": 0,
+      "primitive_calls": 9658
+    },
+    {
+      "calls": 5727121,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 1.4517780200000001,
+      "exclusive_seconds": 1.4517780200000001,
+      "filename": "~",
+      "function": "<built-in method sys.getsizeof>",
+      "line": 0,
+      "primitive_calls": 5727121
+    },
+    {
+      "calls": 2096,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.0009785940000000002,
+      "exclusive_seconds": 0.0009785940000000002,
+      "filename": "~",
+      "function": "<built-in method time.monotonic_ns>",
+      "line": 0,
+      "primitive_calls": 2096
+    },
+    {
+      "calls": 2096,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.003721081,
+      "exclusive_seconds": 0.003721081,
+      "filename": "~",
+      "function": "<built-in method time.process_time_ns>",
+      "line": 0,
+      "primitive_calls": 2096
+    },
+    {
+      "calls": 354108,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.7061296570000001,
+      "exclusive_seconds": 0.299838945,
+      "filename": "~",
+      "function": "<method '__reduce_ex__' of 'object' objects>",
+      "line": 0,
+      "primitive_calls": 354108
+    },
+    {
+      "calls": 5728471,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.910304726,
+      "exclusive_seconds": 0.910304726,
+      "filename": "~",
+      "function": "<method 'add' of 'set' objects>",
+      "line": 0,
+      "primitive_calls": 5728471
+    },
+    {
+      "calls": 2409,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.000584386,
+      "exclusive_seconds": 0.000584386,
+      "filename": "~",
+      "function": "<method 'append' of 'collections.deque' objects>",
+      "line": 0,
+      "primitive_calls": 2409
+    },
+    {
+      "calls": 2232182,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.34208460900000004,
+      "exclusive_seconds": 0.34208460900000004,
+      "filename": "~",
+      "function": "<method 'append' of 'list' objects>",
+      "line": 0,
+      "primitive_calls": 2232182
+    },
+    {
+      "calls": 415,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.00037263000000000004,
+      "exclusive_seconds": 0.00037263000000000004,
+      "filename": "~",
+      "function": "<method 'clear' of 'collections.OrderedDict' objects>",
+      "line": 0,
+      "primitive_calls": 415
+    },
+    {
+      "calls": 428,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.000552772,
+      "exclusive_seconds": 0.000552772,
+      "filename": "~",
+      "function": "<method 'clear' of 'dict' objects>",
+      "line": 0,
+      "primitive_calls": 428
+    },
+    {
+      "calls": 476836,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.070618387,
+      "exclusive_seconds": 0.070618387,
+      "filename": "~",
+      "function": "<method 'clear' of 'list' objects>",
+      "line": 0,
+      "primitive_calls": 476836
+    },
+    {
+      "calls": 1,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 3.2597e-05,
+      "exclusive_seconds": 3.2597e-05,
+      "filename": "~",
+      "function": "<method 'disable' of '_lsprof.Profiler' objects>",
+      "line": 0,
+      "primitive_calls": 1
+    },
+    {
+      "calls": 6842,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.002011104,
+      "exclusive_seconds": 0.002011104,
+      "filename": "~",
+      "function": "<method 'discard' of 'set' objects>",
+      "line": 0,
+      "primitive_calls": 6842
+    },
+    {
+      "calls": 2096,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.006802439,
+      "exclusive_seconds": 0.006802439,
+      "filename": "~",
+      "function": "<method 'encode' of 'str' objects>",
+      "line": 0,
+      "primitive_calls": 2096
+    },
+    {
+      "calls": 3144,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.0009050950000000001,
+      "exclusive_seconds": 0.0009050950000000001,
+      "filename": "~",
+      "function": "<method 'end' of 're.Match' objects>",
+      "line": 0,
+      "primitive_calls": 3144
+    },
+    {
+      "calls": 18215731,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 2.672530837,
+      "exclusive_seconds": 2.672530837,
+      "filename": "~",
+      "function": "<method 'get' of 'dict' objects>",
+      "line": 0,
+      "primitive_calls": 18215731
+    },
+    {
+      "calls": 236073,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.044596001,
+      "exclusive_seconds": 0.044596001,
+      "filename": "~",
+      "function": "<method 'get' of 'mappingproxy' objects>",
+      "line": 0,
+      "primitive_calls": 236073
+    },
+    {
+      "calls": 3664640,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.7847463370000001,
+      "exclusive_seconds": 0.7847463370000001,
+      "filename": "~",
+      "function": "<method 'group' of 're.Match' objects>",
+      "line": 0,
+      "primitive_calls": 3664640
+    },
+    {
+      "calls": 524,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.0017226510000000002,
+      "exclusive_seconds": 0.0017226510000000002,
+      "filename": "~",
+      "function": "<method 'hexdigest' of '_hashlib.HASH' objects>",
+      "line": 0,
+      "primitive_calls": 524
+    },
+    {
+      "calls": 415,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.000198234,
+      "exclusive_seconds": 0.000198234,
+      "filename": "~",
+      "function": "<method 'items' of 'collections.OrderedDict' objects>",
+      "line": 0,
+      "primitive_calls": 415
+    },
+    {
+      "calls": 2301575,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.39161802100000004,
+      "exclusive_seconds": 0.39161802100000004,
+      "filename": "~",
+      "function": "<method 'items' of 'dict' objects>",
+      "line": 0,
+      "primitive_calls": 2301575
+    },
+    {
+      "calls": 8277,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.003013768,
+      "exclusive_seconds": 0.003013768,
+      "filename": "~",
+      "function": "<method 'join' of 'str' objects>",
+      "line": 0,
+      "primitive_calls": 8277
+    },
+    {
+      "calls": 736072,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.5408039560000001,
+      "exclusive_seconds": 0.5408039560000001,
+      "filename": "~",
+      "function": "<method 'match' of 're.Pattern' objects>",
+      "line": 0,
+      "primitive_calls": 736072
+    },
+    {
+      "calls": 456848,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.08319562100000001,
+      "exclusive_seconds": 0.08319562100000001,
+      "filename": "~",
+      "function": "<method 'replace' of 'str' objects>",
+      "line": 0,
+      "primitive_calls": 456848
+    },
+    {
+      "calls": 12029,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.003334507,
+      "exclusive_seconds": 0.003334507,
+      "filename": "~",
+      "function": "<method 'setdefault' of 'dict' objects>",
+      "line": 0,
+      "primitive_calls": 12029
+    },
+    {
+      "calls": 48208,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.008916251,
+      "exclusive_seconds": 0.008916251,
+      "filename": "~",
+      "function": "<method 'sort' of 'list' objects>",
+      "line": 0,
+      "primitive_calls": 48208
+    },
+    {
+      "calls": 1572,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.000868838,
+      "exclusive_seconds": 0.000868838,
+      "filename": "~",
+      "function": "<method 'startswith' of 'str' objects>",
+      "line": 0,
+      "primitive_calls": 1572
+    },
+    {
+      "calls": 123343,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.052700567000000004,
+      "exclusive_seconds": 0.052700567000000004,
+      "filename": "~",
+      "function": "<method 'update' of 'dict' objects>",
+      "line": 0,
+      "primitive_calls": 123343
+    },
+    {
+      "calls": 1604151,
+      "category": "other_and_builtins",
+      "cumulative_seconds": 0.272019599,
+      "exclusive_seconds": 0.272019599,
+      "filename": "~",
+      "function": "<method 'values' of 'dict' objects>",
+      "line": 0,
+      "primitive_calls": 1604151
+    }
+  ],
+  "nesting_caveat": "ONLY exclusive self times are summed; cumulative times overlap and are never added",
+  "schema": "v6-profile-exclusive-v1",
+  "summed_exclusive_seconds": 94.35671312400001
+}

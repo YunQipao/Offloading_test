@@ -1,0 +1,54 @@
+{
+  "budget_class": "exploration",
+  "cpu_limit_seconds": 30,
+  "entry": "scripts/v6_entry.py",
+  "environment_python": ".venv_v6/bin/python",
+  "file_limit_mib": 128,
+  "gate_status": "PENDING_FRESH_A_B_EXACT_LEARNED_EVAL_REVIEW_AND_DIRECTOR_ALLOCATION",
+  "gpu": 0,
+  "inputs": {
+    "dataset": {
+      "path": "results/v6/raw/V6_ACCURACY_C_1_DATA/result_artifacts/dataset.jsonl",
+      "sha256": "7ad17b7b853075a0876d236d2e3ab442833f88fc0ad0fdf61b644b1cd5e4de3a"
+    },
+    "model_manifest": {
+      "path": "results/v6/raw/V6_SUPERVISED_EWMA_FIT_INIT_1/result_artifacts/fit/manifest.json",
+      "sha256": "eecbf38a0afa831db0fdd01b63ce15ef3e49e5736ae05ba251ed06fa24d3781d"
+    },
+    "model_weights": {
+      "path": "results/v6/raw/V6_SUPERVISED_EWMA_FIT_INIT_1/result_artifacts/fit/weights.npz",
+      "sha256": "69a50a1da680402991e5863784f2f0d09fc9b59da77934c1b538b9e8bac49062"
+    }
+  },
+  "kind": "normal",
+  "launch_authorized": false,
+  "max_checkpoint_writes": 0,
+  "max_environment_steps": 0,
+  "max_training_episodes": 0,
+  "memory_mib": 2048,
+  "normal_units": 1,
+  "operation": "offline_eval",
+  "payload": {
+    "episode_ids": [
+      "V6_ACCURACY_C_1"
+    ],
+    "family": "EWMA"
+  },
+  "phase": "V6",
+  "provenance": {
+    "contract_sha256": "78c35f205b3bc87abf8a7cfc8dadf8cc3ee934a3872415b7bceaa35d0f3f3fae",
+    "fit_config_sha256": "f4a80f88496d7f975b3029dc72d3448c2e8dcfe3c0712c6209f4a84b058f80df",
+    "predeclared_design": "work/v6/post_probe_design.md; fixed110 ordinary allocation before development results",
+    "seed_manifest_sha256": "a76b806ceb9a6f0c12b1d9fa2ef73b8c39be9d86fac15c6e978078a21a6edbfe",
+    "single_process_attestation_scope": "Director-authorized proposed true flag subject to fresh independent exact source/config review; author does not approve or execute",
+    "training_assembly_manifest_sha256": "3d4681b0757654566e178138e9ecb31539fe17e5983f41b4ffe904b9191c787a",
+    "training_dataset_sha256": "7c92875c4c9ce89530fac87651eb24c1a3ff227ed7014e156e4c74d5fb66c379"
+  },
+  "purpose": "One fixed held-out chosen-route accuracy episode, one ordinary charge; no fitting or physical reset.",
+  "run_id": "V6_OFFLINE_EWMA_C_1",
+  "runner_cpu_reservation_seconds": 30,
+  "seed": 198901299301420174,
+  "single_process_reviewed": true,
+  "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+  "wall_limit_seconds": 60
+}

@@ -104,3 +104,16 @@ User explicitly requests publishing the current V6 checkpoint to GitHub after re
 
 
 Completed V6 source checkpoint publication is now PUSHED_AND_REMOTE_VERIFIED. First publiccommit075b6498714f9fb190421f81a0ce58b34053b6a5 on research/v6-learning-diagnosis confirmed by gitls-remote/localHEAD equality. Metadatafollowup mayfastforward. Earlier private/pending descriptions are historical for this checkpoint only. Future unpublished findings stayprivate; WAITING_RESOURCE/0training/0V6targeteval/closedresearchgates and allbudgets remain unchanged. Sealedunusedconfirmation values notpublished/read.
+
+
+## V6 runtime resumption - existing phase, new private work
+User repeats/resumes V6; inherit actual49ed09b source checkpoint and existingDec4UTC12:53:05start/Dec7UTC12:53:05deadline, no reset. Newbranchresearch/v6-runtime-learning PRIVATE/noGitHubpush. Priorcheckpointpublicationdoesnotcovernewruntimefindings. CPUenvironment recovered/verified, oldfailurepreserved/measured. NewTRAINING_BUDGET onlyauthorizesexactcurrentlyreviewedV6calls; legacy177ledger/executionholdunchanged. TwofreshA/Bsource+configreviews approve6correctnessfirst; independentrawgatebeforeprofile/actualPPOprobe. No noveltybar forstandardMLP/PPOtraining, preserveunseenconfirmationreserves/lineage/counts.
+
+
+## V6 runtime final inactive archive — 2026-12-05
+ActualCPUtraining/evaluationcomplete:110ordinary/9starts/6configs/123550trainsteps (3PPO80=240episodes122526steps; probes+statfits separatelycounted). FrozenMLP/PPO NO-GO forpositivegainpromotion; broadAQN1 INCONCLUSIVE, notuniversalRL/topicfailure. NoGO-CONFIRM/SCALE, sealedconfirmationunopened/48unitsheld. Allqueuesclosed, holdsclosed,noautomaticnewtrain/7thconfig/confirmation/scale/topicbatch/push. Existing72hstart/deadline/24CPUh/legacy177ledger unchanged;CPU/time notexhausted. CurrentnewruntimePRIVATElocalbranchresearch/v6-runtime-learning; oldsourcepublication49edonlyhistorical. ReadV6_REPORT/STATE/TB/registry/freshA+B; no retuningoldRollout/A1/calendar. Model/feature/label/applicationcontract gaps require separatelyadmittedconcretework andremaining/additionalbudgetauthorization asapplicable. Rawappendonlyfailure/weights/sourceevidence preserved; do notclaimclosedloopconfirmorLinuxdeployment.
+
+
+## Explicit completed V6 runtime publication authorization — 2026-12-05
+
+User now explicitly requests pushing the completed V6 runtime findings to GitHub. This supersedes default-private restrictions for private checkpoint 2ebe1bcb93540e9729028e8549e00437dec964fb and its publication annotations only. Publish on research/v6-runtime-publication; retain private originals and history. Large progress logs are losslessly represented as gzip, with hashes/restoration in publication/. No force push, visibility change, future-publication authorization or research execution/admission change. Actual remote head must be verified separately.

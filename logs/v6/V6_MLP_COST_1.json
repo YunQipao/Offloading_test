@@ -1,0 +1,9 @@
+{
+  "queue_id": "V6_MLP_COST_1",
+  "configs": [
+    {
+      "path": "configs/v6/runtime_pending/V6_SUPERVISED_MLP_PROBE_INIT_1.json",
+      "byte_sha256": "15e8c3079302f1562f665be486179a5e4744f52a83ca09721c7f1ed049a301fc"
+    }
+  ]
+}

@@ -1,3 +1,17 @@
+# V6最终运行状态：非活动诊断归档
+
+两位新的原生独立Reviewer先读代码和全部原始数据，再交叉查阅分析；没有修改被审查方法/原始结果，没有通过自己的方案。ReviewerA新增近邻正文核查，ReviewerB独立核验来源/守恒/奖励/计量/可见性；native同文件系统独立性为流程约束，非OS权限隔离。
+
+两者最终均给出：NO-GO当前冻结MLP/PPO正增益主张，不授GO-CONFIRM/GO-SCALE；广义A-QN1 INCONCLUSIVE，当前仪器非活动归档，C-WSC保持只读。依据是实际方法未胜过简单强对照、策略多数全本地及预测改进未转化成调度价值；不是仅以标准算法不新或缺真实数据淘汰早期研究。
+
+无仿真器守恒/未来泄露阻断，实际训练/权重使用证据通过；压缩特征未直接编码公开服务模式、PPO评估含critic、80episode和n1/n2评价世界、无完整同信息精确参考等范围限制全部保留。不得把当前否定推广到所有RL或联合卸载。Director证据裁决见reviews/v6_runtime_director_decision.json。
+
+详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。
+
+---
+
+以下保留历史阶段记录，其状态不代表当前运行状态。
+
 # 独立审查与阶段决定
 
 - reviews/inherited_a.md：I0-A REVISE；I0-B当前宽泛主张NO-GO；I0-C REVISE，窄问题INCONCLUSIVE。

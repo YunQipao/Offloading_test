@@ -1,0 +1,14 @@
+{
+  "queue_id": "V6_COST_PROBES_1",
+  "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+  "configs": [
+    {
+      "path": "configs/v6/runtime/V6_PROFILE_LEGACY_MATURE_CALENDAR.json",
+      "byte_sha256": "860a1cd240f7b451877e0780b1bcbc522629f2f32b37065772b3ecf4b8f99f22"
+    },
+    {
+      "path": "configs/v6/runtime/V6_PPO_PROBE_INIT_1.json",
+      "byte_sha256": "a5e4b2d64e0d3a845d736b1ad8e36753208cd8fce5470a24b99ca46c5b150568"
+    }
+  ]
+}

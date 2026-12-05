@@ -1,0 +1,40 @@
+{
+  "budget_class": "exploration",
+  "cpu_limit_seconds": 120,
+  "entry": "scripts/v6_entry.py",
+  "environment_python": ".venv_v6/bin/python",
+  "file_limit_mib": 128,
+  "gate_status": "PENDING_FRESH_A_B_EXACT_REVIEW_AND_DIRECTOR_ALLOCATION",
+  "gpu": 0,
+  "inputs": {},
+  "kind": "normal",
+  "launch_authorized": false,
+  "max_checkpoint_writes": 0,
+  "max_environment_steps": 6000,
+  "max_training_episodes": 0,
+  "memory_mib": 2048,
+  "normal_units": 1,
+  "operation": "eval",
+  "payload": {
+    "mode": "ACTUAL_WALL",
+    "policy": "AVG_EFT",
+    "record_trace": false,
+    "regime": "C",
+    "simulation_cap_ms": 60000
+  },
+  "phase": "V6",
+  "provenance": {
+    "contract_sha256": "78c35f205b3bc87abf8a7cfc8dadf8cc3ee934a3872415b7bceaa35d0f3f3fae",
+    "preregistration_amendment": "work/v6/post_probe_design.md; pre-development-results finite110 ordinary plan",
+    "proposal_path": "configs/v6/proposals/V6_FACTORIAL_V6_DEV_1_C_AVG_EFT.json",
+    "proposal_sha256": "8a17027f899fc989dce48ed3d6ff4c23c5669e1165af3e6effe658c007852605",
+    "seed_manifest_sha256": "a76b806ceb9a6f0c12b1d9fa2ef73b8c39be9d86fac15c6e978078a21a6edbfe",
+    "single_process_attestation_scope": "Director-authorized proposed true flag, subject to fresh independent exact source/config review; author does not approve or execute"
+  },
+  "run_id": "V6_OPERATIONAL_V6_DEV_1_C_AVG_EFT",
+  "runner_cpu_reservation_seconds": 30,
+  "seed": 284141004807626508,
+  "single_process_reviewed": true,
+  "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+  "wall_limit_seconds": 180
+}

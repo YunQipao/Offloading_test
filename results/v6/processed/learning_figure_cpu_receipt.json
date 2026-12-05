@@ -1,0 +1,8 @@
+{
+  "id": "V6_LEARNING_FIGURES_1",
+  "cpu_seconds": 8.068235999999999,
+  "measurement": "timed_project_administration",
+  "scope": "local stdlib-started scope plus importedmatplotlib/render/export andwaitedchildren; finalreceiptwrite/editor/provider unmetered; no model/physical eval",
+  "self_peak_rss_bytes": 83869696,
+  "at_utc": "2026-12-05T10:22:08.735031+00:00"
+}

@@ -130,3 +130,24 @@ V5 P1 raw20261204T092928-9b942386 FAILED at predeclared20,000,001forecastslots;4
 - 2026-12-05 user explicitly requests pushing current V6 checkpoint toGitHub. Authorize current1e5a7e1source/report/proposal/status+publicationmetadata only; sealed confirmation/credentials/licensedPDF excluded. Delta122files874710B scannedknownsecret/pathpatterns,0alerts. NormalGitpush only; no researchlaunch or budgetchange; verification pending.
 
 - V6 normalGitpushSUCCEEDED/new researchbranch; remote ls-remoteSHA075b6498714f9fb190421f81a0ce58b34053b6a5 equalslocalHEAD. Currentcheckpointpublicauthorized; sealedunusedconfirmation excluded/unread; budgets/researchhold/0training unchanged. Publicationstatusmetadatafollowup permitted, finalheadverified separately.
+
+
+## V6 runtime correctness — 2026-12-05
+CPU-only environment recovered and pinned; prior dependency failures preserved. Six exact correctness calls completed on Linux with physical/kernel pair equality for path, stall and censored fixtures; pending independent raw review before the reviewed profile/PPO probe. No training yet; no sealed confirmation opened. Legacy177 registry unchanged; V6 separate ledger records six ordinary units. Measured CPU and conservative runner-tail reservations are reported separately. New runtime branch remains PRIVATE.
+
+
+## V6 genuine PPO cost probe
+Dual independent correctness raw PASS released exact profile and PPO probe. Both completed once. PPO:2complete/0truncated episodes,1024public attempts,32optimizer steps, finite nonzero actor/critic movement; targetCPU22.633826s,wall33.83331398s,RSS324296704B. Probe checkpoint evidence-only. Freeze prospective110normal-call panel+48confirmation+2contingency before development outcomes; fixed-clock16-cell addition isolates clock contract, narrows statistical downstream claims instead of selecting favorable cells. FullPPO80cost-onlyfreeze pending exactreview, no learned-performance claim.
+
+
+## V6 complete factorial + genuine supervised fit
+All60panel calls complete once (12data+32operational+16fixed), V6ordinary67 including prior6checks+profile. Data320TRAIN/160accuracy labels independentlyjoined tocommitted physical routes; deterministicassemblyCPU0.01736457s normalized as timed_project_administration without modifying rawreceipt. Initial MLPqueue1 was held-budget ADMINISTRATION_FAILED beforemodelallocation after localreceipt-enum conversion error; zero target/start/steps, parentCPU/tail retained. Adminsynchelper suffix extraction bug repaired without targetrerun. ActualMLPprobe4updates/.11715365delta/4.489523CPU s then full20epochs100updates/1.7355569delta/3.912355CPU s; three stats actuallyfit. ThreePPO80exactstarts released serially after dualreviews, no outcome-driven schedule change. Frozen31supervised evalconfigs double-reviewed, unrunpendingtrainingqueue.48confirmationconditions remain unopened/private.
+
+
+## V6最终：实际训练/评价完成，范围明确的归档
+MLP20epochs100updates、PPO3×80episodes122526steps3920updates实际完成；含探针训练交互123550，9starts6configs。43冻结评价全部成功，总110ordinary。MLP8及PPO1/3四条件均全本地，PPO2三远程选择不利；MLP/PPO都未超ALL_LOCAL，ridge离线MAE62.954优于MLP79.777/ZERO91.697。两位全新Reviewer raw-first结论：NO-GO当前收益主张晋级，广义A-QN1 INCONCLUSIVE，仪器非活动归档；无确认/规模/投稿资格。保留因素交互和实际学习信号，未把标准算法或资源等待当失败。48确认单位未使用；CPU时间未耗尽，配置6/6，不新开方法。原始结果/失败/旧177账本保留，所有队列关闭、新门关闭、私有保存未推送。完整V6_REPORT与分析/审查/资源及恢复文件已更新。
+
+
+## Explicit completed V6 runtime publication authorization — 2026-12-05
+
+User now explicitly requests pushing the completed V6 runtime findings to GitHub. This supersedes default-private restrictions for private checkpoint 2ebe1bcb93540e9729028e8549e00437dec964fb and its publication annotations only. Publish on research/v6-runtime-publication; retain private originals and history. Large progress logs are losslessly represented as gzip, with hashes/restoration in publication/. No force push, visibility change, future-publication authorization or research execution/admission change. Actual remote head must be verified separately.

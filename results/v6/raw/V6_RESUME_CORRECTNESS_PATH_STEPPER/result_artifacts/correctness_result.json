@@ -1,0 +1,7730 @@
+{
+  "bytes_created": {
+    "command": 192,
+    "command_ack": 96,
+    "delivery_ack": 96,
+    "descriptor": 384,
+    "input": 2000,
+    "payload": 2000,
+    "progress": 64,
+    "report": 4528,
+    "result": 4000
+  },
+  "bytes_serialized": {
+    "command": 192,
+    "command_ack": 96,
+    "delivery_ack": 64,
+    "descriptor": 384,
+    "input": 2000,
+    "payload": 2000,
+    "progress": 64,
+    "report": 4528,
+    "result": 4000
+  },
+  "decisions": [
+    {
+      "applied_delay_ms": 5,
+      "apply_ms": 5,
+      "committed": true,
+      "committed_ms": 5,
+      "cpu_ns": 345418,
+      "initial_rounded_delay_ms": 4,
+      "invocation_id": 1,
+      "late_rounded_delay_ms": 1,
+      "late_validation_cpu_ns": 0,
+      "late_validation_ms": 4,
+      "late_validation_wall_ns": 67601,
+      "proposed_action": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "start_ms": 0,
+      "validated_action": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "wall_ns": 835613
+    },
+    {
+      "applied_delay_ms": 5,
+      "apply_ms": 15,
+      "committed": true,
+      "committed_ms": 15,
+      "cpu_ns": 0,
+      "initial_rounded_delay_ms": 4,
+      "invocation_id": 2,
+      "late_rounded_delay_ms": 1,
+      "late_validation_cpu_ns": 0,
+      "late_validation_ms": 14,
+      "late_validation_wall_ns": 59755,
+      "proposed_action": {
+        "assignments": [
+          {
+            "destination": 1,
+            "job_id": 0
+          }
+        ],
+        "uplink_job_id": null
+      },
+      "start_ms": 10,
+      "validated_action": {
+        "assignments": [
+          {
+            "destination": 1,
+            "job_id": 0
+          }
+        ],
+        "uplink_job_id": null
+      },
+      "wall_ns": 1707671
+    },
+    {
+      "applied_delay_ms": 5,
+      "apply_ms": 25,
+      "committed": true,
+      "committed_ms": 25,
+      "cpu_ns": 0,
+      "initial_rounded_delay_ms": 4,
+      "invocation_id": 3,
+      "late_rounded_delay_ms": 1,
+      "late_validation_cpu_ns": 0,
+      "late_validation_ms": 24,
+      "late_validation_wall_ns": 56903,
+      "proposed_action": {
+        "assignments": [
+          {
+            "destination": 0,
+            "job_id": 1
+          }
+        ],
+        "uplink_job_id": 0
+      },
+      "start_ms": 20,
+      "validated_action": {
+        "assignments": [
+          {
+            "destination": 0,
+            "job_id": 1
+          }
+        ],
+        "uplink_job_id": 0
+      },
+      "wall_ns": 1418688
+    },
+    {
+      "applied_delay_ms": 5,
+      "apply_ms": 35,
+      "committed": true,
+      "committed_ms": 35,
+      "cpu_ns": 0,
+      "initial_rounded_delay_ms": 4,
+      "invocation_id": 4,
+      "late_rounded_delay_ms": 1,
+      "late_validation_cpu_ns": 0,
+      "late_validation_ms": 34,
+      "late_validation_wall_ns": 43991,
+      "proposed_action": {
+        "assignments": [
+          {
+            "destination": 2,
+            "job_id": 2
+          }
+        ],
+        "uplink_job_id": null
+      },
+      "start_ms": 30,
+      "validated_action": {
+        "assignments": [
+          {
+            "destination": 2,
+            "job_id": 2
+          }
+        ],
+        "uplink_job_id": null
+      },
+      "wall_ns": 1334695
+    },
+    {
+      "applied_delay_ms": 5,
+      "apply_ms": 45,
+      "committed": true,
+      "committed_ms": 45,
+      "cpu_ns": 343171,
+      "initial_rounded_delay_ms": 4,
+      "invocation_id": 5,
+      "late_rounded_delay_ms": 1,
+      "late_validation_cpu_ns": 0,
+      "late_validation_ms": 44,
+      "late_validation_wall_ns": 28990,
+      "proposed_action": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "start_ms": 40,
+      "validated_action": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "wall_ns": 1294837
+    },
+    {
+      "applied_delay_ms": 5,
+      "apply_ms": 55,
+      "committed": true,
+      "committed_ms": 55,
+      "cpu_ns": 630850,
+      "initial_rounded_delay_ms": 4,
+      "invocation_id": 6,
+      "late_rounded_delay_ms": 1,
+      "late_validation_cpu_ns": 0,
+      "late_validation_ms": 54,
+      "late_validation_wall_ns": 25681,
+      "proposed_action": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "start_ms": 50,
+      "validated_action": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "wall_ns": 967215
+    },
+    {
+      "applied_delay_ms": 5,
+      "apply_ms": 65,
+      "committed": true,
+      "committed_ms": 65,
+      "cpu_ns": 0,
+      "initial_rounded_delay_ms": 4,
+      "invocation_id": 7,
+      "late_rounded_delay_ms": 1,
+      "late_validation_cpu_ns": 0,
+      "late_validation_ms": 64,
+      "late_validation_wall_ns": 20936,
+      "proposed_action": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "start_ms": 60,
+      "validated_action": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "wall_ns": 806396
+    }
+  ],
+  "end_ms": 67,
+  "execution_contract": {
+    "action_contract": "full-batch autoregressive oldest-first; scripted full-schema replay supported",
+    "branch_replays": 0,
+    "committed_location_heads": 3,
+    "controller_invocations": 7,
+    "driver_phase": "STOPPED_AT_BOUNDARY",
+    "environment_reset_count": 1,
+    "environment_steps": 7,
+    "internal_physical_ticks": 67,
+    "kernel_internal_planning_transitions": 0,
+    "location_heads": 3,
+    "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+    "physical_commits": 7,
+    "physical_evaluation_count": 1,
+    "reset_count": 1,
+    "reward_contract": "all required released-live holding/N; trainer-only, excluded from policy input"
+  },
+  "fixed_reference_stage_budgets_ms": [
+    4,
+    1
+  ],
+  "holding_job_ms": 120,
+  "invariants": {
+    "conservation_checked_each_boundary": true,
+    "exact_fraction_arithmetic": true,
+    "holding_identity_checked": true,
+    "observation_allowlist": true
+  },
+  "mean_flow_ms": 40,
+  "pending_action": null,
+  "per_job": [
+    {
+      "actual_work_ms": 4,
+      "cpu_complete_ms": 42,
+      "cpu_consumed_ms": 4,
+      "cpu_start_ms": 29,
+      "destination": 1,
+      "edge_ready_ms": 29,
+      "first_payload_ms": 25,
+      "flow_ms": 46,
+      "job_id": 0,
+      "last_payload_end_ms": 26,
+      "local_ready_ms": null,
+      "payload_positive_slots": 1,
+      "release_ms": 0,
+      "state": "device_result",
+      "uploaded_bytes": 1000,
+      "usable_ms": 46,
+      "user": 0
+    },
+    {
+      "actual_work_ms": 5,
+      "cpu_complete_ms": 37,
+      "cpu_consumed_ms": 10,
+      "cpu_start_ms": 27,
+      "destination": 0,
+      "edge_ready_ms": null,
+      "first_payload_ms": null,
+      "flow_ms": 27,
+      "job_id": 1,
+      "last_payload_end_ms": null,
+      "local_ready_ms": 27,
+      "payload_positive_slots": 0,
+      "release_ms": 10,
+      "state": "device_result",
+      "uploaded_bytes": 0,
+      "usable_ms": 37,
+      "user": 1
+    },
+    {
+      "actual_work_ms": 6,
+      "cpu_complete_ms": 63,
+      "cpu_consumed_ms": 6,
+      "cpu_start_ms": 49,
+      "destination": 2,
+      "edge_ready_ms": 49,
+      "first_payload_ms": 45,
+      "flow_ms": 47,
+      "job_id": 2,
+      "last_payload_end_ms": 46,
+      "local_ready_ms": null,
+      "payload_positive_slots": 1,
+      "release_ms": 20,
+      "state": "device_result",
+      "uploaded_bytes": 1000,
+      "usable_ms": 67,
+      "user": 2
+    }
+  ],
+  "public_opportunities": 7,
+  "report_snapshots": [
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 0,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 1,
+      "snapshot_ms": 1,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.1,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 0,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 1,
+      "snapshot_ms": 1,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.1,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 0,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 1,
+      "snapshot_ms": 1,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.1,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 0,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 1,
+      "snapshot_ms": 1,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.1,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 0,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 1,
+      "snapshot_ms": 1,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.1,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 10,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 2,
+      "snapshot_ms": 11,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.2,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 10,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 2,
+      "snapshot_ms": 11,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.2,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 10,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 2,
+      "snapshot_ms": 11,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.2,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 10,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 2,
+      "snapshot_ms": 11,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.2,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 10,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 2,
+      "snapshot_ms": 11,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.2,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 20,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 3,
+      "snapshot_ms": 21,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.3,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 20,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 3,
+      "snapshot_ms": 21,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.3,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 20,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 3,
+      "snapshot_ms": 21,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.3,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 20,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 3,
+      "snapshot_ms": 21,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.3,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 20,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 3,
+      "snapshot_ms": 21,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.3,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 30,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 4,
+      "snapshot_ms": 31,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.4,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 30,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 4,
+      "snapshot_ms": 31,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.4,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 30,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 4,
+      "snapshot_ms": 31,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.4,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [
+        1
+      ],
+      "encoded_bytes": 144,
+      "generation_ms": 30,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 4,
+      "snapshot_ms": 38,
+      "started_job_ids": [
+        1
+      ],
+      "usage_cpu_ms": 10.4,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 40,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 5,
+      "snapshot_ms": 41,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.5,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 40,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 5,
+      "snapshot_ms": 41,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.5,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 40,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 5,
+      "snapshot_ms": 41,
+      "started_job_ids": [],
+      "usage_cpu_ms": 10.5,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 40,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 5,
+      "snapshot_ms": 41,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.5,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [
+        0
+      ],
+      "encoded_bytes": 144,
+      "generation_ms": 30,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 8,
+      "running_job_id": null,
+      "sequence": 4,
+      "snapshot_ms": 43,
+      "started_job_ids": [
+        0
+      ],
+      "usage_cpu_ms": 4.4,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 40,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 8,
+      "running_job_id": null,
+      "sequence": 5,
+      "snapshot_ms": 44,
+      "started_job_ids": [],
+      "usage_cpu_ms": 4.5,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 50,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 8,
+      "running_job_id": null,
+      "sequence": 6,
+      "snapshot_ms": 51,
+      "started_job_ids": [],
+      "usage_cpu_ms": 4.6,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 50,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 6,
+      "snapshot_ms": 51,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.6,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 50,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 6,
+      "snapshot_ms": 51,
+      "started_job_ids": [],
+      "usage_cpu_ms": 10.6,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 50,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 6,
+      "snapshot_ms": 51,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.6,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 60,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 8,
+      "running_job_id": null,
+      "sequence": 7,
+      "snapshot_ms": 61,
+      "started_job_ids": [],
+      "usage_cpu_ms": 4.7,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 60,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 7,
+      "snapshot_ms": 61,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.7,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 60,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 7,
+      "snapshot_ms": 61,
+      "started_job_ids": [],
+      "usage_cpu_ms": 10.7,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 60,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 7,
+      "snapshot_ms": 61,
+      "started_job_ids": [],
+      "usage_cpu_ms": 0.7,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [
+        2
+      ],
+      "encoded_bytes": 144,
+      "generation_ms": 50,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 7,
+      "running_job_id": null,
+      "sequence": 6,
+      "snapshot_ms": 64,
+      "started_job_ids": [
+        2
+      ],
+      "usage_cpu_ms": 6.6,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "generation_ms": 60,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 7,
+      "running_job_id": null,
+      "sequence": 7,
+      "snapshot_ms": 65,
+      "started_job_ids": [],
+      "usage_cpu_ms": 6.7,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    }
+  ],
+  "required_jobs": 3,
+  "resource_airtime_ms": {
+    "downlink": 2.256,
+    "forward": 2,
+    "reverse": 3.824,
+    "uplink": 5.248
+  },
+  "restricted_mean_lower_bound_ms": 40,
+  "skipped_public_opportunities": 0,
+  "status": "COMPLETE",
+  "timing_definition": "inherited V5 separately rounded snapshot/policy/schema and fresh-state validity; fixed4+1 is declared contract only",
+  "trace": [
+    {
+      "event": "release",
+      "job_id": 0,
+      "time_ms": 0
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 0,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 0,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 0,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 0,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 0,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 0
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 0
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 0
+    },
+    {
+      "airtime_ms": 0.128,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 0
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 0,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 1,
+      "snapshot_ms": 1,
+      "started_job_ids": [],
+      "time_ms": 1,
+      "usage_cpu_ms": 0.1,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 0,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 1,
+      "snapshot_ms": 1,
+      "started_job_ids": [],
+      "time_ms": 1,
+      "usage_cpu_ms": 0.1,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 0,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 1,
+      "snapshot_ms": 1,
+      "started_job_ids": [],
+      "time_ms": 1,
+      "usage_cpu_ms": 0.1,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 0,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 1,
+      "snapshot_ms": 1,
+      "started_job_ids": [],
+      "time_ms": 1,
+      "usage_cpu_ms": 0.1,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 0,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 1,
+      "snapshot_ms": 1,
+      "started_job_ids": [],
+      "time_ms": 1,
+      "usage_cpu_ms": 0.1,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 1,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 1,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 1,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 1,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 1,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 1
+    },
+    {
+      "airtime_ms": 0.256,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 1
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 1
+    },
+    {
+      "airtime_ms": 0.384,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 1
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 0,
+      "kind": "descriptor",
+      "message_id": 1,
+      "time_ms": 2
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 2,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 2,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 2,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 2,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 2,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 2
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 2
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 2
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 2
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 2,
+      "time_ms": 3
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 3,
+      "time_ms": 3
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 4,
+      "time_ms": 3
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 5,
+      "time_ms": 3
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 6,
+      "time_ms": 3
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 3,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 3,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 3,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 3,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 3,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 3
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 3
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 3
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 3
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 4,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 4,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 4,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 4,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 4,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 4
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 4
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 4
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 4
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 5,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 5,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 5,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 5,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 5,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 5
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 5
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 5
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 5
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 6,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 6,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 6,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 6,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 6,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 6
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 6
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 6
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 6
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 7,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 7,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 7,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 7,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 7,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 7
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 7
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 7
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 7
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 8,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 8,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 8,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 8,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 8,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 8
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 8
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 8
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 8
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 9,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 9,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 9,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 9,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 9,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 9
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 9
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 9
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 9
+    },
+    {
+      "event": "release",
+      "job_id": 1,
+      "time_ms": 10
+    },
+    {
+      "bucket_ms": 2.8,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 10,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 10,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 10,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 10,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 10,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 10
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 10
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 10
+    },
+    {
+      "airtime_ms": 0.128,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 10
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 10,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 2,
+      "snapshot_ms": 11,
+      "started_job_ids": [],
+      "time_ms": 11,
+      "usage_cpu_ms": 0.2,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 10,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 2,
+      "snapshot_ms": 11,
+      "started_job_ids": [],
+      "time_ms": 11,
+      "usage_cpu_ms": 0.2,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 10,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 2,
+      "snapshot_ms": 11,
+      "started_job_ids": [],
+      "time_ms": 11,
+      "usage_cpu_ms": 0.2,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 10,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 2,
+      "snapshot_ms": 11,
+      "started_job_ids": [],
+      "time_ms": 11,
+      "usage_cpu_ms": 0.2,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 10,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 2,
+      "snapshot_ms": 11,
+      "started_job_ids": [],
+      "time_ms": 11,
+      "usage_cpu_ms": 0.2,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "bucket_ms": 2.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 11,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 11,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 11,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 11,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 11,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 11
+    },
+    {
+      "airtime_ms": 0.256,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 11
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 11
+    },
+    {
+      "airtime_ms": 0.384,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 11
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 1,
+      "kind": "descriptor",
+      "message_id": 13,
+      "time_ms": 12
+    },
+    {
+      "bucket_ms": 2.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 12,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 12,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 12,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 12,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 12,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 12
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 12
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 12
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 12
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 14,
+      "time_ms": 13
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 15,
+      "time_ms": 13
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 16,
+      "time_ms": 13
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 17,
+      "time_ms": 13
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 18,
+      "time_ms": 13
+    },
+    {
+      "bucket_ms": 2.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 13,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 13,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 13,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 13,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 13,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 13
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 13
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 13
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 13
+    },
+    {
+      "bucket_ms": 2.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 14,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 14,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 14,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 14,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 14,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 14
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 14
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 14
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 14
+    },
+    {
+      "bucket_ms": 2.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 15,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 15,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 15,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 15,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 15,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 15
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 15
+    },
+    {
+      "airtime_ms": 0.064,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 15
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 15
+    },
+    {
+      "bucket_ms": 2.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 16,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 16,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 16,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 16,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 16,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 16
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 16
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 16
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 16
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 0,
+      "kind": "command",
+      "message_id": 25,
+      "time_ms": 17
+    },
+    {
+      "bucket_ms": 2.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 17,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 17,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 17,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 17,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 17,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 17
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 17
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 17
+    },
+    {
+      "airtime_ms": 0.032,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 17
+    },
+    {
+      "bucket_ms": 2.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 18,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 18,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 18,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 18,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 18,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 18
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 18
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 18
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 18
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 0,
+      "kind": "command_ack",
+      "message_id": 27,
+      "time_ms": 19
+    },
+    {
+      "bucket_ms": 2.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 19,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 19,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 19,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 19,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 19,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 19
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 19
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 19
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 19
+    },
+    {
+      "event": "release",
+      "job_id": 2,
+      "time_ms": 20
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 20,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 20,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 20,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 20,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 20,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 20
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 20
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 20
+    },
+    {
+      "airtime_ms": 0.128,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 20
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 20,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 3,
+      "snapshot_ms": 21,
+      "started_job_ids": [],
+      "time_ms": 21,
+      "usage_cpu_ms": 0.3,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 20,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 3,
+      "snapshot_ms": 21,
+      "started_job_ids": [],
+      "time_ms": 21,
+      "usage_cpu_ms": 0.3,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 20,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 3,
+      "snapshot_ms": 21,
+      "started_job_ids": [],
+      "time_ms": 21,
+      "usage_cpu_ms": 0.3,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 20,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 3,
+      "snapshot_ms": 21,
+      "started_job_ids": [],
+      "time_ms": 21,
+      "usage_cpu_ms": 0.3,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 20,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 3,
+      "snapshot_ms": 21,
+      "started_job_ids": [],
+      "time_ms": 21,
+      "usage_cpu_ms": 0.3,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 21,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 21,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 21,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 21,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 21,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 21
+    },
+    {
+      "airtime_ms": 0.256,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 21
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 21
+    },
+    {
+      "airtime_ms": 0.384,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 21
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 2,
+      "kind": "descriptor",
+      "message_id": 29,
+      "time_ms": 22
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 22,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 22,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 22,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 22,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 22,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 22
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 22
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 22
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 22
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 30,
+      "time_ms": 23
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 31,
+      "time_ms": 23
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 32,
+      "time_ms": 23
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 33,
+      "time_ms": 23
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 34,
+      "time_ms": 23
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 23,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 23,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 23,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 23,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 23,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 23
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 23
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 23
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 23
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 24,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 24,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 24,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 24,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 24,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 24
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 24
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 24
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 24
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 25,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 25,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 25,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 25,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 25,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 25
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 25
+    },
+    {
+      "airtime_ms": 0.064,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 25
+    },
+    {
+      "airtime_ms": 1,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 25
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 26,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 26,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 26,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 26,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 26,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 26
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 26
+    },
+    {
+      "airtime_ms": 0.032,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 26
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 26
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 1,
+      "kind": "command",
+      "message_id": 41,
+      "time_ms": 27
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 0,
+      "kind": "payload",
+      "message_id": 43,
+      "time_ms": 27
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 27,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 27,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 27,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "event": "cpu_start",
+      "job_id": 1,
+      "time_ms": 27,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 27,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 27,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 1,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 27
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 27
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 27
+    },
+    {
+      "airtime_ms": 0.032,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 27
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 0,
+      "kind": "progress",
+      "message_id": 46,
+      "time_ms": 28
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 28,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 28,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 28,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 28,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 28,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 28
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 28
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 28
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 28
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 0,
+      "kind": "input",
+      "message_id": 49,
+      "time_ms": 29
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 1,
+      "kind": "command_ack",
+      "message_id": 48,
+      "time_ms": 29
+    },
+    {
+      "event": "cpu_start",
+      "job_id": 0,
+      "time_ms": 29,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 1.9,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 29,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 29,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 29,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 29,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 29,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 29
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 29
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 29
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 29
+    },
+    {
+      "bucket_ms": 0.9,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 30,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 30,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 30,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 30,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 30,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 30
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 30
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 30
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 30
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 30,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 4,
+      "snapshot_ms": 31,
+      "started_job_ids": [],
+      "time_ms": 31,
+      "usage_cpu_ms": 0.4,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 30,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 4,
+      "snapshot_ms": 31,
+      "started_job_ids": [],
+      "time_ms": 31,
+      "usage_cpu_ms": 0.4,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 30,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 4,
+      "snapshot_ms": 31,
+      "started_job_ids": [],
+      "time_ms": 31,
+      "usage_cpu_ms": 0.4,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0.9,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 31,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 31,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 31,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 31,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 31,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 31
+    },
+    {
+      "airtime_ms": 0.128,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 31
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 31
+    },
+    {
+      "airtime_ms": 0.256,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 31
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 32,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 32,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 32,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 32,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 32,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 32
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 32
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 32
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 32
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 53,
+      "time_ms": 33
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 54,
+      "time_ms": 33
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 55,
+      "time_ms": 33
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 33,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 33,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 33,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 33,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 33,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 33
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 33
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 33
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 33
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 34,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 34,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 34,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 34,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 34,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 34
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 34
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 34
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 34
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 35,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 35,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 35,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 35,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 35,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 35
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 35
+    },
+    {
+      "airtime_ms": 0.064,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 35
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 35
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 36,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 36,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 36,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 36,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 36,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 36
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 36
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 36
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 36
+    },
+    {
+      "event": "usable",
+      "job_id": 1,
+      "time_ms": 37
+    },
+    {
+      "event": "cpu_complete",
+      "job_id": 1,
+      "time_ms": 37,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 2,
+      "kind": "command",
+      "message_id": 59,
+      "time_ms": 37
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 37,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 37,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 37,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 37,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 37,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 37
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 37
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 37
+    },
+    {
+      "airtime_ms": 0.064,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 37
+    },
+    {
+      "completed_job_ids": [
+        1
+      ],
+      "encoded_bytes": 144,
+      "event": "report_snapshot",
+      "generation_ms": 30,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 4,
+      "snapshot_ms": 38,
+      "started_job_ids": [
+        1
+      ],
+      "time_ms": 38,
+      "usage_cpu_ms": 10.4,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 38,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 38,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 38,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 38,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 38,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 38
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 38
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 38
+    },
+    {
+      "airtime_ms": 0.144,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 38
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 1,
+      "kind": "delivery_ack",
+      "message_id": 61,
+      "time_ms": 39
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 2,
+      "kind": "command_ack",
+      "message_id": 62,
+      "time_ms": 39
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 39,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.8,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 39,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 39,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 39,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 39,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 39
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 39
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 39
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 39
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 63,
+      "time_ms": 40
+    },
+    {
+      "bucket_ms": 2,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 40,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 40,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 40,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 40,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 40,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 40
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 40
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 40
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 40
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 40,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 5,
+      "snapshot_ms": 41,
+      "started_job_ids": [],
+      "time_ms": 41,
+      "usage_cpu_ms": 0.5,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 40,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 5,
+      "snapshot_ms": 41,
+      "started_job_ids": [],
+      "time_ms": 41,
+      "usage_cpu_ms": 0.5,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 40,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 5,
+      "snapshot_ms": 41,
+      "started_job_ids": [],
+      "time_ms": 41,
+      "usage_cpu_ms": 10.5,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 40,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 5,
+      "snapshot_ms": 41,
+      "started_job_ids": [],
+      "time_ms": 41,
+      "usage_cpu_ms": 0.5,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "bucket_ms": 1.9,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 41,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 41,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 41,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 41,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 41,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 41
+    },
+    {
+      "airtime_ms": 0.128,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 41
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 41
+    },
+    {
+      "airtime_ms": 0.384,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 41
+    },
+    {
+      "event": "cpu_complete",
+      "job_id": 0,
+      "time_ms": 42,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 1.8,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 42,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 42,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 42,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 42,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 42,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 42
+    },
+    {
+      "airtime_ms": 1,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 42
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 42
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 42
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [
+        0
+      ],
+      "encoded_bytes": 144,
+      "event": "report_snapshot",
+      "generation_ms": 30,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 8,
+      "running_job_id": null,
+      "sequence": 4,
+      "snapshot_ms": 43,
+      "started_job_ids": [
+        0
+      ],
+      "time_ms": 43,
+      "usage_cpu_ms": 4.4,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 67,
+      "time_ms": 43
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 68,
+      "time_ms": 43
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 69,
+      "time_ms": 43
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 70,
+      "time_ms": 43
+    },
+    {
+      "bucket_ms": 1.7,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 43,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 43,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 43,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 43,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 43,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 43
+    },
+    {
+      "airtime_ms": 0.144,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 43
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 43
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 43
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 40,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 8,
+      "running_job_id": null,
+      "sequence": 5,
+      "snapshot_ms": 44,
+      "started_job_ids": [],
+      "time_ms": 44,
+      "usage_cpu_ms": 4.5,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 0,
+      "kind": "result",
+      "message_id": 71,
+      "time_ms": 44
+    },
+    {
+      "bucket_ms": 1.7,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 44,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 44,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 44,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 44,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 44,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 44
+    },
+    {
+      "airtime_ms": 0.128,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 44
+    },
+    {
+      "airtime_ms": 1,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 44
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 44
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 76,
+      "time_ms": 45
+    },
+    {
+      "bucket_ms": 1.7,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 45,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 45,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 45,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 45,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 45,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 45
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 45
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 45
+    },
+    {
+      "airtime_ms": 1,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 45
+    },
+    {
+      "event": "usable",
+      "job_id": 0,
+      "time_ms": 46
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 0,
+      "kind": "result",
+      "message_id": 80,
+      "time_ms": 46
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 78,
+      "time_ms": 46
+    },
+    {
+      "bucket_ms": 1.7,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 46,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 46,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 46,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 46,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 46,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 46
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 46
+    },
+    {
+      "airtime_ms": 0.032,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 46
+    },
+    {
+      "airtime_ms": 0.032,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 46
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 2,
+      "kind": "payload",
+      "message_id": 84,
+      "time_ms": 47
+    },
+    {
+      "bucket_ms": 1.7,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 47,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 47,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 47,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 47,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 47,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 1,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 47
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 47
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 47
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 47
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 0,
+      "kind": "delivery_ack",
+      "message_id": 86,
+      "time_ms": 48
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 2,
+      "kind": "progress",
+      "message_id": 87,
+      "time_ms": 48
+    },
+    {
+      "bucket_ms": 1.7,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 48,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 48,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 48,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 48,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 48,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 48
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 48
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 48
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 48
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 2,
+      "kind": "input",
+      "message_id": 90,
+      "time_ms": 49
+    },
+    {
+      "bucket_ms": 1.7,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 49,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "event": "cpu_start",
+      "job_id": 2,
+      "time_ms": 49,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 49,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 49,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 49,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 49,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 49
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 49
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 49
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 49
+    },
+    {
+      "bucket_ms": 1.6,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 50,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 1.9,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 50,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 50,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 50,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 50,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 50
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 50
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 50
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 50
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 50,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 8,
+      "running_job_id": null,
+      "sequence": 6,
+      "snapshot_ms": 51,
+      "started_job_ids": [],
+      "time_ms": 51,
+      "usage_cpu_ms": 4.6,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 50,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 6,
+      "snapshot_ms": 51,
+      "started_job_ids": [],
+      "time_ms": 51,
+      "usage_cpu_ms": 0.6,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 50,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 6,
+      "snapshot_ms": 51,
+      "started_job_ids": [],
+      "time_ms": 51,
+      "usage_cpu_ms": 10.6,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 50,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 6,
+      "snapshot_ms": 51,
+      "started_job_ids": [],
+      "time_ms": 51,
+      "usage_cpu_ms": 0.6,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "bucket_ms": 1.6,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 51,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 0.9,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 51,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 51,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 51,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 51,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 51
+    },
+    {
+      "airtime_ms": 0.128,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 51
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 51
+    },
+    {
+      "airtime_ms": 0.384,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 51
+    },
+    {
+      "bucket_ms": 1.6,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 52,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0.9,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 52,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 52,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 52,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 52,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 52
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 52
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 52
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 52
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 93,
+      "time_ms": 53
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 94,
+      "time_ms": 53
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 95,
+      "time_ms": 53
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 96,
+      "time_ms": 53
+    },
+    {
+      "bucket_ms": 1.6,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 53,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 53,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 53,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 53,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 53,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 53
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 53
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 53
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 53
+    },
+    {
+      "bucket_ms": 1.6,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 54,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 54,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 54,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 54,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 54,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 54
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 54
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 54
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 54
+    },
+    {
+      "bucket_ms": 1.6,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 55,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 55,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 55,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 55,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 55,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 55
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 55
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 55
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 55
+    },
+    {
+      "bucket_ms": 1.6,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 56,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 56,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 56,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 56,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 56,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 56
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 56
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 56
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 56
+    },
+    {
+      "bucket_ms": 1.6,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 57,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 57,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 57,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 57,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 57,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 57
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 57
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 57
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 57
+    },
+    {
+      "bucket_ms": 1.6,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 58,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 58,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 58,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 58,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 58,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 58
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 58
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 58
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 58
+    },
+    {
+      "bucket_ms": 1.6,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 59,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 0,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 59,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 59,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 59,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 59,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 59
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 59
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 59
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 59
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 60,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 3,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 60,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 60,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 60,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 60,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 60
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 60
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 60
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 60
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 3,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 60,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 8,
+      "running_job_id": null,
+      "sequence": 7,
+      "snapshot_ms": 61,
+      "started_job_ids": [],
+      "time_ms": 61,
+      "usage_cpu_ms": 4.7,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 60,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 7,
+      "snapshot_ms": 61,
+      "started_job_ids": [],
+      "time_ms": 61,
+      "usage_cpu_ms": 0.7,
+      "waiting_job_ids": [],
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 60,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 7,
+      "snapshot_ms": 61,
+      "started_job_ids": [],
+      "time_ms": 61,
+      "usage_cpu_ms": 10.7,
+      "waiting_job_ids": [],
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 60,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "running_job_id": null,
+      "sequence": 7,
+      "snapshot_ms": 61,
+      "started_job_ids": [],
+      "time_ms": 61,
+      "usage_cpu_ms": 0.7,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "local"
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 61,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 2,
+      "consumed_ms": 1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 61,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 61,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 61,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 61,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 61
+    },
+    {
+      "airtime_ms": 0.128,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 61
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 61
+    },
+    {
+      "airtime_ms": 0.384,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 61
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 62,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 1.9,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "app",
+      "time_ms": 62,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 62,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 62,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 62,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 62
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 62
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 62
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 62
+    },
+    {
+      "event": "cpu_complete",
+      "job_id": 2,
+      "time_ms": 63,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 101,
+      "time_ms": 63
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 102,
+      "time_ms": 63
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 103,
+      "time_ms": 63
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 104,
+      "time_ms": 63
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 63,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 1.8,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 63,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 63,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 63,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 63,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 63
+    },
+    {
+      "airtime_ms": 1,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 63
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 63
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 63
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [
+        2
+      ],
+      "encoded_bytes": 144,
+      "event": "report_snapshot",
+      "generation_ms": 50,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 7,
+      "running_job_id": null,
+      "sequence": 6,
+      "snapshot_ms": 64,
+      "started_job_ids": [
+        2
+      ],
+      "time_ms": 64,
+      "usage_cpu_ms": 6.6,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 64,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 1.7,
+      "consumed_ms": 0.1,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": "report",
+      "time_ms": 64,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 64,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 64,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 64,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 64
+    },
+    {
+      "airtime_ms": 0.144,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 64
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 64
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 64
+    },
+    {
+      "P_ms": 20,
+      "Q_ms": 4,
+      "completed_job_ids": [],
+      "encoded_bytes": 128,
+      "event": "report_snapshot",
+      "generation_ms": 60,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 7,
+      "running_job_id": null,
+      "sequence": 7,
+      "snapshot_ms": 65,
+      "started_job_ids": [],
+      "time_ms": 65,
+      "usage_cpu_ms": 6.7,
+      "waiting_job_ids": [],
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 2,
+      "kind": "result",
+      "message_id": 109,
+      "time_ms": 65
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 65,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 1.7,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 65,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 65,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 65,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 65,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 65
+    },
+    {
+      "airtime_ms": 0.128,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 65
+    },
+    {
+      "airtime_ms": 1,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 65
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 65
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 110,
+      "time_ms": 66
+    },
+    {
+      "bucket_ms": 2.9,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 66,
+      "worker": [
+        "edge",
+        1
+      ]
+    },
+    {
+      "bucket_ms": 1.7,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 66,
+      "worker": [
+        "edge",
+        2
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 66,
+      "worker": [
+        "local",
+        0
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 66,
+      "worker": [
+        "local",
+        1
+      ]
+    },
+    {
+      "bucket_ms": null,
+      "consumed_ms": 0,
+      "event": "cpu_slot",
+      "host": 1,
+      "record": null,
+      "time_ms": 66,
+      "worker": [
+        "local",
+        2
+      ]
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "forward",
+      "time_ms": 66
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "reverse",
+      "time_ms": 66
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "downlink",
+      "time_ms": 66
+    },
+    {
+      "airtime_ms": 0,
+      "event": "network_slot",
+      "resource": "uplink",
+      "time_ms": 66
+    },
+    {
+      "event": "usable",
+      "job_id": 2,
+      "time_ms": 67
+    },
+    {
+      "event": "message_delivered",
+      "job_id": 2,
+      "kind": "result",
+      "message_id": 114,
+      "time_ms": 67
+    },
+    {
+      "event": "message_delivered",
+      "job_id": null,
+      "kind": "report",
+      "message_id": 112,
+      "time_ms": 67
+    }
+  ],
+  "unfinished_job_ids": [],
+  "unfinished_jobs": [],
+  "v6_law_sha256": "e049514bbcf463181c202a43624d53272cbb503a080300c0ed13d405c37b5985",
+  "workers": [
+    {
+      "app_occupied_slots": 13,
+      "app_positive_cpu_slots": 5,
+      "app_quantization_waste_ms": 0.9,
+      "completed_period_cpu_ms": [
+        0.2,
+        3,
+        1.4
+      ],
+      "job_cpu_ms": 4,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 8,
+      "quantization_waste_ms": 7.2,
+      "report_cpu_ms": 0.7,
+      "report_occupied_slots": 7,
+      "report_positive_cpu_slots": 7,
+      "report_quantization_waste_ms": 6.3,
+      "reset_discarded_cpu_ms": 4.4,
+      "usage_cpu_ms": 4.7,
+      "worker_id": 1,
+      "worker_kind": "edge"
+    },
+    {
+      "app_occupied_slots": 14,
+      "app_positive_cpu_slots": 7,
+      "app_quantization_waste_ms": 0.9,
+      "completed_period_cpu_ms": [
+        0.2,
+        0.2,
+        4
+      ],
+      "job_cpu_ms": 6,
+      "own_throttle_count": 1,
+      "own_throttle_ms": 7,
+      "quantization_waste_ms": 7.2,
+      "report_cpu_ms": 0.7,
+      "report_occupied_slots": 7,
+      "report_positive_cpu_slots": 7,
+      "report_quantization_waste_ms": 6.3,
+      "reset_discarded_cpu_ms": 7.6,
+      "usage_cpu_ms": 6.7,
+      "worker_id": 2,
+      "worker_kind": "edge"
+    },
+    {
+      "app_occupied_slots": 0,
+      "app_positive_cpu_slots": 0,
+      "app_quantization_waste_ms": 0,
+      "completed_period_cpu_ms": [],
+      "job_cpu_ms": 0,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "quantization_waste_ms": 6.3,
+      "report_cpu_ms": 0.7,
+      "report_occupied_slots": 7,
+      "report_positive_cpu_slots": 7,
+      "report_quantization_waste_ms": 6.3,
+      "reset_discarded_cpu_ms": 0,
+      "usage_cpu_ms": 0.7,
+      "worker_id": 0,
+      "worker_kind": "local"
+    },
+    {
+      "app_occupied_slots": 10,
+      "app_positive_cpu_slots": 10,
+      "app_quantization_waste_ms": 0,
+      "completed_period_cpu_ms": [],
+      "job_cpu_ms": 10,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "quantization_waste_ms": 6.3,
+      "report_cpu_ms": 0.7,
+      "report_occupied_slots": 7,
+      "report_positive_cpu_slots": 7,
+      "report_quantization_waste_ms": 6.3,
+      "reset_discarded_cpu_ms": 0,
+      "usage_cpu_ms": 10.7,
+      "worker_id": 1,
+      "worker_kind": "local"
+    },
+    {
+      "app_occupied_slots": 0,
+      "app_positive_cpu_slots": 0,
+      "app_quantization_waste_ms": 0,
+      "completed_period_cpu_ms": [],
+      "job_cpu_ms": 0,
+      "own_throttle_count": 0,
+      "own_throttle_ms": 0,
+      "quantization_waste_ms": 6.3,
+      "report_cpu_ms": 0.7,
+      "report_occupied_slots": 7,
+      "report_positive_cpu_slots": 7,
+      "report_quantization_waste_ms": 6.3,
+      "reset_discarded_cpu_ms": 0,
+      "usage_cpu_ms": 0.7,
+      "worker_id": 2,
+      "worker_kind": "local"
+    }
+  ]
+}

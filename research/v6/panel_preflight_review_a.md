@@ -1,0 +1,112 @@
+# V6 panel preflight — independent Reviewer A
+
+**PASS exact60ordinary configs against source99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0. Five supervised templates remain NOT LAUNCHABLE until actual data hashes and fresh exact review.** The110ordinary/9start/6logical-config prospective allocation is consistent and preserves confirmation reserves. This is no performance, learned-success, GO-CONFIRM or scale claim.
+
+## Independence and source check
+
+Rechecked actual entry, feature/policy/hybrid, environment/workload, supervised/PPO, runner/accounting source hashes: unchanged from independent source review. Recomputed the41-file source+lock canonical hash directly from actual files without opening sealed-condition material. Read the60ordinary+5template configs and public dev/train/accuracy manifests before Designer analysis; then read the Director-confirmed final work/v6/post_probe_design.md, SHA256 **d2415000a0a5e310d517e43a0ac0a54a3f8feca2a593a50c1d695281b67bf084**. Its110-call amendment is prospective before development outcomes and supersedes earlier allocation sketches. Three later PPO-full files appearing during review are excluded from this panel approval and require their own review.
+
+Only standard-library JSON, byte hashes and arithmetic were used. No project import/execution/test, simulation/replay, package/server operation, development/raw result read, source/config/raw/state/budget/registry edit, peer review or confirmation payload access occurred. Only this assigned new report is written. Shared-filesystem independence is procedural, not OS isolation; provider/editor CPU is unmetered.
+
+## Exact60ordinary matrix check
+
+Verified exactly32 ACTUAL_WALL controls (ALL_LOCAL/AVG_EFT/CPU_ONLY/SEPARATE × A-D × both dev streams),16 FIXED_5MS controls (AVG_EFT/SEPARATE × A-D × both streams),12dataset episodes (8TRAIN+4accuracyval), each normal_units1. All60 have unique run IDs, reviewed source/interpreter/entry, GPU0, exploration class, proposed single-process attestation and held launch metadata. Exact common bounds are120CPU/180wall seconds,2048MiB memory/128MiB file,6000public steps,60000ms physical cap, record_trace=false, zero training episodes/checkpoints, inputs{}. Rechecked contract/parent seed manifest and every present proposal/data-manifest byte hash.
+
+All seeds/episode IDs/splits/regimes match the public manifests. TRAIN, accuracy and dev seeds are disjoint. Every rival in a matched cell gets the same public development seed. Stateless seed/tag generation preserves exogenous workload components across policies/regimes rather than depending on policy order. The aggregate canonical SHA of map filename->{byte_sha256,canonical_sha256} is **15f357a68a67096602719d7ac94091f99502c225a00af48158e08aa125c29f49**; all exact60 pairs are listed below. Canonical approval excludes only label, as the runner.
+
+## Causal information and policy fairness check
+
+All actors share delivered public features/history, oldest-first full batch, legal masks, virtual reservations and common mature radio/idle rule. New grants await paid command/ACK before upload eligibility. Labels/rewards, seeds and latent work/phase/radio truth never enter deployment inputs. ALL_LOCAL remains fully paid. CPU_ONLY omits radio from its mean CPU/queue location score while physical network/common radio remain active; AVG_EFT already uses CPU/queue as well as radio. Thus these controls are not symmetric network-only and CPU-only algorithm treatments. SEPARATE's temporal prior approximation is no exact latent calendar or optimality guarantee.
+
+ACTUAL_WALL comparisons include endogenous measured decision costs and altered trajectories. Fixed4+1ms compares structural AVG_EFT/SEPARATE only, separately charged; it is no measured implementation speed, learned-policy structural panel or broad Linux causal claim. Per-stream I=J(D)-J(C)-J(B)+J(A) and paired gaps must preserve this distinction. Actual-minus-fixed is a total clock-contract effect, because observed delay is a feature and can change actions; it is not simply additive inference overhead. Keep streams and initialization variability separate; jobs/regimes do not create independent replicas.
+
+## Dataset and supervised-template check
+
+The12data calls preserve the frozen0.5 uniform/EFT behavior, legal chosen routes, fixed5 clock and public seeds. Source labels only physically committed chosen-route decisions using that job's usable timestamp. Rejected proposals are excluded, censored targets null and unchosen counterfactuals absent; ZERO_FIT is the saved precommit public scalar EFT. Full microtick trace omission retains decisions/jobs/workers/reports/progress/counters and changes no physics. Censored lower bounds cannot be ranked as complete means or omitted.
+
+Assemble only eight TRAIN datasets in A1,A2,B1,B2,C1,C2,D1,D2 order, preserving row order/censoring and full source/config/dataset provenance. Record actual administrative CPU. Accuracy/dev records must not enter fitting or normalization. EWMA uses declared concatenation of separate episode histories, not a continuous deployment chronology. Fixed5 collection versus actual-time downstream and behavior-selected labels induce acknowledged distribution/contention gaps; offline accuracy is no counterfactual/system guarantee.
+
+All5templates correctly use lowercase mlp/mean/ewma/ridge and INIT_1 seed. MLP probe has top-level limits4Adam updates/256TRAIN rows; final MLP keeps fixed32/16 architecture,20epochs/last epoch. Statistical fits use actual fixed mean/EWMA/ridge operations, not20neural epochs despite generic purpose wording. Both MLP calls have training_configuration={model:"mlp"}, logical hashdf1104714da65e0b47b22e7fbbaee9aa049d2057ab24b3de4b901d3f1ddaacf4:2starts/1configuration. Mean/EWMA/ridge/MLP consume4logical configurations; distinct PPOprobe/full horizons consume2more.
+
+**Do not approve template hashes for launch.** All5 deliberately contain pending dataset/assembly hashes and template_only=true. After actual TRAIN assembly, inspect split/count/coverage/provenance, fill immutable bytes and independently recheck exact fit configs. Probe artifacts are evidence-only; offline/downstream uses final model hashes. No missing offline/downstream/PPO-full config becomes authorized by an API sketch.
+
+## Prospective110ordinary budget and scope check
+
+6correctness+1profile+32operational+16structural+12data+20offline+8MLP downstream+3statistical downstream+12PPO downstream=**110**. Add48confirmation+2contingency=160. Prior6andprofile1 are included, not fresh duplicate allocations. Every failure/retry counts; beyond2ordinary contingencies requires a prospective reduction of unrun cells or INCONCLUSIVE, never reserve borrowing/deleted failures.
+
+Five offline scorers each receive all4held-out accuracy episodes. MLP has1training initialization over2dev streams (8cells), so no initialization-variance claim. Statistical downstream is D/DEV_1 only (3cells), so no four-regime/cross-stream dominance or interaction. PPO has3initializations × A-D × DEV_1 (12cells); its initialization spread cannot be pooled with MLP's environment-stream spread. Report actual unequal experience/CPU budgets. Reuse exact matched operational baselines; retain ALL_LOCAL/strong causal controls.
+
+9starts=MLPprobe+MLPfull+3statistics+PPOprobe+3PPOfull, leaving9of18, at least5protected. Logical configurations are exactly6; no spare algorithm/schedule revision slot. Full PPO H must be selected once from resource telemetry before dev outcomes, then separately frozen/reviewed; do not train64 and extend80, select checkpoints on test outcomes, or treat evidence-only probe as resumable final training. Aggregate full caps<=240000 each yield3×240000+12000probe<=732000, protecting>=268000 interactions. Per-episode caps alone are insufficient. This panel approves no full-training schedule yet.
+
+Whole-phase child-cap arithmetic34500s is correct: ordinary11520+supervised1080+PPO21900, before child rounding/actual parent administration. Capacity is not measured use or promise of completion. Each serialized runner admission retains7204temporary parent CPU, later released to measured parent+bounded tail; configured30s is not another charge or zero-cost assumption. Fresh active/failure reconciliation, cached usage, Linux lock/affinity/limits/memory/disk and original deadline remain gates for every call. Protect21600CPU s/48ordinary/5starts/250000training interactions; legacy177, V6 start2026-12-04T12:53:05Z/deadline2026-12-07T12:53:05Z and24CPUh/160/6/18/1m/GPU0 do not reset. Confirmation/publication remain closed.
+
+## Current-stage decision
+
+Covered claim: exact60normal configs and prospective110allocation match source, public seeds, fairness and budgets. Remaining space: actual costs/completion/effects, dataset quality, fitting and training are not validated here. Technical defect: no blocking defect; narrower clock/statistical/initialization interpretations are required. Resolving evidence: independent source/config/manifests pass. Cheapest next validation: Director may release these60exact normal hashes through fresh runner gates, then inspect/assemble TRAIN bytes and obtain input-dependent fit approvals. **PASS60; TEMPLATE-ONLY5; no other launch or GO-CONFIRM/SCALE.** Novelty/theorem proof is not required to train admitted standard baselines.
+
+## Exact60normal approval hash map
+
+All filenames are under configs/v6/runtime_pending/, source99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0. Mutation requires exact recheck.
+
+|Filename|Byte SHA256|Canonical approval SHA256|
+|---|---|---|
+|V6_ACCURACY_A_1_DATA.json|0eee9c21b7ff5ea8af4f03e3b57268d0b9cff92d4fee1a70726a14a3def342b7|0ae3689af8dff2f1c6c797ab96994cd0bf53191cac9a2e5df5b0b6857859fdd5|
+|V6_ACCURACY_B_1_DATA.json|8ff9f4b8c6e2fcfd73b0775adc7b0d61552941c41d6e5051c08fb9429b7def32|741af84442a1bfada3e4f5fb4bddd9ba133d8804209f202d7048db16de19afd4|
+|V6_ACCURACY_C_1_DATA.json|c9200381a0c8c9844f738bdb6e2d0bc74de88b35ecfd9f5548a023333ff65274|61bb10149e15793f6f8f26631de2feab1c1e960b505c88f6aa6335703e5206f9|
+|V6_ACCURACY_D_1_DATA.json|2a2c721925292310e1456ec06ed018f1c75128acd9840dfb2be8cc02bccc0241|b499d2f36d99bc3ee7c8f9a9ef81840445da2838869d18c96b608e38014e479e|
+|V6_OPERATIONAL_V6_DEV_1_A_ALL_LOCAL.json|0924657267e36221997edebb1c65be6e74ece61641483f1e6ab27bee020a80f3|03aa9dff7792e5889290a2e8909cb5b04aeafbee39896a32624ebc9e9be5a6cf|
+|V6_OPERATIONAL_V6_DEV_1_A_AVG_EFT.json|a5f809ce031807cf04f9a2181793ce4356196e7964ac00b7da257dc11b78d233|90f24c6148d768ef86da7298aa774e39e8f6c4aff587e66a63091070970e9a53|
+|V6_OPERATIONAL_V6_DEV_1_A_CPU_ONLY.json|16128b1584f4fa82805baecccff0491b29e8a6adabc26d05ed7a34d37ae2d7c9|d7174eac03ad599a08bcd2e5549334a9d4d523c9f820659e660388353bc73f0d|
+|V6_OPERATIONAL_V6_DEV_1_A_SEPARATE.json|32352808b4fb94f7ccd9adad5169ae505e53a8de80b34211e8d3c19c5f4d36ad|2167f738ed68cc81b8b75fa4c3157d7afe4fa4aaa71603594272c05beee8a83c|
+|V6_OPERATIONAL_V6_DEV_1_B_ALL_LOCAL.json|4792c10d7c633e0bf2164280a2484f17a45c7293430167850deebb6c0e02c247|e738f2f202b0a7838ad8f93053d0bb415f220194ab945c7b1af367d244348dac|
+|V6_OPERATIONAL_V6_DEV_1_B_AVG_EFT.json|37645b903c58d049f0f882765b3889a9e0db20584d70a8da183225086381da18|c75ee86fc9c7ec3dd6954ba95b244e89789788a253202acead4e180e88490b25|
+|V6_OPERATIONAL_V6_DEV_1_B_CPU_ONLY.json|f3c74981472ae6a3a94cb41b6a49688641b50927fa993015c9daa031150e88ef|2b17895423f968db00caa50900afa4196570f3233db479b6a46f45253b6b8124|
+|V6_OPERATIONAL_V6_DEV_1_B_SEPARATE.json|c5625c47b597722b2de74dd2c89200edc021c9ad8795680ffc05d3a920c56d3e|58717fa594063fb13738406c30c905085fb31a9277bc6991180b34925f6580f9|
+|V6_OPERATIONAL_V6_DEV_1_C_ALL_LOCAL.json|18d83665a971540bb7b7490a5a523297a01d1cf4b520cf410d992f0210813ec9|8da932f48356f3af3bb2e75ff73ac78b5d3773e8964a322cce3e45702851a6ce|
+|V6_OPERATIONAL_V6_DEV_1_C_AVG_EFT.json|3ac5f5f50750c6f6c32dec41065baca2b525fa6e2db532c1291a101bc217eff8|8460dd27a3e2c0b4a76c7f26692e581ddb6bcf79e1b98b6817e0383d6c88977f|
+|V6_OPERATIONAL_V6_DEV_1_C_CPU_ONLY.json|bbf3d6c6835d453d75a6d44897cad8ce85b3140dd07b6a1770a7b4682d662632|5a0870e28997be3be544ffa169f6b76a5f719164c8d8c8307e05d7657c94558a|
+|V6_OPERATIONAL_V6_DEV_1_C_SEPARATE.json|66bcbffc9e5ca0b835e43b98730f20869b3bfc047a3ed0abdf1e35ccb6b0a6a2|53b937a012dc805e77615de15ed3f6f7d0ad0c9a975a467e140aa536efe9fcaa|
+|V6_OPERATIONAL_V6_DEV_1_D_ALL_LOCAL.json|750172ba4bab144f162bb5411e6d2ff541e1f8158a1199f29150a499620f138e|54896350d6b27d8d9dd99210efd7ca7364160720e182bed467ed4697ef03f2d3|
+|V6_OPERATIONAL_V6_DEV_1_D_AVG_EFT.json|98c0a84b4ec9092bd60deda80851ed5c16102c0e3a74720d3e04b548793e288c|8cffa4aa1a578d567395f3abed21dd7581f3eedd16c25ee465b9d8eacb974795|
+|V6_OPERATIONAL_V6_DEV_1_D_CPU_ONLY.json|2b5ded76f4d5ff9f2a86dcab136e5a4ad0ae603d7aaa4b1288757b79703703a0|303e3951ec0c2fff2c621365fcdb5f0706c5fec6b8f85e0068f9bdbc1b283371|
+|V6_OPERATIONAL_V6_DEV_1_D_SEPARATE.json|6fbb00b213332e694d7f9f76552fea17247431b2b52b3ec7a0dfcb6a03fa63f4|e758f79951b63757468d797753e2e7e9cc624f16a779a2a33393f8ba80d9886b|
+|V6_OPERATIONAL_V6_DEV_2_A_ALL_LOCAL.json|832a768a90c79d6eedd4fd33765910e0422b90c49a8209d5e0e177b7ee573a77|5b8bbe601998808c0fa73df61ed1200dad2f69f9e88dba6703d247fc89f847bb|
+|V6_OPERATIONAL_V6_DEV_2_A_AVG_EFT.json|fbd84c89d1fff5d1f640865a43a1cd4fd5f316ebf18caa022dd097b825cbcdde|50cdce66c516d9f6f8c33d6714708c4dc04c84aaf1a225093a82a8205438b11b|
+|V6_OPERATIONAL_V6_DEV_2_A_CPU_ONLY.json|0225236c4edeb64b20b2062a00aa6ee95fa3b69a8e5197e9fc7ea88fecccedbe|e8eab17fc3c32672d79a320f192b7f7ec24ef60c275f1356ee008df15d7d1e40|
+|V6_OPERATIONAL_V6_DEV_2_A_SEPARATE.json|b74684f3dde944635d056db39b7997921b38a78f70be6e1e7e6478b41167b836|f7165384dd386f138c84899116c68cc5e8b3369b7bb24aaa0c13a765b3ddaaa1|
+|V6_OPERATIONAL_V6_DEV_2_B_ALL_LOCAL.json|b4c55d5002faba84ed34b1c1c1a034bda62069b0c56b29dff2f1a1cf85b8ea29|1de6d0de8a637907e24b710ccd6ee41a1afc3c9bb2d526ac8d1d39132157f88a|
+|V6_OPERATIONAL_V6_DEV_2_B_AVG_EFT.json|2eef278d8e831f595fa60af72357bf2881795291513965e7da8b74a81149d087|59b0d093857c43cb1f51bc43c041601169eb0ce827436c1c9d5008da22516e06|
+|V6_OPERATIONAL_V6_DEV_2_B_CPU_ONLY.json|ee8dbd2a3c041a554d4bd9aa79c68998b5dc2834d406701810600e11329d669d|3c55cdd8b74aa3bcf07c783f2d4b733a0a7cd4d4e00dc8be631cfe4c234dab91|
+|V6_OPERATIONAL_V6_DEV_2_B_SEPARATE.json|96017f2d563ddbe3fd08d01aad7ebe014f13b30bda88e27aa502218b6d61e973|1d20b203a4eae65d14b72d75999b45b8bf96d08761e9463c99c07ec3ae90bf3d|
+|V6_OPERATIONAL_V6_DEV_2_C_ALL_LOCAL.json|186688bc17b2d890d6259c1c62c8264d0a6037aedb12de523bf935d8e40879d0|f75a516a5a024351d20bf574b077c07c30d870d99eec4473a75a3b95f11574ba|
+|V6_OPERATIONAL_V6_DEV_2_C_AVG_EFT.json|9bd7c6cb57f56fb77749af2bf36c07e99a7fa3a33ed11afa4c27e604f537c8a9|7b85042d4dde4475ea82b389345e3511811d732c6212b286f9a0d3dd9a97494c|
+|V6_OPERATIONAL_V6_DEV_2_C_CPU_ONLY.json|bdf6256a3f4f3720aa6a1ec93ccb146d11bec2010c0e30666403c28fdbcb0fb5|dc7344e7354c38047ce9daf9c1eb3e24eeb6021539778d8693f18b981e794c95|
+|V6_OPERATIONAL_V6_DEV_2_C_SEPARATE.json|9535ff8bb382e6b660406b6220a8da9008bfe468bdffcff3db6de52dcb32da5b|54a842ef2b28fc0018e000015b2d699d8671ab56c376123c4d5a896daf4f7e08|
+|V6_OPERATIONAL_V6_DEV_2_D_ALL_LOCAL.json|99a562dafb5ecf0ebfebceefad4f55716d77561bbf607cc8aba8d12aa44e7ed5|ec32b49d3b3148b9dc95d388dd48c553bf6e5af663fb7639c4e7d3f562d4aa1a|
+|V6_OPERATIONAL_V6_DEV_2_D_AVG_EFT.json|3279d513a8b0224b38eb06c4fe176376a9cdbcaa954c198bd74fa6d46f8ff9e9|666347ddc25ed31912d2e9189893ad491998620c1a40212efb670a58a41111d3|
+|V6_OPERATIONAL_V6_DEV_2_D_CPU_ONLY.json|4440931a0cca2d16077741f2cdc3cd1aaa1867d1d47c908a73c8438ccbf5c54c|358dc3757610828e02b54767c178db5b9add9e7b20d69bba1359c777b2450122|
+|V6_OPERATIONAL_V6_DEV_2_D_SEPARATE.json|5928259983e30b767d3026670b470de6ce37202a9005b0804034c9f284752d87|b69dc6f4e7785cd4d031234ad392bfaf38b9facd77f4cb13e3c566834eb68b85|
+|V6_STRUCTURAL_V6_DEV_1_A_AVG_EFT.json|a4a9672608d6d4fc683f7821d11bbd46530b5592f9ae5c463c4dd3d7b07237dc|3d6aea30dffaefcfab051f5108e127ce96412dc34bb0e8f1f52e8d219e98b7d6|
+|V6_STRUCTURAL_V6_DEV_1_A_SEPARATE.json|08742442640f2637c2f84e1642559ff5078d371aa127b77a82af18e72df61cc1|960617416f3f93e3fb990f5dbcef6998ff1ed0e1473a36c1f68557fff7ef8e2e|
+|V6_STRUCTURAL_V6_DEV_1_B_AVG_EFT.json|f19657493d70204e4cd7d1d5112922f200623a0cf2aa1c3aecb8a294a9ea883d|1e1ef6680f5204ec94feb7a104a0cc3abe381ca0f46699501fbe98998c6a68d6|
+|V6_STRUCTURAL_V6_DEV_1_B_SEPARATE.json|c1b1e6ad07600cdc586046bad693a26de538b25b0ebd944de6e061def864020c|94f4ccec191da3a5b6159b67aaa0072d2d45e4396bc824acd3a91476ac73b9ef|
+|V6_STRUCTURAL_V6_DEV_1_C_AVG_EFT.json|1cb8ac852128d30eb1f18b119a877e89402e20d818b7e95f81b53e2930ed0831|9b79e3777917cdc2973acf7470c4d4f0b27962b08e6984c301bbfa116de9cc7b|
+|V6_STRUCTURAL_V6_DEV_1_C_SEPARATE.json|ee706ce152621b4b51a438263f04538f8d44aeaa68d5fc1a134c52f32b047a39|efd3583f152bfe0792b4549022b5616ecb27fda9c9434f5980227af78c9a5cf1|
+|V6_STRUCTURAL_V6_DEV_1_D_AVG_EFT.json|cbe6bbfc3cd43bec516294afefd44428687e5ca27e057909310f8786daf8b8c6|5618d77a783c0e2f2e5680650dce6d135caed69e5c444cd1a28612752cf6986b|
+|V6_STRUCTURAL_V6_DEV_1_D_SEPARATE.json|3c0ae1280c94198af86005b4280f0bf4f7c76747e9693f10a7e2ef64bd5a4b85|c28a9032def8bb6e9d253e4a1b55acc537a1c07f675f0c5214f090089a5ef6be|
+|V6_STRUCTURAL_V6_DEV_2_A_AVG_EFT.json|8ce8f8ae8f022ca9cf26f12588bf15d38a74a749a58f32f4bf0a916080aa0f4c|42d144580f2193de5b45385b82ba67f78252b8780472a4d98d15a28eb49c9f20|
+|V6_STRUCTURAL_V6_DEV_2_A_SEPARATE.json|6b9f869db3181d231384eb4091a0f2ff79741f0a923430217fb55385ba6e3787|35ba4aad895d5a4fcb30725aaf541ccc742e10e86f466907c55119dccdc4cd5a|
+|V6_STRUCTURAL_V6_DEV_2_B_AVG_EFT.json|ecd76662c52a182341c65150b79631385b43e86199af1e58b2d5f1314d509928|85a5fd745da0e68401439c5e2e85cdbed9e9427ae1372c72a449e96c7d834b18|
+|V6_STRUCTURAL_V6_DEV_2_B_SEPARATE.json|a663f642cb39e8076ed0a5effebeefe5e31a7580a978150d2c1a85104db4d9e1|43b7824b41358d8f77fdb974a88faaf1e15b690deeecc624493d350bea95f4a9|
+|V6_STRUCTURAL_V6_DEV_2_C_AVG_EFT.json|4b50e4f9153ea3a9347d65085f269fb23f8efc18239029e6dcb45e62621a877b|0db842f2d2f537ee6a6c8c32fe14238b87d436fcc537c914fd7f7d3495c472b2|
+|V6_STRUCTURAL_V6_DEV_2_C_SEPARATE.json|f2cbbdeeef0a4c302aacdc39f2f19c4cfd2f86d2aee28c996556c55850fe94f3|3299ed6e5c6c91099335470ed4365c69ed468bdef1496ee9270a6318f0aad176|
+|V6_STRUCTURAL_V6_DEV_2_D_AVG_EFT.json|de1d51e7f2d06bab903c4586441e2b6a1ee5a578cd51393eaea9515d0fcc8eaf|3ff2f46f0baabc8c7a71e1b6069fcf00c7ba9a2f6638412a1089c16a26702934|
+|V6_STRUCTURAL_V6_DEV_2_D_SEPARATE.json|d741774d37285e74463dfdd707e89213cb06dd9e9f1ab93ff4389faecbeae36b|0522e34959f8277f1a57ebd7c1ad0a54eda20dd8f1b9f44ca633798608fe07cb|
+|V6_TRAIN_A_1_DATA.json|a51e758ac669e43015cd06919211b94aad59d7caa78cff92893e3e3f1f8c7ceb|751d03487c8b5f795a83587aed26e2f3c1cacc72f14c3977025982069278636f|
+|V6_TRAIN_A_2_DATA.json|3d6a28897da722ec19d360a61d550c84ac4d3c09f846355ea9fbd667dde6ca61|3a6b173f9507e37d74362213cb0d97a5b4fd04bdcafd075bb9fb7280633870a3|
+|V6_TRAIN_B_1_DATA.json|b29a1a613e97b3fe75e31ce3a108e084753dbda8d8fbb014e9813e1c4d2e1096|134153216cf1c6b20ea65c4c078ce18b02d6fa2e6fb2575a22a2658f0599f866|
+|V6_TRAIN_B_2_DATA.json|accf6fa68f547d88af2f2ff7a7de29f75dc3c9b4f77a15a8cde968e52e3b0fc2|a35be7eff8a0925dbd8b6aa8199378f2a09b28061aba3b82e8f261bfbbfd5f16|
+|V6_TRAIN_C_1_DATA.json|4870c75fd949f883497d58706b565dec26fc6013f36ae8925c4cecf86fde951d|d97b51051fda93ed0f84b206a79886b2aa34bedcd780cbda4eaa39bf698046d3|
+|V6_TRAIN_C_2_DATA.json|6632d3db4085a178679b7ed714c00f6624a72397e1e2e47ec272d33faf6d97f4|c720c5c3bfe63d20d3ebc659fc42339e5a927e2cbf028eb3ee3ebdbf4623fcd2|
+|V6_TRAIN_D_1_DATA.json|b704d3a970a12bbbd472057c4a257b32e0fb1503e9bcdf55cd5dd6570786a83a|72dd4f1f8cf5c1ec26ccb23bc79c18ecdf71eca6db2a7a057b3498c4485d56c3|
+|V6_TRAIN_D_2_DATA.json|40675a6b906b649efa928a86a47159622543a291c0fec9851a090011d406fe40|3d803fc8e0395f66f310ff1a54936d443311551e6dee94cd26d36f88f89bc853|

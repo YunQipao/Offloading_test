@@ -1,3 +1,19 @@
+# V6最终运行状态：非活动诊断归档
+
+新增V6有范围的否定记录（不覆盖旧失败）：
+
+- 固定20epoch MLP+共同argmin：8测例全部本地，没有超过ALL_LOCAL；较低整体预测MAE未转为卸载收益，ridge准确性还更好。否定当前正增益主张；标签内生性/目标替代/压缩表示/数据覆盖的具体因果贡献未完全分离。
+- 固定80episode标准MaskedPPO：3独立训练均真实发生；副本1/3四条件全本地，副本2四条件各3个不利远程选择，12评价都没有超过ALL_LOCAL/AVG/SEPARATE。否定当前管线晋级，不证明RL普遍无效或80episode已收敛。
+- MLP_COST_1仅为模型启动前EXECUTION_HELD行政拒绝，0子模型/0训练启动；原日志、父CPU及尾部上界保留，不称作训练失败。离线环境准备失败与数据取回脚本修复也不伪装成科学假设失败。
+
+旧增强日历/A1/Rollout/QECT及全部否定证据保持原样。
+
+详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。
+
+---
+
+以下保留历史阶段记录，其状态不代表当前运行状态。
+
 # V3 rejected or unsupported method claims
 
 No V3 experimental failures yet. Preserve the old rollout C2 expectation30.5 versus simple total-work30 and exact28.5; no new data overwrite this counterevidence.

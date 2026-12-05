@@ -1,3 +1,17 @@
+# V6最终运行状态：非活动诊断归档
+
+V6全部110普通计费单位与9个实际拟合/训练启动完成。普通组成：6正确性、1成本诊断、12数据、48基线、20离线准确性、23下游评价；不把基础设施检查冒充科学实验。
+
+实际下游：MLP8条件全部本地，测得比ALL_LOCAL高0.075–0.375模型ms/任务（微小差异不作显著性结论）。PPO1/3四条件全部本地；PPO2四条件37本地+1edge1+2edge2；全部12结果未胜过ALL_LOCAL/AVG/SEPARATE。C/流2成熟SEPARATE153.475 vsAVG160.250 vsMLP164.075，说明部分时机收益已有简单解释。所有不利/有利对比详表保留。
+
+离线MAE ZERO91.697/MEAN129.948/EWMA132.335/RIDGE62.954/MLP79.777；只对同4个独立accuracy episode的选中完成路线成立，不证明反事实排序。当前NO-GO学习管线晋级，广义问题INCONCLUSIVE；无封存确认/规模/真实部署结果。
+
+详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。
+
+---
+
+以下保留历史阶段记录，其状态不代表当前运行状态。
+
 # 核实结果
 
 ## 原始实验与预算

@@ -1,0 +1,32 @@
+{
+  "schema": "v6-derived-learning-figure-v1",
+  "analysis_code_sha256": "b2ea75ea206369e90ab76b77d31aec6f14a035ba3ed9551478482a4c6a0f1cb1",
+  "matplotlib_version": "3.9.4",
+  "inputs": [
+    {
+      "path": "results/v6/raw/V6_PPO_FULL_INIT_1/result.json",
+      "sha256": "25884aab958394669c1cf434365e0d63606745983bf82b8a61df11e981b5f70d"
+    },
+    {
+      "path": "results/v6/raw/V6_PPO_FULL_INIT_2/result.json",
+      "sha256": "7670406a0e3d8145f457e846fe9fb6de865b3478c5bfbd4319d3c615be096d33"
+    },
+    {
+      "path": "results/v6/raw/V6_PPO_FULL_INIT_3/result.json",
+      "sha256": "e257148f031c1dd5f46b9531e0a28ad07fad8eec806f38f45d41cb0fcc95e1b9"
+    },
+    {
+      "path": "results/v6/raw/V6_SUPERVISED_MLP_FIT_INIT_1/result_artifacts/fit/manifest.json",
+      "sha256": "e6a656323839eaf7925c9532cba953af6344eec38ce6d241c7e5db2058dcd98f"
+    }
+  ],
+  "description": "All3PPO80rawtrainingcurves andfixed20epochMLPcurve; no bestcheckpointselect or eval; blockmean4balancesA-Dcycle; replicatejointlyvariesinitializationandtrainingworlds",
+  "artifacts": {
+    "figures/v6/learning_curves.pdf": "7a2810315063fd0459ede6b251230fdd7892b754c8d5e6e23b793822d28383a3",
+    "figures/v6/learning_curves.png": "d51c74eca148f74e4fc0468684ee612c8742e592b19bbcdc69589360e7b5f4c0",
+    "figures/v6/learning_curves.svg": "61f7fce2550236c75cc1eac11d2e82cec28604d6ea7f9d4ff1668a422d9faf6f"
+  },
+  "executed_analysis_code_path": "research/v6/analysis/plot_learning_records_executed_v1.py",
+  "portable_reproduction_script": "research/v6/analysis/plot_learning_records.py",
+  "reproduction_note": "Portable copy changes only cache directory to own project; no rerender or model call performed."
+}

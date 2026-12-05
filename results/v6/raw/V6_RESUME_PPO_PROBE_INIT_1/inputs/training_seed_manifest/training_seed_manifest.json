@@ -1,0 +1,48 @@
+{
+  "environment_namespaces": [
+    {
+      "episode_index_max_exclusive": 1048576,
+      "episode_index_min": 0,
+      "formula": "environment_seed = seed_base + episode_index",
+      "initialization_id": "V6_INIT_1",
+      "regime_formula": "A,B,C,D repeated by episode_index modulo 4",
+      "seed_base": 430095256755634176,
+      "status": "namespace only; exact finite episode count must be frozen before launch"
+    },
+    {
+      "episode_index_max_exclusive": 1048576,
+      "episode_index_min": 0,
+      "formula": "environment_seed = seed_base + episode_index",
+      "initialization_id": "V6_INIT_2",
+      "regime_formula": "A,B,C,D repeated by episode_index modulo 4",
+      "seed_base": 423841365391048704,
+      "status": "namespace only; exact finite episode count must be frozen before launch"
+    },
+    {
+      "episode_index_max_exclusive": 1048576,
+      "episode_index_min": 0,
+      "formula": "environment_seed = seed_base + episode_index",
+      "initialization_id": "V6_INIT_3",
+      "regime_formula": "A,B,C,D repeated by episode_index modulo 4",
+      "seed_base": 432023750319276032,
+      "status": "namespace only; exact finite episode count must be frozen before launch"
+    }
+  ],
+  "initializations": [
+    {
+      "initialization_id": "V6_INIT_1",
+      "seed": 318598166326112495
+    },
+    {
+      "initialization_id": "V6_INIT_2",
+      "seed": 351280963647471030
+    },
+    {
+      "initialization_id": "V6_INIT_3",
+      "seed": 330362984358903917
+    }
+  ],
+  "parent_manifest_sha256": "a76b806ceb9a6f0c12b1d9fa2ef73b8c39be9d86fac15c6e978078a21a6edbfe",
+  "phase": "V6",
+  "schema": "v6-training-initialization-namespaces-v1"
+}

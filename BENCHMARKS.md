@@ -1,3 +1,17 @@
+# V6最终运行状态：非活动诊断归档
+
+V6实际基准为20设备、3单工作者边缘、40独立任务的A-D CPU×无线四格；2开发流匹配任务与随机外生过程。32实际时钟成熟基线、16共同固定时钟对照，学习评价23次均40任务完成。另12数据/20准确性评分单独计费。
+
+PPO仅DEV1×四条件×3训练副本，不等于3独立评价世界；MLP1训练×2评价流。全部开发条件已被看到，不能当新确认。新V6确认外部封存仍未打开，48单位保留；旧V3公开/已见条件不复用为新盲测。
+
+不提供完整同信息最优、规模扩展、真实轨迹或分布式系统部署结果。父/子进程wait4与单CPU/内存限制、追加式注册表及运行配置保留；代码内容SHA99f…82b0未改变。
+
+详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。
+
+---
+
+以下保留历史阶段记录，其状态不代表当前运行状态。
+
 # V3 benchmark boundaries
 
 M0 unchanged:2 two-stage workflows, six unit packets in objects[3,1,1,1], one work-conserving transmitter, known opportunities, exact uniform finite loss prior, delayed transport/app feedback and one nonpreemptive min-ready-ID CPU. All inputs release0 and may be preplaced; only public sender information is legal. Exact dynamics remain D0 byte-frozen.

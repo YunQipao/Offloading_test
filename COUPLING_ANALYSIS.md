@@ -1,3 +1,21 @@
+# V6最终裁决
+
+实际MLP与3个PPO80训练及110普通评价已完成；当前方法NO-GO晋级，广义A-QN1 INCONCLUSIVE/非活动归档。无GO-CONFIRM/GO-SCALE，封存确认未打开。详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。
+
+以下保留早期预登记/源码/运行中记录，未执行等字样为当时状态。
+
+---
+
+# V6 四格实际诊断更新
+
+48个预登记成熟基线案例全部COMPLETE，40任务全量holding/40恒等式核验通过。固定时钟AVG的CPU×无线交互为7.225/4.100模型ms/任务；成熟SEPARATE在C/D相对AVG的固定时钟收益分别为：流1 .075/.800，流2 7.775/5.975。计入真实决策时钟后，流1对应退化4.525/.325，流2改善6.775/4.775。因素有条件性作用，成熟机制收益异质，不能推导出复杂联合学习的必要性。
+
+模型中出现并发位置选择：两条流有6/5次多绑定决策、最大批量6；但所有基线路由仍主要在本地与edge3之间，edge1没有被选择、edge2极少。完整eligible-upload列表未序列化，不能把缺失计为零。CPU出队时刻不等于实际开始获得配额服务。完整表、资源统计语义、原始文件哈希及局限见research/v6/factorial_analysis.md。
+
+本轮训练和评价只学习卸载位置，所有方法共享成熟上传规则；不宣称已学习联合上传/CPU动作。两条外生流不是足够的总体统计样本，相关任务不充当独立重复。同信息精确参考仍未实现。本节是实际E2合成仿真诊断，不是真实Linux或移动网络测量。以下历史分析保留。
+
+---
+
 # V5 coupling hypotheses (not yet experimental findings)
 
 ## PriorityA-QN1

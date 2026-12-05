@@ -1,0 +1,36 @@
+{
+  "private_checkpoint": "2ebe1bcb93540e9729028e8549e00437dec964fb",
+  "published_parent": "49ed09b95239b958c1f63bffb64232e81d965d7f",
+  "branch": "research/v6-runtime-publication",
+  "authorization": "Explicit user request to push completed V6 runtime findings to GitHub, 2026-12-05",
+  "raw_log_representation": "lossless gzip only; private original files and commits unchanged",
+  "records": [
+    {
+      "original_path": "results/v6/raw/V6_PPO_FULL_INIT_1/progress.jsonl",
+      "original_bytes": 227018537,
+      "original_sha256": "a235884f0e07122af8bfd1cc441af0a57d8986a7d2377503188cb7a1bb7d4f35",
+      "published_path": "results/v6/raw/V6_PPO_FULL_INIT_1/progress.jsonl.gz",
+      "compressed_bytes": 6801399,
+      "compressed_sha256": "f7a5460368fc6cad9e3fd91876ed6ad8fec6fd64cea6bd4fcf9eb3ce25e74f50"
+    },
+    {
+      "original_path": "results/v6/raw/V6_PPO_FULL_INIT_2/progress.jsonl",
+      "original_bytes": 227716378,
+      "original_sha256": "452c0a70affd7242f988accf0c9a52d678db585ae2577478c347aba8d9ec5ac6",
+      "published_path": "results/v6/raw/V6_PPO_FULL_INIT_2/progress.jsonl.gz",
+      "compressed_bytes": 6831199,
+      "compressed_sha256": "2be68a4042d2afff692a219421183dae18a532481ecad089a88bbaa5f098aee8"
+    },
+    {
+      "original_path": "results/v6/raw/V6_PPO_FULL_INIT_3/progress.jsonl",
+      "original_bytes": 228619501,
+      "original_sha256": "47637eda5f22d6da806fe2f0e7fe02c5348bf3d6ad4db10796015603207625dd",
+      "published_path": "results/v6/raw/V6_PPO_FULL_INIT_3/progress.jsonl.gz",
+      "compressed_bytes": 6854763,
+      "compressed_sha256": "92e527e089a1aa61843be8979389fac2d3007065dbf271ec8ed80ef8a7f57e43"
+    }
+  ],
+  "scientific_status": "NO GO-CONFIRM / NO GO-SCALE; broad A-QN1 INCONCLUSIVE",
+  "research_execution_reopened": false,
+  "sealed_confirmation_published": false
+}

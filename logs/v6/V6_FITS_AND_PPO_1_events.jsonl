@@ -1,0 +1,15 @@
+{"event": "STARTED", "run_id": "V6_SUPERVISED_MEAN_FIT_INIT_1", "pid": 228151, "at_utc": "2026-12-05T09:34:48.613353+00:00"}
+{"event": "ENDED", "run_id": "V6_SUPERVISED_MEAN_FIT_INIT_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:34:50.059872+00:00"}
+{"event": "STARTED", "run_id": "V6_SUPERVISED_EWMA_FIT_INIT_1", "pid": 228154, "at_utc": "2026-12-05T09:34:50.070826+00:00"}
+{"event": "ENDED", "run_id": "V6_SUPERVISED_EWMA_FIT_INIT_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:34:51.195522+00:00"}
+{"event": "STARTED", "run_id": "V6_SUPERVISED_RIDGE_FIT_INIT_1", "pid": 228157, "at_utc": "2026-12-05T09:34:51.214218+00:00"}
+{"event": "ENDED", "run_id": "V6_SUPERVISED_RIDGE_FIT_INIT_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:34:52.561388+00:00"}
+{"event": "STARTED", "run_id": "V6_SUPERVISED_MLP_FIT_INIT_1", "pid": 228160, "at_utc": "2026-12-05T09:34:52.567280+00:00"}
+{"event": "ENDED", "run_id": "V6_SUPERVISED_MLP_FIT_INIT_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:34:59.853591+00:00"}
+{"event": "STARTED", "run_id": "V6_PPO_FULL_INIT_1", "pid": 228163, "at_utc": "2026-12-05T09:34:59.860813+00:00"}
+{"event": "ENDED", "run_id": "V6_PPO_FULL_INIT_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T09:49:22.716174+00:00"}
+{"event": "STARTED", "run_id": "V6_PPO_FULL_INIT_2", "pid": 228304, "at_utc": "2026-12-05T09:49:22.731141+00:00"}
+{"event": "ENDED", "run_id": "V6_PPO_FULL_INIT_2", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:04:32.931062+00:00"}
+{"event": "STARTED", "run_id": "V6_PPO_FULL_INIT_3", "pid": 228445, "at_utc": "2026-12-05T10:04:32.941727+00:00"}
+{"event": "ENDED", "run_id": "V6_PPO_FULL_INIT_3", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:19:12.041855+00:00"}
+{"event": "QUEUE_CLOSED", "error": null, "at_utc": "2026-12-05T10:19:12.050815+00:00"}

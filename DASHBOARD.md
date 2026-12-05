@@ -1,20 +1,17 @@
-# V6 科研总览（进行中）
+# V6 科研总览：真实学习验证完成，当前管线归档
 
-优先课题 A-QN1：CPU供给时间结构与动态网络联合卸载。V5历史结论及177/200旧账本保留；本轮为独立授权阶段，尚无GO-CONFIRM或GO-SCALE。
+2026-12-05，北京时间。**没有GO-CONFIRM/GO-SCALE。** 当前MLP/PPO收益主张NO-GO；广义A-QN1 INCONCLUSIVE，不是整个联合卸载或RL被证伪。C-WSC仍只读、未建第二平台。
 
-已实际完成原生独立诊断、仿真器源码审查和针对性文献核查，写好共享步进环境、小型MLP和Masked PPO草稿。训练随机流及环境轮换、零拟合预测评估接口已修正并通过独立源码复核；尚未执行模型、训练或V6性能实验，不能称学习方法失败。
+- 实际训练：MLP20epochs/100更新；PPO3独立训练×80完整episode，共122526交互/3920更新；探针另计。最终模型实际用于评价。
+- 实际证据：6正确性+1旧仪器成本诊断+12数据+48基线+20离线准确性+23下游=110普通单位；9训练启动/6配置，训练交互123550（含探针）。
+- 因素作用：固定时钟AVG的CPU×无线交互7.225/4.100模型ms/任务；成熟策略收益因流而异，没有新学习机制的必要性证据。
+- 方法结果：MLP8条件全本地，PPO1/3四条件全本地；PPO2四条件3个不利远程选择。没有任何MLP/PPO下游结果超过ALL_LOCAL，周期条件还错过成熟方法收益。
+- 预测误差：Ridge62.954、MLP79.777、零拟合91.697模型ms MAE。预测改善未转化调度收益；不能把选中路线误差当反事实排序。
+- 可靠性：代码/输入/权重哈希、守恒/奖励、资源与计费通过两位新独立Reviewer；没有数据泄漏或未训练冒充失败。CPU短时计时、critic额外开销、表示压缩及n1/n2评价世界等限制均保留。
+- 实测记录CPU3112.754秒=0.864654coreh；另312.240秒日志落盘尾部上界不是实测。GPU0。LLM/provider/部分分析与传输不完全可测，未冒充0。
+- 剩余：50/160普通单位（48确认+2非预留）、9训练启动、876450训练步、账面CPU23.048613coreh；配置6/6。未重置旧177/200，未声称CPU或时间耗尽。
+- 截止：2026-12-07 20:53:05北京时间。当前全部实验队列关闭，确认封存未打开；没有后台实验、自动续跑或新配置权限。
+- 下一步：保留诊断知识，先核实信息/特征/标签与实际资源契约和可利用差距，再决定新阶段；不继续调参、不自动切换C-WSC。
+- 保存：本地私有research/v6-runtime-learning及授权服务器；本轮新结果未推送GitHub。
 
-当前 WAITING_RESOURCE：授权服务器六次SSH连接超时。已启动的隔离CPU环境安装任务PID226251，其结果尚未取回；不得重复启动或把3300秒保守暂预留（原2400秒已纠正）当作实测消耗。本机无法可靠执行既定硬资源限制，暂不作为训练替代。
-
-V6独立上限：24CPU-core-hours、160次普通评估、6训练配置、18训练启动、累计100万环境交互、GPU为0；至少25%留作独立确认；普通评估已按具体方案锁定48次。V6截止北京时间2026年12月7日20:53:05。当前目标实验计数均0，安装CPU待核实，编辑和工具推理消耗未观测。封存确认条件未打开。
-
-下一步：完成源码缺口修正与精确配置审查；服务器恢复后先核对安装回执及资源，再执行必要的正确性检查与真正的MLP/PPO成本探针。新增成果保持私有，不推送GitHub。V5详细结论见V5_REPORT.md；恢复位置见STATE.json。
-
-最终源码审查：A/B均为SOURCE-READY, CONDITIONAL；运行器CPU边界、截止检查和子进程限额回读缺口已在源码修复。11个新模块仅做AST语法检查，实测该静态分析CPU为0.017269秒；未导入模型或执行仿真/训练。所有运行、确认、规模和公开门保持关闭。详细阶段报告V6_REPORT.md，恢复位置STATE.json。
-
-
-## Current checkpoint publication - explicit user authorization 2026-12-05
-
-The prior PRIVATE/no-push wording is historical for this current checkpoint. User now explicitly authorizes pushing current V6 checkpoint/source/report/proposals to research/v6-learning-diagnosis. Push/verification pending; see PUBLICATION_V6.md. Unused sealed seeds remain excluded/unread. Future findings default private. Research remains WAITING_RESOURCE,0training/0targeteval; no GO-CONFIRM/SCALE, no budget reset or research-gate release.
-
-Current V6 checkpoint publication: PUSHED_AND_REMOTE_VERIFIED. First verified commit 075b6498714f9fb190421f81a0ce58b34053b6a5; branch https://github.com/YunQipao/Offloading_test/tree/research/v6-learning-diagnosis. Prior private/pending publication text is historical. No training or new experiment was launched; future unpublished findings and sealed confirmation values remain private.
+[完整报告与三种解释](V6_REPORT.md) · [学习曲线](figures/v6/learning_curves.png) · [分析原表](research/v6/learned_results_analysis.md) · [价值审查](research/v6/final_value_review_a.md) · [可靠性审查](research/v6/final_reliability_review_b.md) · [后续边界](SCALE-PLAN.md)

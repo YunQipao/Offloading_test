@@ -1,3 +1,17 @@
+# V6最终运行状态：非活动诊断归档
+
+V6实际比较ALL_LOCAL、AVG_EFT、CPU_ONLY、SEPARATE四种自主实现/成熟机制适配：32个ACTUAL_WALL条件；AVG/SEPARATE另16个固定5ms结构条件。并非任何论文官方代码或完整忠实复现。所有位置策略同一批绑定、可见信息权限、虚拟预约、共同上传规则、FCFS、付费反馈和完成目标。CPU_ONLY忽略传输评分，不是完整对称因素消融。
+
+MEAN/EWMA/RIDGE/MLP使用同一320TRAIN选中路线标签与同一argmin+上传模块。5预测器（含零拟合）×4独立accuracy轨迹共20评分；MLP×8开发条件，统计3种仅D/DEV1；MaskedPPO3独立训练副本×4DEV1条件。所有预登记案例均保留，未删除强全本地/队列/分解/线性预测对照。
+
+当前MLP/PPO没有超过ALL_LOCAL，更未超过各条件最强成熟对照。没有同信息完整精确最优实现，不将基线说成最优。最近TWC混合在线离线预测卸载等完整论文基线尚未忠实复现，若未来主线重开需补齐。
+
+详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。
+
+---
+
+以下保留历史阶段记录，其状态不代表当前运行状态。
+
 # Baselines and reproduction status
 
 No official paper algorithm has yet been numerically reproduced. The author repository mwkim00/mec_uara is verified as corresponding to Kim TMC2024, Apache-2.0; no code execution or figure reproduction claimed.

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "at_utc": "2026-12-05T10:57:26.654754+00:00",
+  "target_runs": 119,
+  "ordinary_evaluations": 110,
+  "training_starts": 9,
+  "training_configurations": 6,
+  "training_steps": 123550,
+  "physical_evaluations": 332,
+  "latest_registry_records": 239,
+  "source_files": 41,
+  "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+  "legacy_registry_sha256": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
+  "v6_registry_sha256": "33501b57365e937d3dcb5ec5787af4a98c99418186d99f2896c419f2d04386b0",
+  "verification": "pure JSON/hash/budget/raw-final identity and required-file/link/figure/review integrity checks; no target/model/test/replay",
+  "gates_closed": true,
+  "confirmation_unopened": true,
+  "analysis_CPU": "unmetered not zero"
+}

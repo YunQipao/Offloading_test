@@ -1,0 +1,38 @@
+{
+  "budget_class": "exploration",
+  "cpu_limit_seconds": 60,
+  "entry": "scripts/v6_entry.py",
+  "environment_python": ".venv_v6/bin/python",
+  "file_limit_mib": 128,
+  "gate_status": "PENDING_FRESH_A_B_EXACT_CONFIG_SOURCE_RESOURCE_REVIEW",
+  "gpu": 0,
+  "inputs": {},
+  "kind": "normal",
+  "label": "V6 stall fixture STEPPER",
+  "launch_authorized": false,
+  "max_checkpoint_writes": 0,
+  "max_environment_steps": 6000,
+  "max_training_episodes": 0,
+  "memory_mib": 1024,
+  "normal_units": 1,
+  "operation": "correctness",
+  "payload": {
+    "fixture": "stall",
+    "implementation": "STEPPER",
+    "mode": "FIXED_5MS"
+  },
+  "phase": "V6",
+  "provenance": {
+    "contract_sha256": "78c35f205b3bc87abf8a7cfc8dadf8cc3ee934a3872415b7bceaa35d0f3f3fae",
+    "proposal_path": "configs/v6/proposals/V6_CORRECTNESS_STALL_STEPPER.json",
+    "proposal_sha256": "fa5a427641f482154da37d8c95b44160e97a429bb14798d912f5dd710e7e96d9",
+    "seed_manifest_sha256": "a76b806ceb9a6f0c12b1d9fa2ef73b8c39be9d86fac15c6e978078a21a6edbfe",
+    "single_process_attestation_scope": "Director-authorized proposed true flag for fresh independent A/B exact review; prior source-only A/B was conditional; author does not approve or execute"
+  },
+  "run_id": "V6_RESUME_CORRECTNESS_STALL_STEPPER",
+  "runner_cpu_reservation_seconds": 30,
+  "seed": 0,
+  "single_process_reviewed": true,
+  "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+  "wall_limit_seconds": 120
+}

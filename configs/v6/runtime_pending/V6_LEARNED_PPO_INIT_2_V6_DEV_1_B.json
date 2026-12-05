@@ -1,0 +1,50 @@
+{
+  "budget_class": "exploration",
+  "cpu_limit_seconds": 120,
+  "entry": "scripts/v6_entry.py",
+  "environment_python": ".venv_v6/bin/python",
+  "file_limit_mib": 128,
+  "gate_status": "PENDING_FRESH_A_B_EXACT_PPO_EVAL_REVIEW_AND_DIRECTOR_ALLOCATION",
+  "gpu": 0,
+  "inputs": {
+    "metadata": {
+      "path": "results/v6/derived/V6_PPO_EVAL_METADATA_INIT_2.json",
+      "sha256": "4d98a5204e83a29b21203348250ea767eea7deda548abaab8fbb2e0fb8dd1af8"
+    },
+    "model": {
+      "path": "results/v6/raw/V6_PPO_FULL_INIT_2/result_artifacts/checkpoint.pt",
+      "sha256": "260c61b97989a3f0f3223f74395e179f410a2c6d0d3d6fd22609fb08030d91bc"
+    }
+  },
+  "kind": "normal",
+  "launch_authorized": false,
+  "max_checkpoint_writes": 0,
+  "max_environment_steps": 6000,
+  "max_training_episodes": 0,
+  "memory_mib": 2048,
+  "normal_units": 1,
+  "operation": "eval",
+  "payload": {
+    "mode": "ACTUAL_WALL",
+    "policy": "PPO",
+    "record_trace": false,
+    "regime": "B",
+    "simulation_cap_ms": 60000
+  },
+  "phase": "V6",
+  "provenance": {
+    "contract_sha256": "78c35f205b3bc87abf8a7cfc8dadf8cc3ee934a3872415b7bceaa35d0f3f3fae",
+    "expected_lineage_metadata_sha256": "4d98a5204e83a29b21203348250ea767eea7deda548abaab8fbb2e0fb8dd1af8",
+    "predeclared_design": "work/v6/post_probe_design.md; three fixed PPO inits xA-D xDEV_1 within110 ordinary plan",
+    "seed_manifest_sha256": "a76b806ceb9a6f0c12b1d9fa2ef73b8c39be9d86fac15c6e978078a21a6edbfe",
+    "single_process_attestation_scope": "Director-authorized proposed true flag subject to fresh independent exact source/config review; author does not approve or execute",
+    "training_config_sha256": "3e82d59ae90a1ae7d532798e65b9be122b292ca2611cd5e1afb8ff6167feb13d"
+  },
+  "purpose": "Prespecified final fixed INIT_2 stochastic PPO downstream operational comparison, no new fitting or best-checkpoint selection.",
+  "run_id": "V6_LEARNED_PPO_INIT_2_V6_DEV_1_B",
+  "runner_cpu_reservation_seconds": 30,
+  "seed": 284141004807626508,
+  "single_process_reviewed": true,
+  "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+  "wall_limit_seconds": 180
+}

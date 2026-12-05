@@ -1,0 +1,36 @@
+{
+  "binary_final_flag_check": "Source contract train_ppo saves final=true; successful receipt non-probe; load_frozen_policy must verify final_fixed_checkpoint=true at separately authorized evaluation",
+  "derivation": "Exact v6_entry.ppo_one lineage construction from successful full training config and public schedule; checkpoint bytes hashed only, no model load or inference",
+  "lineage": {
+    "config_sha256": "cb6899374c4dfd995a2e4704fc19f57daa3e6ce89da6132a4a955593d59639c4",
+    "data_sha256": "2b93f6cb76dfe9017dbd2ed717a26be86c1eb23983225b6bfb74512a17123a60",
+    "environment_schedule_sha256": "8badb3f8d66268a66deece98e0649966bfe205ba81d256c2193966b695b739e3",
+    "feature_sha256": "1c350f5a88fab087543016e17510ecbdb58cccfef843fe288dd4c697507475ee",
+    "initialization_id": "V6_INIT_1",
+    "run_id": "V6_PPO_FULL_INIT_1",
+    "seed_schedule_sha256": "57a40dd6059c3648a445e865408ab623531799f5e03107ab935adc7f994ae434",
+    "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+    "training_seed_manifest_sha256": "2b93f6cb76dfe9017dbd2ed717a26be86c1eb23983225b6bfb74512a17123a60"
+  },
+  "model": {
+    "path": "results/v6/raw/V6_PPO_FULL_INIT_1/result_artifacts/checkpoint.pt",
+    "sha256": "3d2c8a478d8d8ac78d80ca0840ac8f042c4627c00cbba4480086c0fcd80b1790"
+  },
+  "public_feature_schema_receipt": {
+    "path": "research/v6/public_feature_schema_static_receipt.json",
+    "sha256": "0b42fd6d78edee0e0ee8773ac412f4dae33c5a2e8441e74d78e9c4665449e43c"
+  },
+  "schema": "v6-ppo-expected-lineage-v1",
+  "training_config": {
+    "path": "results/v6/raw/V6_PPO_FULL_INIT_1/config.json",
+    "sha256": "cb6899374c4dfd995a2e4704fc19f57daa3e6ce89da6132a4a955593d59639c4"
+  },
+  "training_final_record": {
+    "path": "results/v6/raw/V6_PPO_FULL_INIT_1/final_record.json",
+    "sha256": "9dc06675b151e1e4ae82baf7946342563c1955d8c097732153020a2ece7ea7b0"
+  },
+  "training_result": {
+    "path": "results/v6/raw/V6_PPO_FULL_INIT_1/result.json",
+    "sha256": "25884aab958394669c1cf434365e0d63606745983bf82b8a61df11e981b5f70d"
+  }
+}

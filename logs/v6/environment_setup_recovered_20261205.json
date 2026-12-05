@@ -1,0 +1,49 @@
+{
+  "status": "FAILED",
+  "failure": "CalledProcessError: Command '['/luot/luotao/Offloading_TMC_Research/.venv_v6/bin/python', '-m', 'pip', 'install', '--disable-pip-version-check', '--only-binary=:all:', '--index-url', 'https://pypi.org/simple', 'numpy']' returned non-zero exit status 1.",
+  "ended_at_utc": "2026-12-04T13:16:13.283982+00:00",
+  "venv": "/luot/luotao/Offloading_TMC_Research/.venv_v6",
+  "packages": {},
+  "actual_model_imports": 0,
+  "training_starts": 0,
+  "normal_simulations": 0,
+  "cpu_seconds": 5.6865492170000005,
+  "wall_seconds": 66.85268855374306,
+  "peak_waited_child_rss_bytes": 80371712,
+  "scope": "setup parent CPU delta after imports plus waited-child+descendant CPU once; SSH/editor/provider unmetered",
+  "affinity": [
+    0
+  ],
+  "memory_limit_bytes": 2147483648,
+  "gpu": 0,
+  "commands": [
+    [
+      "/luot/luotao/Offloading_TMC_Research/.venv/bin/python",
+      "-m",
+      "venv",
+      "/luot/luotao/Offloading_TMC_Research/.venv_v6"
+    ],
+    [
+      "/luot/luotao/Offloading_TMC_Research/.venv_v6/bin/python",
+      "-m",
+      "pip",
+      "install",
+      "--disable-pip-version-check",
+      "--only-binary=:all:",
+      "--index-url",
+      "https://pypi.org/simple",
+      "numpy"
+    ],
+    [
+      "/luot/luotao/Offloading_TMC_Research/.venv_v6/bin/python",
+      "-m",
+      "pip",
+      "install",
+      "--disable-pip-version-check",
+      "--only-binary=:all:",
+      "--index-url",
+      "https://download.pytorch.org/whl/cpu",
+      "torch"
+    ]
+  ]
+}

@@ -1,3 +1,25 @@
+# V6最终裁决
+
+实际MLP与3个PPO80训练及110普通评价已完成；当前方法NO-GO晋级，广义A-QN1 INCONCLUSIVE/非活动归档。无GO-CONFIRM/GO-SCALE，封存确认未打开。详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。
+
+以下保留早期预登记/源码/运行中记录，未执行等字样为当时状态。
+
+---
+
+# V6 运行阶段的补充近邻（部分正文核查）
+
+以下由新的独立Reviewer A在代码/原始结果首轮检查后定向检索，非全文或完备查新。完整访问顺序、实际阅读页码和限定推断见最终审查报告；不因题名未出现quota就宣布原创。
+
+|近邻|实际访问|已经覆盖|当前具体边界与待核实|
+|---|---|---|---|
+|Sohaib/Jeon/Yu, Hybrid Online–Offline Learning for Task Offloading in Mobile Edge Computing Systems, DOI10.1109/TWC.2023.3335362, author preprint arXiv2402.11743|PARTIAL_FULL_TEXT，pp3–6/10–11，完成任务时延回归、FIFO/通信和在线卸载|用完成任务历史训练时延预测再用于卸载，已是已有机制|隐藏周期供给、付费迟滞反馈/命令及真实计时是当前具体契约差异，尚未完成相关领域原创性排除；不能把小MLP+argmin单独称作新方法|
+|Li et al., Computation Offloading in Resource-Constrained Multi-Access Edge Computing, TMC23(11):10665–10677, DOI10.1109/TMC.2024.3383041|PARTIAL_FULL_TEXT，pp10665–10668|资源受限、通信受限、学习型联合控制已存在|所读模型以处理率并省略结果传输；本轮强制可用结果完成/周期cap/FCFS/付费陈旧信息需具体比较，不能凭多个差异罗列自动成为贡献|
+|Linux official CFS Bandwidth Control|PARTIAL_FULL_TEXT：quota/period、统计、层级及quota caveats|CPU quota时间性真实，配额是上限|每CPU切片残余、层级和宿主竞争未被当前理想重置桶完整复现；不声称Linux保真或最低服务保证|
+
+本轮实际MLP/PPO是竞争工具/初步候选，不以网络名称宣称原创。是否存在值得确认的质量/开销增量仍需看43项冻结评价与新独立审查。以下保留全部历史近邻及其原核验级别。
+
+---
+
 # V3 targeted literature and thirteen-dimension novelty matrix
 
 Accounting erratum: report phrase 76.76 CPUh charged means REMAINING, not charged. Current charge19.240338coreh; registry/STATE authoritative. Original sealed report preserved under research/v3.

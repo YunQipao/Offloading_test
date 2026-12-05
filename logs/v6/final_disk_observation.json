@@ -1,0 +1,16 @@
+{
+  "at_utc": "2026-12-05T10:59:19.078589+00:00",
+  "unit": "reported du KiB allocated; filesystem-dependent, before final backup transfer",
+  "local": {
+    "results/v6": 961232,
+    "logs/v6": 636,
+    ".git_before_final_stage": 32140
+  },
+  "authorized_server": {
+    "results/v6": 966632,
+    "logs/v6_including_transfer_archives": 1012472,
+    ".venv_v6": 916096
+  },
+  "scope": "Only own explicitly named directories; no sealed payload contents read, no cleanup; not full-project maximum",
+  "measurement": "actual du -sk output, not estimated"
+}

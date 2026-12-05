@@ -26,7 +26,7 @@ execution_defaults:
   gpu: forbidden
   paid_api: forbidden
   overwrite_raw_data: forbidden
-  public_push: authorized_for_YunQipao_Offloading_test_by_explicit_user_confirmation
+  public_push: phase_specific_explicit_authorization_only_current_V6_runtime_PRIVATE
   preferred_host: local
   remote_fallback: dedicated_project_subdirectory_only
 accounting:
@@ -105,3 +105,11 @@ v6_phase:
   original_177_unit_ledger: immutable
   publication: PRIVATE_NEW_EXPLICIT_AUTH_REQUIRED
   old_enhanced_calendar: frozen_no_rescue
+
+  runtime_branch: research/v6-runtime-learning
+  current_status: INACTIVE_DIAGNOSTIC_ARCHIVE
+  current_method_gain_claim: NO_GO_FOR_CONFIRM
+  broader_A_QN1_status: INCONCLUSIVE
+  actual_cpu_MLP_and_PPO_training: completed_verified
+  confirmation_payloads_opened: false
+  next_experimental_launch: separate_scientific_and_exact_gates_required

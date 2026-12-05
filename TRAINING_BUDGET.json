@@ -1,85 +1,200 @@
 {
-  "schema": "v6-budget-v1",
-  "phase": "V6",
-  "authorization": "Explicit user V6 directive; listed caps adopted as upper limits, not spend targets",
-  "started_at_utc": "2026-12-04T12:53:05+00:00",
-  "deadline_utc": "2026-12-07T12:53:05+00:00",
-  "timezone": "Asia/Shanghai",
-  "limits": {
-    "cpu_seconds": 86400,
-    "gpu_seconds": 0,
-    "ordinary_evaluations": 160,
-    "training_configurations": 6,
-    "training_starts": 18,
-    "training_environment_steps": 1000000,
-    "substantive_revisions_per_method": 1,
-    "max_active_children": 3,
-    "max_active_main_tasks": 2,
-    "aggregate_logical_cpus": 8,
-    "aggregate_memory_gib": 16
-  },
-  "confirmation_reserve": {
-    "cpu_seconds": 21600,
-    "ordinary_evaluations": 48,
-    "training_starts": 5,
-    "training_environment_steps": 250000,
-    "release_requires": "Independent GO-CONFIRM and exact frozen code/config approval",
-    "minimum_user_fraction_units": 40,
-    "planned_scope": "One retained family x3traininginitializations +3strongcontrols,8newphysicalconditions =48calls; all remain reserved until GO-CONFIRM"
-  },
-  "usage": {
-    "cpu_seconds": 3300.017269,
-    "gpu_seconds": 0,
-    "ordinary_evaluations": 0,
-    "training_configuration_ids": [],
-    "training_starts": 0,
-    "training_environment_steps": 0,
-    "training_episodes": 0,
-    "measured_target_cpu_seconds": 0,
-    "administration_measured_cpu_seconds": 0.017269000000000007,
-    "pending_administration_cpu_seconds": 3300,
-    "ordinary_environment_steps": 0,
-    "scope": "No V6targets/fit;3300pendingcapacity reservation NOT measured. InstalleractualCPU unknown; editor/tool/provider scopes unmetered.",
-    "registry_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "updated_at_utc": "2026-12-04T14:08:23.546937+00:00"
-  },
   "accounting_rules": {
+    "cpu": "wait4 target+children and explicitly measured project administration; do not doublecount. Other provider/editor/tool scopes unmetered, never zero.",
+    "dataset": "Each supervisedlogging trajectory/seed isoneordinary evaluation with complete normal-step/tick telemetry; model-fittingstartseparate; data-generation isnotclaimedRLtraining orfreehiddenepisode.",
+    "failure": "Incremental durable step/episode progress. Unknown post-crash tail conservatively bounded by predeclared reservation, never called measured.",
     "legacy": "Immutable177/200 and historicalCPU ledger; V6 does not charge/overwrite that phase",
     "normal": "Each separate physical simulation/evaluation/reference/seed/failed attempt counted; data-generation traces count ordinary evals",
-    "training": "One unique configuration+trainingseed per launch; every launch/failure/repeat counts. Episodes/steps logged within that launch, not counted as legacy200units. No hidden extra runs/checkpoint evals.",
     "step": "1000000 ceiling applies to actual training-kind public-control transition attempts inclPPOempty/NOP; ordinary data-generation/evaluation calls have separate160ordinary ceiling and their public steps/resets/internal1ms ticks are fully logged and reported separately, not hidden inside trainingcount. No episode relabeled1step.",
     "supervised": "Each parameter-fitting start including linear/MLP records configuration/seed/data hashes/CPU. Data-generation trajectories separately counted; reused data not regenerated free.",
-    "failure": "Incremental durable step/episode progress. Unknown post-crash tail conservatively bounded by predeclared reservation, never called measured.",
-    "cpu": "wait4 target+children and explicitly measured project administration; do not doublecount. Other provider/editor/tool scopes unmetered, never zero.",
-    "dataset": "Each supervisedlogging trajectory/seed isoneordinary evaluation with complete normal-step/tick telemetry; model-fittingstartseparate; data-generation isnotclaimedRLtraining orfreehiddenepisode."
+    "training": "One unique configuration+trainingseed per launch; every launch/failure/repeat counts. Episodes/steps logged within that launch, not counted as legacy200units. No hidden extra runs/checkpoint evals."
   },
+  "administration": [
+    {
+      "cpu_seconds": 0.017269000000000007,
+      "id": "V6_STATIC_AST_PARSE_20261204",
+      "measurement": "process_rusage",
+      "receipt": "research/v6/static_syntax_check.json",
+      "scope": "single stdlib process_time afterimports through sourceASTparse beforewrites; NO reviewedmodule imports, bytecodeexecution, physicalenvcall, testepisode, training or packageoperation; startup/writes/tool/providerCPUunmetered"
+    },
+    {
+      "cpu_seconds": 5.6865492170000005,
+      "id": "V6_CPU_ENV_PREPARATION_1",
+      "measurement": "timed_project_administration",
+      "receipt": "logs/v6/environment_setup_recovered_20261205.json",
+      "scope": "setup parent CPU delta after imports plus waited-child+descendant CPU once; SSH/editor/provider unmetered"
+    },
+    {
+      "cpu_seconds": 7.637052,
+      "id": "V6_WHEEL_DOWNLOAD_2",
+      "measurement": "timed_project_administration",
+      "receipt": "logs/v6/download_wheels_2_receipt.json",
+      "scope": "measured parent afterimports plus waited descendants once; package download only, no imports/model/learning/simulation; Mac rusage RSS bytes; receipt assembly/wheel hashing after CPU sample and writes unmetered"
+    },
+    {
+      "cpu_seconds": 1.6419343789999998,
+      "id": "V6_OFFLINE_ENV_SETUP_3",
+      "measurement": "timed_project_administration",
+      "receipt": "logs/v6/offline_setup_3_receipt.json",
+      "scope": "parent afterimports through hash/library verification plus waited descendants CPU once; final writing/SSH/provider unmetered"
+    },
+    {
+      "cpu_seconds": 0.39271199999999995,
+      "id": "V6_WHEEL_DOWNLOAD_4",
+      "measurement": "timed_project_administration",
+      "receipt": "logs/v6/download_setuptools_4_receipt.json",
+      "scope": "measured parent afterimports plus waited descendants once; package download only, no imports/model/learning/simulation; Mac rusage RSS bytes; manifest assembly excluded"
+    },
+    {
+      "cpu_seconds": 49.300746802,
+      "id": "V6_OFFLINE_ENV_SETUP_4",
+      "measurement": "timed_project_administration",
+      "receipt": "logs/v6/offline_setup_4_receipt.json",
+      "scope": "parent afterimports through hash/library verification plus waited descendants CPU once; final writing/SSH/provider unmetered"
+    },
+    {
+      "at_utc": "2026-12-05T09:21:51.475556+00:00",
+      "cpu_seconds": 0.017364569999999996,
+      "id": "V6_TRAIN_DATA_ASSEMBLY_1",
+      "measurement": "timed_project_administration",
+      "original_measurement_label": "process_time_after_imports_through_assembly",
+      "receipt": "results/v6/derived/V6_SUPERVISED_TRAIN/assembly_cpu_receipt.json",
+      "scope": "stdlib actualrawbyte verification+train-onlyconcatenation; finalreceiptwrite/SSH/provider unmetered"
+    },
+    {
+      "at_utc": "2026-12-05T10:22:08.735031+00:00",
+      "cpu_seconds": 8.068235999999999,
+      "id": "V6_LEARNING_FIGURES_1",
+      "measurement": "timed_project_administration",
+      "receipt": "results/v6/processed/learning_figure_cpu_receipt.json",
+      "scope": "local stdlib-started scope plus importedmatplotlib/render/export andwaitedchildren; finalreceiptwrite/editor/provider unmetered; no model/physical eval",
+      "self_peak_rss_bytes": 83869696
+    }
+  ],
+  "administration_reconciliation_history": [
+    {
+      "actual_cpu_seconds": 5.6865492170000005,
+      "id": "V6_CPU_ENV_PREPARATION_1",
+      "previous_pending": {
+        "bound_reason": "Installer inherits one CPU affinity; three sequential children each wall<=900s plus parentCPU<=600s => conservative3300s. Per-process600s is not aggregate descendantCPU. Previous2400 reservation corrected before any target.",
+        "id": "V6_CPU_ENV_PREPARATION_1",
+        "measurement_status": "UNRECONCILED_RESERVATION_NOT_MEASURED",
+        "previous_reservation_seconds": 2400,
+        "purpose": "Isolated CPU-only NumPy/PyTorch setup;0training/0physicaleval",
+        "record": "logs/v6/environment_setup.json",
+        "reserved_cpu_seconds": 3300
+      },
+      "resolved_by": "logs/v6/environment_setup_recovered_20261205.json"
+    },
+    {
+      "actual_cpu_seconds": 1.6419343789999998,
+      "cause": "Missing Python3.12 conditional setuptools wheel, no target started",
+      "id": "V6_OFFLINE_ENV_SETUP_3",
+      "old_reservation": {
+        "bound": "parent plus two waited children each hard300CPU, wall children600/120",
+        "id": "V6_OFFLINE_ENV_SETUP_3",
+        "purpose": "oneCPU isolated offline pip and CPU-only library verification; no target or learning",
+        "reserved_cpu_seconds": 900
+      },
+      "status": "FAILED"
+    }
+  ],
+  "authorization": "Explicit user V6 directive; listed caps adopted as upper limits, not spend targets",
+  "confirmation_reserve": {
+    "cpu_seconds": 21600,
+    "minimum_user_fraction_units": 40,
+    "ordinary_evaluations": 48,
+    "planned_scope": "One retained family x3traininginitializations +3strongcontrols,8newphysicalconditions =48calls; all remain reserved until GO-CONFIRM",
+    "release_requires": "Independent GO-CONFIRM and exact frozen code/config approval",
+    "training_environment_steps": 250000,
+    "training_starts": 5
+  },
+  "deadline_utc": "2026-12-07T12:53:05+00:00",
   "execution": {
-    "hold": true,
     "approved_code_hashes": [],
     "approved_config_hashes": [],
     "confirmation_open": false,
-    "publication_allowed": true,
-    "publication_scope": "Userauthorized2026-12-05currentV6checkpointonly; notscientificexecution orfutureunpublishedfindings"
+    "cpu_environment_receipt": {
+      "path": "logs/v6/cpu_environment_verified_4.json",
+      "sha256": "3df1d61cc4e197885cbc6a1c3f99f99c2701d95b2301586dff19bb66bc3aab3f"
+    },
+    "current_release": "NONE: finiteV6comparison complete; frozenMLP/PPO gainclaimsNO-GO; broaderAQN1INCONCLUSIVE inactivearchive; noautomaticnewrun",
+    "environment_python": ".venv_v6/bin/python",
+    "hold": true,
+    "publication_allowed": false,
+    "publication_scope": "Userauthorized2026-12-05currentV6checkpointonly; notscientificexecution orfutureunpublishedfindings",
+    "requirements_lock": {
+      "path": "requirements-v6-lock.txt",
+      "sha256": "515c10bcbefc2dbeb5093fdf7e33736109e171cf66a620a14e4127d10fa60ce7"
+    }
   },
   "legacy_registry_sha256": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
-  "pending_administration": [
-    {
-      "id": "V6_CPU_ENV_PREPARATION_1",
-      "reserved_cpu_seconds": 3300,
-      "purpose": "Isolated CPU-only NumPy/PyTorch setup;0training/0physicaleval",
-      "record": "logs/v6/environment_setup.json",
-      "previous_reservation_seconds": 2400,
-      "measurement_status": "UNRECONCILED_RESERVATION_NOT_MEASURED",
-      "bound_reason": "Installer inherits one CPU affinity; three sequential children each wall<=900s plus parentCPU<=600s => conservative3300s. Per-process600s is not aggregate descendantCPU. Previous2400 reservation corrected before any target."
-    }
-  ],
-  "administration": [
-    {
-      "id": "V6_STATIC_AST_PARSE_20261204",
-      "cpu_seconds": 0.017269000000000007,
-      "measurement": "process_rusage",
-      "scope": "single stdlib process_time afterimports through sourceASTparse beforewrites; NO reviewedmodule imports, bytecodeexecution, physicalenvcall, testepisode, training or packageoperation; startup/writes/tool/providerCPUunmetered",
-      "receipt": "research/v6/static_syntax_check.json"
-    }
-  ]
+  "limits": {
+    "aggregate_logical_cpus": 8,
+    "aggregate_memory_gib": 16,
+    "cpu_seconds": 86400,
+    "gpu_seconds": 0,
+    "max_active_children": 3,
+    "max_active_main_tasks": 2,
+    "ordinary_evaluations": 160,
+    "substantive_revisions_per_method": 1,
+    "training_configurations": 6,
+    "training_environment_steps": 1000000,
+    "training_starts": 18
+  },
+  "pending_administration": [],
+  "phase": "V6",
+  "schema": "v6-budget-v1",
+  "started_at_utc": "2026-12-04T12:53:05+00:00",
+  "timezone": "Asia/Shanghai",
+  "usage": {
+    "accounting_scope": "V6 waited target CPU + measured runner/administration scopes + explicitly labelled active/crash/pending upper reservations; unobserved provider/editor/startup scopes are not measured zero",
+    "active_run_ids": [],
+    "administration_measured_cpu_seconds": 72.761863968,
+    "blocking_records": [],
+    "checkpoint_writes": 9,
+    "cpu_seconds": 3424.9934126620005,
+    "cpu_upper_reservations_seconds": 312.23950185300004,
+    "fits": 5,
+    "gpu_seconds": 0,
+    "gradient_steps": 4056,
+    "measured_cpu_seconds": 3112.7539108090004,
+    "measured_runner_cpu_seconds": 96.49287984099998,
+    "measured_target_cpu_seconds": 2943.4991670000004,
+    "observed_training_environment_steps": 123550,
+    "ordinary_evaluations": 110,
+    "pending_administration_cpu_seconds": 0.0,
+    "physical_evaluations": 332,
+    "physics_microticks": 1662003,
+    "registered_attempts": 239,
+    "registry_sha256": "33501b57365e937d3dcb5ec5787af4a98c99418186d99f2896c419f2d04386b0",
+    "training_configuration_ids": [
+      "20bfce560f58be99e1a0bac93e39a7be96b37ab07b0e40a67adcdd9bc2428a85",
+      "71c97698d2302303f3e55a92884cb28982ad841a2914af78138b75ee72334e2d",
+      "875308b356c88d3fb7148e016cb65a5f4902a7fe0478b1d4d7ee23f03013f307",
+      "b37d5d473a5ebee9748de68fb69d5a2205a14844bfa9b81227b260b327ff9011",
+      "df1104714da65e0b47b22e7fbbaee9aa049d2057ab24b3de4b901d3f1ddaacf4",
+      "e132042181274f3ea07d4b4a1c7655c2e108052a7836f140a52f8560802eeda9"
+    ],
+    "training_configurations": 6,
+    "training_environment_steps": 123550,
+    "training_episodes": 242,
+    "training_starts": 9,
+    "training_steps_upper_reservation": 0,
+    "unknown_actual_cpu_run_ids": [],
+    "unknown_runner_cpu_run_ids": [],
+    "unknown_training_step_tail_run_ids": [],
+    "updated_at_utc": "2026-12-05T10:31:51.835550+00:00"
+  },
+  "final_disposition": {
+    "at_utc": "2026-12-05T10:45:23.440140+00:00",
+    "method_claim": "NO-GO current frozen MLP/PPO for GO-CONFIRM",
+    "broader_topic": "INCONCLUSIVE diagnostic archive",
+    "go_confirm": false,
+    "go_scale": false,
+    "confirmation_opened": false,
+    "reserve_released": false,
+    "cpu_or_wall_budget_exhausted": false,
+    "training_configuration_slots_remaining": 0
+  }
 }

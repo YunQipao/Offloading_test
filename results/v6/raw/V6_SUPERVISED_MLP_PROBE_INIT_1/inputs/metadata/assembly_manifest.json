@@ -1,0 +1,90 @@
+{
+  "schema": "v6-train-only-concatenation-v1",
+  "order": "A1,A2,B1,B2,C1,C2,D1,D2",
+  "inputs": [
+    {
+      "run_id": "V6_TRAIN_A_1_DATA",
+      "config_sha256": "a51e758ac669e43015cd06919211b94aad59d7caa78cff92893e3e3f1f8c7ceb",
+      "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+      "dataset_path": "results/v6/raw/V6_TRAIN_A_1_DATA/result_artifacts/dataset.jsonl",
+      "dataset_sha256": "ed89d566addf2a2094bf9d682a26ba4fc25ed1761c171c0c0a7635af3c809c59",
+      "rows": 40,
+      "environment_seed": 142371727519519936,
+      "episode_id": "V6_TRAIN_A_1"
+    },
+    {
+      "run_id": "V6_TRAIN_A_2_DATA",
+      "config_sha256": "3d6a28897da722ec19d360a61d550c84ac4d3c09f846355ea9fbd667dde6ca61",
+      "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+      "dataset_path": "results/v6/raw/V6_TRAIN_A_2_DATA/result_artifacts/dataset.jsonl",
+      "dataset_sha256": "c7c1a5ca509c77b58c586e28ae05d69e15b6b9801477771aad0becd18d9b099d",
+      "rows": 40,
+      "environment_seed": 137259396027494559,
+      "episode_id": "V6_TRAIN_A_2"
+    },
+    {
+      "run_id": "V6_TRAIN_B_1_DATA",
+      "config_sha256": "b29a1a613e97b3fe75e31ce3a108e084753dbda8d8fbb014e9813e1c4d2e1096",
+      "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+      "dataset_path": "results/v6/raw/V6_TRAIN_B_1_DATA/result_artifacts/dataset.jsonl",
+      "dataset_sha256": "1f30ad54f341232479ee3b8d60123bfd1aa72e92b12a94a7b3ef33ba801de99a",
+      "rows": 40,
+      "environment_seed": 122197000171307588,
+      "episode_id": "V6_TRAIN_B_1"
+    },
+    {
+      "run_id": "V6_TRAIN_B_2_DATA",
+      "config_sha256": "accf6fa68f547d88af2f2ff7a7de29f75dc3c9b4f77a15a8cde968e52e3b0fc2",
+      "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+      "dataset_path": "results/v6/raw/V6_TRAIN_B_2_DATA/result_artifacts/dataset.jsonl",
+      "dataset_sha256": "1784489e4f3bba7b9e5e5603ca54b3bee2a70885c2751e966c3e1ab43ea2ddfe",
+      "rows": 40,
+      "environment_seed": 94600229398984987,
+      "episode_id": "V6_TRAIN_B_2"
+    },
+    {
+      "run_id": "V6_TRAIN_C_1_DATA",
+      "config_sha256": "4870c75fd949f883497d58706b565dec26fc6013f36ae8925c4cecf86fde951d",
+      "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+      "dataset_path": "results/v6/raw/V6_TRAIN_C_1_DATA/result_artifacts/dataset.jsonl",
+      "dataset_sha256": "4a217dc9bb9d9454567c798cc5a562d3d3e48870bf62afad8d5d53b329d93490",
+      "rows": 40,
+      "environment_seed": 99931555826249289,
+      "episode_id": "V6_TRAIN_C_1"
+    },
+    {
+      "run_id": "V6_TRAIN_C_2_DATA",
+      "config_sha256": "6632d3db4085a178679b7ed714c00f6624a72397e1e2e47ec272d33faf6d97f4",
+      "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+      "dataset_path": "results/v6/raw/V6_TRAIN_C_2_DATA/result_artifacts/dataset.jsonl",
+      "dataset_sha256": "e8eb4619f80e8432de73ba9407ce0b32ab18019100c589b4d7876c9d80ef6a90",
+      "rows": 40,
+      "environment_seed": 142511522221190837,
+      "episode_id": "V6_TRAIN_C_2"
+    },
+    {
+      "run_id": "V6_TRAIN_D_1_DATA",
+      "config_sha256": "b704d3a970a12bbbd472057c4a257b32e0fb1503e9bcdf55cd5dd6570786a83a",
+      "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+      "dataset_path": "results/v6/raw/V6_TRAIN_D_1_DATA/result_artifacts/dataset.jsonl",
+      "dataset_sha256": "965830e01893db9fca3dc644e8b4b49da0c9c64b512e172e35b8b579ef46cb8e",
+      "rows": 40,
+      "environment_seed": 113999065769118252,
+      "episode_id": "V6_TRAIN_D_1"
+    },
+    {
+      "run_id": "V6_TRAIN_D_2_DATA",
+      "config_sha256": "40675a6b906b649efa928a86a47159622543a291c0fec9851a090011d406fe40",
+      "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+      "dataset_path": "results/v6/raw/V6_TRAIN_D_2_DATA/result_artifacts/dataset.jsonl",
+      "dataset_sha256": "eae59c7af9a95cfb358463773eee88be13b74a45cfd9a501356d6d0d710ab519",
+      "rows": 40,
+      "environment_seed": 113501180714572242,
+      "episode_id": "V6_TRAIN_D_2"
+    }
+  ],
+  "dataset_sha256": "7c92875c4c9ce89530fac87651eb24c1a3ff227ed7014e156e4c74d5fb66c379",
+  "rows": 320,
+  "train_only": true,
+  "normalization_validation_excluded": true
+}

@@ -1,3 +1,21 @@
+# V6最终裁决
+
+实际MLP与3个PPO80训练及110普通评价已完成；当前方法NO-GO晋级，广义A-QN1 INCONCLUSIVE/非活动归档。无GO-CONFIRM/GO-SCALE，封存确认未打开。详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。
+
+以下保留早期预登记/源码/运行中记录，未执行等字样为当时状态。
+
+---
+
+# V6 私有运行模型声明
+
+当前冻结版本为v6-host1-burst-markov-v1，代码与依赖锁41文件SHA99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0。20设备/3单工作者边缘副本/40任务，A-D=平滑或理想周期cap CPU×稳定或Markov无线；host统一1，任务/标记按流匹配，稳定无线仅匹配平稳算术均值。所有位置策略同一全批绑定/虚拟预约/成熟上传规则、付费命令ACK报告和结果返回，CPU纪律不由学习器控制。
+
+训练/监督日志固定4+1模型ms；评价ACTUAL_WALL实测两阶段回调并按1ms分辨率推进物理模型。计入Python特征、推理、合法性和必要/现存记录成本；冷模型加载在流量时钟前单独报告。当前PPO调用还运行critic和训练记录，因此它测量的是该实现而非算法最低推理成本。不能将训练CPU秒与任务模型ms直接相减，也不能把E2结果说成真实移动网络时延。
+
+CPU cap是上限。当前host1+理想满桶/重置模型有条件潜在服务率；不复现Linux层级、CPU切片残留等完整CFS语义。CPU_start字段是出队时刻，可能仍被节流。smooth模式reset_discard计数为继承记账，不是损失的平滑服务；不要据此宣称系统物理故障。完整契约/参数来源及局限见research/v6/model_contract.md和runtime_literature_update.md；以下历史模型保留。
+
+---
+
 # Approved-scope system model
 
 Detailed frozen design: research/model_and_prereg.md. One logical edge, two colocated one-slotCPU workers, immutable input, shared packetized uplink plus separate downlink; no free cross-server state movement. Source validity and server-observed cancellation are distinct. Dispatch after full upload; edge sees local events, not future/cancel-in-flight information. Control packets share uplink, cancellation reaches a safety point then cleanup before physical release; natural completion tie wins. Deadline delivery equality allowed, same-time supersession invalidates.

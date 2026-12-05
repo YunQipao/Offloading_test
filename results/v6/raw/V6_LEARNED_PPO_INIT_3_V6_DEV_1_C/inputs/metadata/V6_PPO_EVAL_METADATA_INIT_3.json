@@ -1,0 +1,36 @@
+{
+  "binary_final_flag_check": "Source contract train_ppo saves final=true; successful receipt non-probe; load_frozen_policy must verify final_fixed_checkpoint=true at separately authorized evaluation",
+  "derivation": "Exact v6_entry.ppo_one lineage construction from successful full training config and public schedule; checkpoint bytes hashed only, no model load or inference",
+  "lineage": {
+    "config_sha256": "df5eb0e824e25eaba2b0eca0aae0826ec7440a7999938808ec400b5ad325367c",
+    "data_sha256": "2b93f6cb76dfe9017dbd2ed717a26be86c1eb23983225b6bfb74512a17123a60",
+    "environment_schedule_sha256": "140ab0eb2dd0b8a81ded2d6cde0049be854ab27c4a24e7bfe0e35bddc07937ac",
+    "feature_sha256": "1c350f5a88fab087543016e17510ecbdb58cccfef843fe288dd4c697507475ee",
+    "initialization_id": "V6_INIT_3",
+    "run_id": "V6_PPO_FULL_INIT_3",
+    "seed_schedule_sha256": "570afda4164baf291d74611566d8ddde243fc61f79c57102378ce819fd82648e",
+    "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+    "training_seed_manifest_sha256": "2b93f6cb76dfe9017dbd2ed717a26be86c1eb23983225b6bfb74512a17123a60"
+  },
+  "model": {
+    "path": "results/v6/raw/V6_PPO_FULL_INIT_3/result_artifacts/checkpoint.pt",
+    "sha256": "87f51a8d4abb03edd9c32380f9a06b6e5388d80992b7298ebc1425f5d069e4b7"
+  },
+  "public_feature_schema_receipt": {
+    "path": "research/v6/public_feature_schema_static_receipt.json",
+    "sha256": "0b42fd6d78edee0e0ee8773ac412f4dae33c5a2e8441e74d78e9c4665449e43c"
+  },
+  "schema": "v6-ppo-expected-lineage-v1",
+  "training_config": {
+    "path": "results/v6/raw/V6_PPO_FULL_INIT_3/config.json",
+    "sha256": "df5eb0e824e25eaba2b0eca0aae0826ec7440a7999938808ec400b5ad325367c"
+  },
+  "training_final_record": {
+    "path": "results/v6/raw/V6_PPO_FULL_INIT_3/final_record.json",
+    "sha256": "af6a6592b1365c17f5d1b8377c5afa2a8a3471ccda8f64997a02610119143a30"
+  },
+  "training_result": {
+    "path": "results/v6/raw/V6_PPO_FULL_INIT_3/result.json",
+    "sha256": "e257148f031c1dd5f46b9531e0a28ad07fad8eec806f38f45d41cb0fcc95e1b9"
+  }
+}

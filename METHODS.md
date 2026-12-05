@@ -1,3 +1,15 @@
+# V6最终运行状态：非活动诊断归档
+
+当前实际工具为固定32/16 MLP选中路线剩余时延回归+同一argmin，及24维路线actor/16维critic、64×64隐藏层、11138参数的标准MaskedPPO。3个80episode训练副本，完整episode后更新、gamma1、GAE.95、clip.2，超参数不经开发成绩调整；部署评价使用固定末轮权重。它们不是新的基础学习算法，混合预测替换也不因组合而自动创新。
+
+MLP20epochs/100更新、PPO240episodes/3920更新实际完成；没有科学机制修订。MLP/PPO冻结，NO-GO当前收益主张/GO-CONFIRM，广义A-QN1未决。原Rollout/A1/QECT/增强日历仍冻结，无改名延伸或局部救援。
+
+详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。
+
+---
+
+以下保留历史阶段记录，其状态不代表当前运行状态。
+
 # V3 candidate methods
 
 Only A1 is proposed for restricted implementation triage. Full 14-field sealed specification: research/v3/scientist_a.md. Independent value/proof reviews: research/v3/method_review_a.md and method_theory_review_b.md.

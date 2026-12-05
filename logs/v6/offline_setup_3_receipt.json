@@ -1,0 +1,17 @@
+{
+  "id": "V6_OFFLINE_ENV_SETUP_3",
+  "status": "FAILED",
+  "failure": "CalledProcessError: Command '['/luot/luotao/Offloading_TMC_Research/.venv_v6/bin/python', '-m', 'pip', 'install', '--disable-pip-version-check', '--no-index', '--find-links', '/luot/luotao/Offloading_TMC_Research/wheels_v6', 'torch==2.7.1+cpu', 'numpy==2.2.6']' returned non-zero exit status 1.",
+  "verification": {},
+  "cpu_seconds": 1.6419343789999998,
+  "wall_seconds": 4.99926988594234,
+  "peak_child_rss_bytes": 199557120,
+  "affinity": [
+    0
+  ],
+  "memory_limit_bytes": 2147483648,
+  "scope": "parent afterimports through hash/library verification plus waited descendants CPU once; final writing/SSH/provider unmetered",
+  "training_starts": 0,
+  "physical_evaluations": 0,
+  "at_utc": "2026-12-05T08:52:05.856007+00:00"
+}

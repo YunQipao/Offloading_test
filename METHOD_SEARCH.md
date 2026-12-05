@@ -1,3 +1,15 @@
+# V6最终运行状态：非活动诊断归档
+
+V6完成一次实际有限学习比较：1种小MLP预测+共同argmin混合路线、1种标准MaskedPPO位置路线及统计/成熟对照。没有追加方法批次，没有基于开发成绩调参，没有修订旧增强搜索/原Rollout。所有训练/评价配置与权重哈希先冻结并双审查。
+
+MLP/PPO当前正增益主张NO-GO，未保留进入确认的方法；本轮0次科学机制修订。成本探针与不同长度PPO计划按原逻辑计费共6配置，9启动；后续修改不得换名避开上限。实现成功与科学收益失败分别记录。
+
+详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。
+
+---
+
+以下保留历史阶段记录，其状态不代表当前运行状态。
+
 # V3 bounded method search ledger
 
 Batch1: three independent Scientists, one proposed hypothesis A1, zero validated new methods. B/C declined to propose an original mechanism; their rejected constructions remain in sealed reports. First-batch limits8 proposed/3 tested are ceilings, not quotas.

@@ -1,0 +1,75 @@
+{
+  "artifacts": {
+    "canonical_projection": "correctness_projection.json",
+    "helper_result": "check_result.json",
+    "raw_result": "correctness_result.json"
+  },
+  "counters": {
+    "branch_replays": 0,
+    "checkpoint_evaluations": 0,
+    "controller_invocations": 7,
+    "environment_resets": 0,
+    "environment_steps": 0,
+    "environment_steps_completed": 0,
+    "gradient_updates": 0,
+    "internal_physical_ticks": 67,
+    "location_heads": 3,
+    "ordinary_evaluations": 1,
+    "physical_evaluations": 1,
+    "training_starts": 0
+  },
+  "counts": {
+    "branch_replays": 0,
+    "checkpoint_evaluations": 0,
+    "controller_invocations": 7,
+    "environment_resets": 0,
+    "environment_steps": 0,
+    "environment_steps_completed": 0,
+    "gradient_updates": 0,
+    "internal_physical_ticks": 67,
+    "location_heads": 3,
+    "ordinary_evaluations": 1,
+    "physical_evaluations": 1,
+    "training_starts": 0
+  },
+  "evidence": {
+    "checks": {
+      "CPU_work_conservation": true,
+      "all_required_jobs_retained": true,
+      "expected_status": "COMPLETE",
+      "holding_identity": true,
+      "numeric_endpoint_expectations": "not guessed; paired projections and future hand review are separate",
+      "paid_reports_and_ACKs": true,
+      "readiness_order": true,
+      "reward_identity_checked": false
+    },
+    "comparison_scope": "one implementation only; Root compares separate paid calls",
+    "fixture": "path",
+    "implementation": "LEGACY",
+    "projection_sha256": "b714e2f89b476aab67af9e10ca557b069485eef572884734c2bd1cc189223af2",
+    "trainer_reward_total": null
+  },
+  "execution_contract": {
+    "branch_replays": 0,
+    "checkpoint_evaluations": 0,
+    "controller_invocations": 7,
+    "environment_reset_count": 0,
+    "environment_steps": 0,
+    "gradient_updates": 0,
+    "internal_physical_ticks": 67,
+    "location_heads": 3,
+    "ordinary_evaluations": 1,
+    "physical_evaluation_count": 1,
+    "physical_evaluations": [
+      {
+        "policy": "SCRIPTED_CAUSAL_FIXTURE",
+        "purpose": "correctness",
+        "seed": 0
+      }
+    ],
+    "training_starts": 0
+  },
+  "operation": "correctness",
+  "schema": "v6-check-one-call-v1",
+  "status": "SUCCEEDED"
+}

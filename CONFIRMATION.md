@@ -1,3 +1,13 @@
+# V6最终运行状态：非活动诊断归档
+
+V6当前未获得GO-CONFIRM，0次封存确认，0条件开启。3PPO训练副本×已见DEV1属于开发评价；MLP2条开发流也不是独立封存确认。48普通单位/6CPUh/5训练启动/25万训练步预留未释放，不得把本文训练/开发成功当成确认通过。历史B2-B2/V3确认记录保留，适用旧问题与其原条件。
+
+详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。
+
+---
+
+以下保留历史阶段记录，其状态不代表当前运行状态。
+
 
 # V3 independent confirmation status
 

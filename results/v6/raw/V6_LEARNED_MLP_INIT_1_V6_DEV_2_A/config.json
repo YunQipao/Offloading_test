@@ -1,0 +1,51 @@
+{
+  "budget_class": "exploration",
+  "cpu_limit_seconds": 120,
+  "entry": "scripts/v6_entry.py",
+  "environment_python": ".venv_v6/bin/python",
+  "file_limit_mib": 128,
+  "gate_status": "PENDING_FRESH_A_B_EXACT_LEARNED_EVAL_REVIEW_AND_DIRECTOR_ALLOCATION",
+  "gpu": 0,
+  "inputs": {
+    "model_manifest": {
+      "path": "results/v6/raw/V6_SUPERVISED_MLP_FIT_INIT_1/result_artifacts/fit/manifest.json",
+      "sha256": "e6a656323839eaf7925c9532cba953af6344eec38ce6d241c7e5db2058dcd98f"
+    },
+    "model_weights": {
+      "path": "results/v6/raw/V6_SUPERVISED_MLP_FIT_INIT_1/result_artifacts/fit/weights.npz",
+      "sha256": "a1eb5d85ffbfb98c169e8d6070e47665ceffdb45fcae54d468ad6d9b58dd8480"
+    }
+  },
+  "kind": "normal",
+  "launch_authorized": false,
+  "max_checkpoint_writes": 0,
+  "max_environment_steps": 6000,
+  "max_training_episodes": 0,
+  "memory_mib": 2048,
+  "normal_units": 1,
+  "operation": "eval",
+  "payload": {
+    "mode": "ACTUAL_WALL",
+    "policy": "MLP",
+    "record_trace": false,
+    "regime": "A",
+    "simulation_cap_ms": 60000
+  },
+  "phase": "V6",
+  "provenance": {
+    "contract_sha256": "78c35f205b3bc87abf8a7cfc8dadf8cc3ee934a3872415b7bceaa35d0f3f3fae",
+    "fit_config_sha256": "76351b8771f89b8175c36a8e27f3241a1b7716399031500e6603a8a4a189dee5",
+    "predeclared_design": "work/v6/post_probe_design.md; fixed110 ordinary allocation before development results",
+    "seed_manifest_sha256": "a76b806ceb9a6f0c12b1d9fa2ef73b8c39be9d86fac15c6e978078a21a6edbfe",
+    "single_process_attestation_scope": "Director-authorized proposed true flag subject to fresh independent exact source/config review; author does not approve or execute",
+    "training_assembly_manifest_sha256": "3d4681b0757654566e178138e9ecb31539fe17e5983f41b4ffe904b9191c787a",
+    "training_dataset_sha256": "7c92875c4c9ce89530fac87651eb24c1a3ff227ed7014e156e4c74d5fb66c379"
+  },
+  "purpose": "Prespecified first-initialization MLP downstream operational comparison; no model/checkpoint selection.",
+  "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_2_A",
+  "runner_cpu_reservation_seconds": 30,
+  "seed": 277380394495669183,
+  "single_process_reviewed": true,
+  "source_sha256": "99f4600f7341014f4da93d7162875b45789ac4aecc223e7a26cee9da3a0832b0",
+  "wall_limit_seconds": 180
+}

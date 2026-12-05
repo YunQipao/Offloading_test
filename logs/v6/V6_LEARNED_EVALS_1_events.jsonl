@@ -1,0 +1,87 @@
+{"event": "STARTED", "run_id": "V6_OFFLINE_EWMA_A_1", "pid": 228806, "at_utc": "2026-12-05T10:26:59.911292+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_EWMA_A_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:01.628609+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_EWMA_B_1", "pid": 228809, "at_utc": "2026-12-05T10:27:01.658477+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_EWMA_B_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:02.871254+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_EWMA_C_1", "pid": 228812, "at_utc": "2026-12-05T10:27:02.879334+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_EWMA_C_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:03.985858+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_EWMA_D_1", "pid": 228815, "at_utc": "2026-12-05T10:27:03.993789+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_EWMA_D_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:05.086380+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_MEAN_A_1", "pid": 228818, "at_utc": "2026-12-05T10:27:05.098322+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_MEAN_A_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:06.214291+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_MEAN_B_1", "pid": 228821, "at_utc": "2026-12-05T10:27:06.220260+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_MEAN_B_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:07.298377+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_MEAN_C_1", "pid": 228824, "at_utc": "2026-12-05T10:27:07.303967+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_MEAN_C_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:08.398859+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_MEAN_D_1", "pid": 228827, "at_utc": "2026-12-05T10:27:08.406253+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_MEAN_D_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:09.576516+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_MLP_A_1", "pid": 228830, "at_utc": "2026-12-05T10:27:09.594260+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_MLP_A_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:10.727043+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_MLP_B_1", "pid": 228833, "at_utc": "2026-12-05T10:27:10.740674+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_MLP_B_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:11.871781+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_MLP_C_1", "pid": 228836, "at_utc": "2026-12-05T10:27:11.877030+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_MLP_C_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:12.996863+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_MLP_D_1", "pid": 228839, "at_utc": "2026-12-05T10:27:13.002189+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_MLP_D_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:14.190286+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_RIDGE_A_1", "pid": 228842, "at_utc": "2026-12-05T10:27:14.198284+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_RIDGE_A_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:15.375769+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_RIDGE_B_1", "pid": 228845, "at_utc": "2026-12-05T10:27:15.384489+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_RIDGE_B_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:16.565824+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_RIDGE_C_1", "pid": 228848, "at_utc": "2026-12-05T10:27:16.571523+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_RIDGE_C_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:17.714437+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_RIDGE_D_1", "pid": 228851, "at_utc": "2026-12-05T10:27:17.719707+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_RIDGE_D_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:18.887329+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_ZERO_FIT_A_1", "pid": 228854, "at_utc": "2026-12-05T10:27:18.892751+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_ZERO_FIT_A_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:19.889193+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_ZERO_FIT_B_1", "pid": 228857, "at_utc": "2026-12-05T10:27:19.894815+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_ZERO_FIT_B_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:20.904348+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_ZERO_FIT_C_1", "pid": 228860, "at_utc": "2026-12-05T10:27:20.909725+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_ZERO_FIT_C_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:21.949690+00:00"}
+{"event": "STARTED", "run_id": "V6_OFFLINE_ZERO_FIT_D_1", "pid": 228863, "at_utc": "2026-12-05T10:27:21.955322+00:00"}
+{"event": "ENDED", "run_id": "V6_OFFLINE_ZERO_FIT_D_1", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:22.983844+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_2_B", "pid": 228866, "at_utc": "2026-12-05T10:27:22.989791+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_2_B", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:33.947341+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_2_C", "pid": 228869, "at_utc": "2026-12-05T10:27:33.952993+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_2_C", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:43.061681+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_2_A", "pid": 228872, "at_utc": "2026-12-05T10:27:43.068287+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_2_A", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:27:51.689945+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_PPO_INIT_2_V6_DEV_1_A", "pid": 228875, "at_utc": "2026-12-05T10:27:51.695663+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_PPO_INIT_2_V6_DEV_1_A", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:28:06.117099+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_PPO_INIT_3_V6_DEV_1_A", "pid": 228878, "at_utc": "2026-12-05T10:28:06.123756+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_PPO_INIT_3_V6_DEV_1_A", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:28:17.117277+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_1_A", "pid": 228881, "at_utc": "2026-12-05T10:28:17.134917+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_1_A", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:28:26.294169+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_1_D", "pid": 228884, "at_utc": "2026-12-05T10:28:26.299986+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_1_D", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:28:37.826333+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_MEAN_INIT_1_V6_DEV_1_D", "pid": 228887, "at_utc": "2026-12-05T10:28:37.832867+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_MEAN_INIT_1_V6_DEV_1_D", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:28:49.306912+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_PPO_INIT_1_V6_DEV_1_A", "pid": 228890, "at_utc": "2026-12-05T10:28:49.323059+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_PPO_INIT_1_V6_DEV_1_A", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:29:00.270546+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_RIDGE_INIT_1_V6_DEV_1_D", "pid": 228893, "at_utc": "2026-12-05T10:29:00.281787+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_RIDGE_INIT_1_V6_DEV_1_D", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:29:12.210956+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_PPO_INIT_1_V6_DEV_1_D", "pid": 228896, "at_utc": "2026-12-05T10:29:12.216616+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_PPO_INIT_1_V6_DEV_1_D", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:29:26.238566+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_PPO_INIT_3_V6_DEV_1_C", "pid": 228927, "at_utc": "2026-12-05T10:29:26.246550+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_PPO_INIT_3_V6_DEV_1_C", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:29:37.445715+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_PPO_INIT_3_V6_DEV_1_B", "pid": 228930, "at_utc": "2026-12-05T10:29:37.458127+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_PPO_INIT_3_V6_DEV_1_B", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:29:50.699950+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_2_D", "pid": 228933, "at_utc": "2026-12-05T10:29:50.706819+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_2_D", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:30:02.225821+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_EWMA_INIT_1_V6_DEV_1_D", "pid": 228936, "at_utc": "2026-12-05T10:30:02.249128+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_EWMA_INIT_1_V6_DEV_1_D", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:30:14.428592+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_PPO_INIT_1_V6_DEV_1_B", "pid": 228939, "at_utc": "2026-12-05T10:30:14.434205+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_PPO_INIT_1_V6_DEV_1_B", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:30:27.773448+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_1_B", "pid": 228942, "at_utc": "2026-12-05T10:30:27.785667+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_1_B", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:30:39.039807+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_PPO_INIT_1_V6_DEV_1_C", "pid": 228945, "at_utc": "2026-12-05T10:30:39.045923+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_PPO_INIT_1_V6_DEV_1_C", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:30:50.432636+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_PPO_INIT_2_V6_DEV_1_D", "pid": 228948, "at_utc": "2026-12-05T10:30:50.446958+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_PPO_INIT_2_V6_DEV_1_D", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:31:04.232050+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_PPO_INIT_3_V6_DEV_1_D", "pid": 228953, "at_utc": "2026-12-05T10:31:04.237570+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_PPO_INIT_3_V6_DEV_1_D", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:31:17.514806+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_1_C", "pid": 228982, "at_utc": "2026-12-05T10:31:17.520393+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_MLP_INIT_1_V6_DEV_1_C", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:31:26.648070+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_PPO_INIT_2_V6_DEV_1_B", "pid": 228985, "at_utc": "2026-12-05T10:31:26.653709+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_PPO_INIT_2_V6_DEV_1_B", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:31:39.931505+00:00"}
+{"event": "STARTED", "run_id": "V6_LEARNED_PPO_INIT_2_V6_DEV_1_C", "pid": 228988, "at_utc": "2026-12-05T10:31:39.937014+00:00"}
+{"event": "ENDED", "run_id": "V6_LEARNED_PPO_INIT_2_V6_DEV_1_C", "returncode": 0, "status": "SUCCEEDED", "at_utc": "2026-12-05T10:31:51.898667+00:00"}
+{"event": "QUEUE_CLOSED", "error": null, "at_utc": "2026-12-05T10:31:51.907851+00:00"}
