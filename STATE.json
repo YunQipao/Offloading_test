@@ -69,7 +69,8 @@
     "v6_confirmation": "CLOSED_UNOPENED",
     "v6_scale": "CLOSED",
     "v6_source_A": "SOURCE_READY_CONDITIONAL",
-    "v6_source_B": "SOURCE_READY_CONDITIONAL"
+    "v6_source_B": "SOURCE_READY_CONDITIONAL",
+    "v6_publication": "AUTHORIZED_CURRENT_CHECKPOINT_ONLY_PENDING_REMOTE_VERIFICATION"
   },
   "agents": [
     {
@@ -150,7 +151,7 @@
   ],
   "remote_used_for_experiments": true,
   "github_visibility": "public",
-  "github_push_permitted": false,
+  "github_push_permitted": true,
   "resume_next": [
     "ReadV6_REPORT/STATE/TRAINING_BUDGET and latestresearch/v6 source reviews; preserve177legacyunits and privateV6scope.",
     "ReconnectONLYauthorizedendpoint and read existinglogs/v6/environment_setup.json/launcher/PID; no duplicateinstaller; pending3300CPU iscapacitybound notmeasured.",
@@ -988,6 +989,20 @@
     "actual_environment_setup_cpu_seconds": null,
     "static_analysis_receipt": "research/v6/static_syntax_check.json",
     "checkpoint_at_utc": "2026-12-04T14:08:23.546937+00:00",
-    "elapsed_wall_seconds_at_checkpoint": 4593.766722
+    "elapsed_wall_seconds_at_checkpoint": 4593.766722,
+    "checkpoint_publication": "AUTHORIZED_PREPARING_PUSH",
+    "future_unpublished_results_private_only": true
+  },
+  "github_v6_publication": {
+    "status": "AUTHORIZED_PREPARING_PUSH",
+    "user_instruction": "推送到github",
+    "authorized_at_utc": "2026-12-05T08:23:25.610729+00:00",
+    "repository": "YunQipao/Offloading_test",
+    "visibility": "public",
+    "branch": "research/v6-learning-diagnosis",
+    "research_checkpoint": "1e5a7e1ba7e2f4d2d0f28a149a99bfc3ac63979b",
+    "scope": "Current V6 source/reports/configproposals/staticchecks/resource-status +publicationmetadata; exclude sealed unused confirmation payloads, credentials, licensed PDFs",
+    "research_execution_authorized": false,
+    "future_unpublished_results_authorized": false
   }
 }

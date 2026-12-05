@@ -11,3 +11,8 @@ V6独立上限：24CPU-core-hours、160次普通评估、6训练配置、18训�
 下一步：完成源码缺口修正与精确配置审查；服务器恢复后先核对安装回执及资源，再执行必要的正确性检查与真正的MLP/PPO成本探针。新增成果保持私有，不推送GitHub。V5详细结论见V5_REPORT.md；恢复位置见STATE.json。
 
 最终源码审查：A/B均为SOURCE-READY, CONDITIONAL；运行器CPU边界、截止检查和子进程限额回读缺口已在源码修复。11个新模块仅做AST语法检查，实测该静态分析CPU为0.017269秒；未导入模型或执行仿真/训练。所有运行、确认、规模和公开门保持关闭。详细阶段报告V6_REPORT.md，恢复位置STATE.json。
+
+
+## Current checkpoint publication - explicit user authorization 2026-12-05
+
+The prior PRIVATE/no-push wording is historical for this current checkpoint. User now explicitly authorizes pushing current V6 checkpoint/source/report/proposals to research/v6-learning-diagnosis. Push/verification pending; see PUBLICATION_V6.md. Unused sealed seeds remain excluded/unread. Future findings default private. Research remains WAITING_RESOURCE,0training/0targeteval; no GO-CONFIRM/SCALE, no budget reset or research-gate release.

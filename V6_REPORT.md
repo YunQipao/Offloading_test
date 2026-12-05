@@ -41,3 +41,8 @@ C-WSC只读核查发现SDTS已显式考虑准备CPU和带宽竞争，DOSC等已�
 ## 检查点最终核验
 
 最终源码A/B均给出SOURCE-READY, CONDITIONAL，已解决报告的源码缺口。独立静态AST检查11个V6模块通过，测得该分析范围CPU0.017269秒；这不是模型运行或科学实验。40文件源码封印b0544d269e7b6c32d1497de75e8b9b32d1cf9b0407995c6427b54ee9a525df98仅供恢复，不代表执行批准。29个继承Python文件字节未变，原注册表SHA保持6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5。后续依赖锁加入后需重新封印。
+
+
+## Current checkpoint publication - explicit user authorization 2026-12-05
+
+The prior PRIVATE/no-push wording is historical for this current checkpoint. User now explicitly authorizes pushing current V6 checkpoint/source/report/proposals to research/v6-learning-diagnosis. Push/verification pending; see PUBLICATION_V6.md. Unused sealed seeds remain excluded/unread. Future findings default private. Research remains WAITING_RESOURCE,0training/0targeteval; no GO-CONFIRM/SCALE, no budget reset or research-gate release.

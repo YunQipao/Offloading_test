@@ -58,7 +58,8 @@
     "approved_code_hashes": [],
     "approved_config_hashes": [],
     "confirmation_open": false,
-    "publication_allowed": false
+    "publication_allowed": true,
+    "publication_scope": "Userauthorized2026-12-05currentV6checkpointonly; notscientificexecution orfutureunpublishedfindings"
   },
   "legacy_registry_sha256": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
   "pending_administration": [
