@@ -187,14 +187,19 @@ def main():
     budget_bytes = safe(root, 'TRAINING_BUDGET_V7.json').read_bytes()
     budget = json.loads(budget_bytes); usage = budget['usage']; reserve = budget['confirmation_reserve']; limits = budget['limits']
     require(budget['phase'] == 'V7' and not usage['active_run_ids'] and not usage.get('blocking_records') and
-            not usage.get('learning_steps_reserved') and not usage.get('counterfactual_reserved_branches') and
-            not usage.get('cpu_reserved_seconds'), 'idle/reconciled authoritative ledger required')
+            not usage.get('learning_steps_reserved') and not usage.get('counterfactual_reserved_branches'),
+            'idle/reconciled authoritative ledger required')
+    # Historical CPU tails/unknown-capacity reservations survive settlement.
+    # They do not imply active work and must remain fully capacity charged.
+    reserved_cpu = usage['cpu_reserved_seconds']
+    require(type(reserved_cpu) in (int, float) and 0 <= reserved_cpu < float('inf'),
+            'finite nonnegative existing CPU reservations required')
     require(datetime.datetime.now(datetime.timezone.utc) < datetime.datetime.fromisoformat(budget['deadline_utc']), 'deadline')
     require(reserve['ordinary_evaluations'] >= 150 and reserve['cpu_seconds'] >= 43200 and reserve['training_environment_steps'] >= 750000, 'protected reserves')
     count = 1 if args.stage == 'affected' else 2
     measured = sum(usage[k] for k in ('measured_experiment_cpu_seconds', 'measured_runner_cpu_seconds', 'measured_administration_cpu_seconds'))
     require(usage['ordinary_evaluations']+count <= limits['ordinary_evaluations']-reserve['ordinary_evaluations'], 'ordinary capacity without reserve modification')
-    require(measured+count*360 <= limits['cpu_seconds']-reserve['cpu_seconds'], 'CPU ceilings plus runner capacity')
+    require(measured+reserved_cpu+count*360 <= limits['cpu_seconds']-reserve['cpu_seconds'], 'existing CPU reservations plus ceilings and runner capacity')
     require(usage['learning_related_environment_steps']+(0 if count == 1 else 10000) <= limits['training_environment_steps']-reserve['training_environment_steps'], 'step capacity')
     registry_bytes = safe(root, 'experiments/v7/REGISTRY.jsonl').read_bytes()
     attempted = {json.loads(line).get('run_id') for line in registry_bytes.splitlines() if line}

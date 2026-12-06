@@ -1,0 +1,12 @@
+{
+  "status": "ADMIN_GENERATOR_BLOCKED_BEFORE_PACKET_OR_TARGET",
+  "old_generator_sha256": "0b67cdb3b0a73a57d70f1df8a935725fa268a1ef5fd517e2ce66080a2467baa1",
+  "new_generator_sha256": "b1297ff8e58afcad6c5919701f90d3f26cab104eb212781665b04426746e34f0",
+  "reason": "Historical CPU tail/unknown-capacity reservations incorrectly treated as active work. Guard fixed to retain and charge reservations in affordability; no ledger clearing.",
+  "experiment_starts": 0,
+  "ordinary_evaluations": 0,
+  "model_forwards": 0,
+  "admin_cpu": "UNMETERED_NOT_ZERO",
+  "old_proposal_preserved": "work/v7_learning_proposals/c_finite_packets/history_before_cpu_reserved_idle_fix",
+  "pending_independent_delta_review": true
+}

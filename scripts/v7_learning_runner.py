@@ -196,7 +196,12 @@ def validate(root, run_id, budget):
         require(config_hash == spec['logical_configuration_sha256'] == approval['logical_configuration_sha256'], 'logical config identity')
         require(usage['training_configurations']+int(config_hash not in identities) <= limits['training_configurations'], 'config cap')
         if operation == 'b_fit':
-            require(target_spec.get('model_seed') == target_spec['logical_configuration']['seed'] == spec.get('model_seed'), 'B fixed deterministic/MLP seed')
+            method=target_spec['method'];configuration=target_spec['logical_configuration']
+            require(method==configuration['method'] and method in ('RIDGE','CELL','MLP'),'B method/config identity')
+            if method=='MLP':
+                require(configuration['seed'] is None and configuration.get('initialization_seeds')==[31001,31002,31003], 'B one fixed MLP logical family')
+                require(type(target_spec.get('model_seed')) is int and target_spec['model_seed'] in configuration['initialization_seeds'] and spec.get('model_seed')==target_spec['model_seed'], 'single separately metered B MLP initialization')
+            else: require(target_spec.get('model_seed') is None and configuration['seed'] is None and spec.get('model_seed') is None, 'B deterministic Ridge/CELL seedNone')
         else: require(type(target_spec['model_seed']) is int and spec['model_seed'] == target_spec['model_seed'], 'single model seed')
     cpu_cap, wall_cap = spec['cpu_limit_seconds'], spec['wall_limit_seconds']
     require(type(cpu_cap) is int and 1 <= cpu_cap <= 14400 and type(wall_cap) is int and cpu_cap <= wall_cap <= 21600, 'finite resource ceilings')

@@ -1,0 +1,39 @@
+{
+  "admin_capacity_seconds": 30,
+  "applied_files": [
+    "methods/v7_c_support_eft.py",
+    "scripts/v7_b_fit.py",
+    "scripts/v7_b_fit_entry.py",
+    "scripts/v7_c_support_audit.py",
+    "scripts/v7_candidate_entry.py",
+    "scripts/v7_learning_runner.py",
+    "scripts/v7_public_replay.py"
+  ],
+  "automatic_retry": false,
+  "automatic_rollback": false,
+  "error": null,
+  "evidence": {
+    "budget_sha256": "986306c8957bd4036e30531f807f4f182e8a6b2953327a61f93345ec3cfa9ae0",
+    "bundle_manifest_sha256": "d77b23d9fb9c8212a4ef9d3d57a86b3ceab6997bade0e45b61acf41502180e71",
+    "old_source_archive_sha256": "7f6ee19868406ba11a03832e67bc8ce61b7419ef860da5edc4599be0bc195a14",
+    "review_and_D_input_sha256": {
+      "research/v7/c3_principal240_reliability.md": "8ffe1b5082a963577cd06660e91d42881f33093cf7e908cbdd0b65efbe5d7562",
+      "research/v7/c3_principal240_value.md": "c19915ef290a5da61536d28c4fefa26b31c18e923b1ccc7d64f99020655cf706",
+      "results/v7/raw/V7_D_C3_TO240_SEED1/receipt.json": "ffb1d82e013966ebf85f21981dae8eef124030e501c7c891547497bb459bb10e",
+      "results/v7/raw/V7_D_C3_TO240_SEED1/target/result.json": "49c72d4d942d51c99a35e344352b71197d4eac567459ea07123608d861105f21",
+      "results/v7/raw/V7_D_C3_TO240_SEED1/target/runtime_source_lineage.json": "e83b45537946b980e18d82a24b164abf669248e1d1d0a370d1ae881821c7e4de"
+    }
+  },
+  "execution_hold_verified_before_mutation": true,
+  "helper_modifies_budget": false,
+  "measured_self_cpu_seconds": 0.11874200000000001,
+  "measurement_scope": "self main entry through receipt construction; startup/import/final write/tool/provider unmetered; no children",
+  "non_atomic": true,
+  "old_source": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+  "proposed_source": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "receipt_is_not_budget_settlement": true,
+  "self_peak_rss": 24068096,
+  "self_peak_rss_units": "bytes",
+  "status": "PROMOTED_SOURCE_ONLY_EXECUTION_REMAINS_HELD",
+  "wall_seconds": 0.13317074999999998
+}

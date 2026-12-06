@@ -1,0 +1,38 @@
+{
+  "measured_partial_self_cpu_seconds": 0.06320799999999999,
+  "review_hashes": {
+    "research/v7/b_full20_fit_admin_static_b.md": "ac3bef71f57340d405ef323a9ef1f87d095ae94eb8eba5684b05f6aa68cb744e",
+    "research/v7/b_full20_fit_exact_reliability.md": "1e4140308a55dce64500cad8ebda1a298e2cd777e388e70909ecb6c87e976533",
+    "research/v7/b_full20_fit_exact_value.md": "d4489d93114bd17a92c9b984a9b3d010d0f604c901bed594293578b38a4b2a3c"
+  },
+  "rows": [
+    {
+      "config_sha256": "e73e258cbf468352df76c042f3a212f1937a0f003d46517b52b4098473f492a4",
+      "logical_configuration_sha256": "2036c6218c728442574ac51c514627e00bbd727e1e49baa5d844f2c80f282365",
+      "run_id": "V7_B_FULL20_RIDGE_1",
+      "source_review_A": "research/v7/b_full20_fit_exact_value.md",
+      "source_review_B": "research/v7/b_full20_fit_admin_static_b.md",
+      "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+      "target_spec_sha256": "f7f0af347f527630b0a7fc38e1727bbafbaca4c4b3297fce0303bf319f92804b"
+    },
+    {
+      "config_sha256": "7d2304840f473d2fd3c90dced51cad2ef4b3993f0e0149b3760f71d7d1e8cc6a",
+      "logical_configuration_sha256": "bd585d0d41aca33ae8c8848ebadf0703b446424c8a24039da01bf58dc20ff3b1",
+      "run_id": "V7_B_FULL20_CELL_1",
+      "source_review_A": "research/v7/b_full20_fit_exact_value.md",
+      "source_review_B": "research/v7/b_full20_fit_admin_static_b.md",
+      "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+      "target_spec_sha256": "6760b8d761b19dbddecdea383d72c648c791d22416a126f7666f5d524a95d85d"
+    },
+    {
+      "config_sha256": "2975567ca914f023afd23f048a14b0e5efeba3ef18ba7f6b1ea2af39964861aa",
+      "logical_configuration_sha256": "1b09614f62225c923de3a189a516252ad7693c6eff8a8b97097c817c220a961c",
+      "run_id": "V7_B_FULL20_MLP_SEED31001",
+      "source_review_A": "research/v7/b_full20_fit_exact_value.md",
+      "source_review_B": "research/v7/b_full20_fit_admin_static_b.md",
+      "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+      "target_spec_sha256": "0a326851cf3a3dd79c7634bc2533123ccb62e621e8e8a5da9a312e8a5cc6d5f2"
+    }
+  ],
+  "status": "PROMOTED_NOT_LIVE_APPROVAL"
+}

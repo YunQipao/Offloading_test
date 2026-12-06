@@ -1,5 +1,5 @@
 {
-  "status": "PENDING_FINAL240_ADMIN_SETTLEMENT",
+  "status": "PENDING_PRE_SOURCE_PROMOTION_GIT_SETTLEMENT",
   "measurement": "PARTIAL_MEASURED_ADMINISTRATION_NOT_TARGET_CPU",
   "no_target_or_physical_steps": true,
   "entries": [
@@ -1175,6 +1175,12 @@
       "cpu_seconds": 0.132129,
       "evidence": "logs/v7/training_monitor_reads.jsonl",
       "scope": "reader+local preappend ONLY, nevercharge target_sample CPU"
+    },
+    {
+      "id": "V7_PRIVATE_D1_240_FREEZE_GIT_PARTIAL",
+      "cpu_seconds": 1.478945,
+      "evidence": "logs/v7/d1_private_freeze_git_receipt.json",
+      "scope": "localselfthroughprewrite +waitedGit once; server experiment CPU excluded, finalwrite/tool/providerunmetered"
     }
   ],
   "note": "Do not merge into live server budget while learning runner owns an in-memory budget snapshot; reconcile each unique ID once after terminal receipt. Reviewer measured portions added only from finalized reports.",

@@ -1,0 +1,10 @@
+{
+  "id": "V7_PRIVATE_D1_240_FREEZE_GIT_PARTIAL",
+  "status": "PRIVATE_COMMIT_TAG_NO_PUSH",
+  "commit": "b44cbe46dc17c6496c47750083736dc7d66d714b",
+  "tag": "v7-d1-principal240-mf538-private",
+  "frozen_manifest_sha256": "06a0f1ad867637590d9a93035c20587d8bce0f39875fa9e5cf657f196e0e86c5",
+  "measured_partial_self_and_waited_git_cpu_seconds": 1.478945,
+  "wall_afterimports_seconds": 1.5632104169999999,
+  "scope": "localselfthroughprewrite +waitedGit once; server experiment CPU excluded, finalwrite/tool/providerunmetered"
+}

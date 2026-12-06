@@ -73,7 +73,13 @@ def actor_from_spec(root,spec):
             if spec.get('b_zero_scope')!=expected_scope:raise ValueError('explicit zero comparator mask scope required')
         return load_policy(artifact,expected_artifact_sha256=spec['artifact_sha256'],
             expected_config_sha256=spec['training_config_hash'],expected_training_source_sha256=spec['training_source_hash'],
-            support_matched_zero=variant=='SUPPORT_ZERO')
+            expected_model_seed=spec['training_model_seed'],support_matched_zero=variant=='SUPPORT_ZERO')
+    if policy=='ROUTE_C':
+        # The actor independently validates the fixed public producer law.
+        if (spec['application'],spec['rho'],spec['clock'],spec['upload_rule'])!=('MOBILENET',.6,'ACTUAL_WALL','M0_COMMON'):
+            raise ValueError('C support EFT requires MN/.6 ACTUAL/M0')
+        from methods.v7_c_support_eft import CSupportEFT
+        return CSupportEFT()
     if policy=='ROUTE_D':
         from methods.v7_route_d_training import load_actor_only
         artifact=root/spec['artifact_path']
@@ -105,13 +111,29 @@ def run_one(*,root,spec,output,permit):
     exclusive(output/'physical_config_recipe.json',private_config_to_wire(config,generator_source_sha256=spec['generator_source_sha256']))
     actor=actor_from_spec(root,spec);episode=JointEpisode(config)
     total=Fraction();attempts=completed=0;status='FAILED';error=None
+    last_c_logged_invocations=0  # C telemetry only; no actor state update
+    c_logging_errors=[]  # diagnostic failures never replace physical outcome
     try:
         while not (episode._env.terminated or episode._env.truncated):
             if attempts>=spec['max_learning_related_steps']:raise RuntimeError('step cap')
             attempts+=1
             append(output/'registration_progress.jsonl',dict(event='ADVANCE_REGISTER',ordinal=attempts))
             reward,done,truncated,info=episode.step(actor);completed+=1;total+=reward
-            if hasattr(actor,'evidence'):append(output/'mechanism.jsonl',dict(advance=completed,evidence=finite_evidence(actor.evidence())))
+            if spec['policy']=='ROUTE_C':
+                # Public bookkeeping read after step; no rescore/filter replay.
+                # JSON supports these bool/str/int/None/dict/tuple values and
+                # integer edge keys directly; no default=str/nonfinite repair.
+                try:
+                    c_status=actor.audit_status()
+                    append(output/'mechanism.jsonl',dict(advance=completed,
+                        invocations=c_status['invocations'],kind='public_status_snapshot',
+                        new_callback_invocation=c_status['invocations']!=last_c_logged_invocations,
+                        evidence=c_status))
+                    last_c_logged_invocations=c_status['invocations']
+                except Exception as logging_exc:
+                    c_logging_errors.append(dict(stage='post_step',advance=completed,
+                        type=type(logging_exc).__name__,message=str(logging_exc)))
+            elif hasattr(actor,'evidence'):append(output/'mechanism.jsonl',dict(advance=completed,evidence=finite_evidence(actor.evidence())))
             append(output/'registration_progress.jsonl',dict(event='ADVANCE_COMPLETE',environment_steps=completed,learning_related_steps=completed,location_actions=episode.counts['location_choices'],upload_heads=episode.counts['upload_heads'],upload_proposals=episode.counts['upload_choices'],no_action_advances=episode.counts['noop_advances']))
         if not episode._env.terminated:raise RuntimeError('CENSORED all-required episode')
         if total!=-Fraction(episode._env.holding,len(episode._env.jobs)):raise AssertionError('reward identity')
@@ -119,6 +141,29 @@ def run_one(*,root,spec,output,permit):
     except BaseException as exc:
         error=dict(type=type(exc).__name__,message=str(exc));raise
     finally:
+        if spec['policy']=='ROUTE_C':
+            # Retain terminal/fallback flags even when callback/step raised.
+            # Snapshot/serialization failure is telemetry error, never a new
+            # physical outcome or a reason to hide the original exception.
+            c_final=dict(physical_status=status,attempted_advance=attempts,
+                completed_advance=completed,kind='public_status_snapshot',
+                audit_status=None,mechanism_valid=None,logging_error=None,
+                logging_errors=c_logging_errors)
+            try:
+                c_final['audit_status']=actor.audit_status()
+                c_final['mechanism_valid']=c_final['audit_status']['mechanism_valid'] if not c_logging_errors else None
+                json.dumps(c_final,sort_keys=True,allow_nan=False)
+            except Exception as logging_exc:
+                c_logging_errors.append(dict(stage='final_status_read_or_serialization',
+                    type=type(logging_exc).__name__,message=str(logging_exc)))
+                c_final.update(audit_status=None,mechanism_valid=None,
+                    logging_error=dict(type=type(logging_exc).__name__,message=str(logging_exc)))
+            try:
+                exclusive(output/'mechanism_final.json',c_final)
+            except Exception as logging_exc:
+                c_logging_errors.append(dict(stage='final_status_write',
+                    type=type(logging_exc).__name__,message=str(logging_exc)))
+                c_final['mechanism_valid']=None  # result.json retains the diagnostic error
         env=episode._env
         if status=='COMPLETE':exclusive(output/'physical_result.json',env.episode_result())
         exclusive(output/'result.json',dict(status=status,error=error,environment_steps=completed,attempted_environment_steps=attempts,learning_related_steps=attempts,
@@ -126,7 +171,11 @@ def run_one(*,root,spec,output,permit):
             no_action_advances=episode.counts['noop_advances'],reward_numerator=total.numerator,reward_denominator=total.denominator,
             required_jobs=len(env.jobs),unfinished_job_ids=[j for j,v in env.jobs.items() if v['usable_ms'] is None],
             mean_flow_ms=float(env.holding/len(env.jobs)) if status=='COMPLETE' else None,clock=spec['clock'],
-            incomplete_advance_accounting=attempts!=completed))
+            incomplete_advance_accounting=attempts!=completed,
+            **(dict(mechanism_logging_errors=c_logging_errors,
+                mechanism_evidence_complete=not c_logging_errors,
+                mechanism_valid=c_final['mechanism_valid'] if not c_logging_errors else None)
+                if spec['policy']=='ROUTE_C' else {})))
         append(output/'registration_progress.jsonl',dict(event='FINAL',status=status,learning_related_steps=attempts,incomplete_advance_accounting=attempts!=completed))
     return dict(status=status,environment_steps=completed)
 

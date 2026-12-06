@@ -2040,6 +2040,22 @@
       "ordinary_evaluations": 0,
       "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
       "training_starts": 0
+    },
+    {
+      "cpu_seconds": 1.478945,
+      "evidence": "logs/v7/d1_private_freeze_git_receipt.json",
+      "id": "V7_PRIVATE_D1_240_FREEZE_GIT_PARTIAL",
+      "measured_partial_cpu_seconds": 1.478945,
+      "ordinary_evaluations": 0,
+      "scope": "localselfthroughprewrite +waitedGit once; server experiment CPU excluded, finalwrite/tool/providerunmetered",
+      "training_starts": 0
+    },
+    {
+      "id": "V7_AFTER240_reviews_RECONCILIATION_SELF_PARTIAL",
+      "measured_partial_cpu_seconds": 0.08590999999999999,
+      "ordinary_evaluations": 0,
+      "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
+      "training_starts": 0
     }
   ],
   "authorization": "Explicit V7 user directive",
@@ -2206,7 +2222,7 @@
       "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a",
       "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc"
     ],
-    "measured_administration_cpu_seconds": 290.45454670300023,
+    "measured_administration_cpu_seconds": 292.01940170300026,
     "measured_experiment_cpu_seconds": 26986.401796000006,
     "measured_runner_cpu_seconds": 32.23715844,
     "ordinary_evaluations": 368,

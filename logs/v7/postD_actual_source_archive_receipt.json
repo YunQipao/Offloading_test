@@ -1,0 +1,7 @@
+{
+  "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "archive_sha256": "e64f2a361629f695a38938ce0e306819f94b4ef08a3db311cac2183aa6a92495",
+  "entries": 80,
+  "measured_partial_self_cpu_seconds": 0.105693,
+  "scope": "localstd ASTprepare+actualcodearchive/hashthroughprewrite; no targets/physics/child CPU, otheradminunmetered"
+}

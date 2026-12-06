@@ -51,7 +51,10 @@ def run_one(*,root,spec,output,permit):
         fit=importlib.import_module('scripts.v7_b_fit')
         configuration=fit.logical_config(spec['method'])
         require(spec['logical_configuration']==configuration and digest(configuration)==permit['logical_configuration_sha256'],'fixedlogicalconfiguration')
-        require(spec.get('model_seed')==configuration['seed'],'declaredseed')
+        if spec['method']=='MLP':
+            require(configuration['seed'] is None and configuration.get('initialization_seeds')==[31001,31002,31003], 'fixed MLP replica family')
+            require(type(spec.get('model_seed')) is int and spec['model_seed'] in configuration['initialization_seeds'], 'declared one MLP initialization')
+        else: require(spec.get('model_seed') is None and configuration['seed'] is None,'deterministic Ridge/CELL seedNone')
         # Exact, documented alias for the author's sealed Reader interface.
         # No new variables, training settings, datasets or seed are selected.
         author_spec=dict(spec,inputs_sha256=spec['source_inputs'])
@@ -74,8 +77,10 @@ def run_one(*,root,spec,output,permit):
             author_result=json.loads((output/'fit/result.json').read_text())
             require(author_result['status']=='COMPLETE' and author_result['method']==spec['method'],'authorfitnotcomplete')
             require(author_result['logical_configuration_sha256']==digest(configuration),'fitconfigurationchanged')
+            require(author_result['model_seed']==spec.get('model_seed'),'fit replica provenance changed')
             artifact=output/'fit/artifact.json'
             require(artifact.is_file() and hashlib.sha256(artifact.read_bytes()).hexdigest()==author_result['artifact_sha256'],'missingorinvalidartifact')
+            require(json.loads(artifact.read_text())['model_seed']==spec.get('model_seed'),'artifact replica provenance changed')
             coverage=author_result['coverage'];model_available=True
             scientific='OFFLINE_FIT_ONLY_CLOSED_LOOP_INCONCLUSIVE'
         status='COMPLETE'
@@ -83,7 +88,7 @@ def run_one(*,root,spec,output,permit):
     finally:
         append(journal,dict(event='FINAL',status=status,learning_related_steps=0))
         exclusive(output/'runner_summary.json',dict(status=status,error=error,scientific_status=scientific,
-            scientific_INCONCLUSIVE=True,model_available=model_available,deployment_allowed=False,
+            scientific_INCONCLUSIVE=True,model_available=model_available,deployment_allowed=False,model_seed=spec.get('model_seed'),
             author_result_path='fit/result.json' if author_result is not None else None,
             artifact_path='fit/artifact.json' if model_available else None,coverage=coverage,
             optimizer_updates=author_result['optimizer_updates'] if author_result is not None else 0,

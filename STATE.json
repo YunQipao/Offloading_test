@@ -1180,7 +1180,7 @@
         "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a",
         "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc"
       ],
-      "measured_administration_cpu_seconds": 290.45454670300023,
+      "measured_administration_cpu_seconds": 292.01940170300026,
       "measured_experiment_cpu_seconds": 26986.401796000006,
       "measured_runner_cpu_seconds": 32.23715844,
       "ordinary_evaluations": 368,
@@ -3071,14 +3071,12 @@
       "full_M1_optimum": false
     },
     "current_pending": {
-      "status": "FIRST240_FROZEN_POSTD_SOURCE_ONLY_PROMOTION_PENDING",
-      "completed_episodes": 240,
+      "status": "EXACT_THREE_B_FITS_REVIEWED_AWAIT_ROOT_RELEASE",
       "active_runs": [],
-      "frozen_manifest": "research/v7/frozen_D1_principal240.json",
-      "source_epoch": "538",
-      "next_source_epoch": "550b",
-      "go_confirm": false,
-      "go_scale": false
+      "D_frozen_episodes": 240,
+      "B_fit_count": 0,
+      "C_affected_audit_run": false,
+      "confirmation_open": false
     },
     "model_reviews": [
       "research/v7/model_readiness_value.md",
@@ -3110,14 +3108,11 @@
     },
     "workload_scope_audit": "research/v7/contention_scope_audit.md",
     "next_source_epoch": {
-      "status": "CONDITIONAL_GO_SOURCE_HELD_NO_PROMOTION",
-      "bundle": "research/v7/postD_source_bundle_v2",
-      "manifest_sha256": "d77b23d9fb9c8212a4ef9d3d57a86b3ceab6997bade0e45b61acf41502180e71",
-      "prospective_full_source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
-      "review": "research/v7/c_affected_audit_source_reliability.md",
-      "hold": "firstsame-sourceD240phasecomplete and noactive; exact futuregates",
-      "prior_reviewed_manifest_preserved": "4dd47dc216c9e89fc082514e4c3928373c578b1208f081b4254074b793c7adca",
-      "new_gap": "Cpoststep/finalpublicstatuslogging sourcerepaired; runtime/unknownexactconfigs stillheld"
+      "status": "ACTUAL_PROMOTED_BOTH_EXECUTION_HELD",
+      "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+      "local_receipt": "logs/v7/postD_promotion_538_to_550b/receipt.json",
+      "remote_receipt": "logs/v7/postD_promotion_remote_receipt.json",
+      "frozen_D_source": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081"
     },
     "intermediate_validation": {
       "protocol": "research/v7/d_learning_curve_protocol.md",
