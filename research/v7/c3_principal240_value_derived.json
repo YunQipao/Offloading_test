@@ -1,0 +1,154 @@
+{
+  "chain": [
+    {
+      "run": "V7_D_C3_PREFIX12_SEED1",
+      "episodes": 12,
+      "steps": 20754,
+      "cpu": 1657.410871,
+      "runner": 0.963798201,
+      "wall": 1717.4555606013164,
+      "rss": 685858816
+    },
+    {
+      "run": "V7_D_C3_TO100_SEED1",
+      "episodes": 88,
+      "steps": 147088,
+      "cpu": 11400.734441,
+      "runner": 5.162551767,
+      "wall": 11815.483651404269,
+      "rss": 712122368
+    },
+    {
+      "run": "V7_D_C3_TO120_SEED1",
+      "episodes": 20,
+      "steps": 29015,
+      "cpu": 2207.586134,
+      "runner": 1.3895421030000001,
+      "wall": 2292.0547332195565,
+      "rss": 629178368
+    },
+    {
+      "run": "V7_D_C3_TO200_SEED1",
+      "episodes": 80,
+      "steps": 31168,
+      "cpu": 2018.34602,
+      "runner": 1.240895682,
+      "wall": 2105.6900008916855,
+      "rss": 444645376
+    },
+    {
+      "run": "V7_D_C3_TO240_SEED1",
+      "episodes": 40,
+      "steps": 5976,
+      "cpu": 338.252136,
+      "runner": 0.453304708,
+      "wall": 357.4042899152264,
+      "rss": 384880640
+    }
+  ],
+  "total_steps": 234001,
+  "target_cpu": 17622.329602,
+  "runner_cpu": 9.210092461,
+  "wall_sum": 18288.088236032054,
+  "max_rss": 712122368,
+  "ordinals_exact": true,
+  "unique_worlds": 240,
+  "schedule_exact": true,
+  "teacher_overlap": 0,
+  "validation_overlap": 0,
+  "last40_manifest_count": 40,
+  "last40_hashes_pass": true,
+  "last40_ordinals_exact": true,
+  "curves": [
+    {
+      "id": "V7_D_C3_CURVE100_MN06",
+      "status": "COMPLETE",
+      "J": 95.515,
+      "required": 200,
+      "routes": {
+        "0": 200
+      },
+      "advances": 144
+    },
+    {
+      "id": "V7_D_C3_CURVE100_MN09",
+      "status": "COMPLETE",
+      "J": 94.93,
+      "required": 200,
+      "routes": {
+        "0": 200
+      },
+      "advances": 99
+    },
+    {
+      "id": "V7_D_C3_CURVE100_GRAY09",
+      "status": "COMPLETE",
+      "J": 21.08,
+      "required": 200,
+      "routes": {
+        "0": 200
+      },
+      "advances": 8
+    },
+    {
+      "id": "V7_D_C3_CURVE200_MN06",
+      "status": "COMPLETE",
+      "J": 95.515,
+      "required": 200,
+      "routes": {
+        "0": 200
+      },
+      "advances": 144
+    },
+    {
+      "id": "V7_D_C3_CURVE200_MN09",
+      "status": "COMPLETE",
+      "J": 94.93,
+      "required": 200,
+      "routes": {
+        "0": 200
+      },
+      "advances": 99
+    },
+    {
+      "id": "V7_D_C3_CURVE200_GRAY09",
+      "status": "COMPLETE",
+      "J": 21.08,
+      "required": 200,
+      "routes": {
+        "0": 200
+      },
+      "advances": 8
+    }
+  ],
+  "final_counters": {
+    "actor_valid_transitions": 228825,
+    "bc_actor_updates": 60,
+    "bc_nonforced_heads": 32850,
+    "critic_updates": 7816,
+    "elapsed_ms": 2338878,
+    "eligible_job_competition": 220701,
+    "forced_heads": 9336,
+    "location_heads": 48000,
+    "macro_invocations": 234001,
+    "nonforced_heads": 272665,
+    "noop_advances": 0,
+    "physical_ticks": 2338878,
+    "ppo_actor_updates": 7815,
+    "ppo_clip_observations": 15109,
+    "ppo_joint_kl_sum": 1788.3125935941935,
+    "ppo_ratio_observations": 915300,
+    "proposed_pauses": 2990,
+    "proposed_resumes": 2374,
+    "proposed_upload_changes": 213924,
+    "proposed_upload_none": 12169,
+    "public_advances": 234001,
+    "upload_heads": 234001
+  },
+  "review_snapshot_cpu_seconds": 0.1268,
+  "review_process_peak_rss_bytes_macos": 78987264,
+  "last40_header_footer_consistency": true,
+  "last40_parsed_macro_rows": 5976,
+  "review_gzip_cpu_seconds": 0.10395100000000002,
+  "review_gzip_peak_rss_bytes_macos": 17973248
+}

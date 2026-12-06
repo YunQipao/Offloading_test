@@ -1490,6 +1490,556 @@
       "ordinary_evaluations": 0,
       "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
       "training_starts": 0
+    },
+    {
+      "cpu_seconds": 2.033746,
+      "evidence": "research/v7/c3_actual120_next200_reliability.md",
+      "id": "V7_D120_RAW_AND_EXACT_REVIEW_B_PARTIAL",
+      "measured_partial_cpu_seconds": 2.033746,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measured partial administration, target/runner not recounted, other work unmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.048679,
+      "evidence": "logs/v7/next200_promoted_seals.json",
+      "id": "V7_NEXT200_CONFIG_PROMOTION_PARTIAL",
+      "measured_partial_cpu_seconds": 0.048679,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measured partial administration, target/runner not recounted, other work unmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.090051,
+      "evidence": "logs/v7/next200_packet_sync.json",
+      "id": "V7_NEXT200_PACKET_SYNC_PARTIAL",
+      "measured_partial_cpu_seconds": 0.090051,
+      "ordinary_evaluations": 0,
+      "scope": "remote stdlib hash+sync only throughpreprint; no target or double counting",
+      "training_starts": 0
+    },
+    {
+      "id": "V7_AFTER120_reviews_RECONCILIATION_SELF_PARTIAL",
+      "measured_partial_cpu_seconds": 0.08726400000000001,
+      "ordinary_evaluations": 0,
+      "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.5405880000000001,
+      "evidence": "figures/v7/d_training120_data.json",
+      "id": "V7_D120_TRAINING_RETURN_FIGURE_PARTIAL",
+      "measured_partial_cpu_seconds": 0.5405880000000001,
+      "ordinary_evaluations": 0,
+      "scope": "after stdlib imports through raw parse/render; finalJSONwrite/interpreter/tool/provider unmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 1.366564,
+      "evidence": "logs/v7/private_actual120_git_receipt.json",
+      "id": "V7_PRIVATE_ACTUAL120_GIT_PARTIAL",
+      "measured_partial_cpu_seconds": 1.366564,
+      "ordinary_evaluations": 0,
+      "scope": "partial administrative own/Git asreceipt; no target/runner doublecount",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.074105,
+      "evidence": "knownprojectrunner286256/child286257metadata tooloutput",
+      "id": "V7_D200_PARENT_CHILD_METADATA_PARTIAL",
+      "measured_partial_cpu_seconds": 0.074105,
+      "ordinary_evaluations": 0,
+      "scope": "partial administrative own/Git asreceipt; no target/runner doublecount",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 2.202081,
+      "evidence": "research/v7/d_training_mechanism120.md",
+      "id": "V7_D120_TRAINING_MECHANISM_ANALYSIS_PARTIAL",
+      "measured_partial_cpu_seconds": 2.202081,
+      "ordinary_evaluations": 0,
+      "scope": "independent stdlib closedraw/source/teacher timings only; no models/physics/active200; otheradminunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 4.525454000000001,
+      "evidence": "logs/v7/V7_D_C3_TO200_SEED1.archive_receipt.json",
+      "id": "V7_V7_D_C3_TO200_SEED1_RAW_ARCHIVE_20261206T220630364061Z",
+      "measured_partial_cpu_seconds": 4.525454000000001,
+      "ordinary_evaluations": 0,
+      "scope": "partial own administration only, no target/runner doublecount; otherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.20623999999999998,
+      "evidence": "logs/v7/d200_safe_extract_receipt.json",
+      "id": "V7_D200_SAFE_EXTRACT_PARTIAL",
+      "measured_partial_cpu_seconds": 0.20623999999999998,
+      "ordinary_evaluations": 0,
+      "scope": "partial own administration only, no target/runner doublecount; otherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.39566599999999996,
+      "evidence": "logs/v7/next200_dispatch_state.json",
+      "id": "V7_NEXT200_DISPATCH_SELF_PARTIAL",
+      "measured_partial_cpu_seconds": 0.39566599999999996,
+      "ordinary_evaluations": 0,
+      "scope": "partial own administration only, no target/runner doublecount; otherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.122344,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:34:30.154501+00:00",
+      "measured_partial_cpu_seconds": 0.122344,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.120681,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:35:25.199559+00:00",
+      "measured_partial_cpu_seconds": 0.120681,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.122139,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:36:26.170017+00:00",
+      "measured_partial_cpu_seconds": 0.122139,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.121733,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:37:21.915914+00:00",
+      "measured_partial_cpu_seconds": 0.121733,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.101634,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:38:21.147268+00:00",
+      "measured_partial_cpu_seconds": 0.101634,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.12199299999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:39:15.989006+00:00",
+      "measured_partial_cpu_seconds": 0.12199299999999999,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.126336,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:40:12.127215+00:00",
+      "measured_partial_cpu_seconds": 0.126336,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.123146,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:41:25.302565+00:00",
+      "measured_partial_cpu_seconds": 0.123146,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.123814,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:42:28.830980+00:00",
+      "measured_partial_cpu_seconds": 0.123814,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.12177099999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:43:26.110787+00:00",
+      "measured_partial_cpu_seconds": 0.12177099999999999,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.12530999999999998,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:44:21.331352+00:00",
+      "measured_partial_cpu_seconds": 0.12530999999999998,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.127819,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:45:16.217841+00:00",
+      "measured_partial_cpu_seconds": 0.127819,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.1238,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:46:12.577381+00:00",
+      "measured_partial_cpu_seconds": 0.1238,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.12124399999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:47:07.936628+00:00",
+      "measured_partial_cpu_seconds": 0.12124399999999999,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.113775,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:48:11.428249+00:00",
+      "measured_partial_cpu_seconds": 0.113775,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.129046,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:50:36.505576+00:00",
+      "measured_partial_cpu_seconds": 0.129046,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.12698399999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:51:32.233717+00:00",
+      "measured_partial_cpu_seconds": 0.12698399999999999,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.125209,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:52:27.476039+00:00",
+      "measured_partial_cpu_seconds": 0.125209,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.12356799999999998,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:53:22.419407+00:00",
+      "measured_partial_cpu_seconds": 0.12356799999999998,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.12443299999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:54:17.675763+00:00",
+      "measured_partial_cpu_seconds": 0.12443299999999999,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.12684499999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:55:15.184180+00:00",
+      "measured_partial_cpu_seconds": 0.12684499999999999,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.125139,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:56:10.325200+00:00",
+      "measured_partial_cpu_seconds": 0.125139,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.12332599999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:57:05.674552+00:00",
+      "measured_partial_cpu_seconds": 0.12332599999999999,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.123017,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:58:01.435107+00:00",
+      "measured_partial_cpu_seconds": 0.123017,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.126073,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:58:56.751314+00:00",
+      "measured_partial_cpu_seconds": 0.126073,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.123761,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T21:59:57.315447+00:00",
+      "measured_partial_cpu_seconds": 0.123761,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.159188,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T22:00:58.166936+00:00",
+      "measured_partial_cpu_seconds": 0.159188,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.127137,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T22:01:55.224295+00:00",
+      "measured_partial_cpu_seconds": 0.127137,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.124474,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T22:02:52.062593+00:00",
+      "measured_partial_cpu_seconds": 0.124474,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.126353,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T22:03:56.114331+00:00",
+      "measured_partial_cpu_seconds": 0.126353,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.12071899999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T22:06:08.258839+00:00",
+      "measured_partial_cpu_seconds": 0.12071899999999999,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local logger only; target_sample CPU NEVERcharged",
+      "training_starts": 0
+    },
+    {
+      "id": "V7_AFTER200_RECONCILIATION_SELF_PARTIAL",
+      "measured_partial_cpu_seconds": 0.08831,
+      "ordinary_evaluations": 0,
+      "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.286041,
+      "evidence": "research/v7/postD_source_readiness_b.md",
+      "id": "V7_POSTD_SOURCE_READINESS_B_PARTIAL",
+      "measured_partial_cpu_seconds": 0.286041,
+      "ordinary_evaluations": 0,
+      "scope": "independent source/rawmetadata/3044hash partial selfCPU only; no models/targets/physics; otheradminunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 1.4940390000000001,
+      "evidence": "research/v7/c3_actual200_curve200_to240_value.md",
+      "id": "V7_D200_VALUE_AND_FINAL_BYTES_PARTIAL",
+      "measured_partial_cpu_seconds": 1.4940390000000001,
+      "ordinary_evaluations": 0,
+      "scope": "successful timed partial administrative interval only, no target/runner doublecount, otherunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.001569,
+      "evidence": "research/v7/postD_source_readiness_b.md",
+      "id": "V7_POSTD_B_GENERATOR_GUARD_DELTA_REVIEW_PARTIAL",
+      "measured_partial_cpu_seconds": 0.001569,
+      "ordinary_evaluations": 0,
+      "scope": "successful timed partial administrative interval only, no target/runner doublecount, otherunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.043144999999999996,
+      "evidence": "logs/v7/curve200_to240_promoted_seals.json",
+      "id": "V7_CURVE200_TO240_CONFIG_PROMOTION_PARTIAL",
+      "measured_partial_cpu_seconds": 0.043144999999999996,
+      "ordinary_evaluations": 0,
+      "scope": "successful timed partial administrative interval only, no target/runner doublecount, otherunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.095925,
+      "evidence": "logs/v7/curve200_to240_packet_sync.json",
+      "id": "V7_CURVE200_TO240_PACKET_SYNC_PARTIAL",
+      "measured_partial_cpu_seconds": 0.095925,
+      "ordinary_evaluations": 0,
+      "scope": "successful timed partial administrative interval only, no target/runner doublecount, otherunmetered",
+      "training_starts": 0
+    },
+    {
+      "id": "V7_AFTER200_reviews_RECONCILIATION_SELF_PARTIAL",
+      "measured_partial_cpu_seconds": 0.084503,
+      "ordinary_evaluations": 0,
+      "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.23075099999999998,
+      "evidence": "research/v7/c3_principal240_value.md",
+      "id": "V7_PRINCIPAL240_VALUE_REVIEW_PARTIAL",
+      "measured_partial_cpu_seconds": 0.23075099999999998,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial administration only; no training/runner target CPU recounted; untimedotherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 17.377556,
+      "evidence": "research/v7/c3_principal240_reliability.md",
+      "id": "V7_PRINCIPAL240_RELIABILITY_PARTIAL",
+      "measured_partial_cpu_seconds": 17.377556,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial administration only; no training/runner target CPU recounted; untimedotherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.003202,
+      "evidence": "research/v7/postD_promotion_admin_plan.md",
+      "id": "V7_POSTD_PROMOTION_HELPER_SOURCE_PREP_PARTIAL",
+      "measured_partial_cpu_seconds": 0.003202,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial administration only; no training/runner target CPU recounted; untimedotherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.599089,
+      "evidence": "logs/v7/curve200_archive_receipt.json",
+      "id": "V7_CURVE200_ARCHIVE_PARTIAL",
+      "measured_partial_cpu_seconds": 0.599089,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial administration only; no training/runner target CPU recounted; untimedotherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.075799,
+      "evidence": "toolreadonlycurve200queue+PIDmetadata",
+      "id": "V7_CURVE200_QUEUE_METADATA_PARTIAL",
+      "measured_partial_cpu_seconds": 0.075799,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial administration only; no training/runner target CPU recounted; untimedotherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.062985,
+      "evidence": "logs/v7/curve200_extract_receipt.json",
+      "id": "V7_CURVE200_SAFE_EXTRACT_PARTIAL",
+      "measured_partial_cpu_seconds": 0.062985,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial administration only; no training/runner target CPU recounted; untimedotherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.100217,
+      "evidence": "logs/v7/d240_safe_extract_receipt.json",
+      "id": "V7_D240_SAFE_EXTRACT_PARTIAL",
+      "measured_partial_cpu_seconds": 0.100217,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial administration only; no training/runner target CPU recounted; untimedotherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.511926,
+      "evidence": "logs/v7/curve200_to240_dispatch_state.json",
+      "id": "V7_CURVE200_TO240_DISPATCH_SELF_PARTIAL",
+      "measured_partial_cpu_seconds": 0.511926,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial administration only; no training/runner target CPU recounted; untimedotherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 3.7248799999999997,
+      "evidence": "logs/v7/V7_D_C3_TO240_SEED1.archive_receipt.json",
+      "id": "V7_V7_D_C3_TO240_SEED1_RAW_ARCHIVE_20261206T222941181688Z",
+      "measured_partial_cpu_seconds": 3.7248799999999997,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial administration only; no training/runner target CPU recounted; untimedotherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.127909,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T22:25:20.666688+00:00",
+      "measured_partial_cpu_seconds": 0.127909,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local preappend ONLY, nevercharge target_sample CPU",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.12275999999999998,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T22:27:30.740239+00:00",
+      "measured_partial_cpu_seconds": 0.12275999999999998,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local preappend ONLY, nevercharge target_sample CPU",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.132129,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "id": "V7_MONITOR_2026-12-06T22:29:18.476305+00:00",
+      "measured_partial_cpu_seconds": 0.132129,
+      "ordinary_evaluations": 0,
+      "scope": "reader+local preappend ONLY, nevercharge target_sample CPU",
+      "training_starts": 0
+    },
+    {
+      "id": "V7_AFTER240_RECONCILIATION_SELF_PARTIAL",
+      "measured_partial_cpu_seconds": 0.08671799999999999,
+      "ordinary_evaluations": 0,
+      "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
+      "training_starts": 0
     }
   ],
   "authorization": "Explicit V7 user directive",
@@ -1532,12 +2082,17 @@
       "c964719179fd657ce1064c6a93855ceb7b2db5f99d70dc8be155708a07a586f4",
       "cf5591ac9d2143c97b01816023403f41ce8d46b9ed56eff20f3402474fded092",
       "a1bebaf28e5485266a5fb3a0124ff3a9591df6d009ce4806c2a426cfd42ee0df",
-      "5ef58e99d7fe4f94ebd261dbc9112b876118b2897c0d6525f27b80790fb6ee62"
+      "5ef58e99d7fe4f94ebd261dbc9112b876118b2897c0d6525f27b80790fb6ee62",
+      "35ea981ddc70e62c589d4c6cf123b8a5ec0b4726781e578aee69eff5ea6aee3f",
+      "f4cbe1c0e003a12d858859f884593ed63eb4840db2a280d8d2c88ec54da679eb",
+      "d483997c18d5af5b9140075d96db9c5c65d84407dd33b5414d8bafd4b6b8148e",
+      "8fb20f68579ea6c4dfb2b467e3001995119544f7fe964f979d02aceb90f6f773",
+      "b14c762df04fb4eba9a25ffbd9b369fcc5a2f1c1930fa504b87dbe0331d7be23"
     ],
     "confirmation_open": false,
     "hold": true,
     "learning_ready": true,
-    "learning_ready_scope": "Exact curve100 x3 and same-source clean100 to absolute120 only; principal240 not yet approved; no B/C/confirmation",
+    "learning_ready_scope": "Exact curve200 x3 and same-source clean200 to absolute240 only; no B/C/confirmation",
     "publication_allowed": false,
     "residual_learning_ready": false,
     "route_B_cf_gate_passed": true,
@@ -1547,7 +2102,7 @@
   },
   "gates": {
     "BENCHMARK-READY": "SCOPED_84_COMPLETE_PAIR_EVALS_VALID_BOUNDS_AND_TINY_M1_CERTIFICATE; no200task causaloptimum",
-    "LEARNING-READY": "SCOPED_EXACT_CURVE100_X3_AND_C3_TO120_ONLY",
+    "LEARNING-READY": "SCOPED_EXACT_CURVE200_X3_AND_C3_TO240_ONLY",
     "MODEL-READY": "SCOPED_E2_APP20x10_EDGES3_RHO.2/.6/.9; referencehost CPU calibrated; synthetic network/ideal cap, not Linux service guarantee"
   },
   "inherited_commit": "08efe553e4ebdb2b8ddc9913c8eb6e438f1cfbf0",
@@ -1631,7 +2186,7 @@
     "counterfactual_branches": 1214,
     "counterfactual_parent_environment_steps": 2969,
     "counterfactual_reserved_branches": 0,
-    "cpu_reserved_seconds": 4537.0,
+    "cpu_reserved_seconds": 4587.0,
     "data_generation_environment_steps": 2374,
     "evaluation_environment_steps": 30083,
     "evaluation_location_actions": 21513,
@@ -1639,22 +2194,22 @@
     "evaluation_upload_proposals": 14368,
     "gpu_seconds": 0,
     "learning_completed_actualphysicalticks": 961708,
-    "learning_completed_environment_steps": 316272,
-    "learning_completed_location_actions": 147722,
+    "learning_completed_environment_steps": 353667,
+    "learning_completed_location_actions": 172322,
     "learning_completed_no_action_advances": 309,
-    "learning_completed_upload_heads": 315963,
-    "learning_completed_upload_proposals": 280933,
-    "learning_evaluation_environment_steps": 1444,
-    "learning_related_environment_steps": 316272,
+    "learning_completed_upload_heads": 353358,
+    "learning_completed_upload_proposals": 308647,
+    "learning_evaluation_environment_steps": 1695,
+    "learning_related_environment_steps": 353667,
     "learning_steps_reserved": 0,
     "logical_training_config_hashes": [
       "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a",
       "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc"
     ],
-    "measured_administration_cpu_seconds": 249.7818447030002,
-    "measured_experiment_cpu_seconds": 24612.773872000005,
-    "measured_runner_cpu_seconds": 30.229091827999998,
-    "ordinary_evaluations": 365,
+    "measured_administration_cpu_seconds": 290.45454670300023,
+    "measured_experiment_cpu_seconds": 26986.401796000006,
+    "measured_runner_cpu_seconds": 32.23715844,
+    "ordinary_evaluations": 368,
     "route_B_cf_reserved_branches": 0,
     "route_B_counterfactual_branches": 1047,
     "route_B_dependency_cf_attempts": 7,
@@ -3500,10 +4055,35 @@
         "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
         "run_id": "V7_D_C3_TO120_SEED1",
         "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_D_C3_TO200_SEED1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_D_C3_CURVE200_MN06",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_D_C3_CURVE200_MN09",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_D_C3_CURVE200_GRAY09",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_D_C3_TO240_SEED1",
+        "seconds": 10
       }
     ],
     "training_configurations": 2,
-    "training_environment_steps": 215649,
-    "training_starts": 6
+    "training_environment_steps": 252793,
+    "training_starts": 8
   }
 }

@@ -1,0 +1,19 @@
+{
+  "archive": "logs/v7/transfers/V7_D_C3_TO240_SEED1.archive_20261206T222941181688Z.tar.gz",
+  "archive_bytes": 6710491,
+  "archive_sha256": "f2dadf18bc7238424f23214f868934f1cb7f196d762bbb5561650d49d044653c",
+  "cap_is_live_ledger_reservation": false,
+  "id": "V7_V7_D_C3_TO240_SEED1_RAW_ARCHIVE_20261206T222941181688Z",
+  "measured_self_cpu_seconds": 3.7248799999999997,
+  "peak_rss_bytes": 26124288,
+  "preflight": {
+    "cpu": 0,
+    "disk_available_bytes": 1147083290689536,
+    "mem_available_bytes": 470465241088
+  },
+  "resource_cap_seconds": 300,
+  "run_id": "V7_D_C3_TO240_SEED1",
+  "scope": "stdlib archive+hash self throughprewrite only; no target/runner/children CPU recounted; finalreceipt/exit/SSH unmetered",
+  "status": "SUCCEEDED",
+  "wall_after_setup_seconds": 3.67204727884382
+}

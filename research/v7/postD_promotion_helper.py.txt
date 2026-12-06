@@ -1,0 +1,234 @@
+"""HELD / UNRUN. Root-only finite administrative source promotion after exact reviews.
+No target, project import, model load, budget/gate activation, rollback or retry.
+Seven file replacements are NOT a transaction; partial failure remains held.
+"""
+import argparse
+import ast
+import datetime as dt
+import fcntl
+import hashlib
+import io
+import json
+import os
+from pathlib import Path
+import resource
+import sys
+import tarfile
+import time
+import uuid
+
+OLD = '538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081'
+NEW = '550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256'
+BUNDLE_SHA = 'd77b23d9fb9c8212a4ef9d3d57a86b3ceab6997bade0e45b61acf41502180e71'
+CFG = '346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc'
+RUN = 'V7_D_C3_TO240_SEED1'
+ALLOWED_ROOTS = {
+ '/Users/palma/Documents/Codex/2026-12-03/agent-ieee-tmc-computation-offloading-task/outputs/Offloading_TMC_Research',
+ '/luot/luotao/Offloading_TMC_Research',
+}
+FILES = ('methods/v7_c_support_eft.py', 'scripts/v7_b_fit.py', 'scripts/v7_b_fit_entry.py',
+         'scripts/v7_c_support_audit.py', 'scripts/v7_candidate_entry.py',
+         'scripts/v7_learning_runner.py', 'scripts/v7_public_replay.py')
+ADMIN_CAPACITY_SECONDS = 30  # capacity/checkpoint ceiling, never measured usage
+OUT = 'logs/v7/postD_promotion_538_to_550b'
+
+
+def require(ok, message):
+    if not ok: raise RuntimeError(message)
+
+
+def sha(raw): return hashlib.sha256(raw).hexdigest()
+
+
+def digest(obj):
+    return sha(json.dumps(obj, sort_keys=True, separators=(',', ':'), allow_nan=False).encode())
+
+
+def safe(root, relative):
+    p = Path(relative)
+    require(not p.is_absolute() and '..' not in p.parts and
+            not any('sealed' in x.lower() or 'reserved_confirmation' in x.lower() for x in p.parts), 'unsafe/private path')
+    p = root/p
+    require(not p.is_symlink() and p.resolve().is_relative_to(root), 'symlink/outside project')
+    # Refuse symlinked parents even if they happen to resolve inside the root.
+    require(all(not q.is_symlink() for q in p.parents if q.is_relative_to(root)), 'symlink parent')
+    return p
+
+
+def read(root, name): return json.loads(safe(root, name).read_bytes())
+
+
+def sync_dir(path):
+    fd = os.open(path, os.O_RDONLY)
+    try: os.fsync(fd)
+    finally: os.close(fd)
+
+
+def exclusive(path, raw):
+    fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+    with os.fdopen(fd, 'wb') as stream:
+        stream.write(raw); stream.flush(); os.fsync(stream.fileno())
+    sync_dir(path.parent)
+
+
+def json_bytes(row): return (json.dumps(row, sort_keys=True, indent=2, allow_nan=False)+'\n').encode()
+
+
+def append(path, row):
+    fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_APPEND, 0o600)
+    with os.fdopen(fd, 'ab') as stream:
+        stream.write((json.dumps(row, sort_keys=True, separators=(',', ':'), allow_nan=False)+'\n').encode()); stream.flush(); os.fsync(stream.fileno())
+    sync_dir(path.parent)
+
+
+def manifest(root):
+    return {str(p.relative_to(root)): sha(safe(root, str(p.relative_to(root))).read_bytes())
+            for directory in ('simulator', 'baselines', 'methods', 'scripts')
+            for p in sorted((root/directory).rglob('*.py')) if not p.name.startswith('._')} | {
+                'requirements-v6-lock.txt': sha(safe(root, 'requirements-v6-lock.txt').read_bytes())}
+
+
+def main():
+    started_cpu, started_wall = time.process_time(), time.monotonic()
+    require(__debug__ and sys.platform in ('linux', 'darwin'), 'nonoptimized Linux/macOS only')
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root', required=True)
+    parser.add_argument('--value-review', required=True)
+    parser.add_argument('--value-review-sha256', required=True)
+    parser.add_argument('--reliability-review', required=True)
+    parser.add_argument('--reliability-review-sha256', required=True)
+    args = parser.parse_args()
+    root = Path(args.root)
+    require(str(root) in ALLOWED_ROOTS and str(root.resolve()) == str(root), 'exact authorized root only')
+    old_umask = os.umask(0o077)
+    lock_path = safe(root, 'experiments/v7/COST_RUNNER.lock')
+    # Keep this exact shared inode; never unlink/recreate the runner lock.
+    with lock_path.open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        out = safe(root, OUT)
+        require(not out.exists(), 'existing attempt/receipt: inspect; no automatic retry')
+        out.mkdir(mode=0o700); sync_dir(out.parent)
+        journal = out/'journal.jsonl'
+        applied = []; error = None; status = 'FAILED'; evidence = {}; held_verified = False
+        def tick():
+            require(time.process_time()-started_cpu < ADMIN_CAPACITY_SECONDS, 'administrative CPU checkpoint ceiling')
+            require(dt.datetime.now(dt.timezone.utc) < dt.datetime.fromisoformat(budget['deadline_utc']), 'deadline')
+        try:
+            append(journal, dict(event='START', pid=os.getpid(), at_utc=dt.datetime.now(dt.timezone.utc).isoformat(),
+                                 old_source=OLD, proposed_source=NEW, non_atomic=True))
+            budget_raw = safe(root, 'TRAINING_BUDGET_V7.json').read_bytes(); budget = json.loads(budget_raw)
+            usage, execution = budget['usage'], budget['execution']
+            require(budget['phase'] == 'V7' and execution['hold'] is True and execution['run_approvals'] == {}, 'execution must remain held/empty')
+            held_verified = True
+            require(not usage['active_run_ids'] and not usage.get('blocking_records'), 'not idle/reconciled')
+            require(all(not usage.get(k, 0) for k in ('learning_steps_reserved', 'counterfactual_reserved_branches',
+                    'route_B_cf_reserved_branches', 'route_B_dependency_cf_reserved')), 'unsettled interactions')
+            measured = sum(usage.get(k, 0) for k in ('measured_experiment_cpu_seconds', 'measured_runner_cpu_seconds', 'measured_administration_cpu_seconds'))
+            require(measured+usage.get('cpu_reserved_seconds', 0)+ADMIN_CAPACITY_SECONDS <=
+                    budget['limits']['cpu_seconds']-budget['confirmation_reserve']['cpu_seconds'], 'admin capacity unavailable')
+            for name, expected in budget['legacy_hashes'].items():
+                require(sha(safe(root, name).read_bytes()) == expected, 'legacy hash mismatch')
+            bindings = {}
+            require(args.value_review != args.reliability_review, 'two separate actual D240 reports')
+            for name, expected in ((args.value_review, args.value_review_sha256), (args.reliability_review, args.reliability_review_sha256)):
+                require(name.startswith('research/v7/') and name.endswith(('.md', '.json')), 'review namespace')
+                require(len(expected) == 64 and all(c in '0123456789abcdef' for c in expected), 'literal review SHA256 required')
+                require(sha(safe(root, name).read_bytes()) == expected, 'review hash mismatch')
+                bindings[name] = expected
+            base = 'results/v7/raw/'+RUN
+            receipt = read(root, base+'/receipt.json'); result = read(root, base+'/target/result.json')
+            a, c, o = receipt['interaction_accounting'], receipt['config'], result['outcome']
+            require((receipt['run_id'], receipt['status'], receipt['exit_code'], receipt['source_sha256']) == (RUN, 'SUCCEEDED', 0, OLD), 'D receipt identity')
+            require(not receipt['timed_out'] and receipt['parent_error'] is None and receipt['result_error'] is None and
+                    not receipt['partial_counter_unknown'] and receipt['unresolved_step_capacity'] == 0, 'D receipt unresolved/errors')
+            require(digest(receipt['source_manifest']) == OLD, 'D actual full manifest')
+            require((c['run_id'], c['phase'], c['operation'], c['model_seed'], c['logical_configuration_sha256']) == (RUN, 'V7', 'train', 7308101, CFG), 'D outer config')
+            require(a['final'] and a['error'] is None and type(a['attempts']) is int and a['attempts'] >= 0 and a['attempts'] == a['completed'], 'D journal unsettled')
+            require(result['status'] == 'COMPLETE' and result['error'] is None and not result['incomplete_advance_accounting'], 'D result incomplete')
+            require(result['attempted_environment_interactions'] == result['learning_related_steps'] == a['attempts'], 'D attempts mismatch')
+            for key in ('environment_steps', 'location_actions', 'upload_heads', 'upload_proposals', 'no_action_advances'):
+                require(result[key] == a['counts'][key], 'D counter mismatch '+key)
+            require(result['environment_steps'] == a['completed'], 'D completions mismatch')
+            require((o['trained_episodes_total'], o['resource_stop_target'], o['logical_horizon'], o['model_seed'], o['replica'], o['value_unit_ms'], o['logical_configuration_sha256']) == (240, 240, 240, 7308101, 0, 1000, CFG), 'D exact full240')
+            lineage = dict(kind='DREV1_EXACT_SAME_SOURCE_SAME_UNIT', source_sha256=OLD, value_unit_ms=1000)
+            require(o['runtime_source_lineage'] == read(root, base+'/target/runtime_source_lineage.json') == lineage, 'D runtime lineage')
+            for name in (base+'/receipt.json', base+'/target/result.json', base+'/target/runtime_source_lineage.json'):
+                bindings[name] = sha(safe(root, name).read_bytes())
+            old = manifest(root); require(len(old) == 78 and digest(old) == OLD and old == receipt['source_manifest'], 'actual current core not MF538')
+            bundle_dir = 'research/v7/postD_source_bundle_v2/'
+            bundle_raw = safe(root, bundle_dir+'source_manifest.json').read_bytes()
+            require(sha(bundle_raw) == BUNDLE_SHA, 'exact bundle manifest bytes')
+            bundle = json.loads(bundle_raw); require(set(bundle['files']) == set(FILES), 'seven-file whitelist')
+            overlay = dict(old); proposed = {}
+            for name in FILES:
+                row = bundle['files'][name]
+                require(old.get(name) == row['base_sha256'], 'base member mismatch')
+                raw = safe(root, bundle_dir+name+'.txt').read_bytes(); ast.parse(raw)
+                require(sha(raw) == row['proposed_sha256'], 'held member hash mismatch')
+                proposed[name] = raw; overlay[name] = sha(raw)
+            require(len(overlay) == 80 and digest(overlay) == NEW, 'prospective overlay mismatch')
+            # Verify any existing canonical archive without rewriting it. Never extract.
+            archive_name = 'experiments/v7/source_archives/'+OLD
+            ap, mp = safe(root, archive_name+'.tar.gz'), safe(root, archive_name+'.json')
+            require(ap.exists() == mp.exists(), 'incomplete existing source archive')
+            if ap.exists():
+                archive_bytes, archive_metadata = ap.read_bytes(), mp.read_bytes()
+                require(json.loads(archive_metadata)['source_manifest'] == old, 'archive manifest mismatch')
+                with tarfile.open(fileobj=io.BytesIO(archive_bytes), mode='r:gz') as archive:
+                    members = archive.getmembers()
+                    require(len(members) == len(old) and {x.name for x in members} == set(old) and all(x.isfile() for x in members), 'archive exact members')
+                    for member in members:
+                        require(sha(archive.extractfile(member).read()) == old[member.name], 'archive member bytes mismatch')
+                exclusive(out/'old_source.tar.gz', archive_bytes)
+                exclusive(out/'old_archive_metadata.json', archive_metadata)
+            else:
+                # New archive is private to this unique administrative attempt.
+                memory = io.BytesIO()
+                with tarfile.open(fileobj=memory, mode='w:gz') as archive:
+                    for name in sorted(old):
+                        raw = safe(root, name).read_bytes(); require(sha(raw) == old[name], 'old source changed during archive')
+                        info = tarfile.TarInfo(name); info.size = len(raw); info.mode = 0o600
+                        archive.addfile(info, io.BytesIO(raw))
+                exclusive(out/'old_source.tar.gz', memory.getvalue())
+            exclusive(out/'old_source_manifest.json', json_bytes(old))
+            exclusive(out/'prospective_source_manifest.json', json_bytes(overlay))
+            evidence = dict(review_and_D_input_sha256=bindings, bundle_manifest_sha256=BUNDLE_SHA,
+                            budget_sha256=sha(budget_raw), old_source_archive_sha256=sha((out/'old_source.tar.gz').read_bytes()))
+            # Recheck before first mutation, then before every replacement.
+            require(manifest(root) == old and safe(root, 'TRAINING_BUDGET_V7.json').read_bytes() == budget_raw, 'source/budget changed before promotion')
+            expected = dict(old)
+            for name in FILES:
+                tick()
+                require(manifest(root) == expected and safe(root, 'TRAINING_BUDGET_V7.json').read_bytes() == budget_raw, 'concurrent source/budget change')
+                require(all(sha(safe(root, p).read_bytes()) == h for p,h in bindings.items()), 'review/D input changed')
+                destination = safe(root, name)
+                temporary = destination.with_name('.'+destination.name+'.promotion.'+uuid.uuid4().hex)
+                append(journal, dict(event='FILE_APPLY_INTENT', path=name, sha256=overlay[name]))
+                exclusive(temporary, proposed[name])
+                os.replace(temporary, destination)
+                applied.append(name); expected[name] = overlay[name]
+                sync_dir(destination.parent)
+                append(journal, dict(event='FILE_APPLIED', path=name, sha256=overlay[name]))
+            require(manifest(root) == overlay and digest(manifest(root)) == NEW, 'post-promotion full source mismatch')
+            require(safe(root, 'TRAINING_BUDGET_V7.json').read_bytes() == budget_raw, 'budget unexpectedly changed')
+            for name, expected_hash in budget['legacy_hashes'].items():
+                require(sha(safe(root, name).read_bytes()) == expected_hash, 'legacy changed')
+            status = 'PROMOTED_SOURCE_ONLY_EXECUTION_REMAINS_HELD'
+        except BaseException as exc:
+            error = dict(type=type(exc).__name__, message=str(exc)); raise
+        finally:
+            final = dict(status=status, error=error, applied_files=applied, old_source=OLD, proposed_source=NEW,
+                         evidence=evidence, non_atomic=True, automatic_retry=False, automatic_rollback=False,
+                         execution_hold_verified_before_mutation=held_verified, helper_modifies_budget=False,
+                         admin_capacity_seconds=ADMIN_CAPACITY_SECONDS,
+                         measured_self_cpu_seconds=time.process_time()-started_cpu, wall_seconds=time.monotonic()-started_wall,
+                         self_peak_rss=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
+                         self_peak_rss_units='bytes' if sys.platform == 'darwin' else 'KiB',
+                         measurement_scope='self main entry through receipt construction; startup/import/final write/tool/provider unmetered; no children',
+                         receipt_is_not_budget_settlement=True)
+            append(journal, dict(event='FINAL', **final))
+            exclusive(out/'receipt.json', json_bytes(final))
+    os.umask(old_umask)
+
+
+if __name__ == '__main__': main()

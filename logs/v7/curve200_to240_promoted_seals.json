@@ -1,0 +1,46 @@
+{
+  "measured_partial_self_cpu_seconds": 0.043144999999999996,
+  "review_hashes": {
+    "research/v7/c3_actual200_curve200_to240_reliability.md": "88d66b480ef9f473dbaf5a358f72512820f3c7aec1a95bba8a63b1f132b7e80f",
+    "research/v7/c3_actual200_curve200_to240_value.md": "23b256c4cde206f25961148917e59ac1d3d03224500b03fda696e25f944132e9"
+  },
+  "rows": [
+    {
+      "config_sha256": "8fb20f68579ea6c4dfb2b467e3001995119544f7fe964f979d02aceb90f6f773",
+      "logical_configuration_sha256": null,
+      "run_id": "V7_D_C3_CURVE200_GRAY09",
+      "source_review_A": "research/v7/c3_actual200_curve200_to240_value.md",
+      "source_review_B": "research/v7/c3_actual200_curve200_to240_reliability.md",
+      "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+      "target_spec_sha256": "85e8fa36fbfda3090cc6dde65f62c944811cc87d533716290837b42e33d6cb24"
+    },
+    {
+      "config_sha256": "f4cbe1c0e003a12d858859f884593ed63eb4840db2a280d8d2c88ec54da679eb",
+      "logical_configuration_sha256": null,
+      "run_id": "V7_D_C3_CURVE200_MN06",
+      "source_review_A": "research/v7/c3_actual200_curve200_to240_value.md",
+      "source_review_B": "research/v7/c3_actual200_curve200_to240_reliability.md",
+      "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+      "target_spec_sha256": "852ed459e3e6767fa342e4b989b65ac61e16ee752f614ddf377fd483efaff00d"
+    },
+    {
+      "config_sha256": "d483997c18d5af5b9140075d96db9c5c65d84407dd33b5414d8bafd4b6b8148e",
+      "logical_configuration_sha256": null,
+      "run_id": "V7_D_C3_CURVE200_MN09",
+      "source_review_A": "research/v7/c3_actual200_curve200_to240_value.md",
+      "source_review_B": "research/v7/c3_actual200_curve200_to240_reliability.md",
+      "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+      "target_spec_sha256": "9a5c8a573b29c2600572974a5f08a85df9d7399fef541ccfa60a3f604ca86e9d"
+    },
+    {
+      "config_sha256": "b14c762df04fb4eba9a25ffbd9b369fcc5a2f1c1930fa504b87dbe0331d7be23",
+      "logical_configuration_sha256": "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc",
+      "run_id": "V7_D_C3_TO240_SEED1",
+      "source_review_A": "research/v7/c3_actual200_curve200_to240_value.md",
+      "source_review_B": "research/v7/c3_actual200_curve200_to240_reliability.md",
+      "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+      "target_spec_sha256": "d3fbb02cc143d53ef31d110431c5f0577e3b48dec31adf2eefe578e57953b144"
+    }
+  ],
+  "status": "PROMOTED_NOT_LIVE_APPROVAL"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "VERIFIED_SAFE_EXTRACTED",
+  "run_id": "V7_D_C3_TO200_SEED1",
+  "archive_sha256": "1673eda5ec2b1bbbd1010cdecc383bf23fe98f3d48131549341e05a3249e1063",
+  "members": 97,
+  "measured_partial_self_cpu_seconds": 0.20623999999999998,
+  "peak_rss_bytes": 39616512,
+  "wall_afterimports_seconds": 0.172378208,
+  "scope": "localDarwin hash+safeextractthroughprewrite; target/children/SCP/provider not counted"
+}

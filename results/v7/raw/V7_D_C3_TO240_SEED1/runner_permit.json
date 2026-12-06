@@ -1,0 +1,15 @@
+{
+  "cpu_seconds_available": 7200,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "learning_ready": true,
+  "logical_configuration_sha256": "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc",
+  "operation": "train",
+  "residual_learning_ready": false,
+  "resource_receipt": "results/v7/raw/V7_D_C3_TO240_SEED1/registration.json",
+  "run_id": "V7_D_C3_TO240_SEED1",
+  "source_review_A": "research/v7/c3_actual200_curve200_to240_value.md",
+  "source_review_B": "research/v7/c3_actual200_curve200_to240_reliability.md",
+  "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+  "steps_available": 90000,
+  "target_spec_sha256": "4bf41285fc691b0efb344eb942bdffedc41d7efbae2419d99f7b3d9837baa3c6"
+}

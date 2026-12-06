@@ -1,0 +1,19 @@
+{
+  "completed": [
+    {
+      "exit_code": 0,
+      "run_id": "V7_D_C3_TO200_SEED1",
+      "status": "SUCCEEDED"
+    }
+  ],
+  "current": null,
+  "measured_partial_dispatch_self_cpu_seconds": 0.39566599999999996,
+  "measurement_scope": "self only; waited runner/target CPU not counted again; finalwrite/exit/SSH unmetered",
+  "ordered_run_ids": [
+    "V7_D_C3_TO200_SEED1"
+  ],
+  "pid": 286255,
+  "runner_pid": 286256,
+  "started_at_utc": "2026-12-06T21:28:59.702946+00:00",
+  "status": "SUCCEEDED"
+}

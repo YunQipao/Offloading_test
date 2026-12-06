@@ -1,0 +1,35 @@
+{
+  "status": "FROZEN_FIRST_FULL240_NOT_CONFIRMED",
+  "model_seed": 7308101,
+  "replica": 0,
+  "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+  "logical_configuration_sha256": "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc",
+  "value_unit_ms": 1000,
+  "episodes": 240,
+  "unique_training_worlds": 240,
+  "public_advances": 234001,
+  "location_proposals": 48000,
+  "actor_updates": 7815,
+  "critic_updates": 7816,
+  "bc_updates": 60,
+  "artifact_and_receipt_sha256": {
+    "results/v7/raw/V7_D_C3_PREFIX12_SEED1/receipt.json": "815e7384aff8cd143452d3b757f732f72fa61b1307a0040c77b784e4341fc2af",
+    "results/v7/raw/V7_D_C3_TO100_SEED1/receipt.json": "0b9d400ec1f95d92ecbd3bc5dd67ca8119bd55e9030ec6c86b3f30f37663c307",
+    "results/v7/raw/V7_D_C3_TO120_SEED1/receipt.json": "2d6953d6d2923b8c525fcbef544e61b6729c2ecf1f58b77936d6c9d13c899691",
+    "results/v7/raw/V7_D_C3_TO200_SEED1/receipt.json": "74ebd4b25bf246f9e78fa43a2df6acaca0d5d42f39966087ec7bd23645f6ed5d",
+    "results/v7/raw/V7_D_C3_TO240_SEED1/receipt.json": "ffb1d82e013966ebf85f21981dae8eef124030e501c7c891547497bb459bb10e",
+    "results/v7/raw/V7_D_C3_TO240_SEED1/target/checkpoint.pt": "4859212126fce1a40bd4dd6b838a4cbd76b65c82f37f068685abfd2efd6493b3",
+    "results/v7/raw/V7_D_C3_TO240_SEED1/target/ppo_actor.pt": "7552b6b9c8f60785e59d9e98eaacf90f048b1f27d686cb8a1f0b46fc5c1c331b",
+    "results/v7/raw/V7_D_C3_TO240_SEED1/target/result.json": "49c72d4d942d51c99a35e344352b71197d4eac567459ea07123608d861105f21",
+    "results/v7/raw/V7_D_C3_TO240_SEED1/target/runtime_source_lineage.json": "e83b45537946b980e18d82a24b164abf669248e1d1d0a370d1ae881821c7e4de",
+    "results/v7/raw/V7_D_C3_PREFIX12_SEED1/target/bc_only_actor.pt": "0caad1f16d9390e35b6ffb505407d587823de7ff3aa094b87409a865e4409332"
+  },
+  "reviews": {
+    "research/v7/c3_principal240_value.md": "c19915ef290a5da61536d28c4fefa26b31c18e923b1ccc7d64f99020655cf706",
+    "research/v7/c3_principal240_reliability.md": "8ffe1b5082a963577cd06660e91d42881f33093cf7e908cbdd0b65efbe5d7562"
+  },
+  "go_confirm": false,
+  "go_scale": false,
+  "private_git_tag": "v7-d1-principal240-mf538-private",
+  "note": "No method retuning between chunks; 100/200 curves are development and remain all-local. Final240deploy matrix pending. No GitHub publication."
+}

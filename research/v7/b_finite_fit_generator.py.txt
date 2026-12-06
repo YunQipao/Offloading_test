@@ -12,6 +12,8 @@ from pathlib import Path
 
 MF = '550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256'
 D_MF = '538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081'
+D_RUN = 'V7_D_C3_TO240_SEED1'
+D_CFG = '346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc'
 DATA = 'research/v7/b_full20_dataset_manifest.json'
 MAP = 'research/v7/b_full20_input_hashes.json'
 DATA_SHA = '0ab40be50d0cc760cc05f6e4cc4b131e0cc22db9f6417e2b7e4879803ee9cf3e'
@@ -101,14 +103,34 @@ def main():
     root = Path(args.root).resolve()
     require(Path(args.packet_name).name == args.packet_name and args.packet_name not in ('', '.', '..'), 'one fresh directory name')
     # Conservative: no administrative alternative to an actual complete first240.
-    require(args.d240_run_id.startswith('V7_D_C3_') and Path(args.d240_run_id).name == args.d240_run_id, 'D240 run ID')
+    require(args.d240_run_id == D_RUN, 'exact intended D240 principal run ID required')
     dbase = 'results/v7/raw/'+args.d240_run_id
     receipt = read(root, dbase+'/receipt.json')
     result = read(root, dbase+'/target/result.json')
     require(receipt['run_id'] == args.d240_run_id and receipt['status'] == 'SUCCEEDED' and receipt['exit_code'] == 0, 'D terminal success required')
+    require(not receipt['timed_out'] and receipt['parent_error'] is None and receipt['result_error'] is None, 'D terminal errors')
     require(receipt['source_sha256'] == D_MF and not receipt['partial_counter_unknown'] and receipt['unresolved_step_capacity'] == 0, 'D source/accounting')
+    require(digest(receipt['source_manifest']) == D_MF, 'D actual full source-manifest identity')
+    dconfig = receipt['config']
+    require((dconfig['run_id'], dconfig['phase'], dconfig['operation'], dconfig['model_seed'],
+             dconfig['logical_configuration_sha256']) ==
+            (D_RUN, 'V7', 'train', 7308101, D_CFG), 'D owned principal config identity')
+    accounting = receipt['interaction_accounting']
+    require(accounting['final'] and accounting['error'] is None and
+            type(accounting['attempts']) is int and accounting['attempts'] >= 0 and
+            accounting['attempts'] == accounting['completed'], 'D parent journal unsettled')
     require(result['status'] == 'COMPLETE' and result['error'] is None and not result['incomplete_advance_accounting'], 'D result incomplete')
-    require(result['outcome']['trained_episodes_total'] == result['outcome']['logical_horizon'] == 240, 'first240 not complete')
+    require(result['learning_related_steps'] == result['attempted_environment_interactions'] == accounting['attempts'] and
+            result['environment_steps'] == accounting['completed'], 'D result attempted/completed counter mismatch')
+    for counter in ('environment_steps', 'location_actions', 'upload_heads', 'upload_proposals', 'no_action_advances'):
+        require(result[counter] == accounting['counts'][counter], 'D result counter mismatch: '+counter)
+    outcome = result['outcome']
+    require((outcome['trained_episodes_total'], outcome['resource_stop_target'], outcome['logical_horizon'],
+             outcome['model_seed'], outcome['replica'], outcome['value_unit_ms'], outcome['logical_configuration_sha256']) ==
+            (240, 240, 240, 7308101, 0, 1000, D_CFG), 'exact first240 principal boundary/config/seed/unit required')
+    lineage = dict(kind='DREV1_EXACT_SAME_SOURCE_SAME_UNIT', source_sha256=D_MF, value_unit_ms=1000)
+    require(outcome['runtime_source_lineage'] == lineage and
+            read(root, dbase+'/target/runtime_source_lineage.json') == lineage, 'D exact same-source same-unit lineage')
     full = source_manifest(root)
     require(digest(full) == MF, 'exact post-D source not actually promoted')
     budget = read(root, 'TRAINING_BUDGET_V7.json')
@@ -141,7 +163,7 @@ def main():
     for relative, expected in full.items():
         require(relative not in inputs or inputs[relative] == expected, 'CODE collision')
         inputs[relative] = expected
-    for relative in [MAP, *REVIEWS, dbase+'/receipt.json', dbase+'/target/result.json']:
+    for relative in [MAP, *REVIEWS, dbase+'/receipt.json', dbase+'/target/result.json', dbase+'/target/runtime_source_lineage.json']:
         inputs[relative] = sha(root, relative)
     configs = [digest(logical_config(method)) for method, _, _, _ in JOBS]
     identities = usage.get('logical_training_config_hashes', [])

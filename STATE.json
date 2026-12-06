@@ -1121,7 +1121,7 @@
     "history": "research/history/v7_start_20261206",
     "gates": {
       "BENCHMARK-READY": "SCOPED_84_COMPLETE_PAIR_EVALS_VALID_BOUNDS_AND_TINY_M1_CERTIFICATE; no200task causaloptimum",
-      "LEARNING-READY": "SCOPED_C3_ABSOLUTE100_ONLY; same-source resume12->100 active; B full20 raw review pending, no Bfit/Cactor execution",
+      "LEARNING-READY": "SCOPED_EXACT_CURVE200_X3_AND_C3_TO240_ONLY",
       "MODEL-READY": "SCOPED_E2_APP20x10_EDGES3_RHO.2/.6/.9; referencehost CPU calibrated; synthetic network/ideal cap, not Linux service guarantee"
     },
     "publication": "PRIVATE",
@@ -1160,7 +1160,7 @@
       "counterfactual_branches": 1214,
       "counterfactual_parent_environment_steps": 2969,
       "counterfactual_reserved_branches": 0,
-      "cpu_reserved_seconds": 4537.0,
+      "cpu_reserved_seconds": 4587.0,
       "data_generation_environment_steps": 2374,
       "evaluation_environment_steps": 30083,
       "evaluation_location_actions": 21513,
@@ -1168,22 +1168,22 @@
       "evaluation_upload_proposals": 14368,
       "gpu_seconds": 0,
       "learning_completed_actualphysicalticks": 961708,
-      "learning_completed_environment_steps": 316272,
-      "learning_completed_location_actions": 147722,
+      "learning_completed_environment_steps": 353667,
+      "learning_completed_location_actions": 172322,
       "learning_completed_no_action_advances": 309,
-      "learning_completed_upload_heads": 315963,
-      "learning_completed_upload_proposals": 280933,
-      "learning_evaluation_environment_steps": 1444,
-      "learning_related_environment_steps": 316272,
+      "learning_completed_upload_heads": 353358,
+      "learning_completed_upload_proposals": 308647,
+      "learning_evaluation_environment_steps": 1695,
+      "learning_related_environment_steps": 353667,
       "learning_steps_reserved": 0,
       "logical_training_config_hashes": [
         "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a",
         "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc"
       ],
-      "measured_administration_cpu_seconds": 249.7818447030002,
-      "measured_experiment_cpu_seconds": 24612.773872000005,
-      "measured_runner_cpu_seconds": 30.229091827999998,
-      "ordinary_evaluations": 365,
+      "measured_administration_cpu_seconds": 290.45454670300023,
+      "measured_experiment_cpu_seconds": 26986.401796000006,
+      "measured_runner_cpu_seconds": 32.23715844,
+      "ordinary_evaluations": 368,
       "route_B_cf_reserved_branches": 0,
       "route_B_counterfactual_branches": 1047,
       "route_B_dependency_cf_attempts": 7,
@@ -3029,11 +3029,36 @@
           "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
           "run_id": "V7_D_C3_TO120_SEED1",
           "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_D_C3_TO200_SEED1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_D_C3_CURVE200_MN06",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_D_C3_CURVE200_MN09",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_D_C3_CURVE200_GRAY09",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_D_C3_TO240_SEED1",
+          "seconds": 10
         }
       ],
       "training_configurations": 2,
-      "training_environment_steps": 215649,
-      "training_starts": 6
+      "training_environment_steps": 252793,
+      "training_starts": 8
     },
     "first_probe": "V7_COST_LOCAL_MEDIUM_1 SUCCEEDED cost-only",
     "interface_audits": {
@@ -3046,16 +3071,14 @@
       "full_M1_optimum": false
     },
     "current_pending": {
-      "status": "C3_CLEAN120_TO200_ACTIVE_SAME_SOURCE",
-      "completed_episodes": 120,
-      "principal_training_horizon": 240,
-      "active_runs": [
-        "V7_D_C3_TO200_SEED1"
-      ],
-      "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
-      "performance_eval_at120": false,
-      "dispatcher_pid": 286255,
-      "scope": "80new only,200kmaxallocation,240principalunchanged"
+      "status": "FIRST240_FROZEN_POSTD_SOURCE_ONLY_PROMOTION_PENDING",
+      "completed_episodes": 240,
+      "active_runs": [],
+      "frozen_manifest": "research/v7/frozen_D1_principal240.json",
+      "source_epoch": "538",
+      "next_source_epoch": "550b",
+      "go_confirm": false,
+      "go_scale": false
     },
     "model_reviews": [
       "research/v7/model_readiness_value.md",
@@ -3106,6 +3129,14 @@
       "fixed_prior_identity": "research/v7/fixed_prior_reuse_proof.md",
       "shared_C_single_physical_control": "research/v7/shared_C_calendar_control_review.md",
       "status": "SOURCE_IDENTITY_PROVEN; prospective values/configs/runtime/notyetavailable; serverreserve180unchanged"
+    },
+    "execution_scope_snapshot": {
+      "hold": false,
+      "learning_ready": true,
+      "learning_ready_scope": "Exact same-source clean120 to absolute200 only; principal240 not yet approved; no B/C/confirmation",
+      "confirmation_open": false,
+      "publication_allowed": false,
+      "snapshot_note": "active200snapshot, terminalreceiptpending; not blanket240/B/C authorization"
     }
   },
   "active_budget": "TRAINING_BUDGET_V7.json",

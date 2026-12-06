@@ -1,0 +1,1 @@
+{"status": "VERIFIED_SAFE_EXTRACTED", "archive_sha256": "4c9cd271ca14520a4392c2f61d9c645de3f304a9b00b27bef13f7cc7a043f742", "measured_partial_self_cpu_seconds": 0.062985, "scope": "hash+extract stdlib self throughprewrite; no targets/forwards, otheradminunmetered"}

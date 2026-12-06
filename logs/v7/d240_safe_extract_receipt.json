@@ -1,0 +1,10 @@
+{
+  "status": "VERIFIED_SAFE_EXTRACTED",
+  "run_id": "V7_D_C3_TO240_SEED1",
+  "archive_sha256": "f2dadf18bc7238424f23214f868934f1cb7f196d762bbb5561650d49d044653c",
+  "members": 57,
+  "measured_partial_self_cpu_seconds": 0.100217,
+  "peak_rss_bytes": 31997952,
+  "wall_afterimports_seconds": 0.05936066699999999,
+  "scope": "localDarwin hash+safeextractthroughprewrite only; no targets/model/children/forwards; otheradminunmetered"
+}

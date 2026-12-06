@@ -1,0 +1,1003 @@
+{
+  "scope": "stdlib raw80 hash/Fraction return/enrollment/counter review; no checkpoint decode, project import or target",
+  "verified_rollouts": 80,
+  "totals": {
+    "macros": 31168,
+    "forced": 4089,
+    "nonforced": 43079,
+    "route_heads": 16000,
+    "actor_valid": 28993
+  },
+  "cells": {
+    "('MOBILENET', 0.2)": {
+      "n": 14,
+      "mean_cost_ms": 132.79357142857143,
+      "min": 93.87,
+      "max": 245.98
+    },
+    "('MOBILENET', 0.6)": {
+      "n": 14,
+      "mean_cost_ms": 154.58964285714288,
+      "min": 94.15,
+      "max": 526.14
+    },
+    "('MOBILENET', 0.9)": {
+      "n": 13,
+      "mean_cost_ms": 213.08807692307695,
+      "min": 95.5,
+      "max": 589.55
+    },
+    "('GRAY', 0.2)": {
+      "n": 13,
+      "mean_cost_ms": 573.4946153846154,
+      "min": 28.115,
+      "max": 2214.205
+    },
+    "('GRAY', 0.6)": {
+      "n": 13,
+      "mean_cost_ms": 342.78423076923076,
+      "min": 21.485,
+      "max": 1196.865
+    },
+    "('GRAY', 0.9)": {
+      "n": 13,
+      "mean_cost_ms": 380.98499999999996,
+      "min": 30.73,
+      "max": 2073.2
+    }
+  },
+  "episodes": [
+    {
+      "ordinal": 121,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 2540240958994729
+      },
+      "macros": 454,
+      "negative_return_ms": 245.98
+    },
+    {
+      "ordinal": 122,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 1123910560961289
+      },
+      "macros": 235,
+      "negative_return_ms": 201.285
+    },
+    {
+      "ordinal": 123,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.9,
+        "seed": 300398663562606
+      },
+      "macros": 272,
+      "negative_return_ms": 375.895
+    },
+    {
+      "ordinal": 124,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.2,
+        "seed": 4782738698308123,
+        "users": 20
+      },
+      "macros": 1337,
+      "negative_return_ms": 2214.205
+    },
+    {
+      "ordinal": 125,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.6,
+        "seed": 6177354428421415,
+        "users": 20
+      },
+      "macros": 1025,
+      "negative_return_ms": 1196.865
+    },
+    {
+      "ordinal": 126,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.9,
+        "seed": 5875340708795813,
+        "users": 20
+      },
+      "macros": 1300,
+      "negative_return_ms": 2073.2
+    },
+    {
+      "ordinal": 127,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 4350587703158228
+      },
+      "macros": 421,
+      "negative_return_ms": 109.31
+    },
+    {
+      "ordinal": 128,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 3836347174048712
+      },
+      "macros": 252,
+      "negative_return_ms": 185.725
+    },
+    {
+      "ordinal": 129,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.9,
+        "seed": 3860099883059824
+      },
+      "macros": 174,
+      "negative_return_ms": 138.6
+    },
+    {
+      "ordinal": 130,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.2,
+        "seed": 7016140364213729,
+        "users": 20
+      },
+      "macros": 364,
+      "negative_return_ms": 164.0
+    },
+    {
+      "ordinal": 131,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.6,
+        "seed": 6798676611006798,
+        "users": 20
+      },
+      "macros": 554,
+      "negative_return_ms": 384.225
+    },
+    {
+      "ordinal": 132,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.9,
+        "seed": 4910894360509084,
+        "users": 20
+      },
+      "macros": 556,
+      "negative_return_ms": 384.375
+    },
+    {
+      "ordinal": 133,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 2885096670342184
+      },
+      "macros": 413,
+      "negative_return_ms": 99.635
+    },
+    {
+      "ordinal": 134,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 1285342592632243
+      },
+      "macros": 146,
+      "negative_return_ms": 95.59
+    },
+    {
+      "ordinal": 135,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.9,
+        "seed": 464864919866619
+      },
+      "macros": 100,
+      "negative_return_ms": 98.33
+    },
+    {
+      "ordinal": 136,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.2,
+        "seed": 5658822255235322,
+        "users": 20
+      },
+      "macros": 326,
+      "negative_return_ms": 135.235
+    },
+    {
+      "ordinal": 137,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.6,
+        "seed": 6605225734372317,
+        "users": 20
+      },
+      "macros": 344,
+      "negative_return_ms": 145.48
+    },
+    {
+      "ordinal": 138,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.9,
+        "seed": 6628265323016358,
+        "users": 20
+      },
+      "macros": 295,
+      "negative_return_ms": 110.905
+    },
+    {
+      "ordinal": 139,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 944851168688965
+      },
+      "macros": 408,
+      "negative_return_ms": 94.67
+    },
+    {
+      "ordinal": 140,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 1476827127239788
+      },
+      "macros": 167,
+      "negative_return_ms": 98.445
+    },
+    {
+      "ordinal": 141,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.9,
+        "seed": 2682287466465699
+      },
+      "macros": 168,
+      "negative_return_ms": 136.235
+    },
+    {
+      "ordinal": 142,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.2,
+        "seed": 4734302205838718,
+        "users": 20
+      },
+      "macros": 754,
+      "negative_return_ms": 795.395
+    },
+    {
+      "ordinal": 143,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.6,
+        "seed": 7174485220811752,
+        "users": 20
+      },
+      "macros": 604,
+      "negative_return_ms": 441.5
+    },
+    {
+      "ordinal": 144,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.9,
+        "seed": 5195072147501924,
+        "users": 20
+      },
+      "macros": 858,
+      "negative_return_ms": 931.41
+    },
+    {
+      "ordinal": 145,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 2814769596575914
+      },
+      "macros": 468,
+      "negative_return_ms": 189.95
+    },
+    {
+      "ordinal": 146,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 2270335530812941
+      },
+      "macros": 391,
+      "negative_return_ms": 526.14
+    },
+    {
+      "ordinal": 147,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.9,
+        "seed": 730352413897645
+      },
+      "macros": 351,
+      "negative_return_ms": 589.55
+    },
+    {
+      "ordinal": 148,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.2,
+        "seed": 5902595754018622,
+        "users": 20
+      },
+      "macros": 740,
+      "negative_return_ms": 649.72
+    },
+    {
+      "ordinal": 149,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.6,
+        "seed": 8295464827062221,
+        "users": 20
+      },
+      "macros": 630,
+      "negative_return_ms": 531.355
+    },
+    {
+      "ordinal": 150,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.9,
+        "seed": 8888103110293954,
+        "users": 20
+      },
+      "macros": 428,
+      "negative_return_ms": 217.395
+    },
+    {
+      "ordinal": 151,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 663682292402690
+      },
+      "macros": 412,
+      "negative_return_ms": 108.385
+    },
+    {
+      "ordinal": 152,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 846494383866258
+      },
+      "macros": 264,
+      "negative_return_ms": 187.99
+    },
+    {
+      "ordinal": 153,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.9,
+        "seed": 4405797534206942
+      },
+      "macros": 290,
+      "negative_return_ms": 311.86
+    },
+    {
+      "ordinal": 154,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.2,
+        "seed": 7737665635044790,
+        "users": 20
+      },
+      "macros": 953,
+      "negative_return_ms": 1060.445
+    },
+    {
+      "ordinal": 155,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.6,
+        "seed": 4944053109748044,
+        "users": 20
+      },
+      "macros": 470,
+      "negative_return_ms": 219.535
+    },
+    {
+      "ordinal": 156,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.9,
+        "seed": 8828257550521182,
+        "users": 20
+      },
+      "macros": 512,
+      "negative_return_ms": 264.165
+    },
+    {
+      "ordinal": 157,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 3324793140481114
+      },
+      "macros": 521,
+      "negative_return_ms": 239.895
+    },
+    {
+      "ordinal": 158,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 308938302890607
+      },
+      "macros": 207,
+      "negative_return_ms": 133.955
+    },
+    {
+      "ordinal": 159,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.9,
+        "seed": 395944543470831
+      },
+      "macros": 189,
+      "negative_return_ms": 169.795
+    },
+    {
+      "ordinal": 160,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.2,
+        "seed": 6964749232275219,
+        "users": 20
+      },
+      "macros": 356,
+      "negative_return_ms": 127.335
+    },
+    {
+      "ordinal": 161,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.6,
+        "seed": 6301210556854256,
+        "users": 20
+      },
+      "macros": 422,
+      "negative_return_ms": 203.275
+    },
+    {
+      "ordinal": 162,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.9,
+        "seed": 8949202058424141,
+        "users": 20
+      },
+      "macros": 321,
+      "negative_return_ms": 138.37
+    },
+    {
+      "ordinal": 163,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 1103137299616897
+      },
+      "macros": 414,
+      "negative_return_ms": 95.565
+    },
+    {
+      "ordinal": 164,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 2830869574460477
+      },
+      "macros": 174,
+      "negative_return_ms": 127.9
+    },
+    {
+      "ordinal": 165,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.9,
+        "seed": 26544382461906
+      },
+      "macros": 177,
+      "negative_return_ms": 126.635
+    },
+    {
+      "ordinal": 166,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.2,
+        "seed": 6905367684794935,
+        "users": 20
+      },
+      "macros": 927,
+      "negative_return_ms": 925.705
+    },
+    {
+      "ordinal": 167,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.6,
+        "seed": 7040161659284721,
+        "users": 20
+      },
+      "macros": 600,
+      "negative_return_ms": 380.295
+    },
+    {
+      "ordinal": 168,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.9,
+        "seed": 5077232104594009,
+        "users": 20
+      },
+      "macros": 266,
+      "negative_return_ms": 105.64
+    },
+    {
+      "ordinal": 169,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 843190167288310
+      },
+      "macros": 450,
+      "negative_return_ms": 131.97
+    },
+    {
+      "ordinal": 170,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 3435651099317630
+      },
+      "macros": 200,
+      "negative_return_ms": 119.015
+    },
+    {
+      "ordinal": 171,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.9,
+        "seed": 4250923188283856
+      },
+      "macros": 292,
+      "negative_return_ms": 356.665
+    },
+    {
+      "ordinal": 172,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.2,
+        "seed": 5429606144412683,
+        "users": 20
+      },
+      "macros": 932,
+      "negative_return_ms": 926.7
+    },
+    {
+      "ordinal": 173,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.6,
+        "seed": 5382676875302580,
+        "users": 20
+      },
+      "macros": 659,
+      "negative_return_ms": 545.92
+    },
+    {
+      "ordinal": 174,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.9,
+        "seed": 6825671108692453,
+        "users": 20
+      },
+      "macros": 609,
+      "negative_return_ms": 428.765
+    },
+    {
+      "ordinal": 175,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 616057709908417
+      },
+      "macros": 435,
+      "negative_return_ms": 133.08
+    },
+    {
+      "ordinal": 176,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 4491406505186801
+      },
+      "macros": 157,
+      "negative_return_ms": 104.83
+    },
+    {
+      "ordinal": 177,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.9,
+        "seed": 3996515629635700
+      },
+      "macros": 132,
+      "negative_return_ms": 118.37
+    },
+    {
+      "ordinal": 178,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.2,
+        "seed": 5545128481781999,
+        "users": 20
+      },
+      "macros": 381,
+      "negative_return_ms": 216.495
+    },
+    {
+      "ordinal": 179,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.6,
+        "seed": 5235162946136414,
+        "users": 20
+      },
+      "macros": 385,
+      "negative_return_ms": 178.27
+    },
+    {
+      "ordinal": 180,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.9,
+        "seed": 5410176203685986,
+        "users": 20
+      },
+      "macros": 386,
+      "negative_return_ms": 193.175
+    },
+    {
+      "ordinal": 181,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 422614298035726
+      },
+      "macros": 431,
+      "negative_return_ms": 119.495
+    },
+    {
+      "ordinal": 182,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 3730101604722362
+      },
+      "macros": 144,
+      "negative_return_ms": 98.48
+    },
+    {
+      "ordinal": 183,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.9,
+        "seed": 3715831204106347
+      },
+      "macros": 177,
+      "negative_return_ms": 155.485
+    },
+    {
+      "ordinal": 184,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.2,
+        "seed": 8102498311915164,
+        "users": 20
+      },
+      "macros": 389,
+      "negative_return_ms": 175.405
+    },
+    {
+      "ordinal": 185,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.6,
+        "seed": 6555204290066675,
+        "users": 20
+      },
+      "macros": 354,
+      "negative_return_ms": 155.66
+    },
+    {
+      "ordinal": 186,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.9,
+        "seed": 7595531846024017,
+        "users": 20
+      },
+      "macros": 77,
+      "negative_return_ms": 30.73
+    },
+    {
+      "ordinal": 187,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 1822082308267686
+      },
+      "macros": 413,
+      "negative_return_ms": 93.87
+    },
+    {
+      "ordinal": 188,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 2192174528490072
+      },
+      "macros": 144,
+      "negative_return_ms": 95.045
+    },
+    {
+      "ordinal": 189,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.9,
+        "seed": 504465516388089
+      },
+      "macros": 99,
+      "negative_return_ms": 95.5
+    },
+    {
+      "ordinal": 190,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.2,
+        "seed": 5799586894599047,
+        "users": 20
+      },
+      "macros": 114,
+      "negative_return_ms": 28.115
+    },
+    {
+      "ordinal": 191,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.6,
+        "seed": 7340120807626585,
+        "users": 20
+      },
+      "macros": 41,
+      "negative_return_ms": 21.485
+    },
+    {
+      "ordinal": 192,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.9,
+        "seed": 7737146914328106,
+        "users": 20
+      },
+      "macros": 106,
+      "negative_return_ms": 36.605
+    },
+    {
+      "ordinal": 193,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 3398626580592430
+      },
+      "macros": 418,
+      "negative_return_ms": 98.97
+    },
+    {
+      "ordinal": 194,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 1038654232712087
+      },
+      "macros": 144,
+      "negative_return_ms": 95.705
+    },
+    {
+      "ordinal": 195,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.9,
+        "seed": 2550048915489655
+      },
+      "macros": 106,
+      "negative_return_ms": 97.225
+    },
+    {
+      "ordinal": 196,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.2,
+        "seed": 5378644181557158,
+        "users": 20
+      },
+      "macros": 124,
+      "negative_return_ms": 36.675
+    },
+    {
+      "ordinal": 197,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.6,
+        "seed": 8160663352267516,
+        "users": 20
+      },
+      "macros": 151,
+      "negative_return_ms": 52.33
+    },
+    {
+      "ordinal": 198,
+      "enrollment": {
+        "application": "GRAY",
+        "jobs_per_user": 10,
+        "rho": 0.9,
+        "seed": 5782044234810886,
+        "users": 20
+      },
+      "macros": 152,
+      "negative_return_ms": 38.07
+    },
+    {
+      "ordinal": 199,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.2,
+        "seed": 3064691126828796
+      },
+      "macros": 413,
+      "negative_return_ms": 98.335
+    },
+    {
+      "ordinal": 200,
+      "enrollment": {
+        "application": "MOBILENET",
+        "rho": 0.6,
+        "seed": 2861640734168949
+      },
+      "macros": 143,
+      "negative_return_ms": 94.15
+    }
+  ],
+  "measured_partial_admin_cpu_seconds": 0.726503,
+  "packet_checks": [
+    {
+      "run": "V7_D_C3_CURVE200_GRAY09",
+      "inner_sha256": "71dcf26bea57f6b2c21fc5647fab1a29937d4997e6c04fe3d8efc764aa5f1ce3",
+      "outer_sha256": "6797ad2431922aef8c35d17f206209a5bf08e79ed8ed11160fb7e09795c1c68d",
+      "dependencies": 99,
+      "future_inputs": [
+        "configs/v7/learning_target_V7_D_C3_CURVE200_GRAY09.json"
+      ]
+    },
+    {
+      "run": "V7_D_C3_CURVE200_MN06",
+      "inner_sha256": "4c26bdd77c29bb4afb82f2797863e55dc3410529c84f48894b5600d2db250e51",
+      "outer_sha256": "c4941dbf184ec4809c9508b31e1f2e6d069a0d22192ae6f2caa12982dcb16280",
+      "dependencies": 99,
+      "future_inputs": [
+        "configs/v7/learning_target_V7_D_C3_CURVE200_MN06.json"
+      ]
+    },
+    {
+      "run": "V7_D_C3_CURVE200_MN09",
+      "inner_sha256": "e01b1892758afef081177df28811d0f334dfc3fa5402e0c65f8b5634866abb6e",
+      "outer_sha256": "d8256bc4d79a95c33388a32b0a0d5b55324d9e6f825a96b8ac5d9e018909c3bc",
+      "dependencies": 99,
+      "future_inputs": [
+        "configs/v7/learning_target_V7_D_C3_CURVE200_MN09.json"
+      ]
+    },
+    {
+      "run": "V7_D_C3_TO240_SEED1",
+      "inner_sha256": "4efb481b771390be5ad4f483f6af56593183b39aa36875b1ac54f5acc6275030",
+      "outer_sha256": "b5dcbb593c72d3b16cfad22cca8b93d229f2d103db742ad4ef89a66f30f98193",
+      "dependencies": 152
+    }
+  ],
+  "stratified_cpu": {
+    "('MOBILENET', 0.2)": {
+      "n": 14,
+      "mean": 21.11604930814288,
+      "max": 28.458527958000104
+    },
+    "('MOBILENET', 0.6)": {
+      "n": 14,
+      "mean": 11.477854578214245,
+      "max": 26.197479862000023
+    },
+    "('MOBILENET', 0.9)": {
+      "n": 13,
+      "mean": 12.434574888692326,
+      "max": 24.141531342999997
+    },
+    "('GRAY', 0.2)": {
+      "n": 13,
+      "mean": 41.35708329861541,
+      "max": 96.853525919
+    },
+    "('GRAY', 0.6)": {
+      "n": 13,
+      "mean": 33.57794108553847,
+      "max": 73.70055811
+    },
+    "('GRAY', 0.9)": {
+      "n": 13,
+      "mean": 31.702453300538448,
+      "max": 94.288338098
+    }
+  },
+  "second_partial_admin_cpu_seconds": 0.112514,
+  "head_check": {
+    "heads": 47168,
+    "forced_only_macros": 2175
+  },
+  "third_partial_admin_cpu_seconds": 0.539728
+}

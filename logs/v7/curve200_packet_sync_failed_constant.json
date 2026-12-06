@@ -1,0 +1,10 @@
+{
+  "status": "ADMIN_SYNC_ASSERTION_FAILED_BEFORE_UNPACK_OR_TARGET",
+  "cause": "Root transcribed incorrect expected archive hash before inspecting producer output; payload itself unchanged",
+  "incorrect_expected": "c6d9b4f35321b4b914b418be675fd43559db8313bab5c0ff32caa2071346e1b2",
+  "verified_local_archive_sha256": "7ebd11bf22e5fececcea4d9ce5fbfb7b60b74000b73c178a6c596b387bb2e245",
+  "affected_scientific_code_or_raw": false,
+  "experiment_attempts": 0,
+  "administration_CPU": "UNMETERED_NOT_ZERO",
+  "recovery": "rerun metadata integrity check against actual verified producer hash; no target retry"
+}

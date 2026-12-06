@@ -1,0 +1,265 @@
+{
+  "rollouts": [
+    {
+      "run": "V7_D_C3_PREFIX12_SEED1",
+      "episodes": 12,
+      "counts": {
+        "macros": 20754,
+        "route": 2400,
+        "forced": 126,
+        "nonforced": 23028,
+        "actor_valid": 20641
+      },
+      "receipt_sha256": "815e7384aff8cd143452d3b757f732f72fa61b1307a0040c77b784e4341fc2af",
+      "result_sha256": "264c2527f43e4dd500b8d142b0c3806bef464399c56be7ace174fdd04d4ec54f"
+    },
+    {
+      "run": "V7_D_C3_TO100_SEED1",
+      "episodes": 88,
+      "counts": {
+        "macros": 147088,
+        "route": 17600,
+        "forced": 894,
+        "nonforced": 163794,
+        "actor_valid": 146308
+      },
+      "receipt_sha256": "0b9d400ec1f95d92ecbd3bc5dd67ca8119bd55e9030ec6c86b3f30f37663c307",
+      "result_sha256": "8fc468683cebe346c689bbe10248d6218e47110a9fb016303585ab34bf982c2f"
+    },
+    {
+      "run": "V7_D_C3_TO120_SEED1",
+      "episodes": 20,
+      "counts": {
+        "macros": 29015,
+        "route": 4000,
+        "forced": 241,
+        "nonforced": 32774,
+        "actor_valid": 28823
+      },
+      "receipt_sha256": "2d6953d6d2923b8c525fcbef544e61b6729c2ecf1f58b77936d6c9d13c899691",
+      "result_sha256": "25a08c63e2ce3cb97832ec73f5e850f2789c36c78adca4344b56689a6771fa00"
+    },
+    {
+      "run": "V7_D_C3_TO200_SEED1",
+      "episodes": 80,
+      "counts": {
+        "macros": 31168,
+        "route": 16000,
+        "forced": 4089,
+        "nonforced": 43079,
+        "actor_valid": 28993
+      },
+      "receipt_sha256": "74ebd4b25bf246f9e78fa43a2df6acaca0d5d42f39966087ec7bd23645f6ed5d",
+      "result_sha256": "777d204110ff2302b0ac8eecf85269e8b186786a3603dc16d8cd1e2cb990fea0"
+    },
+    {
+      "run": "V7_D_C3_TO240_SEED1",
+      "episodes": 40,
+      "counts": {
+        "macros": 5976,
+        "route": 8000,
+        "forced": 3986,
+        "nonforced": 9990,
+        "actor_valid": 4060
+      },
+      "receipt_sha256": "ffb1d82e013966ebf85f21981dae8eef124030e501c7c891547497bb459bb10e",
+      "result_sha256": "49c72d4d942d51c99a35e344352b71197d4eac567459ea07123608d861105f21"
+    }
+  ],
+  "totals": {
+    "macros": 234001,
+    "route": 48000,
+    "forced": 9336,
+    "nonforced": 272665,
+    "actor_valid": 228825
+  },
+  "checkpoint": {
+    "sha256": "4859212126fce1a40bd4dd6b838a4cbd76b65c82f37f068685abfd2efd6493b3",
+    "actor_sha256": "7552b6b9c8f60785e59d9e98eaacf90f048b1f27d686cb8a1f0b46fc5c1c331b",
+    "keys": [
+      "schema_hash",
+      "config",
+      "config_hash",
+      "model_seed",
+      "replica",
+      "enrollment_hash",
+      "stage",
+      "completed_episodes",
+      "counters",
+      "value_unit_ms",
+      "critic_coordinate",
+      "actor",
+      "critic",
+      "actor_optimizer",
+      "critic_optimizer",
+      "sampler_rng",
+      "shuffle_rng",
+      "torch_rng"
+    ],
+    "actor_keys": [
+      "schema_hash",
+      "config_hash",
+      "source_manifest",
+      "actor"
+    ],
+    "storage_count": 146,
+    "actor_storage_count": 32,
+    "counters": {
+      "bc_actor_updates": 60,
+      "bc_nonforced_heads": 32850,
+      "ppo_actor_updates": 7815,
+      "critic_updates": 7816,
+      "ppo_clip_observations": 15109,
+      "ppo_ratio_observations": 915300,
+      "ppo_joint_kl_sum": 1788.3125935941935,
+      "public_advances": 234001,
+      "physical_ticks": 2338878,
+      "noop_advances": 0,
+      "macro_invocations": 234001,
+      "location_heads": 48000,
+      "upload_heads": 234001,
+      "forced_heads": 9336,
+      "actor_valid_transitions": 228825,
+      "nonforced_heads": 272665,
+      "eligible_job_competition": 220701,
+      "elapsed_ms": 2338878,
+      "proposed_upload_none": 12169,
+      "proposed_upload_changes": 213924,
+      "proposed_pauses": 2990,
+      "proposed_resumes": 2374
+    },
+    "delta_from200": {
+      "bc_actor_updates": 0,
+      "bc_nonforced_heads": 0,
+      "ppo_actor_updates": 272,
+      "critic_updates": 272,
+      "ppo_clip_observations": 94,
+      "ppo_ratio_observations": 16240,
+      "ppo_joint_kl_sum": 9.261710867285728,
+      "public_advances": 5976,
+      "physical_ticks": 59543,
+      "noop_advances": 0,
+      "macro_invocations": 5976,
+      "location_heads": 8000,
+      "upload_heads": 5976,
+      "forced_heads": 3986,
+      "actor_valid_transitions": 4060,
+      "nonforced_heads": 9990,
+      "eligible_job_competition": 1398,
+      "elapsed_ms": 59543,
+      "proposed_upload_none": 4096,
+      "proposed_upload_changes": 1280,
+      "proposed_pauses": 155,
+      "proposed_resumes": 91
+    },
+    "optimizer_keys": {
+      "actor_optimizer": [
+        "state",
+        "param_groups"
+      ],
+      "critic_optimizer": [
+        "state",
+        "param_groups"
+      ]
+    },
+    "rng_types": {
+      "sampler_rng": "dict",
+      "shuffle_rng": "tuple",
+      "torch_rng": "dict"
+    },
+    "actor_export_storage_exactly_equals_checkpoint": true,
+    "optimizer_step_values": {
+      "actor_optimizer": [
+        4419.0,
+        7751.0,
+        7815.0
+      ],
+      "critic_optimizer": [
+        7816.0
+      ]
+    },
+    "actor_critic_optimizer_storage_finite": true
+  },
+  "failures": [],
+  "partial_review_cpu_seconds": 17.37577,
+  "partial_review_peak_rss_bytes": 171769856,
+  "scope": "stdlib raw arithmetic/hash/inert pickle interval after imports; startup, previous calls, finalwrite, tools/provider unmetered",
+  "checker_corrections": {
+    "reason": "Initial reviewer predicates wrongly required metadata to include users/jobs fields, prefix statuses COMPLETE, every terminal proposal committed, and entropy exact double precision. Source inspection resolves each: enrollment is source entry, prefix statuses PREFIX_COMPLETE, final within-stage completion may leave terminal action uncommitted, and source uses float32 sums with 1e-6 relative/absolute tolerance. No artifact change. Second pass normalized only one side of enrollment metadata and assumed unreduced 200 reward denominator; corrected symmetric application/rho/seed comparison and exact Fraction reward equivalence.",
+    "counts": {
+      "terminal_uncommitted": 129,
+      "initial_checker_false_alarms": 10711
+    }
+  },
+  "curve200": [
+    {
+      "run": "V7_D_C3_CURVE200_MN06",
+      "required_jobs": 200,
+      "mean_flow_ms": 95.515,
+      "macros": 144,
+      "source_seed": 783974200425960,
+      "actor_sha256": "f520fa313deac52afd9179ec7fd1660e0e85fbdd1f18f47cc43cf4b566b87cf1",
+      "curve100_J_ms": 95.515,
+      "same_world_as_curve100": true,
+      "action_trace_differs_from100": false,
+      "flow_integral_job_ms": 19103,
+      "exact_reward": {
+        "numerator": -19103,
+        "denominator": 200
+      }
+    },
+    {
+      "run": "V7_D_C3_CURVE200_MN09",
+      "required_jobs": 200,
+      "mean_flow_ms": 94.93,
+      "macros": 99,
+      "source_seed": 960675681931159,
+      "actor_sha256": "f520fa313deac52afd9179ec7fd1660e0e85fbdd1f18f47cc43cf4b566b87cf1",
+      "curve100_J_ms": 94.93,
+      "same_world_as_curve100": true,
+      "action_trace_differs_from100": false,
+      "flow_integral_job_ms": 18986,
+      "exact_reward": {
+        "numerator": -9493,
+        "denominator": 100
+      }
+    },
+    {
+      "run": "V7_D_C3_CURVE200_GRAY09",
+      "required_jobs": 200,
+      "mean_flow_ms": 21.08,
+      "macros": 8,
+      "source_seed": 8714264879169262,
+      "actor_sha256": "f520fa313deac52afd9179ec7fd1660e0e85fbdd1f18f47cc43cf4b566b87cf1",
+      "curve100_J_ms": 21.08,
+      "same_world_as_curve100": true,
+      "action_trace_differs_from100": false,
+      "flow_integral_job_ms": 4216,
+      "exact_reward": {
+        "numerator": -527,
+        "denominator": 25
+      }
+    }
+  ],
+  "postD_overlay": {
+    "full_source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+    "entries": 80,
+    "equals_held_prospective_dictionary": true,
+    "manifest_sha256": "d77b23d9fb9c8212a4ef9d3d57a86b3ceab6997bade0e45b61acf41502180e71",
+    "held_files": {
+      "methods/v7_c_support_eft.py": "f02de38dda2f2aa003a427798953c0b7165f6049804914ddfaca49dbf8fb3c75",
+      "scripts/v7_b_fit.py": "e5f86386be6289a0a454deb6c85481749bbfe2d9e4f51bbc7aa7845073cc2d62",
+      "scripts/v7_b_fit_entry.py": "0b1f192a1e4d53a0d290d316e2c8c7cdd6b87376a512b6dc499511b1205b4ff7",
+      "scripts/v7_c_support_audit.py": "72a999ca855e18e935a2939eb18486101e3dbe5a6c5680e420899e3d17ceedc5",
+      "scripts/v7_candidate_entry.py": "35ff44be2d6569c70a6ea36338ee88134476bf0aa4166c6d459d56d2372934c6",
+      "scripts/v7_learning_runner.py": "9dbbccd9e59bb3851f4c500a1cce8aee67059090ec4e55eaf5a8ee508ccc71f2",
+      "scripts/v7_public_replay.py": "b71c1ad5e25078dcd1ee9f3b0ff1cf97fbe7dbcc863f68ef0f5cbe211e9e7b78"
+    }
+  },
+  "teacher_payload": {
+    "records": 1407,
+    "record_structures_equal_to_prefix12": true,
+    "storage_bytes_equal_to_prefix12": true,
+    "note": "Wrapper source_manifest is per-chunk permit input-map digest; teacher BC records/storage unchanged. Only PREFIX12 has bc_only_actor.pt; continuations do not repeat BC."
+  }
+}
