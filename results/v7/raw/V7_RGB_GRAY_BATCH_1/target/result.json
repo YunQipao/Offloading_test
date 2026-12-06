@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "protocol": "new contiguous batch, previous short per-call protocol preserved",
+  "seed": 710003,
+  "input_bytes": 921600,
+  "output_bytes": 307200,
+  "input_sha256": "d0cf6b83e75a60a8a3ba9f169cf6d78a75eda7c72dd57649e7a7722296b3fba5",
+  "output_sha256": "e5d538202692a363a7697478a5fda099154b51e0c4a29a71dc97c34add62f2b5",
+  "numpy_version": "2.2.6",
+  "warmup_operations": 1,
+  "batch_operations": 1000,
+  "total_kernel_operations": 1001,
+  "ordinary_evaluations": 1,
+  "independent_environment_replicates": 1,
+  "training_steps": 0,
+  "batch_wall_ns": 1185576789,
+  "batch_process_cpu_ns": 1181673758,
+  "batch_rusage_user_seconds": 1.180311,
+  "batch_rusage_system_seconds": 0.0024319999999999967,
+  "batch_rusage_cpu_seconds": 1.182743,
+  "mean_wall_ns_per_operation": 1185576.789,
+  "mean_process_cpu_ns_per_operation": 1181673.758,
+  "mean_rusage_cpu_ns_per_operation": 1182743.0,
+  "clock_metadata": {
+    "wall": {
+      "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-09
+    },
+    "cpu": {
+      "implementation": "clock_gettime(CLOCK_PROCESS_CPUTIME_ID)",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-09
+    }
+  },
+  "limitations": [
+    "batch ratio mean only, no per-task CPU distribution or P95",
+    "clock brackets include timer/loop overhead and differ slightly across counters",
+    "short CPU zero values are resolution artifacts, not zero work",
+    "full process cost from outer wait4, do not add self rusage twice",
+    "single reference host, not phone/cgroup/network/cycle calibration",
+    "does not change frozen S/L rates or evaluation criteria"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "run_id": "V7_MOBILENET_CPU_MIXED_1",
+  "case": "mixed",
+  "seed": 710042,
+  "weight_sha256": "7ebf99e03e254b273379b23edca7ec0da9f48273b23a332b93c1c99d49e86e8f",
+  "weight_enum": "MobileNet_V2_Weights.IMAGENET1K_V2",
+  "torch": "2.7.1+cpu",
+  "torchvision": "0.22.1+cpu",
+  "pillow": "13.0.0",
+  "numpy": "2.2.6",
+  "cpu_platform": "Linux-5.15.0-60-generic-x86_64-with-glibc2.39",
+  "torch_cpu_threads": 1,
+  "input_wire_bytes": 123121,
+  "input_sha256": "e45b83a2cb4e9cacb1f7b6f615812948f87ded96f0cdd93b4e1cf498f78cc225",
+  "rgb_sha256": "d50f902091b10931ffcbf5de0fb737cb0f196dbe649fef4d910a7d27b98a9719",
+  "jpeg": {
+    "quality": 85,
+    "subsampling": 2,
+    "progressive": false,
+    "optimize": false
+  },
+  "cold_initialization_excluding_imports_and_weight_read_hash": {
+    "wall_ns": 87823666,
+    "cpu_ns": 85853327
+  },
+  "pre_release_jpeg_encoding": {
+    "wall_ns": 49847925,
+    "cpu_ns": 43448880
+  },
+  "all_source_images": "synthetic smooth/mixed/noise, not natural photo distribution"
+}

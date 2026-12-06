@@ -1,0 +1,1 @@
+{"asserted": ["view_error"], "case": "reservationbyteoverflow", "error_type": "PublicContractError", "status": "PASS", "view_rejected": true}

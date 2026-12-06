@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "certificate": "PUBLIC_API_INVOCATION_LEGAL_M1_OPTIMUM_FIXED_DETERMINISTIC_ONLY",
+  "mean_flow_model_ms": 27,
+  "lower_bound": [
+    {
+      "job_id": 0,
+      "local_flow_bound_ms": 25,
+      "remote_flow_bound_ms": 37
+    },
+    {
+      "job_id": 1,
+      "local_flow_bound_ms": 27,
+      "remote_flow_bound_ms": 38
+    },
+    {
+      "job_id": 2,
+      "local_flow_bound_ms": 29,
+      "remote_flow_bound_ms": 39
+    }
+  ],
+  "early_unknown_binding_rejected": true,
+  "physical_evaluations": 1,
+  "environment_steps": 5,
+  "location_actions": 3,
+  "upload_proposals": 0,
+  "no_action_advances": 0,
+  "physical_ticks": 49,
+  "scope": "API-at-invocation domain only; NOT unrestricted raw Kernel wire actions or S/L global optimality"
+}

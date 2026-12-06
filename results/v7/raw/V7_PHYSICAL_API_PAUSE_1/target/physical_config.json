@@ -1,0 +1,226 @@
+{
+  "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+  "v6_version": "v6-host1-burst-markov-v1",
+  "v6_law_sha256": "464060cb5dba9a9ffef65622dddc0404a665d0854ad3307e5e8d0dcf6e8eb240",
+  "v6_fixture": "path",
+  "delta_ms": 1,
+  "decision_interval_ms": 10,
+  "users": 3,
+  "service": "ideal_bucket",
+  "arrival_window_ms": 25,
+  "simulation_cap_ms": 1000,
+  "event_cap": 2000000,
+  "record_trace": true,
+  "fixed_decision_latency_ms": 4,
+  "fixed_late_validation_latency_ms": 1,
+  "public_model": {
+    "version": "main-law-v1",
+    "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+    "users": 3,
+    "edges": 2,
+    "required_jobs": 3,
+    "arrival_window_ms": 25,
+    "delta_ms": 1,
+    "decision_interval_ms": 10,
+    "simulation_cap_ms": 1000,
+    "jobs_per_user": 1,
+    "arrival_slots": 5000,
+    "mark_input_bytes": [
+      50000,
+      50000,
+      50000
+    ],
+    "mark_result_bytes": [
+      1000,
+      1000,
+      1000
+    ],
+    "mark_work_ms": [
+      4,
+      5,
+      6
+    ],
+    "mark_probabilities": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "work_multipliers": [
+      1
+    ],
+    "work_probabilities": [
+      1
+    ],
+    "edge_speed": [
+      1,
+      1
+    ],
+    "edge_Q_ms": [
+      3,
+      4
+    ],
+    "edge_P_ms": [
+      20,
+      20
+    ],
+    "phase_support_ms": [
+      0
+    ],
+    "phase_probabilities": [
+      1
+    ],
+    "host_values": [
+      1
+    ],
+    "host_pi": [
+      1
+    ],
+    "persistence": 0.8,
+    "state_duration_ms": 20,
+    "uplink_scale_bytes_per_ms": [
+      1000,
+      1000,
+      1000
+    ],
+    "radio_factors": [
+      1
+    ],
+    "radio_pi": [
+      1
+    ],
+    "downlink_bytes_per_ms": 1000,
+    "forward_bytes_per_ms": 1000,
+    "reverse_bytes_per_ms": 1000,
+    "fabric_propagation_ms": 1,
+    "radio_propagation_ms": 1,
+    "feedback_ms": 1,
+    "local_speed": 0.5,
+    "local_host": 1,
+    "reports_period_ms": 10,
+    "reports_cpu_ms": 0.1,
+    "reports_base_bytes": 128,
+    "reports_bytes_per_id": 8,
+    "counter_quantum_ms": 0.001,
+    "descriptor_bytes": 128,
+    "grant_bytes": 64,
+    "command_receipt_ack_bytes": 32,
+    "delivery_ack_bytes": 32,
+    "progress_feedback_bytes": 32,
+    "progress_encoding": [
+      "job_id",
+      "uploaded_bytes",
+      "service_end_ms",
+      "positive_sequence"
+    ],
+    "buffers": {
+      "jobs_max": 40,
+      "device_input_bytes": 2097152,
+      "device_result_bytes": 1048576,
+      "gateway_input_bytes": 33554432,
+      "gateway_output_bytes": 8388608,
+      "edge_input_bytes": 33554432,
+      "edge_result_bytes": 8388608
+    },
+    "v6_version": "v6-host1-burst-markov-v1",
+    "v6_cpu_mode": "ideal_bucket",
+    "v6_radio_mode": "constant",
+    "v6_cost_regime": "FIXED_5MS",
+    "first_release_support_ms": null,
+    "second_release_support_ms": null,
+    "initialization": "cold queues, full initial buckets, hidden uniform phase",
+    "arrival_rule": "deterministic fixture releases 0,10,20; not representative data",
+    "radio_mean_factor": 0.68,
+    "fixed_reference_stage_budgets_ms": [
+      4,
+      1
+    ],
+    "declared_controller_cost_regime": "COMMON_FIXED_5MS",
+    "finite_path_mean_caveat": "constant is equal stationary nominal mean; finite Markov realizations differ",
+    "v6_fixture": "path",
+    "fixture_work_rule": "unchanged three path tasks with 50000-byte input; API pause/resume audit only",
+    "v6_law_sha256": "464060cb5dba9a9ffef65622dddc0404a665d0854ad3307e5e8d0dcf6e8eb240"
+  },
+  "jobs": [
+    {
+      "id": 0,
+      "user": 0,
+      "release_ms": 0,
+      "input_bytes": 50000,
+      "result_bytes": 1000,
+      "estimated_work_ms": 4,
+      "actual_work_ms": 4,
+      "class": "fixture"
+    },
+    {
+      "id": 1,
+      "user": 1,
+      "release_ms": 10,
+      "input_bytes": 50000,
+      "result_bytes": 1000,
+      "estimated_work_ms": 5,
+      "actual_work_ms": 5,
+      "class": "fixture"
+    },
+    {
+      "id": 2,
+      "user": 2,
+      "release_ms": 20,
+      "input_bytes": 50000,
+      "result_bytes": 1000,
+      "estimated_work_ms": 6,
+      "actual_work_ms": 6,
+      "class": "fixture"
+    }
+  ],
+  "edges": [
+    {
+      "speed": 1,
+      "Q_ms": 3,
+      "P_ms": 20,
+      "phase_ms": 0,
+      "host": 1
+    },
+    {
+      "speed": 1,
+      "Q_ms": 4,
+      "P_ms": 20,
+      "phase_ms": 0,
+      "host": 1
+    }
+  ],
+  "local": {
+    "speed": 0.5,
+    "host": 1
+  },
+  "network": {
+    "uplink_bytes_per_ms": 1000,
+    "downlink_bytes_per_ms": 1000,
+    "forward_bytes_per_ms": 1000,
+    "reverse_bytes_per_ms": 1000,
+    "fabric_propagation_ms": 1,
+    "radio_propagation_ms": 1,
+    "feedback_ms": 1
+  },
+  "encoding": {
+    "descriptor_bytes": 128,
+    "grant_bytes": 64,
+    "command_receipt_ack_bytes": 32,
+    "delivery_ack_bytes": 32,
+    "progress_feedback_bytes": 32
+  },
+  "reports": {
+    "cpu_ms": 0.1,
+    "period_ms": 10,
+    "base_bytes": 128,
+    "bytes_per_id": 8
+  },
+  "buffers": {
+    "jobs_max": 40,
+    "device_input_bytes": 2097152,
+    "device_result_bytes": 1048576,
+    "gateway_input_bytes": 33554432,
+    "gateway_output_bytes": 8388608,
+    "edge_input_bytes": 33554432,
+    "edge_result_bytes": 8388608
+  }
+}

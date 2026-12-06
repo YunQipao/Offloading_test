@@ -1,0 +1,1 @@
+{"action_tested": false, "asserted": ["reason", "reason_job_id", "upload_choices"], "case": "gatewayhistory", "location_job_order": [], "physical_simulation_calls": 0, "status": "PASS", "upload_choices": [null], "view_rejected": false}

@@ -25,3 +25,8 @@ CPU cost, JPEG compression, device/edge speed ratios and actual arrival rates re
 5. Edge aggregate capacity need not scale with users, but resulting saturation must be reported. A fixed three-edge system can naturally have a radio/edge bottleneck as demand increases; do not erase queue overflow, missing completions or overload by reporting only finished jobs.
 
 Before freeze: choose operation/output and parameter provenance, document controllable versus latent quantities, prospectively define light/mid/heavy and compute/byte cells, then register a complete comparison matrix with all baselines. No application load or simulator-cost measurement was executed by this agent.
+
+
+## Actual reference-host CPU application measurements (V7, not controller training)
+Gray contiguous batch:1000calls,1.181673758processCPU s and1.182743rusageCPU s, mean1.181674ms/call; input921600B/output307200B. One batch is one host replicate, not1000independent samples. Short per-call CPU zero readings in the old/raw protocol remain a CONTROLLED_LIMITATION; specific root cause has not been demonstrated despite raw self-description calling them resolution artifacts.
+MobileNetV2 full decode/transform/forward/softmax/serialize batch means (single CPU thread): smooth18.885787ms at13439JPEG bytes; mixed20.296813ms at123121bytes; noise21.448670ms, output4000bytes each. These are synthetic images and one Linux reference host, not measured smartphone performance, natural-photo distribution, or cgroup quota service. No S/L parameters were changed by these measurements. External pretrained weights are task workload assets, not trained offloading policies.

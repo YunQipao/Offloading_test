@@ -1,0 +1,45 @@
+# V7 buffer聚合优化独立静态预审
+
+2026-12-06，Reviewer B。读work/v7_fast_physics_proposal.py，对照v5_kernel._buffers原文，再读research/v7/fast_physics_proposal_handoff.md；定位已有V6 PATH/STAll/CENSORED STEPPER归档projection/config及原kernel四个实际计时字段。只读静态源/归档，未执行/导入/编译目标，未改源/raw，未读sealed数据。L20的375.885CPU秒是Root通知背景，本报告不将它当已独立raw认证或profiling attribution。
+
+## 源码正确性与限制
+
+**未发现阻断本次重构的求和/容量逻辑错误。** 原版逐user累加device_input/device_result、逐edge累加reservation.edge_input和job.edge_result、全局累加gateway_input/gateway_result。proposal每次新建同样ID域的零值字典，在jobs和reservations各单遍将同一项加入对应bucket，最后按原user→gateway→edge顺序执行相同<=容量断言。对每个bucket，所加项与原filter相同且源dict迭代顺序保持，故有效well-formed inherited状态下总和逐项相等；整数bytes/整数0无浮点重排问题。
+
+没有缓存增量计数、成员状态或新clone元数据，不会因反复调用而漂移；没有改变quota/work/network/clock/observations、事件次序、upload rules或其他_invariants。复杂度由O((U+E)N+ER)降到O(N+R+U+E)，新临时空间O(U+E)。这是代码复杂度判断，不证明它占当前运行CPU多少，也不保证实际加速幅度。
+
+严格范围是已声明的int用户/目的地、完整job/reservation字段、合法整数bytes。对任意畸形Python对象不声称相同异常行为：例如unhashable user原版比较可忽略，新版dict membership可能TypeError；missing字段读取顺序也可能不同。构造器/其他state合同负责合法状态，不能借此暗中收窄真实合法模型。原版对越域整数ID不计某些per-ID总和，proposal membership保留该行为，未额外“修复”物理规则。本轮没有新增发现要求作者改动proposal。
+
+## 四次受影响等价调用准入
+
+**GO-EQUIVALENCE：同意最多4ordinary/0CF，0training，仅验证重构，不是科学效果。** 三个已有V6 path/stall/censored STEPPER各只运行新fast版本一次，复用已有冻结original physical_config、原scripted policy/config/seed和projection，不重跑original；另fast S20×10使用seed710010/rho.6/variable/FIXED5/ALL_LOCAL一次，对照V7_WORKLOAD_COST_S_1现存原始完整结果。此有限集合比handoff最初双边新跑计划节省4旧调用，前提是归档输入/原policy可追溯且对照projection覆盖字段真实存在。
+
+source提案仍在work，尚无已审具体equivalence入口/spec/wrapper operation，因此许可是这四个具体受影响调用的准备/预算scope，实际launch须另封正式fast模块、比较脚本、固定引用raw路径、required input hashes和精确run configs，并由独立reviewer看最终入口。不得使用已有generic operation传任意argv启动。建议三个小fixture最多30CPU/60wall各1核1GiB；S最多90CPU/120wall、1核1GiB；如Root另有更严计划可采用，扩大须明确重新审。每次先扣ordinary、失败照收，原raw只读，独占/资源/完整manifest/超时/receipt和eval计数沿用现有门。
+
+## 比较合同及关闭条件
+
+V6三个归档使用原freeze的projection函数/字段，不另挑有利子集；记录原config及projection byte/canonical hash，确认fixed4+1ms和同脚本动作。原policy输入缺失或projection不足时报告INCONCLUSIVE，不临时恢复重跑原fixture掩盖缺口。新版不得读原输出作为actor输入或使用它修正轨迹。
+
+fastS完整full_result比较，只从每条decision去除wall_ns、cpu_ns、late_validation_wall_ns、late_validation_cpu_ns这四个实际计时键，其余全部保留：公开动作、validated/committed、时间、任务轨迹、resource accounting、reports、bytes、holding/reward、pending状态、driver计数和所有已有trace。source manifest差异外置记录，不把源码hash塞入物理比较后随意删除。禁止删除其他物理clock/end/commit、大小差异或用数值容差接受Fraction结果改变。完整json结构应canonical比较，无序对象key可标准化，数组次序不可任意排序。
+
+该比较不要求为旧case额外采集历史未保存的obs。若想证明完整每步政策观测序列也相同，可从transition逻辑静态推论并明确未保存逐步证据；不能声称已有两边逐obs hash除非真实保留。新actor wrapper必须不改变actor动作/付费规范时钟。
+
+任一不等/timeout/assert失败保留raw与具体diff，不自动调参、重试或放宽归一化。四项都通过后可关闭这四个FIXED5受影响轨迹等价问题及该实现范围替换门，不能据此声称所有状态已穷尽等价、实际加速数值已测准或全模型新理论。
+
+## 不扩大的结论
+
+无同信息clone/restore/branch API实现或验证；无ACTUAL_CLOCK等价承诺（更快校验本可改变实际控制延迟和轨迹）；无训练step/save-load/critic隔离证明、no new learning starts或大规模扩展。该优化不是旧calendar/Rollout救援，也不是调模型提高效应；目标仅V7框架执行成本。不得将纯buffer优化包装成调度创新、quota保证或BENCHMARK/LEARNING-READY。
+
+## 正式入口及四case最终静态许可
+
+重读scripts/v7_fast_equivalence.py、正式simulator/v7_fast.py、fast_equiv_{PATH,STALL,CENSORED,S20}.json及wrapper新operation。cmp确认fast模块与已审proposal逐byte同一版本。检查scripts/v6_checks.py ScriptedCausalPolicy/_projection，且三份归档source/scripts/v6_checks.py与当前源逐byte相同，避免拿不同policy或投影比较。fixture seed0的物理config均从冻结raw读取，ScriptedCausalPolicy只读公共obs；没有重跑original或将reference结果给actor。
+
+**FINAL GO：允许上述4个fast case各一次，每次1ordinary/0CF、0training；单核1GiB、90CPU/120wall，共最多4ordinary。** 三小fixture采用与S一致的90/120硬上限可接受（比先前建议30/60宽，但总360CPU秒保护上限仍有界，不是实测成本）；逐case资源/账本/精确manifest/inputhash门必须满足。必须待独立admin setup退出并正确结清/没有pending/active/blocking，再串行或按既有全局约束执行；本reviewer没有操作服务器。
+
+wrapper固定fast_equiv requiredspec，case_key仅PATH/STALL/CENSORED/S20；输入SHA集合精确包含spec及它明确引用的原physical config/projection/result，全部resolve在本项目内。argv固定-m scripts.v7_fast_equivalence requiredspec outtarget。fast_equiv已在成功后eval_*计数汇总tuple中，预扣/实际CPU/RSS/尾预留、重复run防护和失败收费继承。源中后一个workload分支tuple也列fast_equiv，但前面的专门elif已匹配，所以该冗余成员不可达，不会错误要求family字段；可后续清理但不阻断。
+
+三fixture _projection保留精确Fraction私有状态、物理event trace、结果、public observation hashes和policy actions；只排除原冻结合同已声明的真实timing与implementation metadata，不自行更改projection。S20用与旧S完全相同builder参数/seed710010/ALL_LOCAL，完整full_result递归仅去四个名字为wall_ns/cpu_ns/late_validation_wall_ns/late_validation_cpu_ns的timing字段，按canonical JSON作SHA比较，数组序与其余字段保留。这里实际结构中这些名字是decision实现计时项；不能将本normalize函数泛化到未来包含同名物理数据的schema。reward积分另用Fraction核查，full_result和actual_projection在hash assert前保存，失败不会丢掉比较结果。
+
+四项PASS且raw/hash复核后才可记固定时钟受影响等价成立，CPU速率/改善只能用实际receipt比较并保留旧host/load条件，不能现在声称加速；旧结果只读，不执行原版。任一不等/失败保留diff、停止自动重试或删更多字段，不将fixture失败重新调参为PASS。当前不存在额外已发现的launch blocker。仍不验证同信息clone、ACTUAL_CLOCK、训练保存加载/未来forward/benchmark成效，也不推出任意状态全穷尽。
+
+本次关键byte hashes：entry18e57f9e961f7ae71cad326083cb79933a2c90a9d81401b5d436065f765e62a6；fast模块a51bd784f7cffee1f952e72c341dd8aed0c95e3615ed188ff64a8b3cf3dfef01；wrapper b0ec6bf4e3866c6b1de35ad62134e4b6fcc0a3d4f47ecea47cb30aad80bb89d2。Root仍需封全部依赖及精确config/reference inputs，以上三hash不替代完整manifest。

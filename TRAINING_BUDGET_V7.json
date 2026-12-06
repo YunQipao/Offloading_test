@@ -5,6 +5,58 @@
     "ordinary": "Each physical evaluation, data-generation episode, system-load measurement or executable correctness fixture/seed/failure counts one; independent fixture branches separately counted. Read-only metadata/document review is administration, not physical evaluation.",
     "training": "Each launch/config/seed/failure counted; every public transition including no-action recorded; actual location/upload/no-action counts separate from internal ticks."
   },
+  "administration": [
+    {
+      "assets_manifest_sha256": "5d25db12b1fafd2e90f46c0f851e4f781505836b3078b432eb92258e8c0b0ac4",
+      "at_utc": "2026-12-06T08:24:45.275354+00:00",
+      "capacity_reserved": true,
+      "children_peak_rss_bytes": 305434624,
+      "cpu_environment_receipt_sha256": "386fb01186acbfe928c83fddfda179bdd8d5e5b58f2d62b32157f4c25fea97a9",
+      "failure": null,
+      "id": "V7_APP_ENV_SETUP_1",
+      "ledger_reconciled": true,
+      "measured_parent_cpu_seconds": 20.918896865999997,
+      "measured_total_cpu_seconds": 44.293619866,
+      "measured_waited_children_cpu_seconds": 23.374723000000003,
+      "measurement_status": "CAPACITY_RESERVATION_NOT_MEASURED",
+      "no_automatic_retry": true,
+      "old_environment_content_unchanged": true,
+      "ordinary_evaluations": 0,
+      "pid": 251452,
+      "purpose": "isolated CPU application dependency setup only; zero models/evals/training",
+      "receipt": "logs/v7/app_env_setup_1/receipt.json",
+      "reserved_cpu_seconds": 1200,
+      "scope": "whole main() parent process_time afterstdlibimports + once waitedchildren rusage delta; startup/finalwriting/tool/provider unmetered",
+      "self_peak_rss_bytes": 35848192,
+      "status": "SUCCEEDED",
+      "steps": [
+        {
+          "exit_code": 0,
+          "name": "create",
+          "wall_seconds": 9.174035086296499
+        },
+        {
+          "exit_code": 0,
+          "name": "copy_install",
+          "wall_seconds": 111.60383176058531
+        },
+        {
+          "exit_code": 0,
+          "name": "verify",
+          "wall_seconds": 9.714700732380152
+        }
+      ],
+      "training_starts": 0,
+      "training_steps": 0,
+      "wall_seconds": 225.83723543491215
+    },
+    {
+      "id": "V7_APP_ASSETS_LOCAL_DOWNLOAD_1",
+      "measured_partial_cpu_seconds": 0.471405,
+      "receipt": "logs/v7/app_assets_download.json",
+      "scope": "local parent process_time afterstdlibimports; no model execution; startup/finalwrite/tool/provider unmetered"
+    }
+  ],
   "authorization": "Explicit V7 user directive",
   "confirmation_reserve": {
     "cpu_seconds": 43200,
@@ -13,8 +65,16 @@
   },
   "deadline_utc": "2026-12-09T07:02:01+00:00",
   "execution": {
-    "approved_code_hashes": [],
-    "approved_config_hashes": [],
+    "approved_code_hashes": [
+      "98d6ad1d7eae303a51ccce2bb9d9eac08844d1e4421dbb2f0edd9178f713f458"
+    ],
+    "approved_config_hashes": [
+      "6fd5836321b695cd9e439160f2dacd584857bb44157207d68af307d7ea7af1ae",
+      "fd44428d7b0de718769bdcf9ef9ac638da77be2427c366d4498526d82a984b99",
+      "b55ac614e4ac2257b9202ffc2204f7dae181d51bd6e3e59738fe35044fd9d37f",
+      "51d58725f5bffe1b02faf220bdd0b61e7903ec33318d48566d4100fadf281246",
+      "854c7eec45abc420853e860f4f48865494c8476840584e4583c384a2205974e5"
+    ],
     "confirmation_open": false,
     "hold": true,
     "publication_allowed": false,
@@ -23,7 +83,7 @@
   "gates": {
     "BENCHMARK-READY": "PENDING",
     "LEARNING-READY": "PENDING",
-    "MODEL-READY": "PENDING"
+    "MODEL-READY": "SCOPED_E2_IDEAL_CAP_S20x10_L3x2; no Linux calibration, no L20 certificate"
   },
   "inherited_commit": "08efe553e4ebdb2b8ddc9913c8eb6e438f1cfbf0",
   "legacy_hashes": {
@@ -46,17 +106,1029 @@
     "training_environment_steps": 3000000,
     "training_starts": 18
   },
+  "pending_administration": [],
+  "pending_queue": [
+    "V7_RGB_GRAY_BATCH_1",
+    "V7_MOBILENET_CPU_SMOOTH_1",
+    "V7_MOBILENET_CPU_MIXED_1",
+    "V7_MOBILENET_CPU_NOISE_1",
+    "V7_MATCHED_ANCHOR_1"
+  ],
   "phase": "V7",
   "schema": "v7-budget-1",
   "started_at_utc": "2026-12-06T07:02:01+00:00",
   "usage": {
     "active_run_ids": [],
-    "counterfactual_branches": 0,
-    "cpu_reserved_seconds": 10.0,
+    "administration_tail_reservations": [
+      {
+        "id": "V7_APP_ENV_SETUP_1",
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "seconds": 10
+      }
+    ],
+    "counterfactual_branches": 162,
+    "cpu_reserved_seconds": 2000.0,
+    "evaluation_environment_steps": 10276,
+    "evaluation_location_actions": 1307,
+    "evaluation_no_action_advances": 0,
+    "evaluation_upload_proposals": 347,
     "gpu_seconds": 0,
-    "measured_experiment_cpu_seconds": 12.659606,
-    "measured_runner_cpu_seconds": 0.037709176999999997,
-    "ordinary_evaluations": 1,
+    "measured_administration_cpu_seconds": 44.770543866,
+    "measured_experiment_cpu_seconds": 498.470058,
+    "measured_runner_cpu_seconds": 7.034700918,
+    "ordinary_evaluations": 199,
+    "runner_tail_reservations": [
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_PAUSEDPROGRESS",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_RESUMEPROGRESS",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_DELAYEDGRANT",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_STALEPROGRESS",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_COMPLETEDPROGRESS",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_HIDDENKEYS_TOP",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_HIDDENKEYS_NESTED",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_FUTUREFEEDBACK",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_UNBOUND",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_GATEWAYHISTORY",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_FUTURECOMMANDSERIALIZED",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_FUTUREFORWARDSERIALIZED",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_RESERVATIONNEGATIVE",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_RESERVATIONDUPLICATE",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_RESERVATIONDESTZERO",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_RESERVATIONDESTOUTSIDE",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_RESERVATIONDESTMISMATCH",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_RESERVATIONBYTEOVERFLOW",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_RESERVATIONUNKNOWNJOB",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_BATCHSAMEEDGEOVERFLOW",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_BATCHSPLITGATEWAYOVERFLOW",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PUBLIC_BATCHSPLITVALID",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B000",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B001",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B002",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B003",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B004",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B005",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B006",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B007",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B008",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B009",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B010",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B011",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B012",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B013",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B014",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B015",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B016",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B017",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B018",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B019",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B020",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B021",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B022",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B023",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B024",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B025",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B026",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B027",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B028",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B029",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B030",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B031",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B032",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B033",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B034",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B035",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B036",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B037",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B038",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B039",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B040",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B041",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B042",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B043",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B044",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B045",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B046",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B047",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B048",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B049",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B050",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B051",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B052",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B053",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B054",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B055",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B056",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B057",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B058",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B059",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B060",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B061",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B062",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B063",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B064",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B065",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B066",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B067",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B068",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B069",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B070",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B071",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B072",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B073",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B074",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B075",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B076",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B077",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B078",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B079",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B080",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B081",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B082",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B083",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B084",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B085",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B086",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B087",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B088",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B089",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B090",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B091",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B092",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B093",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B094",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B095",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B096",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B097",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B098",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B099",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B100",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B101",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B102",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B103",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B104",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B105",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B106",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B107",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B108",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B109",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B110",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B111",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B112",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B113",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B114",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B115",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B116",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B117",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B118",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B119",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B120",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B121",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B122",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B123",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B124",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B125",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B126",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B127",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B128",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B129",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B130",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B131",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B132",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B133",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B134",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B135",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B136",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B137",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B138",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B139",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B140",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B141",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B142",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B143",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B144",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B145",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B146",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B147",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B148",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B149",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B150",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B151",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B152",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B153",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B154",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B155",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B156",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B157",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B158",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B159",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B160",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_EXACT_ANCHOR_B161",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_PHYSICAL_API_PAUSE_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_WORKLOAD_COST_S_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_WORKLOAD_COST_L_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_RGB_GRAY_CPU_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_WORKLOAD_COST_L20_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_FAST_EQ_PATH_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_FAST_EQ_STALL_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_FAST_EQ_CENSORED_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_FAST_EQ_S20_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_RGB_GRAY_BATCH_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_MOBILENET_CPU_SMOOTH_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_MOBILENET_CPU_MIXED_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_MOBILENET_CPU_NOISE_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_MATCHED_ANCHOR_1",
+        "seconds": 10
+      }
+    ],
     "training_configurations": 0,
     "training_environment_steps": 0,
     "training_starts": 0

@@ -1,0 +1,39 @@
+{
+  "segments": {
+    "decode": {
+      "wall_ns": 3160596,
+      "cpu_ns": 161289
+    },
+    "preprocess": {
+      "wall_ns": 2764476,
+      "cpu_ns": 3999950
+    },
+    "forward": {
+      "wall_ns": 23500796,
+      "cpu_ns": 23931597
+    },
+    "softmax": {
+      "wall_ns": 44462,
+      "cpu_ns": 0
+    },
+    "serialize": {
+      "wall_ns": 37167,
+      "cpu_ns": 0
+    }
+  },
+  "end_to_end": {
+    "wall_ns": 29540007,
+    "cpu_ns": 28092836
+  },
+  "output_wire_bytes": 4000,
+  "output_sha256": "88315de519b6b2ff5ba4aecbbe069aabe1e28219a0dc83bd5937007b8b8d1cb5",
+  "probability_sum": 1.0000000189029379,
+  "top1_class_id": 21,
+  "preprocessed_shape": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "classification_accuracy_evaluated": false
+}

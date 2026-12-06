@@ -157,3 +157,8 @@ User now explicitly requests pushing the completed V6 runtime findings to GitHub
 Remote branch/checkpoint08efe553 verified with git ls-remote; private branch research/v7-framework created. New stage caps adopted, historical177 and V6 110/9/123550 untouched. Three native independent source/literature/model/reference agents active. Read-only server preflight: no active/blocking V6 runs, cgroup root not writable; no load measurement or cgroup modification authorized by inspection. Formal training held pending foundations.
 
 V7 one cost-only probe completed after independent source/resource reviews:200/200,12.659606targetCPU seconds,~33.51MiB RSS. Source manifest pre-target rejected AppleDouble; exclusion reviewed, no hidden replay. No headroom/READY/training claim.
+
+V7 Director adopts two-review scoped E2 MODEL-READY for S20×10/L3×2. All162restrictedstatic branches complete: all-localclassbest37modelms, maximal withinroute uploadordering range37/3ms but no globalgain. Actual pause/resume retains9584bytes35..44ms, resumes45ms; allrequiredtaskscomplete. S/L cost probes28.01355/11.59875CPU seconds; no newmethod training or GO-CONFIRM/SCALE. Mature baselines and L20 scale-cost need separate exact review.
+
+
+V7 latest evidence synchronized:199ordinary/162CF/0training, all current runs complete; targetCPU498.470058s and unmeasured tail capacity2000s distinct. Application CPU full-pipeline probes and matched API fixture completed, raw-first independent reviews pending. Corrected Director interpretation: ordered assignment subsets are legal; old162 waiting policies legal but restricted. New27 vs old37 is binding-start restriction, not joint scheduling contribution. Independent environment preserved V6 contents; no quota host changes or public push.

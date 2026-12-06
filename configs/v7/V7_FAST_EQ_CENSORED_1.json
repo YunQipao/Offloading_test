@@ -1,0 +1,16 @@
+{
+  "run_id": "V7_FAST_EQ_CENSORED_1",
+  "operation": "fast_equiv",
+  "case_key": "CENSORED",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 90,
+  "wall_limit_seconds": 120,
+  "memory_mib": 1024,
+  "launch_authorized": true,
+  "inputs_sha256": {
+    "configs/v7/fast_equiv_CENSORED.json": "5c793d7d8bed68d58c55a10f8f3f2fee4158c4bbc0ee6305963162f008e819e8",
+    "results/v6/raw/V6_RESUME_CORRECTNESS_CENSORED_STEPPER/result_artifacts/physical_config.json": "28a0e2f3a6bf08fcacaa0eb0ede91f83a64ac5177240df8309a979041e5b53a0",
+    "results/v6/raw/V6_RESUME_CORRECTNESS_CENSORED_STEPPER/result_artifacts/correctness_projection.json": "d8eccd68f3ecc44590427c20b178cfe3a465a00cf42fa5932dcaecee55e337e1"
+  }
+}

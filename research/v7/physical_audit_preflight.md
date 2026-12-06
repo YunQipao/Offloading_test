@@ -1,0 +1,37 @@
+# V7 physical pause/resume case：独立执行前审查
+
+2026-12-06，Reviewer B。纯静态审查，未运行/导入目标、未改源码/raw、未读sealed/reserved_confirmation。读当前scripts/v7_physical_audit.py、scripts/v7_run_single.py、configs/v7/physical_audit.json，并回查v5_kernel._invoke中validated_action及commit字段来源；继承前一轮对V6Stepper、固定path fixture、public API契约及atomic/fsync helpers的阅读。Root提供的“其余161已成功”是本次背景，不在本报告认证范围。
+
+## 覆盖的claim
+
+**GO：仅允许V7_PHYSICAL_API_PAUSE_1一次物理正确性case，经Director封存精确run config和approval后执行。** 单episode、seed710002、1ordinary+0CF、0training config/start/steps；1核1GiB、90CPU秒/120wall秒。不是机制收益、BENCHMARK-READY、general causal oracle或正式训练许可。不重复22个纯数据case或162枚举。
+
+该case可提供的证据是：公共API与物理driver集成；观察到部分input后发出一次显式pause/resume；commit间radio inactive且prefix恒定；resume首次服务从保留prefix继续并有实际增量；至少两个不同job被实际commit选择；三required任务完整可用，holding/flow/reward恒等式。若断言失败，保留反例并收费，不能人工将预期PASS补写成结果。
+
+## 剩余空间
+
+策略仅看build_view(obs)与自身公共历史，trace仅evaluator审计。TracedStepper只加网络服务前后上传计数，不改变物理服务。50k input、cap1000与law相应更新；继承三job、固定4+1ms、10ms决策、1ms物理、FCFS/quotas及buffer，构成有界正确性fixture。源中硬编码值与本次spec相符。成功只适用于这个有限fixture；没有测到之前不声称已验证pause/resume，也不能证明全部可达动作或真实部署正确。
+
+## 技术及资源检查
+
+当前wrapper新增physical_audit固定模块argv：-m scripts.v7_physical_audit、固定configs/v7/physical_audit.json、run输出target；没有任意config argv通路。run config及required input byte SHA、全实际源码manifest和requirements hash均须精确匹配approval。Linux affinity单核、RLIMIT_AS1GiB、RLIMIT_CPU90、parent wall120和线程/GPU环境限制覆盖本已审无子进程目标；wait4/RSS/exit status计入receipt。资源预检使用当前可用内存/磁盘/affinity/load、串行锁和active/blocking检查，CPU余量现在包括measured_administration_cpu_seconds，保留confirmation CPU/ordinary及CF预留。
+
+先原子登记/扣1ordinary，再fork；失败仍收费，run_id/output/registry防重复，raw保持不可覆盖。130CPU秒保留在结束后释放，另加明确非实测的10秒runner尾预留并列出run ID；保留历史尾预留。普通Python模式由wrapper显式if not __debug__失败，child清除PYTHONOPTIMIZE，故目标assert判据不会被优化模式静默删除。
+
+环境计数：physical result字段已统一environment_steps/location_actions/upload_proposals/no_action_advances，wrapper成功时汇总evaluation_*，不会误记成训练交互。no_action_advances准确含义仍是无controller invocation的advance，不能作为所有空action数；location_actions是proposal头数，实际commit从full_result decisions查。full_result包含ticks。异常时finally尽力保存public_records/raw_trace；SIGKILL不保证finally执行，缺失计数必须未知/不完整，不以0代替。STARTED未终结或partial receipt需人工审查，不能绕过active/重复检查自动重跑。
+
+## 发现的缺陷与解决证据
+
+本次源码范围未发现阻断唯一case的算法/物理/资源缺陷。前轮“wrapper不支持physical operation”已在当前正式源码关闭；需要真正运行才可关闭physical correctness问题。spec launch_authorized=true只是冻结输入，不能替代外层审批。
+
+本次读取时configs/v7/V7_PHYSICAL_API_PAUSE_1.json尚不存在，因此尚不能凭报告立即裸执行；Root须创建仅该run的精确operation/limit/inputhash config、冻结当前全manifest并写run_approval后才具备launch门。这是已有Director封存流程，不要求新增用户权限或完整平台。
+
+静态审查的byte hashes：
+
+- scripts/v7_run_single.py：82fdc8923cd363b152c605f454a951df8a272ebd336603ee219fa98bc4e88dec
+- scripts/v7_physical_audit.py：bf86571d1aff08260cbf718ecbbc9aca37e57259abafff812d5bc01860c50165
+- configs/v7/physical_audit.json：049f34e84a70ebb1549d8d057853f2579c6b4728f147341c6c0e4774bfc6f74e
+
+## 最便宜验证及阶段决定
+
+只执行上述一次case，真实成本由wait4/receipt测量，不借162枚举平均CPU估计为本case结果。检查public_records、逐slot raw_trace、physical_config/full_result/result、proposed→late validated→commit的差异及来源hash；所有断言和收费一致方可记录该fixture物理PASS。若失败则INCONCLUSIVE/REVISE具体问题，停止自动重跑。当前决定为**限定GO-CORRECTNESS-PROBE**，没有任何更高READY或研究推广结论。

@@ -1,0 +1,469 @@
+{
+  "status": "PASS",
+  "purpose": "physical API correctness only; no headroom/performance claim",
+  "completed": 3,
+  "pause_job": 0,
+  "retained_bytes_during_pause": 9584,
+  "pause_commit_ms": 35,
+  "resume_commit_ms": 45,
+  "reward_identity": true,
+  "physical_trace_evidence": true,
+  "public_late_differences": [
+    {
+      "start_ms": 0,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 5
+    },
+    {
+      "start_ms": 10,
+      "proposed": {
+        "assignments": [
+          {
+            "destination": 1,
+            "job_id": 0
+          }
+        ],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [
+          {
+            "destination": 1,
+            "job_id": 0
+          }
+        ],
+        "uplink_job_id": null
+      },
+      "committed_ms": 15
+    },
+    {
+      "start_ms": 20,
+      "proposed": {
+        "assignments": [
+          {
+            "destination": 2,
+            "job_id": 1
+          }
+        ],
+        "uplink_job_id": 0
+      },
+      "late_validated": {
+        "assignments": [
+          {
+            "destination": 2,
+            "job_id": 1
+          }
+        ],
+        "uplink_job_id": 0
+      },
+      "committed_ms": 25
+    },
+    {
+      "start_ms": 30,
+      "proposed": {
+        "assignments": [
+          {
+            "destination": 1,
+            "job_id": 2
+          }
+        ],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [
+          {
+            "destination": 1,
+            "job_id": 2
+          }
+        ],
+        "uplink_job_id": null
+      },
+      "committed_ms": 35
+    },
+    {
+      "start_ms": 40,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 0
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 0
+      },
+      "committed_ms": 45
+    },
+    {
+      "start_ms": 50,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 1
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 1
+      },
+      "committed_ms": 55
+    },
+    {
+      "start_ms": 60,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "committed_ms": 65
+    },
+    {
+      "start_ms": 70,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 0
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 0
+      },
+      "committed_ms": 75
+    },
+    {
+      "start_ms": 80,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 1
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 1
+      },
+      "committed_ms": 85
+    },
+    {
+      "start_ms": 90,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "committed_ms": 95
+    },
+    {
+      "start_ms": 100,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 0
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 0
+      },
+      "committed_ms": 105
+    },
+    {
+      "start_ms": 110,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 1
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 1
+      },
+      "committed_ms": 115
+    },
+    {
+      "start_ms": 120,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "committed_ms": 125
+    },
+    {
+      "start_ms": 130,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 0
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 0
+      },
+      "committed_ms": 135
+    },
+    {
+      "start_ms": 140,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 1
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 1
+      },
+      "committed_ms": 145
+    },
+    {
+      "start_ms": 150,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "committed_ms": 155
+    },
+    {
+      "start_ms": 160,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 0
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 0
+      },
+      "committed_ms": 165
+    },
+    {
+      "start_ms": 170,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 1
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 1
+      },
+      "committed_ms": 175
+    },
+    {
+      "start_ms": 180,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "committed_ms": 185
+    },
+    {
+      "start_ms": 190,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 1
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 1
+      },
+      "committed_ms": 195
+    },
+    {
+      "start_ms": 200,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": 2
+      },
+      "committed_ms": 205
+    },
+    {
+      "start_ms": 210,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 215
+    },
+    {
+      "start_ms": 220,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 225
+    },
+    {
+      "start_ms": 230,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 235
+    },
+    {
+      "start_ms": 240,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 245
+    },
+    {
+      "start_ms": 250,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 255
+    },
+    {
+      "start_ms": 260,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 265
+    },
+    {
+      "start_ms": 270,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 275
+    },
+    {
+      "start_ms": 280,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 285
+    },
+    {
+      "start_ms": 290,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 295
+    },
+    {
+      "start_ms": 300,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 305
+    },
+    {
+      "start_ms": 310,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 315
+    },
+    {
+      "start_ms": 320,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 325
+    },
+    {
+      "start_ms": 330,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 335
+    },
+    {
+      "start_ms": 340,
+      "proposed": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "late_validated": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "committed_ms": 345
+    }
+  ],
+  "environment_steps": 35,
+  "location_heads": 3,
+  "location_actions": 3,
+  "upload_proposals": 18,
+  "no_action_advances": 0,
+  "physical_ticks": 346
+}

@@ -1,0 +1,10 @@
+{
+  "run_id": "V7_WORKLOAD_COST_S_1",
+  "family": "S",
+  "rho": 0.6,
+  "users": 20,
+  "jobs_per_user": 10,
+  "seed": 710010,
+  "launch_authorized": true,
+  "purpose": "文献驱动E2成本探针，非算法收益比较，非真实部署测量"
+}

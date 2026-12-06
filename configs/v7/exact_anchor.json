@@ -16,6 +16,11 @@
   "upload_rule": "first publicly eligible unfinished input in fixed permutation; pause iff none eligible; preserve prefix",
   "information": "deterministic publicly known fixture; no stochastic or delayed-feedback causal optimum claim",
   "optimality": "restricted static policy-class enumeration only; incomplete enumeration yields feasible incumbent, not optimum",
-  "cost_limits_per_branch": {"logical_cpus": 1, "memory_mib": 1024, "cpu_seconds": 30, "wall_seconds": 60},
-  "launch_authorized": false
+  "cost_limits_per_branch": {
+    "logical_cpus": 1,
+    "memory_mib": 1024,
+    "cpu_seconds": 30,
+    "wall_seconds": 60
+  },
+  "launch_authorized": true
 }

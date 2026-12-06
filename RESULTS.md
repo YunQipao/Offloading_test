@@ -218,3 +218,5 @@ V6最终：11新文件AST语法通过，仅静态解析CPU0.017269秒实测入�
 
 ## V7 first cost-only result — 2026-12-06
 V7_COST_LOCAL_MEDIUM_1 succeeded:20users×10tasks=200 COMPLETE; fixed4+1ms ALL_LOCAL; exactholding/reward identity passed. Measured targetCPU12.659606s, wall12.730264s, peakRSS35139584bytes. Meanflow 180.5 MODELms; not a baseline victory, calibrated application, Linux quota validation or headroom estimate. 1ordinary/0CF/0training; runnerCPU0.037709177s plus10s unknown-tail reservation NOT measured. Initial manifest refusal happened before target allocation due AppleDouble resource-fork metadata; zero model start then, preserved as admin issue. Legacy budgets/registries unchanged.
+
+V7 targeted interface audit:22 independently charged literal cases PASS; these are pure-data tests, no physical episode per reviewed implementation. V7_EXACT_ANCHOR_B000: COMPLETE3tasks,all-local restricted-class J37MODELms,holding111job-ms,exactreward-37,5evalsteps/3locationproposals. Physical optimistic LB7ms hand/formula; not a measured headroom or complete causal optimum. Current24ordinary+1CF,0training. Whole162 enumeration and actual pause/resume not yet released.

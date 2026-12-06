@@ -1,0 +1,14 @@
+{
+  "run_id": "V7_WORKLOAD_COST_L20_1",
+  "operation": "workload_scale_cost",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 900,
+  "wall_limit_seconds": 1200,
+  "memory_mib": 1024,
+  "launch_authorized": true,
+  "inputs_sha256": {
+    "configs/v7/workload_scale_L20.json": "9c17670b23ad1a509838fd1a7df523254a622d9eff58a77481c8f05551a2bf35"
+  },
+  "family": "L"
+}

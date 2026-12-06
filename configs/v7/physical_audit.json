@@ -1,0 +1,19 @@
+{
+  "run_id": "V7_PHYSICAL_API_PAUSE_1",
+  "phase": "V7",
+  "seed": 710002,
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "training_starts": 0,
+  "training_steps": 0,
+  "purpose": "One physical correctness fixture only: public API integration, switching and byte-preserving pause/resume; no method ranking",
+  "policy": "public ACK-eligible round robin with exactly one observed-partial pause then resume",
+  "clock": "FIXED_5MS",
+  "input_bytes": 50000,
+  "simulation_cap_ms": 1000,
+  "wall_limit_seconds": 120,
+  "cpu_limit_seconds": 90,
+  "memory_mib": 1024,
+  "logical_cpus": 1,
+  "launch_authorized": true
+}

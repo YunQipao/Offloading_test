@@ -1,0 +1,19 @@
+{
+  "run_id": "V7_RGB_GRAY_CPU_1",
+  "phase": "V7",
+  "seed": 710003,
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "training_starts": 0,
+  "training_steps": 0,
+  "warmup_operations": 1,
+  "operations": 100,
+  "purpose": "One CPU-only synthetic RGB8-to-GRAY8 application reference microbenchmark; not quota, mobile, network or S/L calibration",
+  "input_bytes": 921600,
+  "output_bytes": 307200,
+  "wall_limit_seconds": 60,
+  "cpu_limit_seconds": 30,
+  "memory_mib": 1024,
+  "logical_cpus": 1,
+  "launch_authorized": true
+}

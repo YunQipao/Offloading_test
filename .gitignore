@@ -11,3 +11,7 @@ locks/
 .tmp_v6_pip/
 work/
 **/sealed_confirmation/
+
+# External CPU app dependencies/weights: private local+server assets, hash manifests tracked.
+/data/v7/app_assets/
+/.venv_v7/

@@ -19,3 +19,11 @@
 |Publication and history protection|V7 new findings private|No push; preserve V1–V6 registry and TRAINING_BUDGET byte SHA in V7 ledger, validate before checkpoint|CONTROLLED_LIMITATION|
 
 Public APIs, artifact roundtrip, data/RNG clone, reward-integral and termination audits require repeatable scripts and actual receipts before marking FIXED_VERIFIED. This register deliberately has no blanket passed-platform claim.
+
+
+## Scoped verified closures after actual execution
+- FIXED_VERIFIED: real command_serialized_ms/forward_serialized_ms allowlist integration, public reservation checks,22purecasefixtures; reports research/v7/public_api_fix_review.md and actual percase logs. Scope=these input contracts, not all reachable world states.
+- FIXED_VERIFIED: one real 3task physical pause/resume: actual upload9584bytes unchanged atcommit35..44ms, first resumed45ms advances10584bytes; all3complete/rewardholding agreement. Independent raw proof research/v7/workload_reliability_review.md. No claim about packet loss/state migration/other CPU disciplines.
+- FIXED_VERIFIED: 162-policy restricted known-world class complete; no claim fullM1 or uncertain causal exactness, which remainsOPEN_BLOCKER.
+- CONTROLLED_LIMITATION: E2 cap model/dimensioned paper parameters, no cgroupwrite/truequota measurement; MODEL-READY onlycoveredS20/L3, not trueLinux service.
+- OPEN_BLOCKER: largeLcost/maturebaseline headroom, clone/RNG, actor-only actualclock learning interface/data coverage/normalization/roundtrip/splits. No formal training.

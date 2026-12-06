@@ -1,0 +1,10 @@
+{
+  "run_id": "V7_WORKLOAD_COST_L20_1",
+  "family": "L",
+  "rho": 0.6,
+  "users": 20,
+  "jobs_per_user": 10,
+  "seed": 710012,
+  "launch_authorized": true,
+  "purpose": "protected single L20 cost attempt; planningguard3M does not alter CPU/network/model ratios; no performance comparison"
+}

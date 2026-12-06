@@ -1,0 +1,13 @@
+{
+  "run_id": "V7_RGB_GRAY_BATCH_1",
+  "operation": "gray_batch",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 30,
+  "wall_limit_seconds": 60,
+  "memory_mib": 1024,
+  "launch_authorized": true,
+  "inputs_sha256": {
+    "configs/v7/gray_batch.json": "49d0c830ba5408570bc2bd996479094ebc7f95b5ce8e5898ba4f0c7a90347118"
+  }
+}

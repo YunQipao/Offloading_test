@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "run_id": "V7_MOBILENET_CPU_MIXED_1",
+  "case": "mixed",
+  "ordinary_evaluations": 1,
+  "training_starts": 0,
+  "training_environment_steps": 0,
+  "warmup_operations": 1,
+  "timed_operations": 20,
+  "batch_operations": 50,
+  "total_task_calls": 71,
+  "batch_cpu_crosscheck": {
+    "operations": 50,
+    "wall_ns": 1023087024,
+    "process_cpu_ns": 1014840637,
+    "rusage_user_seconds": 1.017652,
+    "rusage_system_seconds": 0.00043600000000004746,
+    "rusage_cpu_seconds": 1.018088,
+    "mean_wall_ns_per_task": 20461740.48,
+    "mean_process_cpu_ns_per_task": 20296812.74,
+    "mean_rusage_cpu_ns_per_task": 20361760.000000004,
+    "last_output_sha256": "c8631d140dd501f6b65e7f4c6a9fa0c37ad8895310b36d2c63198c080d07065b",
+    "scope": "50 contiguous full decode-transform-forward-softmax-serialize calls; no per-call clocks/hash/logging; timer+loop overhead retained",
+    "precision_limit": "batch mean is not independent sample distribution; short segmented CPU zeros are not zero work; rusage brackets differ slightly from CPU clock"
+  },
+  "independent_environment_replicates": 1,
+  "input_wire_bytes": 123121,
+  "input_sha256": "e45b83a2cb4e9cacb1f7b6f615812948f87ded96f0cdd93b4e1cf498f78cc225",
+  "output_wire_bytes": 4000,
+  "output_sha256": "c8631d140dd501f6b65e7f4c6a9fa0c37ad8895310b36d2c63198c080d07065b",
+  "kernel_costs": {
+    "decode": {
+      "wall_ns": {
+        "count": 20,
+        "mean_ns": 2174204.9,
+        "median_ns": 2161573.5,
+        "p95_nearest_rank_ns": 2207606,
+        "min_ns": 2110119,
+        "max_ns": 2389756,
+        "sum_ns": 43484098
+      },
+      "cpu_ns": {
+        "count": 20,
+        "mean_ns": 656594.4,
+        "median_ns": 80296.0,
+        "p95_nearest_rank_ns": 1957676,
+        "min_ns": 0,
+        "max_ns": 2137096,
+        "sum_ns": 13131888
+      }
+    },
+    "preprocess": {
+      "wall_ns": {
+        "count": 20,
+        "mean_ns": 2551579.25,
+        "median_ns": 2541478.0,
+        "p95_nearest_rank_ns": 2625602,
+        "min_ns": 2507999,
+        "max_ns": 2630002,
+        "sum_ns": 51031585
+      },
+      "cpu_ns": {
+        "count": 20,
+        "mean_ns": 2221207.4,
+        "median_ns": 2938384.0,
+        "p95_nearest_rank_ns": 4000939,
+        "min_ns": 0,
+        "max_ns": 4000971,
+        "sum_ns": 44424148
+      }
+    },
+    "forward": {
+      "wall_ns": {
+        "count": 20,
+        "mean_ns": 15624869.65,
+        "median_ns": 15603445.0,
+        "p95_nearest_rank_ns": 15976229,
+        "min_ns": 15397085,
+        "max_ns": 16072176,
+        "sum_ns": 312497393
+      },
+      "cpu_ns": {
+        "count": 20,
+        "mean_ns": 15597973.7,
+        "median_ns": 15999924.5,
+        "p95_nearest_rank_ns": 16001223,
+        "min_ns": 12000214,
+        "max_ns": 16001826,
+        "sum_ns": 311959474
+      }
+    },
+    "softmax": {
+      "wall_ns": {
+        "count": 20,
+        "mean_ns": 11272.3,
+        "median_ns": 11119.0,
+        "p95_nearest_rank_ns": 12271,
+        "min_ns": 10537,
+        "max_ns": 13128,
+        "sum_ns": 225446
+      },
+      "cpu_ns": {
+        "count": 20,
+        "mean_ns": 0,
+        "median_ns": 0.0,
+        "p95_nearest_rank_ns": 0,
+        "min_ns": 0,
+        "max_ns": 0,
+        "sum_ns": 0
+      }
+    },
+    "serialize": {
+      "wall_ns": {
+        "count": 20,
+        "mean_ns": 23203.6,
+        "median_ns": 23070.0,
+        "p95_nearest_rank_ns": 27084,
+        "min_ns": 20726,
+        "max_ns": 27788,
+        "sum_ns": 464072
+      },
+      "cpu_ns": {
+        "count": 20,
+        "mean_ns": 0,
+        "median_ns": 0.0,
+        "p95_nearest_rank_ns": 0,
+        "min_ns": 0,
+        "max_ns": 0,
+        "sum_ns": 0
+      }
+    },
+    "end_to_end": {
+      "wall_ns": {
+        "count": 20,
+        "mean_ns": 20412635.65,
+        "median_ns": 20346045.5,
+        "p95_nearest_rank_ns": 20857137,
+        "min_ns": 20103598,
+        "max_ns": 21156364,
+        "sum_ns": 408252713
+      },
+      "cpu_ns": {
+        "count": 20,
+        "mean_ns": 18475775.5,
+        "median_ns": 18426296.5,
+        "p95_nearest_rank_ns": 20075908,
+        "min_ns": 16528096,
+        "max_ns": 20088619,
+        "sum_ns": 369515510
+      }
+    }
+  },
+  "timing_scope": "warm task includes decode/transform/forward/softmax/serialization and timer/assert overhead; excludes post-timer checks/hash, file IO, import/cold init/pre-release JPEG encoding. Outer wait4 counts whole process.",
+  "limits": [
+    "short segment CPU precision limited; zero is not zero work; batch mean only, no independent P95",
+    "single reference host, not phone performance",
+    "not a cgroup experiment",
+    "synthetic image content, not measured photo distribution",
+    "no S/L CPU-rate or physical-ratio adjustment",
+    "no classification accuracy dataset or accuracy claim",
+    "weights private, not redistributed"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "run_id": "V7_RGB_GRAY_BATCH_1",
+  "phase": "V7",
+  "seed": 710003,
+  "operation": "application_gray_batch",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "training_starts": 0,
+  "training_steps": 0,
+  "warmup_operations": 1,
+  "batch_operations": 1000,
+  "cpu_limit_seconds": 30,
+  "wall_limit_seconds": 60,
+  "memory_mib": 1024,
+  "logical_cpus": 1,
+  "purpose": "New batch CPU timing precision protocol; same kernel/input, retain prior per-call raw logs; no scientific metric change",
+  "launch_authorized": true
+}

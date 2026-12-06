@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "purpose": "ALL_LOCAL workload cost only,not headroom",
+  "family": "L",
+  "completed": 200,
+  "environment_steps": 6601,
+  "location_actions": 200,
+  "upload_proposals": 0,
+  "no_action_advances": 0,
+  "physical_ticks": 66007,
+  "mean_flow_model_ms": 3759.7
+}

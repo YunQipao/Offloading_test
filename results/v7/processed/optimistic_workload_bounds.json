@@ -1,0 +1,19 @@
+{
+  "status": "DERIVATION_PENDING_INDEPENDENT_REVIEW",
+  "rows": [
+    {
+      "family": "S",
+      "jobs": 200,
+      "ALL_LOCAL_J_model_ms": 79.975,
+      "optimistic_relaxed_bound_model_ms": 63.03,
+      "scope": "evaluator-only realized jobs and radio maxima; cap upper-envelope relaxation; no online attainability or originality claim"
+    },
+    {
+      "family": "L",
+      "jobs": 6,
+      "ALL_LOCAL_J_model_ms": 3847.8333333333335,
+      "optimistic_relaxed_bound_model_ms": 1346.6666844444444,
+      "scope": "evaluator-only realized jobs and radio maxima; cap upper-envelope relaxation; no online attainability or originality claim"
+    }
+  ]
+}

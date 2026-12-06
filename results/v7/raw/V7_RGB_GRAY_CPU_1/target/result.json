@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "purpose": "one NumPy application kernel reference microbenchmark only",
+  "input_seed": 710003,
+  "input_shape": [
+    480,
+    640,
+    3
+  ],
+  "input_dtype": "uint8",
+  "input_bytes": 921600,
+  "output_bytes": 307200,
+  "input_sha256": "d0cf6b83e75a60a8a3ba9f169cf6d78a75eda7c72dd57649e7a7722296b3fba5",
+  "output_sha256": "e5d538202692a363a7697478a5fda099154b51e0c4a29a71dc97c34add62f2b5",
+  "kernel": "((77*R+150*G+29*B)>>8).astype(uint8); channels uint32; v1",
+  "numpy_version": "2.2.6",
+  "warmup_operations": 1,
+  "timed_operations": 100,
+  "total_kernel_operations": 101,
+  "ordinary_evaluations": 1,
+  "independent_environment_replicates": 1,
+  "wall_kernel_summary": {
+    "mean_ns": 1356897.59,
+    "median_ns": 1149014.5,
+    "p95_nearest_rank_ns": 2626600,
+    "total_ns": 135689759,
+    "minimum_ns": 1138055,
+    "maximum_ns": 4532050
+  },
+  "cpu_kernel_summary": {
+    "mean_ns": 275280.61,
+    "median_ns": 0.0,
+    "p95_nearest_rank_ns": 1144132,
+    "total_ns": 27528061,
+    "minimum_ns": 0,
+    "maximum_ns": 3998669
+  },
+  "clock_metadata": {
+    "wall": {
+      "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-09
+    },
+    "cpu": {
+      "implementation": "clock_gettime(CLOCK_PROCESS_CPUTIME_ID)",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-09
+    }
+  },
+  "timing_scope": "gray() allocations, uint32 conversion, arithmetic, uint8 conversion; no hashes/fsync/imports/generation; clock-call overhead retained",
+  "implementation_limitations": [
+    "NumPy vectorized allocation-based implementation",
+    "not OpenCV bit-exact",
+    "one reference host, not mobile hardware",
+    "no quota/cgroup or radio calibration",
+    "no mapping observed seconds to mobile CPU cycles",
+    "not 100 independent workloads"
+  ],
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  }
+}

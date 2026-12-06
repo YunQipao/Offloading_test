@@ -1,0 +1,14 @@
+{
+  "run_id": "V7_WORKLOAD_COST_L_1",
+  "operation": "workload_cost",
+  "family": "L",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 90,
+  "wall_limit_seconds": 120,
+  "memory_mib": 1024,
+  "launch_authorized": true,
+  "inputs_sha256": {
+    "configs/v7/workload_cost_L.json": "e527a472577bf53c57d3e949882baacefe16677508b932136e99702373dc8296"
+  }
+}

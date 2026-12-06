@@ -1,0 +1,15 @@
+{
+  "run_id": "V7_FAST_EQ_S20_1",
+  "operation": "fast_equiv",
+  "case_key": "S20",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 90,
+  "wall_limit_seconds": 120,
+  "memory_mib": 1024,
+  "launch_authorized": true,
+  "inputs_sha256": {
+    "configs/v7/fast_equiv_S20.json": "b87a1e1ae36aed9323db479821cfe64557974373c2d598472a14e07a726ee54a",
+    "results/v7/raw/V7_WORKLOAD_COST_S_1/target/full_result.json": "0fb65e982415587dd6e1c2768d4a66ed6188d89b05368a05ca813c34a2a6a94f"
+  }
+}

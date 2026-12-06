@@ -1,0 +1,21 @@
+{
+  "phase": "V7",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "training_starts": 0,
+  "training_steps": 0,
+  "operation": "application_cpu_classification",
+  "weight_path": "data/v7/app_assets/mobilenet_v2-7ebf99e0.pth",
+  "weight_sha256": "7ebf99e03e254b273379b23edca7ec0da9f48273b23a332b93c1c99d49e86e8f",
+  "warmup_operations": 1,
+  "timed_operations": 20,
+  "cpu_limit_seconds": 60,
+  "wall_limit_seconds": 120,
+  "memory_mib": 2048,
+  "logical_cpus": 1,
+  "launch_authorized": true,
+  "batch_operations": 50,
+  "run_id": "V7_MOBILENET_CPU_SMOOTH_1",
+  "case": "smooth",
+  "seed": 710041
+}

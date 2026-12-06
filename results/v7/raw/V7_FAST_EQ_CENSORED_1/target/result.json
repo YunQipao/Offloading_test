@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "case": "CENSORED",
+  "actual_sha256": "dc44e14fe5ec639e4f6b411463e183bd56419bda1d03519be9d08150de7893fe",
+  "reference_sha256": "dc44e14fe5ec639e4f6b411463e183bd56419bda1d03519be9d08150de7893fe",
+  "comparison": "fixed-clock normative data; only four real timing keys removed in S20; inherited canonical full-state projection in fixtures",
+  "environment_steps": 4,
+  "location_actions": 3,
+  "upload_proposals": 1,
+  "no_action_advances": 0,
+  "physical_ticks": 40
+}

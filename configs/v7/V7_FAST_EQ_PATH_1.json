@@ -1,0 +1,16 @@
+{
+  "run_id": "V7_FAST_EQ_PATH_1",
+  "operation": "fast_equiv",
+  "case_key": "PATH",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 90,
+  "wall_limit_seconds": 120,
+  "memory_mib": 1024,
+  "launch_authorized": true,
+  "inputs_sha256": {
+    "configs/v7/fast_equiv_PATH.json": "c42e7beb3a341d1f67a831957b00936da5955d1074226761b9c047dc72b8972f",
+    "results/v6/raw/V6_RESUME_CORRECTNESS_PATH_STEPPER/result_artifacts/physical_config.json": "3a78656603811f1d2a66dda80d1b0251f192cd1148ba195f8b145a9d98ad51f1",
+    "results/v6/raw/V6_RESUME_CORRECTNESS_PATH_STEPPER/result_artifacts/correctness_projection.json": "ed74ee7047f934049fae867f00ad6a15d7b199110e22f610326ea5416bcbfd60"
+  }
+}

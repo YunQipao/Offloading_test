@@ -1,0 +1,14 @@
+{
+  "run_id": "V7_PUBLIC_FUTUREFEEDBACK",
+  "operation": "public_audit",
+  "case_id": "futurefeedback",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 10,
+  "wall_limit_seconds": 30,
+  "memory_mib": 1024,
+  "launch_authorized": true,
+  "inputs_sha256": {
+    "tests/v7_public_cases.json": "17d8cf4978767cbcf14f1614c0394de00f825396b8b1077d5721634c737925f1"
+  }
+}

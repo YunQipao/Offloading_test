@@ -1,0 +1,17 @@
+{
+  "run_id": "V7_MOBILENET_CPU_MIXED_1",
+  "operation": "cnn_measure",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 60,
+  "wall_limit_seconds": 120,
+  "memory_mib": 2048,
+  "launch_authorized": true,
+  "inputs_sha256": {
+    "configs/v7/mobilenet_mixed.json": "26543636302fbba7fc3ecca7b3901a0c72f2d284ce2ceef21eba41be90dd0768",
+    "data/v7/app_assets/mobilenet_v2-7ebf99e0.pth": "7ebf99e03e254b273379b23edca7ec0da9f48273b23a332b93c1c99d49e86e8f",
+    "logs/v7/app_env_setup_1/cpu_environment_verified.json": "386fb01186acbfe928c83fddfda179bdd8d5e5b58f2d62b32157f4c25fea97a9",
+    "requirements-v7-app-lock.txt": "65ad303af76713f14e722a1f26b29dbce822b819eddf1cf2f03b9e7bf60c587e"
+  },
+  "case_key": "mixed"
+}

@@ -1,0 +1,6 @@
+{
+  "case": "S20",
+  "seed": 710010,
+  "launch_authorized": true,
+  "reference_result": "results/v7/raw/V7_WORKLOAD_COST_S_1/target/full_result.json"
+}

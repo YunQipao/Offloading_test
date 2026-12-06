@@ -1,0 +1,7 @@
+{
+  "case": "CENSORED",
+  "seed": 0,
+  "launch_authorized": true,
+  "physical_config": "results/v6/raw/V6_RESUME_CORRECTNESS_CENSORED_STEPPER/result_artifacts/physical_config.json",
+  "reference_projection": "results/v6/raw/V6_RESUME_CORRECTNESS_CENSORED_STEPPER/result_artifacts/correctness_projection.json"
+}

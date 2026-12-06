@@ -1,0 +1,8 @@
+# CPU application measurement ONLY; V6 dependencies were copied read-only into V7.
+# Exact installed environment receipt: logs/v7/app_env_setup_1/cpu_environment_verified.json
+Python==3.12.3
+torch==2.7.1+cpu
+numpy==2.2.6
+torchvision==0.22.1+cpu --hash=sha256:b5fa7044bd82c6358e8229351c98070cf3a7bf4a6e89ea46352ae6c65745ef94
+Pillow==13.0.0 --hash=sha256:42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca
+# Not a pip requirements command: provenance lock, base torch/numpy source receipt is V6 CPU setup.

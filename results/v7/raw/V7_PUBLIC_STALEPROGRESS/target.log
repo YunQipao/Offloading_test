@@ -1,0 +1,1 @@
+{"action_tested": false, "asserted": ["upload_choices"], "case": "staleprogress", "location_job_order": [], "physical_simulation_calls": 0, "status": "PASS", "upload_choices": [null, 0], "view_rejected": false}

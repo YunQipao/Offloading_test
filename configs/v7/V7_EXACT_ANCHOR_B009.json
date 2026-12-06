@@ -1,0 +1,14 @@
+{
+  "run_id": "V7_EXACT_ANCHOR_B009",
+  "operation": "exact_branch",
+  "index": 9,
+  "ordinary_units": 1,
+  "counterfactual_branches": 1,
+  "cpu_limit_seconds": 30,
+  "wall_limit_seconds": 60,
+  "memory_mib": 1024,
+  "launch_authorized": true,
+  "inputs_sha256": {
+    "configs/v7/exact_anchor.json": "87ecc66bd0e2cdeb3e93814745f05c10a278604a7309f743337fd1ffef549084"
+  }
+}

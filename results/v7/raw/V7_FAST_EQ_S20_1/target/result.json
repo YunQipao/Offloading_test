@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "case": "S20",
+  "actual_sha256": "e6efe6b95ad89d3ffb85b1bc65627b105cfb2fd35ddd729757c44fca72f5ee94",
+  "reference_sha256": "e6efe6b95ad89d3ffb85b1bc65627b105cfb2fd35ddd729757c44fca72f5ee94",
+  "comparison": "fixed-clock normative data; only four real timing keys removed in S20; inherited canonical full-state projection in fixtures",
+  "environment_steps": 124,
+  "location_actions": 200,
+  "upload_proposals": 0,
+  "no_action_advances": 0,
+  "physical_ticks": 1240
+}

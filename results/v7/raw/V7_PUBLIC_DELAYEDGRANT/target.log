@@ -1,0 +1,1 @@
+{"action_tested": true, "asserted": ["action_error", "reason", "upload_choices"], "case": "delayedgrant", "location_job_order": [], "physical_simulation_calls": 0, "status": "PASS", "upload_choices": [null], "view_rejected": false}

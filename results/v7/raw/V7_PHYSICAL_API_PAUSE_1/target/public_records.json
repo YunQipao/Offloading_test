@@ -1,0 +1,1309 @@
+[
+  {
+    "time_ms": 0,
+    "phase": "ROUND_ROBIN",
+    "progress": [],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {},
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 10,
+    "phase": "ROUND_ROBIN",
+    "progress": [],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "UNBOUND"
+    },
+    "proposed_action": {
+      "assignments": [
+        {
+          "job_id": 0,
+          "destination": 1
+        }
+      ],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 20,
+    "phase": "ROUND_ROBIN",
+    "progress": [],
+    "upload_choices": [
+      null,
+      0
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "UNBOUND"
+    },
+    "proposed_action": {
+      "assignments": [
+        {
+          "job_id": 1,
+          "destination": 2
+        }
+      ],
+      "uplink_job_id": 0
+    }
+  },
+  {
+    "time_ms": 30,
+    "phase": "EXPLICIT_PAUSE",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 2,
+        "received_ms": 30,
+        "service_end_ms": 27,
+        "uploaded_bytes": 2000
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "UNBOUND"
+    },
+    "proposed_action": {
+      "assignments": [
+        {
+          "job_id": 2,
+          "destination": 1
+        }
+      ],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 40,
+    "phase": "EXPLICIT_RESUME",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 10,
+        "received_ms": 38,
+        "service_end_ms": 35,
+        "uploaded_bytes": 9584
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 0
+    }
+  },
+  {
+    "time_ms": 50,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 12,
+        "received_ms": 50,
+        "service_end_ms": 47,
+        "uploaded_bytes": 11584
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 1
+    }
+  },
+  {
+    "time_ms": 60,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 20,
+        "received_ms": 58,
+        "service_end_ms": 55,
+        "uploaded_bytes": 19200
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 2,
+        "received_ms": 60,
+        "service_end_ms": 57,
+        "uploaded_bytes": 2000
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 2
+    }
+  },
+  {
+    "time_ms": 70,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 20,
+        "received_ms": 58,
+        "service_end_ms": 55,
+        "uploaded_bytes": 19200
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 10,
+        "received_ms": 68,
+        "service_end_ms": 65,
+        "uploaded_bytes": 9616
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 2,
+        "received_ms": 70,
+        "service_end_ms": 67,
+        "uploaded_bytes": 2000
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 0
+    }
+  },
+  {
+    "time_ms": 80,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 22,
+        "received_ms": 80,
+        "service_end_ms": 77,
+        "uploaded_bytes": 21200
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 10,
+        "received_ms": 68,
+        "service_end_ms": 65,
+        "uploaded_bytes": 9616
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 10,
+        "received_ms": 78,
+        "service_end_ms": 75,
+        "uploaded_bytes": 9616
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 1
+    }
+  },
+  {
+    "time_ms": 90,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 30,
+        "received_ms": 88,
+        "service_end_ms": 85,
+        "uploaded_bytes": 28816
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 12,
+        "received_ms": 90,
+        "service_end_ms": 87,
+        "uploaded_bytes": 11616
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 10,
+        "received_ms": 78,
+        "service_end_ms": 75,
+        "uploaded_bytes": 9616
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 2
+    }
+  },
+  {
+    "time_ms": 100,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 30,
+        "received_ms": 88,
+        "service_end_ms": 85,
+        "uploaded_bytes": 28816
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 20,
+        "received_ms": 98,
+        "service_end_ms": 95,
+        "uploaded_bytes": 19232
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 12,
+        "received_ms": 100,
+        "service_end_ms": 97,
+        "uploaded_bytes": 11616
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 0
+    }
+  },
+  {
+    "time_ms": 110,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 32,
+        "received_ms": 110,
+        "service_end_ms": 107,
+        "uploaded_bytes": 30816
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 20,
+        "received_ms": 98,
+        "service_end_ms": 95,
+        "uploaded_bytes": 19232
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 20,
+        "received_ms": 108,
+        "service_end_ms": 105,
+        "uploaded_bytes": 19232
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 1
+    }
+  },
+  {
+    "time_ms": 120,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 40,
+        "received_ms": 118,
+        "service_end_ms": 115,
+        "uploaded_bytes": 38432
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 22,
+        "received_ms": 120,
+        "service_end_ms": 117,
+        "uploaded_bytes": 21232
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 20,
+        "received_ms": 108,
+        "service_end_ms": 105,
+        "uploaded_bytes": 19232
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 2
+    }
+  },
+  {
+    "time_ms": 130,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 40,
+        "received_ms": 118,
+        "service_end_ms": 115,
+        "uploaded_bytes": 38432
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 30,
+        "received_ms": 128,
+        "service_end_ms": 125,
+        "uploaded_bytes": 28848
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 22,
+        "received_ms": 130,
+        "service_end_ms": 127,
+        "uploaded_bytes": 21232
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 0
+    }
+  },
+  {
+    "time_ms": 140,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 42,
+        "received_ms": 140,
+        "service_end_ms": 137,
+        "uploaded_bytes": 40432
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 30,
+        "received_ms": 128,
+        "service_end_ms": 125,
+        "uploaded_bytes": 28848
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 30,
+        "received_ms": 138,
+        "service_end_ms": 135,
+        "uploaded_bytes": 28848
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 1
+    }
+  },
+  {
+    "time_ms": 150,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 50,
+        "received_ms": 148,
+        "service_end_ms": 145,
+        "uploaded_bytes": 48048
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 32,
+        "received_ms": 150,
+        "service_end_ms": 147,
+        "uploaded_bytes": 30848
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 30,
+        "received_ms": 138,
+        "service_end_ms": 135,
+        "uploaded_bytes": 28848
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 2
+    }
+  },
+  {
+    "time_ms": 160,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 50,
+        "received_ms": 148,
+        "service_end_ms": 145,
+        "uploaded_bytes": 48048
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 40,
+        "received_ms": 158,
+        "service_end_ms": 155,
+        "uploaded_bytes": 38464
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 32,
+        "received_ms": 160,
+        "service_end_ms": 157,
+        "uploaded_bytes": 30848
+      }
+    ],
+    "upload_choices": [
+      null,
+      0,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 0
+    }
+  },
+  {
+    "time_ms": 170,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 40,
+        "received_ms": 158,
+        "service_end_ms": 155,
+        "uploaded_bytes": 38464
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 40,
+        "received_ms": 168,
+        "service_end_ms": 165,
+        "uploaded_bytes": 38464
+      }
+    ],
+    "upload_choices": [
+      null,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 1
+    }
+  },
+  {
+    "time_ms": 180,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 42,
+        "received_ms": 180,
+        "service_end_ms": 177,
+        "uploaded_bytes": 40464
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 40,
+        "received_ms": 168,
+        "service_end_ms": 165,
+        "uploaded_bytes": 38464
+      }
+    ],
+    "upload_choices": [
+      null,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 2
+    }
+  },
+  {
+    "time_ms": 190,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 50,
+        "received_ms": 188,
+        "service_end_ms": 185,
+        "uploaded_bytes": 48080
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 42,
+        "received_ms": 190,
+        "service_end_ms": 187,
+        "uploaded_bytes": 40464
+      }
+    ],
+    "upload_choices": [
+      null,
+      1,
+      2
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 1
+    }
+  },
+  {
+    "time_ms": 200,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 50,
+        "received_ms": 198,
+        "service_end_ms": 195,
+        "uploaded_bytes": 48080
+      }
+    ],
+    "upload_choices": [
+      null,
+      2
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": 2
+    }
+  },
+  {
+    "time_ms": 210,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 220,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 230,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 240,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 250,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 260,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 270,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 280,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 290,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 300,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 310,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 320,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 330,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  },
+  {
+    "time_ms": 340,
+    "phase": "ROUND_ROBIN",
+    "progress": [
+      {
+        "job_id": 0,
+        "positive_sequence": 52,
+        "received_ms": 170,
+        "service_end_ms": 167,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 1,
+        "positive_sequence": 52,
+        "received_ms": 200,
+        "service_end_ms": 197,
+        "uploaded_bytes": 50000
+      },
+      {
+        "job_id": 2,
+        "positive_sequence": 52,
+        "received_ms": 210,
+        "service_end_ms": 207,
+        "uploaded_bytes": 50000
+      }
+    ],
+    "upload_choices": [
+      null
+    ],
+    "upload_reasons": {
+      "0": "DELIVERED_POSITIVE_COMPLETION",
+      "1": "DELIVERED_POSITIVE_COMPLETION",
+      "2": "DELIVERED_POSITIVE_COMPLETION"
+    },
+    "proposed_action": {
+      "assignments": [],
+      "uplink_job_id": null
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "run_id": "V7_FAST_EQ_STALL_1",
+  "operation": "fast_equiv",
+  "case_key": "STALL",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 90,
+  "wall_limit_seconds": 120,
+  "memory_mib": 1024,
+  "launch_authorized": true,
+  "inputs_sha256": {
+    "configs/v7/fast_equiv_STALL.json": "7a21687b839f30409e7fd3e540621f24e6c6e0f46c91fa59a7fd3a7b285aa8d5",
+    "results/v6/raw/V6_RESUME_CORRECTNESS_STALL_STEPPER/result_artifacts/physical_config.json": "8e306684bb6009f409af49b7e7ff017fbf7e5d8767a2698d3c1b1fa3cf3fd85f",
+    "results/v6/raw/V6_RESUME_CORRECTNESS_STALL_STEPPER/result_artifacts/correctness_projection.json": "cc4f1549d15ee1a9383afdb6e991ae9cb05e4a623d10866b286032523b38c2dd"
+  }
+}

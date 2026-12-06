@@ -1,0 +1,83 @@
+{
+  "at_utc": "2026-12-06T07:26:51.966926+00:00",
+  "command": [
+    "/luot/luotao/Offloading_TMC_Research/.venv_v6/bin/python",
+    "-m",
+    "simulator.v7_exact_reference",
+    "branch",
+    "--spec",
+    "configs/v7/exact_anchor.json",
+    "--out",
+    "/luot/luotao/Offloading_TMC_Research/results/v7/raw/V7_EXACT_ANCHOR_B146/target",
+    "--index",
+    "146"
+  ],
+  "config": {
+    "counterfactual_branches": 1,
+    "cpu_limit_seconds": 30,
+    "index": 146,
+    "inputs_sha256": {
+      "configs/v7/exact_anchor.json": "87ecc66bd0e2cdeb3e93814745f05c10a278604a7309f743337fd1ffef549084"
+    },
+    "launch_authorized": true,
+    "memory_mib": 1024,
+    "operation": "exact_branch",
+    "ordinary_units": 1,
+    "run_id": "V7_EXACT_ANCHOR_B146",
+    "wall_limit_seconds": 60
+  },
+  "config_sha256": "06191cdac077bd6f282f8cb495345e123e707ed6ffc3ca0be0baee1742f52abd",
+  "output": "results/v7/raw/V7_EXACT_ANCHOR_B146",
+  "preflight": {
+    "cpu": 0,
+    "disk_available_bytes": 1149330766471168,
+    "load": [
+      11.34619140625,
+      9.6123046875,
+      7.86669921875
+    ],
+    "mem_available_bytes": 499728089088
+  },
+  "run_id": "V7_EXACT_ANCHOR_B146",
+  "source_manifest": {
+    "baselines/__init__.py": "513327d75370bf281ec96525261a422502f514c5fda8684eca7716f83ce323f1",
+    "baselines/simple.py": "352ebd3ff9ccef2e28c1efb125411b842616b163fee26ad8ffd3395c36489e63",
+    "baselines/v5_controls.py": "7c5a8888a48368446b872ea68e0390dc1c52fdf0b352a27907b6434e0d0729a2",
+    "baselines/v5_controls_reference.py": "9bdd0923604b5ae60b284678ab2ae3aa8e27b8df09f94f5140ef599b4068c80f",
+    "baselines/v5_forecast.py": "c2a7265ae91fc0b9f566114e4582c1ac0a127244044cdbb3c9dd4f96a1df9ab1",
+    "baselines/v5_forecast_reference.py": "1f34ce85d335c40c258b90cd3236db82b7d322fc74fbe304ffb9c18d9ef1d4fd",
+    "baselines/v5_simple_controls.py": "6468e423eb84ac2dd6802841fa7816eab1a6cd78a96ab4eb9ce22a7143b5b84f",
+    "baselines/v6_policies.py": "963ceb9cbdbb8452dfcc714114bc683df0ec3a3a79fb582e60f5b6ae047b4903",
+    "methods/v6_features.py": "826ac0dbdb675f7ffa6ee6e5af58e3a9e529e5af53983219de8b954db251867d",
+    "methods/v6_hybrid.py": "58e0b565f5ea1facecd0a0d3fb2fb73ab2850daca7e01a93f1fcd6c0d47d70ef",
+    "methods/v6_ppo.py": "2ea39a37828c3b886b9a098c7412d9fe25cccfc974b0d5a5a8dca7423474259f",
+    "methods/v6_supervised.py": "272686a76e0fdaf5eee0365d8b143c234ca3ee1377da32963c55f5cb93a808f7",
+    "requirements-v6-lock.txt": "515c10bcbefc2dbeb5093fdf7e33736109e171cf66a620a14e4127d10fa60ce7",
+    "scripts/budget_accounting.py": "ffdfc784932a8069748396b4b014903485b221b63d4ec3b845030ec9b39f7b23",
+    "scripts/run_experiment.py": "80ce893c6dfe94eb7f497d1b4e1b334786e5416fc3026e232da4ed8453dcd17d",
+    "scripts/run_v6_experiment.py": "18a18ce3e38d98d7b8f26797beed9c4ad57c8e5a75d20c677e754cc47886ece7",
+    "scripts/v5_e2_entry.py": "335a0cae0d96c488dbc52aac7d0c028dd754883ad78aeca77a55b25cf48d3078",
+    "scripts/v5_entry.py": "0f73c03f180a7d8cfecfd3cde9ced445b5678dfe859108d2522b4144444d3664",
+    "scripts/v5_prefix_equivalence_entry.py": "e745783572e8bf47bc796b0038679922aa15eeb231513aae5d8618144504df25",
+    "scripts/v5_prefix_retry_entry.py": "742a7ad92b08b2b098402e52aa5a53568234a87e5bb8b6f795f963cd528b53e5",
+    "scripts/v5_study_entry.py": "9b11a67943df85ceccf4a8707bef96e22aa4c46c1612afe525d52b3edb8c3871",
+    "scripts/v6_budget_accounting.py": "5f9dc37bce936a60b0074ce2bb068d4390e8497addb81e27c9d2a27f44c37eef",
+    "scripts/v6_checks.py": "45e3591e1c5d7c1e8a0d37396e0a2281314f406890c0dea2180547a66333194b",
+    "scripts/v6_entry.py": "730fea49fb35ec65d961a51b38d7ab0ba1d195acb52363f15c30734f17333bfc",
+    "scripts/v7_cost_probe.py": "37b270c64c6657814f691e16bc486b6ef1ee2e48b976088188554d05d431bea2",
+    "scripts/v7_public_audit.py": "3702701a0ac5a1101e942d41fe223184961d7ae3feafc5a6f0dbfd0a31e92f83",
+    "scripts/v7_run_cost_probe.py": "83128831b8be3f74072c0cf0b6481f21a06b8b375924ec4479ff58567ee11967",
+    "scripts/v7_run_single.py": "9e59355499629f2496ba31d8d2e3c9b02f50ab92b0b5c13931f919f39c88c0db",
+    "simulator/__init__.py": "d4b555e0ec297c500d3946f9b7da35ed24c785cef761f636c79b89cea3bc0a82",
+    "simulator/run.py": "d6378af1ac35fbb5bc8ddecbd03bf22f14349c104047f652ab8fe070abeda81a",
+    "simulator/v5_failure_snapshot.py": "b7604a0f457469532e1c5140ef9f4dc4be4c041e7e188e512551305a81a6a5de",
+    "simulator/v5_kernel.py": "8fc640da04f988c8265e8e30d3b04684433784662d6057b2bda50cbd3fb4e394",
+    "simulator/v5_workload.py": "b2740a9bba830ff385273b1591883e95f3feae8838ba0d715f5783c69a196534",
+    "simulator/v6_env.py": "895f0ca4e06b59f1052eba5d3568afe8edfa1230863d895766f2aebaa7bd4d6c",
+    "simulator/v6_workload.py": "b20a15592f67ab9ffa6102394eca5b12196ea1b19c7ef2322f78f7c2026cf1cd",
+    "simulator/v7_exact_reference.py": "813b486f44b5ad02025f2b0891867b22588c6a08e70203cf72feb5bb560bbb76",
+    "simulator/v7_public_api.py": "575c98703135b5da8633fc24b89e34a8bce9d9a5cd011feab3ec4a61a694bf79"
+  },
+  "source_sha256": "4ff18be4421f39880c6a4bac496cdb638fb8e5b3697060e74374b784e24fbf6e",
+  "status": "STARTED"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "v7-exact-anchor-branch-v1",
+  "run_id": "V7_EXACT_ANCHOR_B110",
+  "index": 110,
+  "routes": [
+    2,
+    0,
+    0
+  ],
+  "upload_priority": [
+    1,
+    0,
+    2
+  ],
+  "policy_count": 162,
+  "information_scope": "fully known deterministic fixture only",
+  "optimality_scope": "one feasible member of restricted static policy class",
+  "physical_config_sha256": "9eeb1f92559da2dd8b05f2b82dd57a855961788244e50f975ad1639b2a718334",
+  "spec_sha256": "9e0d1c1cf44a7765793c41b30a7a87bc60dec137520fd09631be17702aa1e5d7",
+  "status": "COMPLETE",
+  "mean_flow_ms": 43.666666666666664,
+  "holding_job_ms": 131,
+  "complete": true,
+  "charged_ordinary": 1,
+  "charged_counterfactual_branches": 1,
+  "training_steps": 0,
+  "environment_steps": 7,
+  "location_actions": 3,
+  "upload_proposals": 1,
+  "no_action_advances": 0,
+  "reward_integral_rational": "-131/3",
+  "source_file_sha256": "813b486f44b5ad02025f2b0891867b22588c6a08e70203cf72feb5bb560bbb76",
+  "lower_bound": {
+    "mean_flow_lower_bound_rational": "7",
+    "per_job_lower_bounds_rational": [
+      "6",
+      "7",
+      "8"
+    ],
+    "scope": "optimistic physical bound, not causal attainable value"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "status": "EXHAUSTIVE_RESTRICTED_STATIC_CLASS",
+  "branches": 162,
+  "best": {
+    "schema": "v7-exact-anchor-branch-v1",
+    "run_id": "V7_EXACT_ANCHOR_B000",
+    "index": 0,
+    "routes": [
+      0,
+      0,
+      0
+    ],
+    "upload_priority": [
+      0,
+      1,
+      2
+    ],
+    "policy_count": 162,
+    "information_scope": "fully known deterministic fixture only",
+    "optimality_scope": "one feasible member of restricted static policy class",
+    "physical_config_sha256": "9eeb1f92559da2dd8b05f2b82dd57a855961788244e50f975ad1639b2a718334",
+    "spec_sha256": "9e0d1c1cf44a7765793c41b30a7a87bc60dec137520fd09631be17702aa1e5d7",
+    "status": "COMPLETE",
+    "mean_flow_ms": 37,
+    "holding_job_ms": 111,
+    "complete": true,
+    "charged_ordinary": 1,
+    "charged_counterfactual_branches": 1,
+    "training_steps": 0,
+    "environment_steps": 5,
+    "location_actions": 3,
+    "upload_proposals": 0,
+    "no_action_advances": 0,
+    "reward_integral_rational": "-37",
+    "source_file_sha256": "813b486f44b5ad02025f2b0891867b22588c6a08e70203cf72feb5bb560bbb76",
+    "lower_bound": {
+      "mean_flow_lower_bound_rational": "7",
+      "per_job_lower_bounds_rational": [
+        "6",
+        "7",
+        "8"
+      ],
+      "scope": "optimistic physical bound, not causal attainable value"
+    }
+  },
+  "all_local": 37,
+  "upload_order_range_by_route": [
+    {
+      "routes": [
+        0,
+        0,
+        0
+      ],
+      "best": 37,
+      "worst": 37
+    },
+    {
+      "routes": [
+        0,
+        0,
+        1
+      ],
+      "best": 49,
+      "worst": 49
+    },
+    {
+      "routes": [
+        0,
+        0,
+        2
+      ],
+      "best": 43,
+      "worst": 43
+    },
+    {
+      "routes": [
+        0,
+        1,
+        0
+      ],
+      "best": 43.666666666666664,
+      "worst": 43.666666666666664
+    },
+    {
+      "routes": [
+        0,
+        1,
+        1
+      ],
+      "best": 63,
+      "worst": 69
+    },
+    {
+      "routes": [
+        0,
+        1,
+        2
+      ],
+      "best": 55.666666666666664,
+      "worst": 55.666666666666664
+    },
+    {
+      "routes": [
+        0,
+        2,
+        0
+      ],
+      "best": 43.333333333333336,
+      "worst": 43.333333333333336
+    },
+    {
+      "routes": [
+        0,
+        2,
+        1
+      ],
+      "best": 55.666666666666664,
+      "worst": 56
+    },
+    {
+      "routes": [
+        0,
+        2,
+        2
+      ],
+      "best": 56.333333333333336,
+      "worst": 56.666666666666664
+    },
+    {
+      "routes": [
+        1,
+        0,
+        0
+      ],
+      "best": 44,
+      "worst": 44
+    },
+    {
+      "routes": [
+        1,
+        0,
+        1
+      ],
+      "best": 63,
+      "worst": 69.33333333333333
+    },
+    {
+      "routes": [
+        1,
+        0,
+        2
+      ],
+      "best": 50.666666666666664,
+      "worst": 56
+    },
+    {
+      "routes": [
+        1,
+        1,
+        0
+      ],
+      "best": 63.333333333333336,
+      "worst": 63.666666666666664
+    },
+    {
+      "routes": [
+        1,
+        1,
+        1
+      ],
+      "best": 95.33333333333333,
+      "worst": 102.33333333333333
+    },
+    {
+      "routes": [
+        1,
+        1,
+        2
+      ],
+      "best": 70.66666666666667,
+      "worst": 76.33333333333333
+    },
+    {
+      "routes": [
+        1,
+        2,
+        0
+      ],
+      "best": 50.666666666666664,
+      "worst": 51
+    },
+    {
+      "routes": [
+        1,
+        2,
+        1
+      ],
+      "best": 70,
+      "worst": 82.33333333333333
+    },
+    {
+      "routes": [
+        1,
+        2,
+        2
+      ],
+      "best": 63.666666666666664,
+      "worst": 76
+    },
+    {
+      "routes": [
+        2,
+        0,
+        0
+      ],
+      "best": 43.666666666666664,
+      "worst": 43.666666666666664
+    },
+    {
+      "routes": [
+        2,
+        0,
+        1
+      ],
+      "best": 56,
+      "worst": 56.333333333333336
+    },
+    {
+      "routes": [
+        2,
+        0,
+        2
+      ],
+      "best": 56.333333333333336,
+      "worst": 57
+    },
+    {
+      "routes": [
+        2,
+        1,
+        0
+      ],
+      "best": 51.333333333333336,
+      "worst": 56.333333333333336
+    },
+    {
+      "routes": [
+        2,
+        1,
+        1
+      ],
+      "best": 70.66666666666667,
+      "worst": 82.66666666666667
+    },
+    {
+      "routes": [
+        2,
+        1,
+        2
+      ],
+      "best": 69,
+      "worst": 76
+    },
+    {
+      "routes": [
+        2,
+        2,
+        0
+      ],
+      "best": 56.666666666666664,
+      "worst": 57
+    },
+    {
+      "routes": [
+        2,
+        2,
+        1
+      ],
+      "best": 69.33333333333333,
+      "worst": 76
+    },
+    {
+      "routes": [
+        2,
+        2,
+        2
+      ],
+      "best": 76.33333333333333,
+      "worst": 77.66666666666667
+    }
+  ],
+  "full_M1_optimum": false,
+  "known_deterministic_only": true
+}

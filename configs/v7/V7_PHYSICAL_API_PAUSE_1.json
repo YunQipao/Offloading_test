@@ -1,0 +1,13 @@
+{
+  "run_id": "V7_PHYSICAL_API_PAUSE_1",
+  "operation": "physical_audit",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 90,
+  "wall_limit_seconds": 120,
+  "memory_mib": 1024,
+  "launch_authorized": true,
+  "inputs_sha256": {
+    "configs/v7/physical_audit.json": "049f34e84a70ebb1549d8d057853f2579c6b4728f147341c6c0e4774bfc6f74e"
+  }
+}

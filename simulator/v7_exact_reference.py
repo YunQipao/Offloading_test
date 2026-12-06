@@ -94,13 +94,14 @@ def run_one(spec_path,out_path,index):
     cfg=build_config();config_hash=digest(cfg)
     (out/'physical_config.json').write_text(json.dumps(cfg,indent=2)+'\n')
     from simulator.v6_env import V6Stepper
-    env=V6Stepper(cfg,None);policy=FixedJointPolicy(index);env.start_episode();reward=Fraction()
-    while not(env.terminated or env.truncated):reward+=env.advance(policy)['reward']
+    env=V6Stepper(cfg,None);policy=FixedJointPolicy(index);env.start_episode();reward=Fraction();no_action_advances=0
+    while not(env.terminated or env.truncated):
+        step=env.advance(policy);reward+=step['reward'];no_action_advances+=int(step['controller_invocations']==0)
     result=env.episode_result()
     (out/'full_result.json').write_text(json.dumps(result,indent=2)+'\n')
     complete=result['status']=='COMPLETE'
-    if complete and -reward*3!=env.holding:raise AssertionError('reward identity')
-    record=dict(schema='v7-exact-anchor-branch-v1',run_id=run_id,index=index,routes=list(routes),upload_priority=list(priority),policy_count=POLICY_COUNT,information_scope='fully known deterministic fixture only',optimality_scope='one feasible member of restricted static policy class',physical_config_sha256=config_hash,spec_sha256=digest(spec),status=result['status'],mean_flow_ms=result['mean_flow_ms'],holding_job_ms=result['holding_job_ms'],complete=complete,charged_ordinary=1,charged_counterfactual_branches=1,training_steps=0,environment_steps=env.environment_steps,lower_bound=optimistic_lower_bound(cfg))
+    if -reward*3!=env.holding:raise AssertionError('reward identity')
+    record=dict(schema='v7-exact-anchor-branch-v1',run_id=run_id,index=index,routes=list(routes),upload_priority=list(priority),policy_count=POLICY_COUNT,information_scope='fully known deterministic fixture only',optimality_scope='one feasible member of restricted static policy class',physical_config_sha256=config_hash,spec_sha256=digest(spec),status=result['status'],mean_flow_ms=result['mean_flow_ms'],holding_job_ms=result['holding_job_ms'],complete=complete,charged_ordinary=1,charged_counterfactual_branches=1,training_steps=0,environment_steps=env.environment_steps,location_actions=env.location_heads,upload_proposals=sum(d['proposed_action']['uplink_job_id'] is not None for d in result['decisions']),no_action_advances=no_action_advances,reward_integral_rational=str(reward),source_file_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),lower_bound=optimistic_lower_bound(cfg))
     (out/'branch_result.json').write_text(json.dumps(record,indent=2)+'\n')
     return record
 
@@ -112,6 +113,14 @@ def summarize(paths):
     if len(set(indices))!=len(rows):raise ValueError('duplicate branch IDs')
     if any(r['schema']!='v7-exact-anchor-branch-v1' for r in rows):raise ValueError('record schema')
     if len({r['physical_config_sha256'] for r in rows})!=1 or len({r['spec_sha256'] for r in rows})!=1:raise ValueError('incomparable worlds/specs')
+    for r in rows:
+        routes,priority=policy_spec(r['index'])
+        if r['routes']!=list(routes) or r['upload_priority']!=list(priority):raise ValueError('policy identity')
+        if r['complete']!=(r['status']=='COMPLETE'):raise ValueError('completion identity')
+        if -Fraction(r['reward_integral_rational'])*3!=r['holding_job_ms']:raise ValueError('reward identity')
+        if r['complete'] and abs(r['mean_flow_ms']-r['holding_job_ms']/3)>1e-10:raise ValueError('flow identity')
+        if not r['complete'] and r['mean_flow_ms'] is not None:raise ValueError('censored full mean')
+    if len({r['source_file_sha256'] for r in rows})!=1:raise ValueError('source identity')
     complete=[r for r in rows if r['complete']]
     all_done=set(indices)==set(range(POLICY_COUNT)) and len(complete)==POLICY_COUNT
     best=min(complete,key=lambda r:r['holding_job_ms']) if complete else None

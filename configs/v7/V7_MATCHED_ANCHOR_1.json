@@ -1,0 +1,13 @@
+{
+  "run_id": "V7_MATCHED_ANCHOR_1",
+  "operation": "matched_anchor",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 30,
+  "wall_limit_seconds": 60,
+  "memory_mib": 1024,
+  "launch_authorized": true,
+  "inputs_sha256": {
+    "configs/v7/matched_anchor.json": "2a854d9505a426eec0818940857b4b438276870d3c8000e118e240ad254cfe6c"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "operations": 50,
+  "wall_ns": 1023087024,
+  "process_cpu_ns": 1014840637,
+  "rusage_user_seconds": 1.017652,
+  "rusage_system_seconds": 0.00043600000000004746,
+  "rusage_cpu_seconds": 1.018088,
+  "mean_wall_ns_per_task": 20461740.48,
+  "mean_process_cpu_ns_per_task": 20296812.74,
+  "mean_rusage_cpu_ns_per_task": 20361760.000000004,
+  "last_output_sha256": "c8631d140dd501f6b65e7f4c6a9fa0c37ad8895310b36d2c63198c080d07065b",
+  "scope": "50 contiguous full decode-transform-forward-softmax-serialize calls; no per-call clocks/hash/logging; timer+loop overhead retained",
+  "precision_limit": "batch mean is not independent sample distribution; short segmented CPU zeros are not zero work; rusage brackets differ slightly from CPU clock"
+}
