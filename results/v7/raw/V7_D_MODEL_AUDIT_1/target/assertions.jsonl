@@ -1,0 +1,8 @@
+{"association_heads": 33, "check": "public_causal_associations_and_masks", "prefix_rows": 7, "selected_macros": 3, "status": "PASS"}
+{"check": "joint_log_probability_and_identity_ratio", "status": "PASS"}
+{"check": "forced_heads_no_policy_gradient", "status": "PASS"}
+{"check": "actual_BC_backward_update", "status": "PASS", "updates": 10}
+{"actor_updates": 4, "check": "actual_PPO_backward_update", "critic_updates": 4, "status": "PASS", "synthetic_audit_advantages": [-1, 1]}
+{"check": "critic_only_update_preserves_actor", "status": "PASS"}
+{"artifact_sha256": "efa3a84d9e841680e594ce4f382de6762ae2fa733e9febb79597537f32d70686", "check": "actor_only_roundtrip_exact_logits_and_actions", "status": "PASS"}
+{"check": "wrong_config_source_artifact_rejected", "status": "PASS"}

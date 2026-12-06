@@ -1,0 +1,12 @@
+{
+  "at_utc": "2026-12-06T12:13:38.388014+00:00",
+  "pid": 279426,
+  "run_ids": [
+    "V7_A_FIRST_AVG",
+    "V7_A_FIRST_BOTH",
+    "V7_A_FIRST_PLACE",
+    "V7_A_FIRST_UPLOAD"
+  ],
+  "scope": "4frozenarms onepublicvalworld; stopanyfailure/noautoretry",
+  "source_sha256": "c99009eb49b48618d3739d70de42da76e569c9732d64f5407cef96fd336931c7"
+}

@@ -42,3 +42,8 @@ Source journals failed episodes and avoids overwriting clean checkpoint; resume 
 4. The predeclared same-config12episode real forward/backward/checkpoint prefix is a later runtime-cost probe only after the above source/dataflow/runner checks. It counts a start and all advances/episodes/CPU, preserves six app×rho cells and critic/actor costs, and does not itself authorize240×three training or LEARNING-READY.
 
 These tests are recommendations to freeze and independently budget, not calls launched or automatically authorized here. No requirement for full learning implementation as a condition of design admission is introduced: this is a pre-review of an existing concrete draft and identifies specific source/integration gaps. One candidate/one substantive scientific revision limit remains; ordinary bug fixes are recorded transparently, not used to smuggle new mechanisms or tuning. Public-prior selector, strong teacher/BC-only and limited scratch comparisons remain necessary before claims of useful joint learning. No train/probe/confirmation/scale approval.
+
+Reviewed draft file identities (read-only SHA256):
+
+- `research/v7/method_sources/D/propose_D_model.py`: `4d712521d9d0623c48d360891df50e54f86fb14bb988a80d614cf4ce17d91b1f`.
+- `research/v7/method_sources/D/propose_D_training.py`: `3f803e7e2b0960ddce4ae6b057eacb5b0f5d63ae3853ed6965cbe910acbe76b3`.

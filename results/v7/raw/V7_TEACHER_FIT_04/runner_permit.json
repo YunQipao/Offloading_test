@@ -1,0 +1,13 @@
+{
+  "cpu_seconds_available": 120,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "learning_ready": false,
+  "operation": "teacher_data",
+  "resource_receipt": "results/v7/raw/V7_TEACHER_FIT_04/registration.json",
+  "run_id": "V7_TEACHER_FIT_04",
+  "source_review_A": "research/v7/shared_data_value_review.md",
+  "source_review_B": "research/v7/learning_integration_reliability.md",
+  "source_sha256": "1cabeaa8c21b98d0aca7990ff79919755105edfc2b4bffdac12a1d590f3a98e3",
+  "steps_available": 2000,
+  "target_spec_sha256": "16ac2fcb709b7ab764f517dfe517bf77ce33cc481f278aa92ed61417787e4221"
+}

@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "promoted": "scripts/v7_learning_runner.py",
+      "source": "work/v7_learning_proposals/v7_learning_runner.py",
+      "sha256": "c73283742cb68fcff6f2c328015ca9ba955ab5144d78e8f74f524efa384a3f69"
+    },
+    {
+      "promoted": "scripts/v7_route_d_entry.py",
+      "source": "work/v7_learning_proposals/v7_route_d_entry.py",
+      "sha256": "6cca9e44ff918d51f646a82f58fc29bc042d21a5bdbaf847681f1dc1c2b2e773"
+    },
+    {
+      "promoted": "scripts/v7_d_model_check.py",
+      "source": "work/v7_learning_proposals/v7_d_model_check.py",
+      "sha256": "b2f3a00577ca1aa8f1f5f3cd46e2c81d99039e116da2dd875223ca86d776c535"
+    }
+  ],
+  "partial_process_cpu_seconds": 0.012722999999999998,
+  "scope": "sourcecopy+AST afterstdlibimports; no model/simulator import, fixtures, physical calls or training; startup/write/tool/provider unmeasured"
+}

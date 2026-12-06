@@ -1,0 +1,15 @@
+{
+  "capacity_note": "timestamp envelope source-before-spawn to final import traceback plus2s, realtime-clock/singlethread assumption; NOT measured CPU",
+  "capacity_reserved_seconds": 3,
+  "id": "V7_TEACHER19_PREIMPORT_ADMIN_FAILURE_1",
+  "log_sha256": "d732cd24ccac39638b4306ce908223049aea1197deb73ab7bf988684623c437e",
+  "measured_cpu_seconds": null,
+  "ordinary_evaluations": 0,
+  "pid": 279087,
+  "registry_ordinary_unchanged": 305,
+  "source_mtime_ns": 1796558639633617000,
+  "source_sha256": "92324bab2cb4c85a7e995644353aa476af6f2b93fa3c54da94639373aadf8a68",
+  "status": "FAILED_BEFORE_TARGET",
+  "traceback_mtime_ns": 1796558639716663000,
+  "training_starts": 0
+}

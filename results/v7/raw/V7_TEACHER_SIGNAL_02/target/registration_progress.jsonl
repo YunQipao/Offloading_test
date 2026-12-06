@@ -1,0 +1,292 @@
+{"counterfactual_branches": 0, "event": "REGISTER", "id": "V7_TEACHER_SIGNAL_02/parent", "kind": "ordinary", "ordinary_units": 1}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 1, "prior_learning_related_steps": 0}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 1, "location_actions": 0, "no_action_advances": 0, "upload_heads": 1, "upload_proposals": 0}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 2, "prior_learning_related_steps": 1}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 2, "location_actions": 3, "no_action_advances": 0, "upload_heads": 2, "upload_proposals": 0}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 3, "prior_learning_related_steps": 2}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 3, "location_actions": 5, "no_action_advances": 0, "upload_heads": 3, "upload_proposals": 1}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 4, "prior_learning_related_steps": 3}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 4, "location_actions": 6, "no_action_advances": 0, "upload_heads": 4, "upload_proposals": 2}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 5, "prior_learning_related_steps": 4}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 5, "location_actions": 7, "no_action_advances": 0, "upload_heads": 5, "upload_proposals": 3}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 6, "prior_learning_related_steps": 5}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 6, "location_actions": 7, "no_action_advances": 0, "upload_heads": 6, "upload_proposals": 4}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 7, "prior_learning_related_steps": 6}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 7, "location_actions": 7, "no_action_advances": 0, "upload_heads": 7, "upload_proposals": 5}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 8, "prior_learning_related_steps": 7}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 8, "location_actions": 7, "no_action_advances": 0, "upload_heads": 8, "upload_proposals": 6}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 9, "prior_learning_related_steps": 8}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 9, "location_actions": 9, "no_action_advances": 0, "upload_heads": 9, "upload_proposals": 7}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 10, "prior_learning_related_steps": 9}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 10, "location_actions": 9, "no_action_advances": 0, "upload_heads": 10, "upload_proposals": 8}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 11, "prior_learning_related_steps": 10}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 11, "location_actions": 12, "no_action_advances": 0, "upload_heads": 11, "upload_proposals": 9}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 12, "prior_learning_related_steps": 11}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 12, "location_actions": 12, "no_action_advances": 0, "upload_heads": 12, "upload_proposals": 10}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 13, "prior_learning_related_steps": 12}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 13, "location_actions": 14, "no_action_advances": 0, "upload_heads": 13, "upload_proposals": 11}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 14, "prior_learning_related_steps": 13}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 14, "location_actions": 16, "no_action_advances": 0, "upload_heads": 14, "upload_proposals": 12}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 15, "prior_learning_related_steps": 14}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 15, "location_actions": 22, "no_action_advances": 0, "upload_heads": 15, "upload_proposals": 13}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 16, "prior_learning_related_steps": 15}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 16, "location_actions": 23, "no_action_advances": 0, "upload_heads": 16, "upload_proposals": 14}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 17, "prior_learning_related_steps": 16}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 17, "location_actions": 25, "no_action_advances": 0, "upload_heads": 17, "upload_proposals": 15}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 18, "prior_learning_related_steps": 17}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 18, "location_actions": 25, "no_action_advances": 0, "upload_heads": 18, "upload_proposals": 16}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 19, "prior_learning_related_steps": 18}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 19, "location_actions": 27, "no_action_advances": 0, "upload_heads": 19, "upload_proposals": 17}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 20, "prior_learning_related_steps": 19}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 20, "location_actions": 27, "no_action_advances": 0, "upload_heads": 20, "upload_proposals": 18}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 21, "prior_learning_related_steps": 20}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 21, "location_actions": 27, "no_action_advances": 0, "upload_heads": 21, "upload_proposals": 19}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 22, "prior_learning_related_steps": 21}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 22, "location_actions": 28, "no_action_advances": 0, "upload_heads": 22, "upload_proposals": 20}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 23, "prior_learning_related_steps": 22}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 23, "location_actions": 28, "no_action_advances": 0, "upload_heads": 23, "upload_proposals": 20}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 24, "prior_learning_related_steps": 23}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 24, "location_actions": 31, "no_action_advances": 0, "upload_heads": 24, "upload_proposals": 20}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 25, "prior_learning_related_steps": 24}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 25, "location_actions": 32, "no_action_advances": 0, "upload_heads": 25, "upload_proposals": 21}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 26, "prior_learning_related_steps": 25}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 26, "location_actions": 34, "no_action_advances": 0, "upload_heads": 26, "upload_proposals": 22}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 27, "prior_learning_related_steps": 26}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 27, "location_actions": 36, "no_action_advances": 0, "upload_heads": 27, "upload_proposals": 23}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 28, "prior_learning_related_steps": 27}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 28, "location_actions": 39, "no_action_advances": 0, "upload_heads": 28, "upload_proposals": 24}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 29, "prior_learning_related_steps": 28}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 29, "location_actions": 42, "no_action_advances": 0, "upload_heads": 29, "upload_proposals": 25}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 30, "prior_learning_related_steps": 29}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 30, "location_actions": 43, "no_action_advances": 0, "upload_heads": 30, "upload_proposals": 26}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 31, "prior_learning_related_steps": 30}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 31, "location_actions": 45, "no_action_advances": 0, "upload_heads": 31, "upload_proposals": 27}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 32, "prior_learning_related_steps": 31}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 32, "location_actions": 46, "no_action_advances": 0, "upload_heads": 32, "upload_proposals": 28}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 33, "prior_learning_related_steps": 32}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 33, "location_actions": 47, "no_action_advances": 0, "upload_heads": 33, "upload_proposals": 29}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 34, "prior_learning_related_steps": 33}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 34, "location_actions": 47, "no_action_advances": 0, "upload_heads": 34, "upload_proposals": 30}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 35, "prior_learning_related_steps": 34}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 35, "location_actions": 47, "no_action_advances": 0, "upload_heads": 35, "upload_proposals": 31}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 36, "prior_learning_related_steps": 35}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 36, "location_actions": 48, "no_action_advances": 0, "upload_heads": 36, "upload_proposals": 32}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 37, "prior_learning_related_steps": 36}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 37, "location_actions": 50, "no_action_advances": 0, "upload_heads": 37, "upload_proposals": 33}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 38, "prior_learning_related_steps": 37}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 38, "location_actions": 52, "no_action_advances": 0, "upload_heads": 38, "upload_proposals": 34}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 39, "prior_learning_related_steps": 38}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 39, "location_actions": 53, "no_action_advances": 0, "upload_heads": 39, "upload_proposals": 35}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 40, "prior_learning_related_steps": 39}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 40, "location_actions": 55, "no_action_advances": 0, "upload_heads": 40, "upload_proposals": 36}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 41, "prior_learning_related_steps": 40}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 41, "location_actions": 57, "no_action_advances": 0, "upload_heads": 41, "upload_proposals": 37}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 42, "prior_learning_related_steps": 41}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 42, "location_actions": 62, "no_action_advances": 0, "upload_heads": 42, "upload_proposals": 38}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 43, "prior_learning_related_steps": 42}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 43, "location_actions": 64, "no_action_advances": 0, "upload_heads": 43, "upload_proposals": 39}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 44, "prior_learning_related_steps": 43}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 44, "location_actions": 65, "no_action_advances": 0, "upload_heads": 44, "upload_proposals": 40}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 45, "prior_learning_related_steps": 44}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 45, "location_actions": 65, "no_action_advances": 0, "upload_heads": 45, "upload_proposals": 41}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 46, "prior_learning_related_steps": 45}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 46, "location_actions": 67, "no_action_advances": 0, "upload_heads": 46, "upload_proposals": 42}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 47, "prior_learning_related_steps": 46}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 47, "location_actions": 67, "no_action_advances": 0, "upload_heads": 47, "upload_proposals": 43}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 48, "prior_learning_related_steps": 47}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 48, "location_actions": 67, "no_action_advances": 0, "upload_heads": 48, "upload_proposals": 43}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 49, "prior_learning_related_steps": 48}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 49, "location_actions": 68, "no_action_advances": 0, "upload_heads": 49, "upload_proposals": 43}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 50, "prior_learning_related_steps": 49}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 50, "location_actions": 69, "no_action_advances": 0, "upload_heads": 50, "upload_proposals": 43}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 51, "prior_learning_related_steps": 50}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 51, "location_actions": 71, "no_action_advances": 0, "upload_heads": 51, "upload_proposals": 43}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 52, "prior_learning_related_steps": 51}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 52, "location_actions": 72, "no_action_advances": 0, "upload_heads": 52, "upload_proposals": 44}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 53, "prior_learning_related_steps": 52}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 53, "location_actions": 75, "no_action_advances": 0, "upload_heads": 53, "upload_proposals": 45}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 54, "prior_learning_related_steps": 53}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 54, "location_actions": 78, "no_action_advances": 0, "upload_heads": 54, "upload_proposals": 46}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 55, "prior_learning_related_steps": 54}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 55, "location_actions": 80, "no_action_advances": 0, "upload_heads": 55, "upload_proposals": 47}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 56, "prior_learning_related_steps": 55}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 56, "location_actions": 83, "no_action_advances": 0, "upload_heads": 56, "upload_proposals": 48}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 57, "prior_learning_related_steps": 56}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 57, "location_actions": 85, "no_action_advances": 0, "upload_heads": 57, "upload_proposals": 49}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 58, "prior_learning_related_steps": 57}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 58, "location_actions": 85, "no_action_advances": 0, "upload_heads": 58, "upload_proposals": 50}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 59, "prior_learning_related_steps": 58}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 59, "location_actions": 87, "no_action_advances": 0, "upload_heads": 59, "upload_proposals": 51}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 60, "prior_learning_related_steps": 59}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 60, "location_actions": 87, "no_action_advances": 0, "upload_heads": 60, "upload_proposals": 52}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 61, "prior_learning_related_steps": 60}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 61, "location_actions": 87, "no_action_advances": 0, "upload_heads": 61, "upload_proposals": 53}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 62, "prior_learning_related_steps": 61}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 62, "location_actions": 87, "no_action_advances": 0, "upload_heads": 62, "upload_proposals": 53}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 63, "prior_learning_related_steps": 62}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 63, "location_actions": 88, "no_action_advances": 0, "upload_heads": 63, "upload_proposals": 53}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 64, "prior_learning_related_steps": 63}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 64, "location_actions": 90, "no_action_advances": 0, "upload_heads": 64, "upload_proposals": 54}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 65, "prior_learning_related_steps": 64}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 65, "location_actions": 91, "no_action_advances": 0, "upload_heads": 65, "upload_proposals": 55}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 66, "prior_learning_related_steps": 65}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 66, "location_actions": 92, "no_action_advances": 0, "upload_heads": 66, "upload_proposals": 56}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 67, "prior_learning_related_steps": 66}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 67, "location_actions": 96, "no_action_advances": 0, "upload_heads": 67, "upload_proposals": 56}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 68, "prior_learning_related_steps": 67}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 68, "location_actions": 99, "no_action_advances": 0, "upload_heads": 68, "upload_proposals": 57}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 69, "prior_learning_related_steps": 68}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 69, "location_actions": 102, "no_action_advances": 0, "upload_heads": 69, "upload_proposals": 58}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 70, "prior_learning_related_steps": 69}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 70, "location_actions": 104, "no_action_advances": 0, "upload_heads": 70, "upload_proposals": 59}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 71, "prior_learning_related_steps": 70}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 71, "location_actions": 105, "no_action_advances": 0, "upload_heads": 71, "upload_proposals": 60}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 72, "prior_learning_related_steps": 71}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 72, "location_actions": 106, "no_action_advances": 0, "upload_heads": 72, "upload_proposals": 61}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 73, "prior_learning_related_steps": 72}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 73, "location_actions": 107, "no_action_advances": 0, "upload_heads": 73, "upload_proposals": 62}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 74, "prior_learning_related_steps": 73}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 74, "location_actions": 107, "no_action_advances": 0, "upload_heads": 74, "upload_proposals": 63}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 75, "prior_learning_related_steps": 74}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 75, "location_actions": 107, "no_action_advances": 0, "upload_heads": 75, "upload_proposals": 63}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 76, "prior_learning_related_steps": 75}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 76, "location_actions": 107, "no_action_advances": 0, "upload_heads": 76, "upload_proposals": 63}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 77, "prior_learning_related_steps": 76}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 77, "location_actions": 110, "no_action_advances": 0, "upload_heads": 77, "upload_proposals": 63}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 78, "prior_learning_related_steps": 77}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 78, "location_actions": 110, "no_action_advances": 0, "upload_heads": 78, "upload_proposals": 64}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 79, "prior_learning_related_steps": 78}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 79, "location_actions": 112, "no_action_advances": 0, "upload_heads": 79, "upload_proposals": 65}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 80, "prior_learning_related_steps": 79}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 80, "location_actions": 114, "no_action_advances": 0, "upload_heads": 80, "upload_proposals": 66}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 81, "prior_learning_related_steps": 80}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 81, "location_actions": 116, "no_action_advances": 0, "upload_heads": 81, "upload_proposals": 67}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 82, "prior_learning_related_steps": 81}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 82, "location_actions": 120, "no_action_advances": 0, "upload_heads": 82, "upload_proposals": 68}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 83, "prior_learning_related_steps": 82}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 83, "location_actions": 123, "no_action_advances": 0, "upload_heads": 83, "upload_proposals": 69}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 84, "prior_learning_related_steps": 83}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 84, "location_actions": 123, "no_action_advances": 0, "upload_heads": 84, "upload_proposals": 70}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 85, "prior_learning_related_steps": 84}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 85, "location_actions": 125, "no_action_advances": 0, "upload_heads": 85, "upload_proposals": 71}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 86, "prior_learning_related_steps": 85}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 86, "location_actions": 127, "no_action_advances": 0, "upload_heads": 86, "upload_proposals": 72}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 87, "prior_learning_related_steps": 86}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 87, "location_actions": 127, "no_action_advances": 0, "upload_heads": 87, "upload_proposals": 73}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 88, "prior_learning_related_steps": 87}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 88, "location_actions": 127, "no_action_advances": 0, "upload_heads": 88, "upload_proposals": 74}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 89, "prior_learning_related_steps": 88}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 89, "location_actions": 127, "no_action_advances": 0, "upload_heads": 89, "upload_proposals": 74}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 90, "prior_learning_related_steps": 89}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 90, "location_actions": 129, "no_action_advances": 0, "upload_heads": 90, "upload_proposals": 74}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 91, "prior_learning_related_steps": 90}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 91, "location_actions": 130, "no_action_advances": 0, "upload_heads": 91, "upload_proposals": 75}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 92, "prior_learning_related_steps": 91}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 92, "location_actions": 132, "no_action_advances": 0, "upload_heads": 92, "upload_proposals": 76}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 93, "prior_learning_related_steps": 92}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 93, "location_actions": 133, "no_action_advances": 0, "upload_heads": 93, "upload_proposals": 77}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 94, "prior_learning_related_steps": 93}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 94, "location_actions": 135, "no_action_advances": 0, "upload_heads": 94, "upload_proposals": 78}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 95, "prior_learning_related_steps": 94}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 95, "location_actions": 138, "no_action_advances": 0, "upload_heads": 95, "upload_proposals": 78}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 96, "prior_learning_related_steps": 95}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 96, "location_actions": 142, "no_action_advances": 0, "upload_heads": 96, "upload_proposals": 79}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 97, "prior_learning_related_steps": 96}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 97, "location_actions": 145, "no_action_advances": 0, "upload_heads": 97, "upload_proposals": 80}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 98, "prior_learning_related_steps": 97}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 98, "location_actions": 145, "no_action_advances": 0, "upload_heads": 98, "upload_proposals": 81}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 99, "prior_learning_related_steps": 98}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 99, "location_actions": 146, "no_action_advances": 0, "upload_heads": 99, "upload_proposals": 82}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 100, "prior_learning_related_steps": 99}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 100, "location_actions": 147, "no_action_advances": 0, "upload_heads": 100, "upload_proposals": 83}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 101, "prior_learning_related_steps": 100}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 101, "location_actions": 147, "no_action_advances": 0, "upload_heads": 101, "upload_proposals": 83}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 102, "prior_learning_related_steps": 101}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 102, "location_actions": 147, "no_action_advances": 0, "upload_heads": 102, "upload_proposals": 83}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 103, "prior_learning_related_steps": 102}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 103, "location_actions": 148, "no_action_advances": 0, "upload_heads": 103, "upload_proposals": 83}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 104, "prior_learning_related_steps": 103}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 104, "location_actions": 149, "no_action_advances": 0, "upload_heads": 104, "upload_proposals": 84}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 105, "prior_learning_related_steps": 104}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 105, "location_actions": 152, "no_action_advances": 0, "upload_heads": 105, "upload_proposals": 85}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 106, "prior_learning_related_steps": 105}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 106, "location_actions": 152, "no_action_advances": 0, "upload_heads": 106, "upload_proposals": 86}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 107, "prior_learning_related_steps": 106}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 107, "location_actions": 154, "no_action_advances": 0, "upload_heads": 107, "upload_proposals": 86}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 108, "prior_learning_related_steps": 107}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 108, "location_actions": 156, "no_action_advances": 0, "upload_heads": 108, "upload_proposals": 87}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 109, "prior_learning_related_steps": 108}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 109, "location_actions": 160, "no_action_advances": 0, "upload_heads": 109, "upload_proposals": 88}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 110, "prior_learning_related_steps": 109}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 110, "location_actions": 163, "no_action_advances": 0, "upload_heads": 110, "upload_proposals": 89}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 111, "prior_learning_related_steps": 110}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 111, "location_actions": 164, "no_action_advances": 0, "upload_heads": 111, "upload_proposals": 90}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 112, "prior_learning_related_steps": 111}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 112, "location_actions": 166, "no_action_advances": 0, "upload_heads": 112, "upload_proposals": 91}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 113, "prior_learning_related_steps": 112}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 113, "location_actions": 167, "no_action_advances": 0, "upload_heads": 113, "upload_proposals": 92}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 114, "prior_learning_related_steps": 113}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 114, "location_actions": 167, "no_action_advances": 0, "upload_heads": 114, "upload_proposals": 93}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 115, "prior_learning_related_steps": 114}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 115, "location_actions": 167, "no_action_advances": 0, "upload_heads": 115, "upload_proposals": 94}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 116, "prior_learning_related_steps": 115}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 116, "location_actions": 167, "no_action_advances": 0, "upload_heads": 116, "upload_proposals": 95}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 117, "prior_learning_related_steps": 116}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 117, "location_actions": 169, "no_action_advances": 0, "upload_heads": 117, "upload_proposals": 96}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 118, "prior_learning_related_steps": 117}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 118, "location_actions": 171, "no_action_advances": 0, "upload_heads": 118, "upload_proposals": 97}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 119, "prior_learning_related_steps": 118}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 119, "location_actions": 172, "no_action_advances": 0, "upload_heads": 119, "upload_proposals": 98}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 120, "prior_learning_related_steps": 119}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 120, "location_actions": 173, "no_action_advances": 0, "upload_heads": 120, "upload_proposals": 99}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 121, "prior_learning_related_steps": 120}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 121, "location_actions": 175, "no_action_advances": 0, "upload_heads": 121, "upload_proposals": 100}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 122, "prior_learning_related_steps": 121}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 122, "location_actions": 179, "no_action_advances": 0, "upload_heads": 122, "upload_proposals": 101}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 123, "prior_learning_related_steps": 122}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 123, "location_actions": 181, "no_action_advances": 0, "upload_heads": 123, "upload_proposals": 102}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 124, "prior_learning_related_steps": 123}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 124, "location_actions": 183, "no_action_advances": 0, "upload_heads": 124, "upload_proposals": 103}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 125, "prior_learning_related_steps": 124}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 125, "location_actions": 185, "no_action_advances": 0, "upload_heads": 125, "upload_proposals": 104}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 126, "prior_learning_related_steps": 125}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 126, "location_actions": 187, "no_action_advances": 0, "upload_heads": 126, "upload_proposals": 105}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 127, "prior_learning_related_steps": 126}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 127, "location_actions": 187, "no_action_advances": 0, "upload_heads": 127, "upload_proposals": 105}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 128, "prior_learning_related_steps": 127}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 128, "location_actions": 187, "no_action_advances": 0, "upload_heads": 128, "upload_proposals": 105}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 129, "prior_learning_related_steps": 128}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 129, "location_actions": 187, "no_action_advances": 0, "upload_heads": 129, "upload_proposals": 105}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 130, "prior_learning_related_steps": 129}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 130, "location_actions": 188, "no_action_advances": 0, "upload_heads": 130, "upload_proposals": 105}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 131, "prior_learning_related_steps": 130}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 131, "location_actions": 190, "no_action_advances": 0, "upload_heads": 131, "upload_proposals": 106}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 132, "prior_learning_related_steps": 131}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 132, "location_actions": 192, "no_action_advances": 0, "upload_heads": 132, "upload_proposals": 107}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 133, "prior_learning_related_steps": 132}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 133, "location_actions": 193, "no_action_advances": 0, "upload_heads": 133, "upload_proposals": 108}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 134, "prior_learning_related_steps": 133}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 134, "location_actions": 194, "no_action_advances": 0, "upload_heads": 134, "upload_proposals": 108}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 135, "prior_learning_related_steps": 134}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 135, "location_actions": 196, "no_action_advances": 0, "upload_heads": 135, "upload_proposals": 109}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 136, "prior_learning_related_steps": 135}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 136, "location_actions": 200, "no_action_advances": 0, "upload_heads": 136, "upload_proposals": 110}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 137, "prior_learning_related_steps": 136}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 137, "location_actions": 200, "no_action_advances": 0, "upload_heads": 137, "upload_proposals": 111}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 138, "prior_learning_related_steps": 137}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 138, "location_actions": 200, "no_action_advances": 0, "upload_heads": 138, "upload_proposals": 112}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 139, "prior_learning_related_steps": 138}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 139, "location_actions": 200, "no_action_advances": 0, "upload_heads": 139, "upload_proposals": 113}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 140, "prior_learning_related_steps": 139}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 140, "location_actions": 200, "no_action_advances": 0, "upload_heads": 140, "upload_proposals": 114}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 141, "prior_learning_related_steps": 140}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 141, "location_actions": 200, "no_action_advances": 0, "upload_heads": 141, "upload_proposals": 115}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 142, "prior_learning_related_steps": 141}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 142, "location_actions": 200, "no_action_advances": 0, "upload_heads": 142, "upload_proposals": 116}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 143, "prior_learning_related_steps": 142}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 143, "location_actions": 200, "no_action_advances": 0, "upload_heads": 143, "upload_proposals": 116}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 144, "prior_learning_related_steps": 143}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 144, "location_actions": 200, "no_action_advances": 0, "upload_heads": 144, "upload_proposals": 116}
+{"clones_created": 0, "evaluator_clone_boundary": true, "event": "ADVANCE_REGISTER", "ordinal": 145, "prior_learning_related_steps": 144}
+{"event": "ADVANCE_COMPLETE", "learning_related_steps": 145, "location_actions": 200, "no_action_advances": 0, "upload_heads": 145, "upload_proposals": 116}
+{"event": "FINAL", "incomplete_advance_accounting": false, "learning_related_steps": 145, "status": "COMPLETE"}

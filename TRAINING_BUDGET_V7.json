@@ -2,6 +2,7 @@
   "accounting": {
     "counterfactual": "Each cloned state/action continuation independently counted, in addition to its data-collection parent episode; solver scenario/branch counts explicitly tracked, no hidden physical replay.",
     "cpu": "wait4 target and descendants once plus measured administration; reservations distinct from measured; unobserved tool/provider work unmetered, never claimed zero.",
+    "learning_related": "Conservatively aggregate all newly metered data/eval/train attempted advances against3m, with distinct subtype counters. Pure fixed-public feature reconstruction causes0physical transitions and its CPU belongs to charged training process; modelaudit1ordinary+1start+sameC1config,0physical/steps.",
     "ordinary": "Each physical evaluation, data-generation episode, system-load measurement or executable correctness fixture/seed/failure counts one; independent fixture branches separately counted. Read-only metadata/document review is administration, not physical evaluation.",
     "training": "Each launch/config/seed/failure counted; every public transition including no-action recorded; actual location/upload/no-action counts separate from internal ticks."
   },
@@ -140,44 +141,62 @@
       "measured_partial_cpu_seconds": 0.004054687,
       "receipt": "logs/v7/platform14_recovered_dispatcher_state.json",
       "scope": "own parent afterimports only, children separately charged, startup/finalwrite/tool/provider unmeasured"
+    },
+    {
+      "id": "V7_LEARNING_SOURCE_PROMOTION_AST_1",
+      "measured_partial_cpu_seconds": 0.012723,
+      "receipt": "research/v7/learning_runner_promotion.json",
+      "scope": "sourcecopy+AST afterstdlibimports only, no runtime/import/target; startup/finalwrite/tool/provider excluded"
+    },
+    {
+      "id": "V7_PLATFORM14_RETRY_DISPATCH_OWN_CPU_1",
+      "measured_partial_cpu_seconds": 0.020796994,
+      "receipt": "logs/v7/platform14_retry_dispatcher_state.json",
+      "scope": "own parent partial only, excludes imports/finalwrite/provider and already-accounted children"
+    },
+    {
+      "capacity_note": "timestamp envelope source-before-spawn to final import traceback plus2s, realtime-clock/singlethread assumption; NOT measured CPU",
+      "capacity_reserved_seconds": 3,
+      "id": "V7_TEACHER19_PREIMPORT_ADMIN_FAILURE_1",
+      "log_sha256": "d732cd24ccac39638b4306ce908223049aea1197deb73ab7bf988684623c437e",
+      "measured_cpu_seconds": null,
+      "ordinary_evaluations": 0,
+      "pid": 279087,
+      "registry_ordinary_unchanged": 305,
+      "source_mtime_ns": 1796558639633617000,
+      "source_sha256": "92324bab2cb4c85a7e995644353aa476af6f2b93fa3c54da94639373aadf8a68",
+      "status": "FAILED_BEFORE_TARGET",
+      "traceback_mtime_ns": 1796558639716663000,
+      "training_starts": 0
     }
   ],
   "authorization": "Explicit V7 user directive",
   "confirmation_reserve": {
     "cpu_seconds": 43200,
-    "ordinary_evaluations": 150,
+    "ordinary_evaluations": 180,
     "training_environment_steps": 750000
   },
   "deadline_utc": "2026-12-09T07:02:01+00:00",
   "execution": {
     "approved_code_hashes": [
-      "3d47b4c9edd7aff4a0516acf71c501d675eac368ae23d1f8a222c89f78fc1d8a"
+      "1cabeaa8c21b98d0aca7990ff79919755105edfc2b4bffdac12a1d590f3a98e3"
     ],
     "approved_config_hashes": [
-      "8ff7485eb2f7ced85d6ea28293c711d607223841db10c0d112450ce5808082b4",
-      "8c4928aa1bd1e75f182b3744bffa2143bea9a0c03c9d114b355751caed1c44b9",
-      "3b95d572161200d980ee76fb74500c879612428a8c7180052f8f0b76050ee852",
-      "0b6b2196933878d5597029902e7e4fe2a944cec4a98755606064d588f1bbc66e",
-      "1b16d965b4166aeac637b25222c4b280d7a66f389da8c83f70fa48ba8a2ce825",
-      "158f0cee70aef1f2472a9d4342cd7074cb27f38417731b8f88942588918dd15b",
-      "0112d2696cdf07a48110cdbd5aeef4eb0ee1aea423a8a5a16dc38c82bbca39a4",
-      "1e6fa09247ef4625c38acdb3b982cbae473b8851e64c299846d1b0ae9835f888",
-      "6864d189fb2c5d06ecdd1ad9aed81c9708062a6305387a7e55563e3b79a448a2",
-      "d1007361269a6309a334a4eddec9deb3c3988dec78dfa36525daed815693ddeb",
-      "58148d414af029a9ff9f78dc9e01d45edf19eba4fb07c744280bf59023dd09ea",
-      "b003567fb6aa4d639574c8dbe151d18727531b680e8c9ab93c66a513ad764294",
-      "c283aed078e35db3a804684177fd5bc2d47a271d1ec49093f9fc1ed6c0cb1146",
-      "772b0e676a60ddae0574db9159c2f5d015db3e8fb15fa376c53c8c2148691a5f"
+      "4dece8c01fd4144119b4d47209afd2ba493a8fc9804dc47b8568e400cc8ce5cb",
+      "afbdbecd2a76388ac18822cc66f971fea546ab22e40616297de1f14a72e4b8db",
+      "ccd203257dc708b51f4fadfc6df18aaaa443f77a56e46fe5aeb187bed5664534",
+      "2681d886be9f314993a521966d9b4b63de2ceddc56e2b901682ff79055889cb3"
     ],
     "confirmation_open": false,
     "hold": true,
+    "learning_ready": false,
     "publication_allowed": false,
     "run_approvals": {}
   },
   "gates": {
-    "BENCHMARK-READY": "PENDING",
-    "LEARNING-READY": "PENDING",
-    "MODEL-READY": "SCOPED_E2_IDEAL_CAP_S20x10_L3x2; no Linux calibration, no L20 certificate"
+    "BENCHMARK-READY": "SCOPED_84_COMPLETE_PAIR_EVALS_VALID_BOUNDS_AND_TINY_M1_CERTIFICATE; no200task causaloptimum",
+    "LEARNING-READY": "PENDING_CANDIDATE_MODEL_AUDIT_AND_SHARED_DATA",
+    "MODEL-READY": "SCOPED_E2_APP20x10_EDGES3_RHO.2/.6/.9; referencehost CPU calibrated; synthetic network/ideal cap, not Linux service guarantee"
   },
   "inherited_commit": "08efe553e4ebdb2b8ddc9913c8eb6e438f1cfbf0",
   "legacy_hashes": {
@@ -202,11 +221,30 @@
   },
   "pending_administration": [],
   "pending_queue": [
-    "V7_RGB_GRAY_BATCH_1",
-    "V7_MOBILENET_CPU_SMOOTH_1",
-    "V7_MOBILENET_CPU_MIXED_1",
-    "V7_MOBILENET_CPU_NOISE_1",
-    "V7_MATCHED_ANCHOR_1"
+    "V7_TEACHER_FIT_02",
+    "V7_TEACHER_FIT_01",
+    "V7_TEACHER_FIT_03",
+    "V7_TEACHER_FIT_04",
+    "V7_TEACHER_FIT_05",
+    "V7_TEACHER_FIT_06",
+    "V7_TEACHER_FIT_07",
+    "V7_TEACHER_FIT_08",
+    "V7_TEACHER_FIT_09",
+    "V7_TEACHER_FIT_10",
+    "V7_TEACHER_FIT_11",
+    "V7_TEACHER_FIT_12",
+    "V7_TEACHER_SIGNAL_01",
+    "V7_TEACHER_SIGNAL_02",
+    "V7_TEACHER_SIGNAL_03",
+    "V7_TEACHER_SIGNAL_04",
+    "V7_TEACHER_SIGNAL_05",
+    "V7_TEACHER_SIGNAL_06",
+    "V7_TEACHER_SIGNAL_07",
+    "V7_TEACHER_SIGNAL_08",
+    "V7_A_FIRST_AVG",
+    "V7_A_FIRST_BOTH",
+    "V7_A_FIRST_PLACE",
+    "V7_A_FIRST_UPLOAD"
   ],
   "phase": "V7",
   "schema": "v7-budget-1",
@@ -216,6 +254,11 @@
     "administration_failure_reservations": [
       {
         "id": "V7_LOAD56_ADMIN_PRETARGET_FAILURE_1",
+        "measurement": "UNMEASURED_CAPACITY_NOT_ACTUAL",
+        "seconds": 3
+      },
+      {
+        "id": "V7_TEACHER19_PREIMPORT_ADMIN_FAILURE_1",
         "measurement": "UNMEASURED_CAPACITY_NOT_ACTUAL",
         "seconds": 3
       }
@@ -229,16 +272,28 @@
     ],
     "counterfactual_branches": 167,
     "counterfactual_reserved_branches": 0,
-    "cpu_reserved_seconds": 3053.0,
+    "cpu_reserved_seconds": 3306.0,
+    "data_generation_environment_steps": 2374,
     "evaluation_environment_steps": 30083,
     "evaluation_location_actions": 21513,
     "evaluation_no_action_advances": 43,
     "evaluation_upload_proposals": 14368,
     "gpu_seconds": 0,
-    "measured_administration_cpu_seconds": 58.897807955999994,
-    "measured_experiment_cpu_seconds": 1521.1570700000002,
-    "measured_runner_cpu_seconds": 12.713916028,
-    "ordinary_evaluations": 304,
+    "learning_completed_environment_steps": 2950,
+    "learning_completed_location_actions": 4800,
+    "learning_completed_no_action_advances": 0,
+    "learning_completed_upload_heads": 2950,
+    "learning_completed_upload_proposals": 1992,
+    "learning_evaluation_environment_steps": 576,
+    "learning_related_environment_steps": 2950,
+    "learning_steps_reserved": 0,
+    "logical_training_config_hashes": [
+      "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a"
+    ],
+    "measured_administration_cpu_seconds": 58.93132795,
+    "measured_experiment_cpu_seconds": 1657.8062550000002,
+    "measured_runner_cpu_seconds": 14.447825792,
+    "ordinary_evaluations": 329,
     "runner_tail_reservations": [
       {
         "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
@@ -1754,10 +1809,135 @@
         "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
         "run_id": "V7_PLATFORM_14_ACTUAL_CLOCK_RUN_1",
         "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_FIT_02",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_FIT_01",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_FIT_03",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_FIT_04",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_FIT_05",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_FIT_06",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_FIT_07",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_FIT_08",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_FIT_09",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_FIT_10",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_FIT_11",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_FIT_12",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_SIGNAL_01",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_SIGNAL_02",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_SIGNAL_03",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_SIGNAL_04",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_SIGNAL_05",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_SIGNAL_06",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_SIGNAL_07",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_TEACHER_SIGNAL_08",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_D_MODEL_AUDIT_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_A_FIRST_AVG",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_A_FIRST_BOTH",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_A_FIRST_PLACE",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_A_FIRST_UPLOAD",
+        "seconds": 10
       }
     ],
-    "training_configurations": 0,
+    "training_configurations": 1,
     "training_environment_steps": 0,
-    "training_starts": 0
+    "training_starts": 1
   }
 }

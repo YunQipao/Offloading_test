@@ -1,0 +1,32 @@
+[
+  {
+    "source": "work/v7_learning_proposals/v7_teacher_data.py",
+    "promoted": "scripts/v7_teacher_data.py",
+    "sha256": "37f12f6c36ee3760408a666e309f2b5679b315fa2791712fa7c66724f09358cc",
+    "execution": false
+  },
+  {
+    "source": "work/v7_learning_proposals/v7_candidate_entry.py",
+    "promoted": "scripts/v7_candidate_entry.py",
+    "sha256": "f26e1d65cd5b55fb37826452825408e4b857a5469bbbeec6827f417896554596",
+    "execution": false
+  },
+  {
+    "source": "research/v7/method_sources/A/proposal_A.py",
+    "promoted": "methods/v7_route_a.py",
+    "sha256": "dd93360ba320f192913b3009a39fc1edb99d74890b7c162cff364c1eb3a2c54f",
+    "execution": false
+  },
+  {
+    "source": "work/v7_learning_proposals/route_d_model.py",
+    "promoted": "methods/v7_route_d_model.py",
+    "sha256": "8be5456c5fc7ef74d636f9cfb73f3c560cd4b85b93eac0b8661ccd3ca7609ad6",
+    "execution": false
+  },
+  {
+    "source": "work/v7_learning_proposals/route_d_training.py",
+    "promoted": "methods/v7_route_d_training.py",
+    "sha256": "c832806a826ab3ab06b2952f52fcd2a75b32fc925d27502a553e99491c4c574b",
+    "execution": false
+  }
+]

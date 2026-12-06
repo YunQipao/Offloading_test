@@ -1,0 +1,32 @@
+{
+  "run_id": "V7_TEACHER_FIT_10",
+  "phase": "V7",
+  "operation": "teacher_data",
+  "target_module": "scripts.v7_teacher_data",
+  "target_spec": "configs/v7/learning_target_V7_TEACHER_FIT_10.json",
+  "launch_authorized": true,
+  "ordinary_units": 1,
+  "training_starts": 0,
+  "counterfactual_branches": 0,
+  "max_learning_related_steps": 2000,
+  "cpu_limit_seconds": 120,
+  "wall_limit_seconds": 180,
+  "memory_mib": 2048,
+  "logical_cpus": 1,
+  "inputs_sha256": {
+    "requirements-v6-lock.txt": "515c10bcbefc2dbeb5093fdf7e33736109e171cf66a620a14e4127d10fa60ce7",
+    "results/v7/raw/V7_MOBILENET_CPU_MIXED_1/target/batch.json": "422ceb5046f12d6398e84b2961012bdd70217cdc4ff2da2aaa87c0c08a58a0db",
+    "results/v7/raw/V7_MOBILENET_CPU_MIXED_1/target/result.json": "f9e485088420102580eba287262547d1bd1134e1b208f3c6d771ea70ba1db543",
+    "results/v7/raw/V7_MOBILENET_CPU_NOISE_1/target/batch.json": "dddf44e3906e3d79e58ffdd68a356c117f4760f9fca99ef7f58a6dc13676d3a3",
+    "results/v7/raw/V7_MOBILENET_CPU_NOISE_1/target/result.json": "09a2d87f1452589bbf38041d6125bb3a8218ddefca7f5a5e053a7c4329a4b813",
+    "results/v7/raw/V7_MOBILENET_CPU_SMOOTH_1/target/batch.json": "b418dafa9c7082333c467840af59351033b81ca7e890b9ffcc0a24d6b42bb8d8",
+    "results/v7/raw/V7_MOBILENET_CPU_SMOOTH_1/target/result.json": "eb3608811c7e68cfb17d1020f3414d1a70649d6a5275247b4f0dadd26def1eb3",
+    "results/v7/raw/V7_RGB_GRAY_BATCH_1/target/result.json": "614957e455251825ca1b4ad6f5f0d90182d61bbce5fc087be9d33b8ca3693463",
+    "research/v7/train_validation_seed_pools.json": "043a7080264ca6e42fe00a951a1dbfe47f4cb5eb53e05432006f09240249f963",
+    "research/v7/train_validation_gray_amendment.json": "0741a6517d2784c6dfb295b29de51030c95b9ee503e6aeafe5f5d901ad2c9901",
+    "research/v7/shared_teacher_enrollment.json": "d2722fef0ea093553b0769264ba46645c083075041fd6396ee8c1d1dd2d209bc",
+    "research/v7/shared_data_value_review.md": "5fe59c89e7c84bb24f414140756a5dc3ed242e98e29874bcd106ebce8ef263b0",
+    "research/v7/learning_integration_reliability.md": "3d5e7240852c191b35948b67faa93ad8a5f6365dc988cb76707c8813efcd0065",
+    "configs/v7/learning_target_V7_TEACHER_FIT_10.json": "8aa2051296ab5f7d19b58ab9f76c2f812657803d954f3eda01c50c1c7d434cba"
+  }
+}

@@ -1,0 +1,2 @@
+{"counterfactual_branches": 0, "event": "REGISTER", "kind": "composite_model_audit", "ordinary_units": 1, "physical_episodes": 0, "training_starts": 1}
+{"event": "FINAL", "learning_related_steps": 0, "status": "COMPLETE"}

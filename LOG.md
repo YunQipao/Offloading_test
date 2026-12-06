@@ -177,3 +177,5 @@ Four actual native Scientists independently sealed A/B/C/D proposals in4app-crea
 V7: 完成84次全负载基线，保留两条开发流的有限性；共享平台14项队列首项因日志Fraction类型错误失败自动停止，290普通/162CF，无训练。失败和CPU原始记录已同步；最小修复须重新精确封签，不重复已完成科学实验。
 
 V7平台修复后14项检查全部PASS，含5实际CF；原失败保留，累计304ordinary/167CF，无训练。新旧7组baseline在相同公开流动作完全一致；实际时钟基线接口全200任务完成。只关闭接口范围，学习特征、roundtrip、梯度与训练计数仍待审查。
+
+V7新增20完整教师父世界(12fit/8signal)、2374公共交互；模型8项实际审计通过(1ordinary/1start/C1cfg，syntheticupdates不可参评)。独立A/B限定LEARNING-READY允许C1同配置12集成本前缀，完整240未放行。A四臂同一publicval：AVG89.41/BOTH87.045/PLACE86.91/UPLOAD89.4ms，结构收益主要位置部分；callback wall均值约10.58/19.29/17.52/14.94ms，需ACTUAL重评不可扣减推算。ordinary329/CF167，正式物理训练尚0。teacher19管理import失败与3s未测容量单列保留，恢复19均完成。

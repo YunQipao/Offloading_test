@@ -1,0 +1,27 @@
+{
+  "no_retry": true,
+  "pid": 279087,
+  "queue": [
+    "V7_TEACHER_FIT_01",
+    "V7_TEACHER_FIT_03",
+    "V7_TEACHER_FIT_04",
+    "V7_TEACHER_FIT_05",
+    "V7_TEACHER_FIT_06",
+    "V7_TEACHER_FIT_07",
+    "V7_TEACHER_FIT_08",
+    "V7_TEACHER_FIT_09",
+    "V7_TEACHER_FIT_10",
+    "V7_TEACHER_FIT_11",
+    "V7_TEACHER_FIT_12",
+    "V7_TEACHER_SIGNAL_01",
+    "V7_TEACHER_SIGNAL_02",
+    "V7_TEACHER_SIGNAL_03",
+    "V7_TEACHER_SIGNAL_04",
+    "V7_TEACHER_SIGNAL_05",
+    "V7_TEACHER_SIGNAL_06",
+    "V7_TEACHER_SIGNAL_07",
+    "V7_TEACHER_SIGNAL_08"
+  ],
+  "source_sha256": "92324bab2cb4c85a7e995644353aa476af6f2b93fa3c54da94639373aadf8a68",
+  "started_at_utc": "2026-12-06T12:03:59.641924+00:00"
+}

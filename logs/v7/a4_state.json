@@ -1,0 +1,21 @@
+{
+  "completed": [
+    "V7_A_FIRST_AVG",
+    "V7_A_FIRST_BOTH",
+    "V7_A_FIRST_PLACE",
+    "V7_A_FIRST_UPLOAD"
+  ],
+  "current": null,
+  "measured_partial_own_cpu_seconds": 0.006801796000000013,
+  "pid": 279426,
+  "run_ids": [
+    "V7_A_FIRST_AVG",
+    "V7_A_FIRST_BOTH",
+    "V7_A_FIRST_PLACE",
+    "V7_A_FIRST_UPLOAD"
+  ],
+  "scope": "own parent afterimports only; children separately counted, startup/finalwrite/tool/provider unmeasured",
+  "started_at_utc": "2026-12-06T12:13:38.467733+00:00",
+  "status": "SUCCEEDED",
+  "wall_seconds": 31.873465090058744
+}
