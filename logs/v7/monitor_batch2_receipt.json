@@ -1,0 +1,10 @@
+{
+  "successful_metadata_reads": 6,
+  "partial_own_cpu_seconds": 0.009444822000000005,
+  "last_completed_episodes": 53,
+  "last_actor_updates": 2912,
+  "last_cumulative_model_training_advances": 89637,
+  "last_target_proc_cpu_sample_seconds": 5555.94,
+  "status": "RUNNING_NOT_SETTLED",
+  "measurement_scope": "remote stdlib parse/read intervals only; lastCPU /proc sample not added to settled training usage"
+}

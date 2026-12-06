@@ -1,0 +1,18 @@
+{
+  "id": "V7_TO100_RAW_ARCHIVE_20261206T201118758111Z",
+  "status": "SUCCEEDED",
+  "pid": 284637,
+  "source_run": "V7_D_C3_TO100_SEED1",
+  "archive": "logs/v7/transfers/V7_D_C3_TO100_SEED1.archive_20261206T201118758111Z.tar.gz",
+  "cpu_capacity_seconds": 300,
+  "ordinary_evaluations": 0,
+  "training_starts": 0,
+  "purpose": "private rawbackup only, no models/physics/imports",
+  "started_utc": "2026-12-06T20:11:18.758631+00:00",
+  "archive_bytes": 244013873,
+  "archive_sha256": "4cac191283374318e6d0bca20b6c475ec2da07b5e9d60934a700325e3b44a0a4",
+  "measured_self_cpu_seconds": 11.611833,
+  "wall_after_setup_seconds": 11.892487852834165,
+  "peak_rss_bytes": 23105536,
+  "measurement_scope": "selfrusage includesstartup/imports throughpre-receipt; finalreceiptwrite/exit/SSH/provider excluded; no children or trainingCPU recounted"
+}

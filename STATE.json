@@ -188,7 +188,7 @@
   "github_publication_authorization": {
     "repository": "YunQipao/Offloading_test",
     "visibility": "public",
-    "explicit_user_confirmation": "确认将项目推送到github",
+    "explicit_user_confirmation": "\u786e\u8ba4\u5c06\u9879\u76ee\u63a8\u9001\u5230github",
     "recorded_at_utc": "2026-12-03T14:10:18.190478+00:00"
   },
   "execution_hold": true,
@@ -307,7 +307,7 @@
   },
   "github_recovery_publication_authorization": {
     "at_utc": "2026-12-04T01:51:28.610045+00:00",
-    "user_confirmation": "授权推送到GitHub",
+    "user_confirmation": "\u6388\u6743\u63a8\u9001\u5230GitHub",
     "scope": "New recovered reports, code, configurations and raw results to public YunQipao/Offloading_test recovery branch",
     "branch": "research/recalibrated-exploration",
     "supersedes": "prior automatic approval rejection; original block retained as history"
@@ -374,7 +374,7 @@
   "working_branch": "research/v6-runtime-learning",
   "v3_publication_authorization": {
     "at_utc": "2026-12-04T04:15:13.222540+00:00",
-    "user_confirmation": "推送到github，并且通俗易懂地解释为什么没有获得 GO-CONFIRM 或 GO-SCALE",
+    "user_confirmation": "\u63a8\u9001\u5230github\uff0c\u5e76\u4e14\u901a\u4fd7\u6613\u61c2\u5730\u89e3\u91ca\u4e3a\u4ec0\u4e48\u6ca1\u6709\u83b7\u5f97 GO-CONFIRM \u6216 GO-SCALE",
     "scope": "Publish completed V3 reports, source, configs and preserved raw records to YunQipao/Offloading_test research/v3-scientific-admission",
     "supersedes": "V3 default-private rule for these completed results only; no research or resource gate change"
   },
@@ -904,7 +904,7 @@
   "next_action": "Read V6_REPORT and final A/B. Read-only model/information/application contract triage only; no automatic training, confirmation, scale, topic switch or public push.",
   "github_v5_publication": {
     "status": "PUSHED_AND_REMOTE_VERIFIED",
-    "user_instruction": "推送到github",
+    "user_instruction": "\u63a8\u9001\u5230github",
     "authorized_at_utc": "2026-12-04T12:01:29.288652+00:00",
     "repository": "YunQipao/Offloading_test",
     "visibility": "public",
@@ -1086,7 +1086,7 @@
   },
   "github_v6_publication": {
     "status": "PUSHED_AND_REMOTE_VERIFIED",
-    "user_instruction": "推送到github",
+    "user_instruction": "\u63a8\u9001\u5230github",
     "authorized_at_utc": "2026-12-05T08:23:25.610729+00:00",
     "repository": "YunQipao/Offloading_test",
     "visibility": "public",
@@ -1131,9 +1131,7 @@
       "experiments/v6/REGISTRY.jsonl": "33501b57365e937d3dcb5ec5787af4a98c99418186d99f2896c419f2d04386b0"
     },
     "usage": {
-      "active_run_ids": [
-        "V7_D_C3_TO100_SEED1"
-      ],
+      "active_run_ids": [],
       "administration_failure_reservations": [
         {
           "id": "V7_LOAD56_ADMIN_PRETARGET_FAILURE_1",
@@ -1144,6 +1142,11 @@
           "id": "V7_TEACHER19_PREIMPORT_ADMIN_FAILURE_1",
           "measurement": "UNMEASURED_CAPACITY_NOT_ACTUAL",
           "seconds": 3
+        },
+        {
+          "id": "V7_CANCELLED_READONLY_MONITOR_ADMIN_1",
+          "measurement": "UNMEASURED_CAPACITY_NOT_ACTUAL",
+          "seconds": 831
         }
       ],
       "administration_tail_reservations": [
@@ -1157,7 +1160,7 @@
       "counterfactual_branches": 1214,
       "counterfactual_parent_environment_steps": 2969,
       "counterfactual_reserved_branches": 0,
-      "cpu_reserved_seconds": 18116.0,
+      "cpu_reserved_seconds": 4497.0,
       "data_generation_environment_steps": 2374,
       "evaluation_environment_steps": 30083,
       "evaluation_location_actions": 21513,
@@ -1165,21 +1168,21 @@
       "evaluation_upload_proposals": 14368,
       "gpu_seconds": 0,
       "learning_completed_actualphysicalticks": 961708,
-      "learning_completed_environment_steps": 139918,
-      "learning_completed_location_actions": 125522,
+      "learning_completed_environment_steps": 287006,
+      "learning_completed_location_actions": 143122,
       "learning_completed_no_action_advances": 309,
-      "learning_completed_upload_heads": 139609,
-      "learning_completed_upload_proposals": 107356,
+      "learning_completed_upload_heads": 286697,
+      "learning_completed_upload_proposals": 252417,
       "learning_evaluation_environment_steps": 1193,
-      "learning_related_environment_steps": 139918,
-      "learning_steps_reserved": 180000,
+      "learning_related_environment_steps": 287006,
+      "learning_steps_reserved": 0,
       "logical_training_config_hashes": [
         "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a",
         "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc"
       ],
-      "measured_administration_cpu_seconds": 71.35421779,
-      "measured_experiment_cpu_seconds": 10987.275456000001,
-      "measured_runner_cpu_seconds": 23.201482161999998,
+      "measured_administration_cpu_seconds": 233.31849170300012,
+      "measured_experiment_cpu_seconds": 22388.009897000004,
+      "measured_runner_cpu_seconds": 28.364033928999998,
       "ordinary_evaluations": 362,
       "route_B_cf_reserved_branches": 0,
       "route_B_counterfactual_branches": 1047,
@@ -3001,10 +3004,15 @@
           "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
           "run_id": "V7_B_LABEL_SIGNAL_08",
           "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_D_C3_TO100_SEED1",
+          "seconds": 10
         }
       ],
       "training_configurations": 2,
-      "training_environment_steps": 39546,
+      "training_environment_steps": 186634,
       "training_starts": 5
     },
     "first_probe": "V7_COST_LOCAL_MEDIUM_1 SUCCEEDED cost-only",
@@ -3017,7 +3025,17 @@
       "policy_count": 162,
       "full_M1_optimum": false
     },
-    "current_pending": "fresh review of full restricted enumeration and physical API integration proposal",
+    "current_pending": {
+      "status": "ACTUAL100_VERIFIED_NEXT120_AND_CURVE100_EXACT_REVIEW",
+      "training_principal_horizon": 240,
+      "completed_episodes": 100,
+      "active_runs": [],
+      "reports": [
+        "research/v7/c3_actual100_value.md",
+        "research/v7/c3_actual100_reliability.md"
+      ],
+      "no_GO_CONFIRM": true
+    },
     "model_reviews": [
       "research/v7/model_readiness_value.md",
       "research/v7/model_readiness_reliability.md"
@@ -3048,25 +3066,32 @@
     },
     "workload_scope_audit": "research/v7/contention_scope_audit.md",
     "next_source_epoch": {
-      "status": "EXACT_HELD_SOURCE_CONDITIONAL_REVIEWED_NOT_PROMOTED",
-      "bundle": "research/v7/postD_source_bundle",
-      "manifest_sha256": "4dd47dc216c9e89fc082514e4c3928373c578b1208f081b4254074b793c7adca",
-      "prospective_full_source_sha256": "207a1030bc30ac599c3efb33d91644ba266b7272c331f291a36534b45c773861",
+      "status": "CONDITIONAL_GO_SOURCE_HELD_NO_PROMOTION",
+      "bundle": "research/v7/postD_source_bundle_v2",
+      "manifest_sha256": "d77b23d9fb9c8212a4ef9d3d57a86b3ceab6997bade0e45b61acf41502180e71",
+      "prospective_full_source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
       "review": "research/v7/c_affected_audit_source_reliability.md",
-      "hold": "firstsame-sourceD240phasecomplete and noactive; exact futuregates"
+      "hold": "firstsame-sourceD240phasecomplete and noactive; exact futuregates",
+      "prior_reviewed_manifest_preserved": "4dd47dc216c9e89fc082514e4c3928373c578b1208f081b4254074b793c7adca",
+      "new_gap": "Cpoststep/finalpublicstatuslogging sourcerepaired; runtime/unknownexactconfigs stillheld"
     },
     "intermediate_validation": {
       "protocol": "research/v7/d_learning_curve_protocol.md",
       "extra_ordinary_ceiling": 6,
       "executed": 0,
       "status": "PREREGISTERED_ONLY_UNKNOWN_FUTURE_ARTIFACT_CONFIG_HELD"
+    },
+    "budget_protocol_proof": {
+      "fixed_prior_identity": "research/v7/fixed_prior_reuse_proof.md",
+      "shared_C_single_physical_control": "research/v7/shared_C_calendar_control_review.md",
+      "status": "SOURCE_IDENTITY_PROVEN; prospective values/configs/runtime/notyetavailable; serverreserve180unchanged"
     }
   },
   "active_budget": "TRAINING_BUDGET_V7.json",
   "active_deadline_utc": "2026-12-09T07:02:01+00:00",
   "historical_top_level_budget_scope": "V1-V5 preserved; active V7 ledger supersedes for new work",
   "v7_runtime_snapshot": {
-    "at_utc": "2026-12-06T17:54:18.722540+00:00",
+    "at_utc": "2026-12-06T18:49:29.405119+00:00",
     "server_ledger_authoritative": true,
     "active": [
       "V7_D_C3_TO100_SEED1"
@@ -3431,22 +3456,34 @@
       "pid": 281903,
       "status": "RUNNING",
       "start_utc": "2026-12-06T16:52:34.025410+00:00",
-      "last_observed_episode_started_ordinal": 40,
+      "last_observed_episode_started_ordinal": null,
       "absolute_episode_target": 100,
       "logical_horizon": 240,
       "BC_repeated": false,
       "source_manifest_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
-      "last_observed_completed_episodes": 40,
-      "last_observed_cumulative_model_training_advances": 65459,
-      "last_observed_actor_updates": 2128,
+      "last_observed_completed_episodes": 64,
+      "last_observed_cumulative_model_training_advances": 106189,
+      "last_observed_actor_updates": 3452,
       "last_observed_BC_updates": 60,
       "last_observed_self_partial_cpu_seconds": 3440.837130676,
       "child_pid": 281904,
       "child_threads_observed": 1,
       "child_rss_kib_observed": 682292,
       "observation_scope": "one ps sample and last fully completed progress record; not settled wait4/peakRSS",
-      "principal_endpoint": 240
-    }
+      "principal_endpoint": 240,
+      "last_observed_no_effective_choice_macros": 544,
+      "target_resource_sample": {
+        "cpu_seconds": 6684.23,
+        "parent": 281903,
+        "peak_rss_so_far_kib": 691608,
+        "pid": 281904,
+        "rss_kib": 683588,
+        "scope": "own-project PID/parent/cwd/run-argv checked; in-flight OS sample, not finalwait4",
+        "threads": 1
+      }
+    },
+    "monitor_log": "logs/v7/training_monitor_reads.jsonl",
+    "administration_pending": "logs/v7/full20_review_administration_pending.json"
   },
   "v7_next_action": "Independent raw CF gate review; integrate reviewed CELL baseline and sole D critic-unit revision; affected C3 model audit before actual revised training",
   "v7_current_queue": [

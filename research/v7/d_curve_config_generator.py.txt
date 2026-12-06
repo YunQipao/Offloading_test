@@ -1,0 +1,117 @@
+"""SOURCE-ONLY administrative generator, never executed during preparation.
+Stdlib + opaque actor-byte hashing only. No model decode/project import/physics.
+After actual successful owned stage100 OR200 exists, emit its three fixed HELD
+proposal packets under this exact work location. Does not launch or promote.
+A mirrored .py.txt must first be restored to the expected original work location.
+"""
+import argparse
+import datetime as dt
+import hashlib
+import json
+from pathlib import Path
+
+MF='538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081'
+CFG='346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc'
+GEN='dcd9f9f312627738b878b6ceaaec173741d38ce96358e37b9cc03848cf9906a8'
+APP='db597b2ed35d1774672dbf5c8991ce00aaca9fbb388dbdf5a6589f32b9bb451b'
+EXPECTED_LOCATION=Path('work/v7_learning_proposals/d_curve_configs/prepare_held_curves.py')
+TEMPLATE_OUTER='configs/v7/V7_A_FIRST_AVG.json'
+TEMPLATE_INNER='configs/v7/learning_target_V7_A_FIRST_AVG.json'
+FROZEN={
+ TEMPLATE_OUTER:'4dece8c01fd4144119b4d47209afd2ba493a8fc9804dc47b8568e400cc8ce5cb',
+ TEMPLATE_INNER:'1dedbb1dc740edeed9fe85fad4ad9cd155f860b4eb8abb86e72ced5e14da093d',
+ 'research/v7/d_learning_curve_protocol.md':'cf134a6b99212e86e284b3d42ba9744bda5d8da71c39391bdcd78fbd4ef8af21',
+ 'research/v7/development_validation6_manifest.json':'af581e0d1dfb1ba3aab7fb3895ce229f14df14eb41e30a9911a6b7031fe8232b',
+}
+POOL_MN='research/v7/train_validation_seed_pools.json'
+POOL_GRAY='research/v7/train_validation_gray_amendment.json'
+CELLS=(('MN06','MOBILENET',.6,783974200425960,POOL_MN),
+       ('MN09','MOBILENET',.9,960675681931159,POOL_MN),
+       ('GRAY09','GRAY',.9,8714264879169262,POOL_GRAY))
+
+def require(condition,message):
+    if not condition: raise ValueError(message)
+def digest(value):
+    return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+def sha(p):
+    h=hashlib.sha256()
+    with p.open('rb') as f:
+        for block in iter(lambda:f.read(1024*1024),b''):h.update(block)
+    return h.hexdigest()
+def read(p):return json.loads(p.read_text())
+def encode(obj):return (json.dumps(obj,sort_keys=True,indent=2,allow_nan=False)+'\n').encode()
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--stage',type=int,choices=(100,200),required=True)
+    stage=parser.parse_args().stage
+    this=Path(__file__).resolve()
+    require(tuple(this.parts[-4:])==EXPECTED_LOCATION.parts,'restore generator to original work location; do not execute mirror')
+    root=this.parents[3]
+    require(this==root/EXPECTED_LOCATION and (root/'AGENTS.md').is_file(),'unexpected project root')
+    home=this.parent
+    for n,h in FROZEN.items(): require(sha(root/n)==h,'frozen template/protocol changed: '+n)
+    budget=read(root/'TRAINING_BUDGET_V7.json');u=budget['usage']
+    require(not u['active_run_ids'] and not u.get('blocking_records'),'idle/reconciled budget required')
+    require(dt.datetime.now(dt.timezone.utc)<dt.datetime.fromisoformat(budget['deadline_utc']),'deadline')
+    manifest={str(p.relative_to(root)):sha(p) for d in ('simulator','baselines','methods','scripts') for p in sorted((root/d).rglob('*.py')) if not p.name.startswith('._')}
+    manifest['requirements-v6-lock.txt']=sha(root/'requirements-v6-lock.txt')
+    require(digest(manifest)==MF,'intermediate curves require unchanged MF538; no post240source migration')
+    require(manifest['simulator/v7_application_workload.py']==APP,'application file identity')
+    parent=f'V7_D_C3_TO{stage}_SEED1';base=f'results/v7/raw/{parent}'
+    receipt=read(root/base/'receipt.json');result=read(root/base/'target/result.json');outcome=result['outcome']
+    require(receipt['run_id']==parent and receipt['status']=='SUCCEEDED' and receipt['exit_code']==0,'actual owned successful parent required')
+    require(not receipt['timed_out'] and receipt['parent_error'] is None and receipt['result_error'] is None,'parent error')
+    require(receipt['source_sha256']==MF and receipt['source_manifest']==manifest,'training source identity')
+    require(receipt['config']['operation']=='train' and receipt['config']['model_seed']==7308101 and receipt['config']['logical_configuration_sha256']==CFG,'training provenance')
+    require(receipt['unresolved_step_capacity']==0 and not receipt['partial_counter_unknown'],'unresolved parent counters')
+    a=receipt['interaction_accounting']
+    require(a['final'] and a['error'] is None and a['attempts']==a['completed'],'parent journal unclean')
+    require(result['status']=='PREFIX_COMPLETE' and result['error'] is None and not result['incomplete_advance_accounting'],'parent prefix incomplete')
+    require(result['learning_related_steps']==a['attempts'] and result['environment_steps']==a['completed'],'parent counter mismatch')
+    require(outcome['trained_episodes_total']==stage and outcome['resource_stop_target']==stage,'wrong cumulative stage')
+    require(outcome['logical_horizon']==240 and outcome['model_seed']==7308101 and outcome['replica']==0 and outcome['value_unit_ms']==1000 and outcome['logical_configuration_sha256']==CFG,'frozen C3 identity')
+    require(outcome['runtime_source_lineage']==dict(kind='DREV1_EXACT_SAME_SOURCE_SAME_UNIT',source_sha256=MF,value_unit_ms=1000),'same source lineage')
+    template=read(root/TEMPLATE_INNER)
+    require(template['operation']=='candidate_eval' and template['generator_source_sha256']==GEN,'template operation/generator lineage')
+    # The A template contains historical code hashes: replace ALL code with the
+    # actually verified full MF538 manifest, while retaining verified asset/public
+    # data bindings. Do not falsely require historical A code to equal current D.
+    assets={p:h for p,h in template['source_inputs'].items() if not p.endswith('.py')}
+    for p,h in assets.items(): require(sha(root/p)==h,'asset/public input changed: '+p)
+    worlds=read(root/'research/v7/development_validation6_manifest.json')['worlds']
+    pools={p:read(root/p) for p in (POOL_MN,POOL_GRAY)}
+    for tag,app,rho,seed,pool in CELLS:
+        require(pools[pool]['generator_source_sha256']==APP,'public-pool generator metadata is application FILE hash')
+        require(len([r for r in pools[pool]['validation'] if (r['application'],r['rho'],r['seed'])==(app,rho,seed)])==1,'public validation match')
+        require(len([r for r in worlds if (r['application'],r['rho'],r['seed'],r['source_public_pool'])==(app,rho,seed,Path(pool).name)])==1,'fixed sixworld manifest match')
+        require(not any(r['seed']==seed for d in pools.values() for r in d['training']),'validation seed overlaps public training metadata')
+    # Receipt/progress bind stage and training seed even though actor export
+    # schema has NO model_seed field. Actor artifact is only opaquely byte-hashed.
+    parent_files=('receipt.json','registration.json','target/result.json','target/progress.jsonl','target/registration_progress.jsonl','target/runtime_source_lineage.json','target/ppo_actor.pt')
+    bindings={base+'/'+n:sha(root/base/n) for n in parent_files}
+    inputs={**manifest,**assets,**bindings,**FROZEN}
+    actor_path=base+'/target/ppo_actor.pt';actor_hash=bindings[actor_path]
+    registry=[json.loads(line) for line in (root/'experiments/v7/REGISTRY.jsonl').read_text().splitlines()]
+    require(any(r.get('run_id')==parent and r.get('status')=='SUCCEEDED' for r in registry),'successful parent missing from registry')
+    packets=[]
+    for tag,app,rho,seed,pool in CELLS:
+        run=f'V7_D_C3_CURVE{stage}_{tag}'
+        require(not (root/'results/v7/raw'/run).exists() and not any(r.get('run_id')==run for r in registry),'attempt already exists; no automatic retry/replacement')
+        inner={k:v for k,v in template.items() if k not in ('placement','upload','policy','upload_rule','source_inputs','source_sha256')}
+        inner.update(run_id=run,launch_authorized=False,policy='ROUTE_D',clock='FIXED_5MS',application=app,rho=rho,seed=seed,split='validation',public_pool_path=pool,max_learning_related_steps=5000,artifact_path=actor_path,artifact_sha256=actor_hash,training_config_hash=CFG,training_source_hash=MF,source_inputs=inputs,source_sha256=digest(inputs))
+        inner_bytes=encode(inner);target=f'configs/v7/learning_target_{run}.json'
+        outer={k:v for k,v in read(root/TEMPLATE_OUTER).items() if k!='inputs_sha256'}
+        outer.update(run_id=run,target_spec=target,launch_authorized=False,max_learning_related_steps=5000,cpu_limit_seconds=1200,wall_limit_seconds=1800,logical_cpus=1,memory_mib=2048,source_review_A=None,source_review_B=None)
+        outer['inputs_sha256']={**{p:h for p,h in inputs.items() if not p.endswith('.py')},target:hashlib.sha256(inner_bytes).hexdigest()}
+        require((inner['ordinary_units'],inner['training_starts'],inner['counterfactual_branches'])==(1,0,0),'charge schema')
+        require((outer['ordinary_units'],outer['training_starts'],outer['counterfactual_branches'])==(1,0,0),'outer charge schema')
+        packets.append((run,inner_bytes,encode(outer)))
+    dest=home/f'stage{stage}.HELD';dest.mkdir(exist_ok=False)
+    for run,inner_bytes,outer_bytes in packets:
+        packet=dest/run;packet.mkdir()
+        (packet/'inner.HELD.json').write_bytes(inner_bytes)
+        (packet/'outer.HELD.json').write_bytes(outer_bytes)
+    (dest/'provenance.HELD.json').write_bytes(encode(dict(status='HELD_NOT_EXECUTION_APPROVAL',training_parent=parent,stage=stage,model_seed=7308101,replica=0,logical_horizon=240,value_unit_ms=1000,full_source_sha256=MF,logical_configuration_sha256=CFG,actual_parent_bindings=bindings,actor_artifact_sha256=actor_hash,full_source_manifest=manifest,ordered_run_ids=[r[0] for r in packets],additional_ordinary_attempts=3,additional_training_starts=0,additional_configurations=0,additional_counterfactual_branches=0,draft_advance_allocation=15000,draft_cpu_reservation_including_runner_guards=3780,unverified='actor four-key payload guard and consumed-world provenance require independent review; no artifact decode was done',holds='fresh A/B exact artifacts/configs, Root live resources/reserves and launchflags/review/input/inner/outer/approval rehash; no best checkpoint or efficacy stop')))
+    print(dest)
+if __name__=='__main__':main()

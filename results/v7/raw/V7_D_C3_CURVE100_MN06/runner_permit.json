@@ -1,0 +1,15 @@
+{
+  "cpu_seconds_available": 1200,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "learning_ready": true,
+  "logical_configuration_sha256": null,
+  "operation": "candidate_eval",
+  "residual_learning_ready": false,
+  "resource_receipt": "results/v7/raw/V7_D_C3_CURVE100_MN06/registration.json",
+  "run_id": "V7_D_C3_CURVE100_MN06",
+  "source_review_A": "research/v7/c3_next120_curve100_exact_a.md",
+  "source_review_B": "research/v7/c3_next120_curve100_exact_b.md",
+  "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+  "steps_available": 5000,
+  "target_spec_sha256": "2bcb88701d586df9d96d2672f7d502a1f33a0bfdc664cb8a84e1120debca1d05"
+}

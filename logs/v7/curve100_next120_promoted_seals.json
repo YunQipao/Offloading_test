@@ -1,0 +1,46 @@
+{
+  "measured_partial_self_cpu_seconds": 0.047865,
+  "review_hashes": {
+    "research/v7/c3_next120_curve100_exact_a.md": "747d0d93d311be8ffba034bd6c81f8aed7945e6a5a9027def3a85bf9898cf510",
+    "research/v7/c3_next120_curve100_exact_b.md": "fc1b41b940ff23e3bed67a7b3ac225b4f21aaffc60bbd5afbb19c61f5255f456"
+  },
+  "rows": [
+    {
+      "config_sha256": "c964719179fd657ce1064c6a93855ceb7b2db5f99d70dc8be155708a07a586f4",
+      "logical_configuration_sha256": null,
+      "run_id": "V7_D_C3_CURVE100_MN06",
+      "source_review_A": "research/v7/c3_next120_curve100_exact_a.md",
+      "source_review_B": "research/v7/c3_next120_curve100_exact_b.md",
+      "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+      "target_spec_sha256": "004bd1529d305d3a4a5b5c212a67eb386185bad515a8109c1a17d355caa66586"
+    },
+    {
+      "config_sha256": "cf5591ac9d2143c97b01816023403f41ce8d46b9ed56eff20f3402474fded092",
+      "logical_configuration_sha256": null,
+      "run_id": "V7_D_C3_CURVE100_MN09",
+      "source_review_A": "research/v7/c3_next120_curve100_exact_a.md",
+      "source_review_B": "research/v7/c3_next120_curve100_exact_b.md",
+      "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+      "target_spec_sha256": "02b4b98dc9a88161ed9c3180abf9a01486e59250900972d3a85e956ffdabf9fd"
+    },
+    {
+      "config_sha256": "a1bebaf28e5485266a5fb3a0124ff3a9591df6d009ce4806c2a426cfd42ee0df",
+      "logical_configuration_sha256": null,
+      "run_id": "V7_D_C3_CURVE100_GRAY09",
+      "source_review_A": "research/v7/c3_next120_curve100_exact_a.md",
+      "source_review_B": "research/v7/c3_next120_curve100_exact_b.md",
+      "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+      "target_spec_sha256": "7391f2ffe789783717b882642d9ac46f1eb717a8590b4965701f17fb2ff9e255"
+    },
+    {
+      "config_sha256": "5ef58e99d7fe4f94ebd261dbc9112b876118b2897c0d6525f27b80790fb6ee62",
+      "logical_configuration_sha256": "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc",
+      "run_id": "V7_D_C3_TO120_SEED1",
+      "source_review_A": "research/v7/c3_next120_curve100_exact_a.md",
+      "source_review_B": "research/v7/c3_next120_curve100_exact_b.md",
+      "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+      "target_spec_sha256": "ee2122075c24ffcbb9415df90a3fb5fb3b33439208d2ae70ded1553e32193f4b"
+    }
+  ],
+  "status": "PROMOTED_NOT_LIVE_APPROVAL"
+}

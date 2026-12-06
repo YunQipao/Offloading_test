@@ -1,0 +1,38 @@
+# Exact C3 next120 and curve100 — independent value/science review A
+
+Decision: PASS for the scientific scope and resource design of the four literal HELD packets identified below; execution remains HELD until independent reliability/artifact certification and Root's final promotion, rehash, live resources and approval binding. This report does not activate a job. No physics, model import/deserialization/forward/fit, evaluation or process control occurred.
+
+## Cumulative100→120 continuation check
+
+`V7_D_C3_TO120_SEED1` specifies train, seed7308101, replica0, unchanged logical240 C3 configuration346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc,1000ms value unit and FIXED_5MS. Resume is the actual100 checkpoint4959dbefc94c5949fb2cd0de0e286c790dc30923753f6c388e3e6f77b63c23a8 and its successful receipt. Stop120 means20new episodes101–120, one additional training start, zero new logical configurations/ordinary/CF. Static source preserves optimizer/RNG and does not replay BC on resume. Full source manifest538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081 matches the actual100 chain; metadata hash checks match every listed existing source/input/parent file.
+
+The literal4200targetCPU/6300wall/45000advance ceilings,1logicalCPU/2048MiB are bounded and reasonable. The independent raw-first report estimated2850.82s mean and3378.85s observed-stratum-max stress CPU,36433mean/42187stress advances; these are extrapolations, not guarantees.45000 is only2813 above that step stress scenario: a changing policy or harder world may legitimately exhaust it. Preserve/bill any failed/partial attempt; do not silently retry or imply120 guaranteed. The resource boundary was chosen without efficacy results. It adds no120 quality-selection endpoint. Fresh measured120 costs precede a separate120→200 decision;200/240 are not authorized here. Logical240 remains the principal effectiveness endpoint when affordable; a resource/correctness halt leaves its efficacy question INCONCLUSIVE.
+
+## Three cumulative100 curve packet checks
+
+Exact order is MN/.6 seed783974200425960, MN/.9 seed960675681931159, GRAY/.9 seed8714264879169262. Each specifies candidate_eval, ROUTE_D, validation public pool,20users×10jobs, FIXED_5MS, one physical/ordinary attempt, zero starts/CF,5000advances/1200CPU/1800wall,1CPU/2048MiB. All bind the immutable actual100 actor c81f23f8462a2e511ee8d5ec0bf1c3c045b5102d77f125db14f9805ac7aae27d and exact training source/config. They remain attached to100 even if120 training finishes before they run.100-training enrollment metadata was already verified unique and disjoint from these three identities in the raw-first review; they remain public development worlds, including prior MN exposure, never untouched confirmation.
+
+Static ROUTE_D evaluation loads through the existing actor-only guard: artifact hash then weights-only load, exact four-key payload, schema/config/source checks and strict actor state load. ActorOnlyPolicy calls greedy=True, record=False under inference_mode; no critic/optimizer/trainer is constructed by that loading path. This is source verification, not a tensor-content certificate: independent reliability review must certify actual payload/contents and checkpoint resumability using its authorized scope. No new architecture/source adaptation is requested by these specs.
+
+Three attempts add at most3ordinary/15000advances/3600targetCPU, with provenance reserving3780CPU including runner guards. Together with continuation:3ordinary,1start,0newconfig,0CF,60000advances,7800targetCPU; runner/admin/tail reservations must remain separate, not masquerade as measured cost. Preserve unsuccessful/censored outcomes, no replacement. Report all200-required-task flow and completion plus actions/control cost. The curve is descriptive100/200/240, no best checkpoint, efficacy/futility early stop, tuning, confirmation, convergence or RL-necessity claim. Final240 mature/prior/own-BC controls and ACTUAL physical clock evidence remain required for corresponding comparative/net-benefit claims.
+
+## Exact seal and promotion check
+
+All inner source/input and provenance parent/source hashes checked against existing local files without mismatch. Four outer inputs point at not-yet-promoted canonical configs; those files are absent at this HELD stage. Each such recorded hash equals its corresponding literal HELD inner bytes. This is an expected staging hold, not a sealed executable release. All launch flags remain false and review fields null. Root may promote only these science/resource settings, bind independent reports, set authorized launch flags and recalculate changed inner/input/outer/approval hashes. Any substantive field/source/actor/world/budget change requires fresh affected review. Final byte attestation is separate from this frozen report.
+
+| Packet | HELD inner SHA256 | HELD outer SHA256 |
+| --- | --- | --- |
+|V7_D_C3_TO120_SEED1|db3c4f1ab46e36c5ac947efec9b96323c0414ed0f3981c3e8792d6f3432c3262|67dcffbd0dec389016a066dce29008afc90a66e248e781eee29c18b8691c7723|
+|V7_D_C3_CURVE100_MN06|f0d937bb5eafcea1c558c5c76196d0c4ee160ec1ec18125e91ab638eb917098e|26861538ac4c6898d6c0ccb9d9e29bfb7e8edb057af817dbfa69165576b3ea11|
+|V7_D_C3_CURVE100_MN09|24a7d212e3d0c0178c3afff4761f71f1e79bf203fc6217e55b6d8c9db4dd9db0|61d563922a75670d3b0cb5625904e079d4f1d5a47ff3e0e91101ee2e7f86cd78|
+|V7_D_C3_CURVE100_GRAY09|ed86ce2db120477bf54a4cd8e4c421378b65c6efe8251769598da5aabd8bcccf|0ac108e004a4e514d66d21cd8112f7e72e19cd7fb52c3db2c8a703a48b5732a1|
+
+## Resource and stage qualification
+
+The local reconciled snapshot has no active run IDs,5starts/2logical configs,362ordinary,287006learning-related advances; measured target22388.009897s, runner28.364034s, administration233.318492s and4497s capacity reservations. Protected180ordinary/43200CPU/750000advances remains intact under600ordinary/172800CPU/3madvance limits. These four packets fit the nominal residual caps and starts without reserve release, but this local snapshot is not a live preflight or proof the full future fair matrix fits. Root must retain pending/failed/tail/admin accounting and avoid counting actual100 or child CPU twice. No180→150 reallocation, confirmation opening or global READY claim is granted.
+
+Covered claim: bounded same-chain continuation and exact100 descriptive evaluation purpose. Remaining space: reliability content seals, final launch attestation/preflight and actual results, then200/240/fair full comparison and separate confirmation. Technical defect: no new science-scope defect found; hard resource caps can censor work and artifact internals remain outside this value review. Resolving evidence: fresh exact reliability certification plus final bytes/live activation and charged raw outcomes. Cheapest validation: these fixed three development attempts and20-episode resource continuation with no outcome-based expansion. Current stage: scoped PASS for these HELD packet settings only, execution held until Root closes named gates; no GO-CONFIRM/SCALE/submission.
+
+## Review activity record
+
+Read only the named literal packets, public source and existing raw/input/hash metadata, inherited protocols/raw-first report and budget snapshot. Wrote only this assigned report. Successful explicitly timed partial stdlib intervals0.001117+0.212535+0.000547=0.214199CPU seconds; startup/imports, untimed source/metadata reads, shell/tool/provider, report construction/writing and final verification are unmetered. This is partial administration, not whole-session CPU or experiment usage. Methods/raw/budget/state/processes unchanged.

@@ -1,0 +1,70 @@
+# D intermediate100/200 curve configurations: source-only plan
+
+Status: HELD ADMINISTRATIVE PREPARATION, NO EXECUTION APPROVAL. Actual100/200successful artifacts were not available or assumed during this preparation; no future actor/output hash was fabricated. The inspected local budget still lists `V7_D_C3_TO100_SEED1` active. No project import, model/artifact decode, torch operation, forward/fit, physics/solver, evaluation, SSH, target or live process action occurred. Only this report and the assigned held generator source were written. No source/config/STATE/budget/raw changes were made.
+
+## Preregistered schedule check
+
+Read `research/v7/d_learning_curve_protocol.md` and `development_validation6_manifest.json` before constructing this plan. For each cumulative stage100then200, use the same fixed order:
+
+| Order per stage | Application | rho | Environment seed | Actual public pool |
+|---|---|---|---:|---|
+|1|MOBILENET|.6|783974200425960|`research/v7/train_validation_seed_pools.json`|
+|2|MOBILENET|.9|960675681931159|`research/v7/train_validation_seed_pools.json`|
+|3|GRAY|.9|8714264879169262|`research/v7/train_validation_gray_amendment.json`|
+
+All three were independently matched by stdlib JSON inspection to exactly one validation entry and to the six-world manifest with the correct `source_public_pool` basename. None of these seeds occurs in either inspected public training list. This checks public enrollment metadata; actual consumed-world provenance must also be reviewed from the concrete stage's training progress/rollout metadata before calling them disjoint from the actual training worlds. These are fixed public development validation worlds, not fresh confirmation. MN/.6 was already exposed in A development, and reuse across stages supplies paired descriptive observations rather than independent new environments.
+
+Each packet is one FIXED_5MS physical episode,20users×10jobs, greedy actor-only D,1ordinary attempt,0training starts,0new configurations,0CF. Draft caps per packet:5000new advances,1200target CPU seconds/1800wall seconds,1core/2048MiB. Each stage's three drafts sum3ordinary/15000step allowance/3600target CPU capacity, with3780CPU seconds reserved including three60second runner guards. Six scheduled intermediate attempts sum6ordinary/30000step allowance/7560CPU reservation. These are draft capacities, not actual usage, cost forecasts, approval or budget edits. Existing reserve remains180ordinary/43200CPU seconds/750000advances; no reserve release is proposed. With the protocol's362ordinary snapshot,600−362−180=58 nominal development headroom and at most6curve attempts leave52, before all other obligations. Live affordability and the full fair comparison matrix remain Root's gates.
+
+The240stage's same cells belong to the existing final matrix and are not additional rows authorized here. Other three public boundary cells, matched mature baselines, BC-only/scratch controls and ACTUAL/confirmation obligations remain as specified by their separate protocols and budgets. No comparator or extra evaluation was generated in this task.
+
+## Template and actual schema check
+
+Used actual A candidate_eval templates `configs/v7/V7_A_FIRST_AVG.json` and `configs/v7/learning_target_V7_A_FIRST_AVG.json`, not an invented training schema. Outer byte SHA256 is `4dece8c01fd4144119b4d47209afd2ba493a8fc9804dc47b8568e400cc8ce5cb`; inner is `1dedbb1dc740edeed9fe85fad4ad9cd155f860b4eb8abb86e72ced5e14da093d`. Read current actual `scripts/v7_learning_runner.py` and `scripts/v7_candidate_entry.py`, and static actor export/loader/callback source. Current candidate entry byte SHA256 is `c653df7f0d75ba84c7d3778938cc18f18c4ababd8ed907df26e4301d50e7b220`.
+
+The source-only generator is `work/v7_learning_proposals/d_curve_configs/prepare_held_curves.py`. Its original-location guard requires the literal path suffix `work/v7_learning_proposals/d_curve_configs/prepare_held_curves.py` and derives the project root from `__file__`, independent of shell cwd. Any optional research `.py.txt` mirror is documentary only; restore it to the exact expected work location before later administrative use. No mirror was needed or created here. The generator was AST parsed, not imported or executed. No held packet was emitted.
+
+The actual candidate runner sets config identity toNone when `training_starts=0`. It does not require candidate_eval to supply a logical training configuration, consume another training configuration or use a model seed as the environment seed. The draft keeps this schema: `operation=candidate_eval`, target module `scripts.v7_candidate_entry`, inner `policy=ROUTE_D`, `split=validation`, exact application/rho/seed/public pool. Four required model-artifact spec fields are `artifact_path`, `artifact_sha256`, `training_config_hash` and `training_source_hash`. Training seed7308101 is provenance from the owned training evidence, while inner `seed` is the fixed validation environment seed.
+
+Current actor loader checks the byte hash before decoding and requires the exported payload's exact four keys `{schema_hash, actor, config_hash, source_manifest}` and matching schema/config/source. It loads only JointActor and constructs ActorOnlyPolicy. The callback uses `torch.inference_mode()`, `greedy=True`, `record=False`; no Critic, optimizer or training logger is constructed or called in that deployment callback. This is static source evidence, not an executed model check. The opaque actor export has no model-seed field, so neither generator nor report pretends it directly certifies seed/replica/stage. That provenance is bound from actual receipt/result/progress and independently reviewed stage evidence.
+
+## Source, asset and pool identity check
+
+The actual full current source manifest was recomputed from bytes, using the unchanged runner convention (all non-AppleDouble `.py` files under simulator/baselines/methods/scripts plus requirements lock). It equals `538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081`. This expected training and intermediate evaluation source is MF538; no source535 identity exists. Frozen logical C3 config is `346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc`, model seed7308101/replica0, unit1000ms and horizon240. The generator refuses changed source, including planned post240source550b; intermediate evaluation must occur before that later source change under its own gates.
+
+Two distinct hashes must not be confused: candidate inner `generator_source_sha256` is frozen lineage `dcd9f9f312627738b878b6ceaaec173741d38ce96358e37b9cc03848cf9906a8`; the application source FILE hash and public-pool `generator_source_sha256` metadata are `db597b2ed35d1774672dbf5c8991ce00aaca9fbb388dbdf5a6589f32b9bb451b`. The generator checks these in their actual roles, not by asserting that their values are equal.
+
+The historical A inner has older code hashes. Those are not asserted to equal current code or reused as current source seals. The generator verifies the frozen A template bytes, then rebuilds code entries from the fully verified MF538 manifest. It retains and verifies A's actual noncode asset/public dependencies: requirements lock, the three MobileNet measured batch/result pairs, Gray measured result, both public pools and shared teacher enrollment. It adds exact protocol/validation-manifest/template bytes and actual parent artifact/provenance bindings to the inner map. Every inner `.py` hash therefore belongs to the current full manifest; every inner noncode hash appears in the outer input map. Any changed asset/public metadata fails preparation instead of silently regenerating a world.
+
+The prospective protocol hash at preparation is `cf134a6b99212e86e284b3d42ba9744bda5d8da71c39391bdcd78fbd4ef8af21`; sixworld manifest hash is `af581e0d1dfb1ba3aab7fb3895ce229f14df14eb41e30a9911a6b7031fe8232b`. The generator freezes these and both A template hashes rather than silently reading a different future schedule.
+
+## Actual-parent requirements check
+
+The generator can later prepare stage100only from `results/v7/raw/V7_D_C3_TO100_SEED1`, or stage200only from `.../V7_D_C3_TO200_SEED1`. It does not select any best, partial, BC-only, scratch or renamed actor. For the selected stage it requires:
+
+- An idle local budget with no active IDs/blocking records, an unexpired deadline, actual full current MF538, no already registered/output curve run IDs, and an actual SUCCEEDED parent registry record.
+- Parent `receipt.json`: exact owned run ID, SUCCEEDED/exit0/no timeout/parent_error/result_error; actual `source_manifest` equal current MF538 manifest; train operation, training seed7308101 and frozen logical config; no unresolved capacity/unknown partial; final error-free interaction accounting with attempts=completed.
+- Parent `target/result.json`: PREFIX_COMPLETE/errornull/no incomplete advance; actual counters match the successful receipt; nested outcome has exact cumulative100or200, same resource stop, horizon240, model seed7308101/replica0/unit1000/frozen logical config; runtime lineage is DREV1_EXACT_SAME_SOURCE_SAME_UNIT, MF538/unit1000.
+- Actual owned `target/ppo_actor.pt` available for opaque streaming byte hash, with no decoding. Successful stage metadata and reviewed source establish which export it is; the complete actor loader payload/schema guard remains a separately gated runtime responsibility.
+
+It binds actual byte hashes for parent `receipt.json`, `registration.json`, `target/result.json`, `target/progress.jsonl`, `target/registration_progress.jsonl`, `target/runtime_source_lineage.json` and `target/ppo_actor.pt`. No100or200future output hash is hardcoded. The successful parent's configuration/input seals, actual consumed-world/progress/rollout evidence, clean checkpoint/optimizer/RNG lineage and actor export provenance still require independent reviewers; the administrative generator's subset is not certification of these model contents or all scientific conditions. No actor/model file was opened during preparation.
+
+After100success the planned three IDs are `V7_D_C3_CURVE100_MN06`, `V7_D_C3_CURVE100_MN09`, `V7_D_C3_CURVE100_GRAY09`; stage200uses correspondingCURVE200names. Already attempted IDs block preparation, regardless of success/failure. No alternate IDs or retry suffixes are offered to evade the six-attempt ceiling. Preparing200is gated by its own actual successful owned parent; a100packet cannot manufacture200from hypothetical hashes or interpolate240.
+
+## Held output and promotion check
+
+When later authorized only as administration and with prerequisites satisfied, generator writes solely under its own original folder: `stage100.HELD/` or `stage200.HELD/`, with ordered three per-ID `inner.HELD.json`/`outer.HELD.json` pairs plus `provenance.HELD.json`. It never writes executable configs, sources, approvals, raw, budget or state. Both launch flags remainfalse, outer review pathsnull. Literal target paths point to future `configs/v7/learning_target_<ID>.json` so Root can produce exact final files after review. Such future paths are planned names, not evidence that artifacts/configs already exist.
+
+The provenance packet records actual training parent/source/logical config/seed/replica/stage/unit/horizon, opaque actor byte hash, actual parent file bindings, fixed ordered IDs and draft accounting. The final inner dependency-map digest differs from the full runtime MF538 identity and must not be substituted for it.
+
+Fresh A/B reviews must inspect the concrete artifacts/configs, independent actual-stage provenance and disjointness, CPU/steps/deadline and fixed callback/clock/timing boundary. Root then binds actual review bytes into dependency maps, fills exact review paths, sets final launch flags, recomputes inner source-input digest, final inner byte hash, outer input map/hash, final outer byte hash and run-specific approval with the actual full source manifest. No historical A or100training approval is an evaluation approval. Independent reviewers must know the final bytes; changed flags/inputs/caps/reviews require the relevant exact seals to be updated. Candidate_eval approval uses the actual runner's config_hashNone behavior rather than invented new training-config requirements.
+
+Root alone activates the finite scoped approvals and performs live ledger/resource/preflight/lock/source/legacy/input checks. Current hold/readiness/approvals in budget remain unchanged. The generator only checks preparatory metadata and does not promise the runtime idle state, memory/disk/CPUavailability, approval or budget capacity. Each of the three jobs executes separately under the runner; no batch invocation or waiting job is introduced.
+
+## Failure and reporting check
+
+Each failed/timeout/censored/partially advanced attempt costs its1ordinary plus actual CPU/new attempted advances and retains raw evidence. No automatic retry, replacement world, substitute artifact or success-only accounting. All-required200task mean end-to-end flow J is available only for a COMPLETE uncensored physical episode; failed/censored points retain their status and show J unavailable rather than averaging completed jobs or fabricating a value. Record final actor/source/config/seed/run hashes, cumulative actual training advances/CPU, evaluation attempts/costs/clock/deployment timing and completion status.
+
+Keep every100/200positive/mixed/negative result visible. No best-checkpoint choice, efficacy/futility stop, smoothing that hides regressions, seed change, horizon/hyperparameter retune or route revision. The intended principal effectiveness question remains240; resource/deadline/correctness can prevent it, in which case retain intermediate points and mark intended240effectivenessINCONCLUSIVE. Intermediate results do not reopen confirmation/scale/publication or authorize extra models/forward tests.
+
+Preparation administration CPU was not comprehensively timed; it is UNMETERED, not zero. No administration charge or budget mutation was made, and existing training/runner receipt costs were not recharged.

@@ -189,3 +189,6 @@ V7 temporal evidence correction: fresh independent Theory review validates condi
 
 
 V7 checkpoint update: full20 B labels completed without pruning (389states/1040CF/94604newadvances), raw returned and independent whole-matrix reviews requested. C3 exact scoped continuation12→100 launched PID281903, own clean checkpoint/same MF538, BC not repeated; restore observed and current physical training ongoing. No source promotion, confirmation opening or publication. Server ledger5starts/362ordinary/1214CF, settled training39546; active costs reserved, not mislabeled settled.
+
+## V7 actual100 settled
+100完整episode原始88新增轨迹及检查点经独立A/B审查，续训新推进147088、目标CPU11400.734441秒。管理CPU按唯一ID补记，831秒无法追溯计时仅保守容量预留，绝不记实测。采用资源100→120分段，240主目标不变；三个预登记曲线评价待精确配置审查，无效能或GO-CONFIRM结论。

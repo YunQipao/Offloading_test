@@ -1,0 +1,149 @@
+{
+  "C_probe_telemetry": {
+    "completion": "fallback/terminal mechanism validity does not rewrite physical COMPLETE/status",
+    "cost": "post-step pure state read/JSON outside physical decision timer; actual actor maintenance remains inside paid callback; target/runner costs still count",
+    "final_logging_error": "poststep/read/serialization/finalwrite failures recorded C-only; physical completion/error path preserved; any missing telemetry makes mechanism_valid unknown, result records errors",
+    "json": "native bool/str/int/None/dict/tuple and integer edge keys; allow_nan=False; no default=str",
+    "new_callbacks": "invocation ordinal identifies repeated no-callback snapshots; not independent samples",
+    "scope": "ROUTE_C only post-step audit_status plus finally snapshot; actor unchanged"
+  },
+  "C_telemetry_error_isolation_partial_source_preparation_AST_process_cpu_seconds": 0.016611,
+  "C_telemetry_partial_source_preparation_AST_process_cpu_seconds": 0.017354,
+  "accounting_note": "Partial process CPU for this standard-library copy/hash/diff/AST operation only. Other read/tool/startup/report writing costs are unmetered, not zero.",
+  "audit_fixture_counts_design": {
+    "actual_counts_now": null,
+    "early_failure": "UNKNOWN_PARTIAL_ON_EARLY_FAILURE with null counts; completed public counts retained on later evaluator failure",
+    "prior_fixture_forward_cap": 12,
+    "stop_condition": "first partial support; absent partial fails NOT_AVAILABLE, never fake PASS",
+    "total_call_instrumentation": "exact completed branch accounting for whole attempts/preprocessing/manual views/heads/manual queries/comparison items; opaque all-internal scalar queries remain null",
+    "unpatched_C_prefix_max": 145,
+    "unpatched_common_count_checks": "begin=finish=prefix_rows; virtual=sum(location_job_order lengths) across prefix",
+    "unpatched_prefix_count_observed_in_future_output": "public_evidence.unpatched_wiring.whole_C_actor_forwards",
+    "whole_actor_forward_cap": 157
+  },
+  "audit_integration_partial_source_preparation_AST_process_cpu_seconds": 0.017442,
+  "audit_payload_sha256": "72a999ca855e18e935a2939eb18486101e3dbe5a6c5680e420899e3d17ceedc5",
+  "base_full_source_sha256_snapshot": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+  "base_source_file_count_including_lock": 78,
+  "checks": {
+    "AST_parse_only_files": [
+      "methods/v7_c_support_eft.py",
+      "scripts/v7_b_fit.py",
+      "scripts/v7_b_fit_entry.py",
+      "scripts/v7_candidate_entry.py",
+      "scripts/v7_learning_runner.py",
+      "scripts/v7_c_support_audit.py",
+      "scripts/v7_public_replay.py"
+    ],
+    "B_three_files_byte_identical": true,
+    "C_actor_byte_identical_f02de38": true,
+    "C_audit_payload_byte_identical_72a999ca": true,
+    "all_other_six_staged_files_unchanged_during_C_telemetry_fix": true,
+    "candidate_entry_B_patch_plus_C_dispatch_and_telemetry_only": true,
+    "candidate_entry_minus_exact_C_branch_equals_B_proposal": false,
+    "initial_five_staged_files_unchanged_during_audit_integration": true,
+    "new_runtime_test_or_import": false,
+    "runtime_import_fit_forward_physics_tests": false
+  },
+  "count_accounting_refresh_partial_source_preparation_AST_process_cpu_seconds": 0.018198,
+  "files": {
+    "methods/v7_c_support_eft.py": {
+      "base_sha256": null,
+      "origin": "work/v7_learning_proposals/c_support_eft/proposal.py",
+      "origin_sha256": "f02de38dda2f2aa003a427798953c0b7165f6049804914ddfaca49dbf8fb3c75",
+      "proposed_sha256": "f02de38dda2f2aa003a427798953c0b7165f6049804914ddfaca49dbf8fb3c75"
+    },
+    "scripts/v7_b_fit.py": {
+      "base_sha256": "1825359eabadb8d1f5134aaf900bb400a1fdb5564d95f153746bde9065612ec3",
+      "origin": "work/v7_learning_proposals/b_replica_accounting/v7_b_fit.py",
+      "origin_sha256": "e5f86386be6289a0a454deb6c85481749bbfe2d9e4f51bbc7aa7845073cc2d62",
+      "proposed_sha256": "e5f86386be6289a0a454deb6c85481749bbfe2d9e4f51bbc7aa7845073cc2d62"
+    },
+    "scripts/v7_b_fit_entry.py": {
+      "base_sha256": "564c98281f5e67d92f7406d3fb89c068599de151b2c93d5f6f463556f9356311",
+      "origin": "work/v7_learning_proposals/b_replica_accounting/v7_b_fit_entry.py",
+      "origin_sha256": "0b1f192a1e4d53a0d290d316e2c8c7cdd6b87376a512b6dc499511b1205b4ff7",
+      "proposed_sha256": "0b1f192a1e4d53a0d290d316e2c8c7cdd6b87376a512b6dc499511b1205b4ff7"
+    },
+    "scripts/v7_c_support_audit.py": {
+      "base_sha256": null,
+      "origin": "work/v7_learning_proposals/c_support_audit/c_support_audit.py.txt",
+      "origin_sha256": "72a999ca855e18e935a2939eb18486101e3dbe5a6c5680e420899e3d17ceedc5",
+      "proposed_sha256": "72a999ca855e18e935a2939eb18486101e3dbe5a6c5680e420899e3d17ceedc5"
+    },
+    "scripts/v7_candidate_entry.py": {
+      "base_sha256": "c653df7f0d75ba84c7d3778938cc18f18c4ababd8ed907df26e4301d50e7b220",
+      "origin": "work/v7_learning_proposals/b_replica_accounting/v7_candidate_entry.py",
+      "origin_sha256": "c992b0f43f6404c86888b69ccf82ff47cb86115460018df083d3ca848aa9dba1",
+      "proposed_sha256": "35ff44be2d6569c70a6ea36338ee88134476bf0aa4166c6d459d56d2372934c6"
+    },
+    "scripts/v7_learning_runner.py": {
+      "base_sha256": "8d1bf288b4577baae432673c40852243c29e19ba4d281d1a64b74080edc2220e",
+      "origin": "work/v7_learning_proposals/b_replica_accounting/v7_learning_runner.py",
+      "origin_sha256": "9dbbccd9e59bb3851f4c500a1cce8aee67059090ec4e55eaf5a8ee508ccc71f2",
+      "proposed_sha256": "9dbbccd9e59bb3851f4c500a1cce8aee67059090ec4e55eaf5a8ee508ccc71f2"
+    },
+    "scripts/v7_public_replay.py": {
+      "base_sha256": "586eadf3152b9bf5021198b0da105ae570daee1d2c90f4d3d9c4cfc79f6546fc",
+      "origin": "scripts/v7_public_replay.py",
+      "origin_sha256": "586eadf3152b9bf5021198b0da105ae570daee1d2c90f4d3d9c4cfc79f6546fc",
+      "proposed_sha256": "b71c1ad5e25078dcd1ee9f3b0ff1cf97fbe7dbcc863f68ef0f5cbe211e9e7b78"
+    }
+  },
+  "generator_lineage_identity": {
+    "distinct_from_source_byte_hash": true,
+    "future_spec_field": "generator_lineage_sha256",
+    "literal_from": "scripts/v7_teacher_data.py:GENERATOR_SHA",
+    "value": "dcd9f9f312627738b878b6ceaaec173741d38ce96358e37b9cc03848cf9906a8"
+  },
+  "lineage_fix_partial_source_preparation_AST_process_cpu_seconds": 0.008328999999999996,
+  "partial_source_preparation_and_AST_process_cpu_seconds": 0.013392999999999995,
+  "pending": [
+    "explicit canonical publichash audit reference and exact reviewed input/config seals",
+    "independent whole-overlay source and finite affected audit review including disposition of missing fixture variants and opaque scalar instrumentation",
+    "completion of entire MF538 D same-source first240 phase and idle reconciliation",
+    "final new source epoch/full manifest and fresh approvals"
+  ],
+  "prospective_seven_file_source_sha256_NOT_APPROVED": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "prospective_source_file_count_including_lock": 80,
+  "reference_document_sha256": {
+    "research/v7/b_replica_accounting_source_review.md": "05cd513e8de1ced1d90411bf6e8d63916b2ecf20ff179d3cf20b9fc80d916195",
+    "research/v7/c_affected_audit_plan.md": "f635c547c5b1f41e675f0b576604b3e9688aa2bc0db273913972352cd241d71c",
+    "research/v7/c_support_eft_source_review.md": "b381d29f4d84b2edaeb7ca6e8adb1ae217df8aa687f5ad9367f88ea7cbad2f7c",
+    "research/v7/c_support_extraction_theory_review.md": "037fcd6844347accb0f3e5c5b6ea8c53bcab7029c2db00209de5cddc90f4fe41",
+    "scripts/v7_teacher_data.py": "37f12f6c36ee3760408a666e309f2b5679b315fa2791712fa7c66724f09358cc",
+    "work/v7_learning_proposals/b_replica_accounting/CONTRACT.md": "4acdced520c57e45ab7211379c40eeac3e4de9a61d0876bac18e67ab6c125e83",
+    "work/v7_learning_proposals/b_replica_accounting/source_manifest.json": "2137d0243be0542c13d8ac9cab9786893e91db5a8b8cb48033a53980025c5c63",
+    "work/v7_learning_proposals/c_support_audit/CONTRACT.md": "f296805018c1da4eb20b1cd9fc9f0a1f8d45710364d5100c9e649fecca2fd0c5",
+    "work/v7_learning_proposals/c_support_audit/c_support_audit.py.txt": "72a999ca855e18e935a2939eb18486101e3dbe5a6c5680e420899e3d17ceedc5",
+    "work/v7_learning_proposals/c_support_audit/c_support_audit.wiring_gap.before.py.txt": "6871d9540a96aff1bbcc8ee862c7e8e394c52c303f12592309707bf28af5619f",
+    "work/v7_learning_proposals/c_support_audit/count_report_fix.diff": "aea4a05e9b3a65f1410be809ffbc238094a5d6e722856a20cbd51b7e1f9071a3",
+    "work/v7_learning_proposals/c_support_audit/integration_design.json": "ff686b798ca37c5e37013d2e069768aa131f77884ace985e456a5d0b6079f8c2",
+    "work/v7_learning_proposals/c_support_audit/source_manifest.json": "20b5e65cd696ee729b115e6ee589b060361bda4d3bc4a25709bfffce9ca32968",
+    "work/v7_learning_proposals/c_support_audit/wiring_gap_fix.diff": "37fb8850feca8917bd36ce4d940a14665cead3a79e2c2b0b8be0a70a2bc27b83",
+    "work/v7_learning_proposals/c_support_eft/CONTRACT.md": "2f4364aab4105b4ea9224e2ffb10931b7c0cce9698b1eabbab4f41571a7b5e2a",
+    "work/v7_learning_proposals/c_support_eft/probe_preregistration.json": "8fa996e63e533775c179727b6272cde84856c0d574ab2fc3d21ffcb9b8c59024",
+    "work/v7_learning_proposals/c_support_eft/source_manifest.json": "5dd175ef75042e4d59b4bedf3e7d02b76bfd42e8c790f22638013dcb188c8c76"
+  },
+  "required_future_C_inner_spec_fields": [
+    "run_id",
+    "phase=V7",
+    "operation=public_replay",
+    "ordinary_units=1",
+    "training_starts=0",
+    "counterfactual_branches=0",
+    "max_learning_related_steps=0",
+    "mode=C_SUPPORT_AUDIT",
+    "launch_authorized (held until Root activation)",
+    "source_inputs (exact hashes: fixed paid inputs, all source dependencies, prior canonical reference)",
+    "source_sha256=canonical digest(source_inputs)",
+    "parent_path=results/v7/raw/V7_TEACHER_FIT_02",
+    "evaluator_recipe_path=results/v7/raw/V7_B_LABEL_FIT_02/target/private_parent_recipe.json",
+    "evaluator_physical_path=results/v7/raw/V7_B_LABEL_FIT_02/target/parent.physical.json.gz",
+    "generator_lineage_sha256=dcd9f9f312627738b878b6ceaaec173741d38ce96358e37b9cc03848cf9906a8",
+    "canonical_publichash_audit_reference={path,sha256} (currently unresolved)"
+  ],
+  "status": "SOURCE_PREPARATION_ONLY_HELD_NOT_ADOPTED_NOT_EXECUTED",
+  "superseded_five_file_preview_sha256": "81cd9f2ebb38e63038bec574c2aea31e2a29e7fd052015ef86854d2b281f3741",
+  "unpatched_wiring_refresh_partial_source_preparation_AST_process_cpu_seconds": 0.017593000000000004
+}

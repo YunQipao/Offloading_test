@@ -1,0 +1,13 @@
+{
+  "status": "HASH_VERIFIED_SAFE_EXTRACTED",
+  "source_archive_sha256": "4cac191283374318e6d0bca20b6c475ec2da07b5e9d60934a700325e3b44a0a4",
+  "archive_bytes": 244013873,
+  "raw_members": 105,
+  "extracted_run": "results/v7/raw/V7_D_C3_TO100_SEED1",
+  "measured_self_cpu_seconds": 1.368818,
+  "measured_self_peak_rss_bytes": 24133632,
+  "wall_afterimports_seconds": 1.3636219589999998,
+  "scope": "local Darwin selfrusage throughpre-receipt includesstartup/imports/hash/gzip/extract/metadata readback; finalJSONwrite/exit/SCP/tool/provider excluded",
+  "ordinary_units": 0,
+  "training_starts": 0
+}

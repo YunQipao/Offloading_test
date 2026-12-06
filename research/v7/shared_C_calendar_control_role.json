@@ -1,0 +1,43 @@
+{
+  "status": "PREDECLARED_SHARED_CONTROL_ROLE_NOT_RUN_OR_CONFIG_PERMISSION",
+  "shared_run_id": "V7_SHARED_SEPARATE_MN06_ACTUAL",
+  "comparison_uses": [
+    "main fourteen-role MN/.6 ACTUAL screen SEPARATE/M0",
+    "C two-arm mechanism probe first calendar baseline"
+  ],
+  "unique_physical_episodes": 1,
+  "ordinary_units": 1,
+  "physical_parameters": {
+    "phase": "V7",
+    "operation": "candidate_eval",
+    "policy": "SEPARATE",
+    "upload_rule": "M0_COMMON",
+    "users": 20,
+    "jobs_per_user": 10,
+    "application": "MOBILENET",
+    "rho": 0.6,
+    "seed": 783974200425960,
+    "clock": "ACTUAL_WALL",
+    "public_pool_path": "research/v7/train_validation_seed_pools.json",
+    "split": "validation",
+    "required_jobs": 200
+  },
+  "development_manifest_sha256": "af581e0d1dfb1ba3aab7fb3895ce229f14df14eb41e30a9911a6b7031fe8232b",
+  "preregistration_C": {
+    "path": "work/v7_learning_proposals/c_support_eft/probe_preregistration.json",
+    "sha256": "8fa996e63e533775c179727b6272cde84856c0d574ab2fc3d21ffcb9b8c59024"
+  },
+  "baseline_component_sha256": "15a485edc6c71ea85e8a5d7f9e7632d48f25012e53951c5436dcc4053a382b16",
+  "C_factory_source_sha256": "f02de38dda2f2aa003a427798953c0b7165f6049804914ddfaca49dbf8fb3c75",
+  "factory_semantics": "make_full_calendar returns untouched ActorOnlyBaseline(SEPARATE,M0_COMMON); main candidate_entry SEPARATE dispatch creates same object. Actual implementation uses the direct efficient baseline, not extra C wrapper.",
+  "ordering": "after audited source/promotion/affected checks, execute this ONEbaseline then Cpolicy immediately, no source/load/config change between; later main matrix references SAMErawrun, does not run it again as another pairbaseline.",
+  "no_reuse_of_unrelated_timing": true,
+  "reporting": "Two comparison tables may cite identical raw ID; no additional independent observation, execution or cost claim. Setup/import overhead reported for actual chosen efficientbaseline; cannot invent a separate Cmodule-loading measurement.",
+  "holds": [
+    "D first same-source phase complete",
+    "exact final runtime source and immutable config/reviews",
+    "C affected runtime check passed and C revision adoption",
+    "live ordinary/CPU/step/reserve/deadline/resource gates",
+    "independent identity review; unknown future exact source/config not approved"
+  ]
+}

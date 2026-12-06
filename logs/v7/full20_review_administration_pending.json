@@ -1,5 +1,5 @@
 {
-  "status": "PENDING_RECONCILIATION_AFTER_ACTIVE_RUN",
+  "status": "RECONCILED_AFTER100",
   "measurement": "PARTIAL_MEASURED_ADMINISTRATION_NOT_TARGET_CPU",
   "no_target_or_physical_steps": true,
   "entries": [
@@ -104,6 +104,453 @@
       "cpu_seconds": 0.000356,
       "scope": "reviewer final readonlyJSON metadata timings only, no runtime",
       "evidence": "research/v7/clock_tradeoff_reliability_review.md"
+    },
+    {
+      "id": "V7_PRIVATE_CHECKPOINT2_GIT_PARTIAL",
+      "cpu_seconds": 0.41743299999999994,
+      "own_cpu_seconds": 0.0011040000000000008,
+      "waited_child_cpu_seconds": 0.41632899999999995,
+      "wall_seconds": 0.310846833,
+      "scope": "explicit local source+evidence git add/commit parent afterimports and waitedchildren once; finalpendingJSONwrite/tool/provider excluded",
+      "evidence": "private localGit checkpoint after ddbf09a; no push"
+    },
+    {
+      "id": "V7_MONITOR_BATCH2_PARTIAL",
+      "cpu_seconds": 0.009444822000000005,
+      "scope": "six remote stdlib readers afterimports; no target/runner CPU recounted; SSH/startup/provider/tool unmetered",
+      "evidence": "logs/v7/monitor_batch2_receipt.json"
+    },
+    {
+      "id": "V7_D_BEHAVIOR_ANALYSIS_PARTIAL",
+      "cpu_seconds": 1.669713,
+      "scope": "remote stdlib1.210487+local selectedverification.459226, no model/physics/fit/forward; otherworkunmetered",
+      "evidence": "research/v7/d_training_behavior_analysis.md"
+    },
+    {
+      "id": "V7_FIXED_PRIOR_REUSE_PROOF_PARTIAL",
+      "cpu_seconds": 0.009055,
+      "scope": "reviewer sourcehash/AST/induction reportpreparation afterimports only, no runtime",
+      "evidence": "research/v7/fixed_prior_reuse_proof.md"
+    },
+    {
+      "id": "V7_SHARED_C_CONTROL_IDENTITY_REVIEW_PARTIAL",
+      "cpu_seconds": 0.000549,
+      "scope": "reviewer two readonly staticmetadata scopes only, no runtime",
+      "evidence": "research/v7/shared_C_calendar_control_review.md"
+    },
+    {
+      "id": "V7_C_TELEMETRY_SOURCE_PREP_PARTIAL",
+      "cpu_seconds": 0.017354,
+      "scope": "author first telemetry sourceAST/diff/hash only; no actor or runtime; oldloggerdefectpreserved",
+      "evidence": "research/v7/postD_integration_plan.md"
+    },
+    {
+      "id": "V7_C_TELEMETRY_CORRECTION_PARTIAL",
+      "cpu_seconds": 0.016611,
+      "scope": "author correctedlogger sourceAST/diff/hash only; no runtime",
+      "evidence": "research/v7/postD_integration_plan.md"
+    },
+    {
+      "id": "V7_POSTD_V2_MIRROR_COPY_PARTIAL",
+      "cpu_seconds": 0.009410000000000002,
+      "scope": "root stdlib copy ofheldsource+history afterimports, no imports/physics; finalJSONwrite/tool/provider excluded",
+      "evidence": "research/v7/postD_source_bundle_v2"
+    },
+    {
+      "id": "V7_PROGRESS_SINGLE_READS_BEFORE100_PARTIAL",
+      "cpu_seconds": 0.215032,
+      "scope": "three remote reader selfrusage .071132+.071837+.072063 throughpreprint, no targetcpu doublecharge",
+      "evidence": "latest99progress tooloutputs; durableactualtrainingraw unaffected"
+    },
+    {
+      "id": "V7_PRIOR_REUSE_V2_BINDING_PARTIAL",
+      "cpu_seconds": 0.014429,
+      "scope": "reviewer .009695+.004734 stdlib hash/AST only, no runtime",
+      "evidence": "research/v7/fixed_prior_reuse_proof.md"
+    },
+    {
+      "id": "V7_D100_VALUE_REVIEW_PARTIAL",
+      "cpu_seconds": 0.116884,
+      "evidence": "research/v7/c3_actual100_value.md",
+      "scope": "explicitly measured partial administration only; target CPU not recounted; untimed overhead unmetered"
+    },
+    {
+      "id": "V7_D100_RELIABILITY_REVIEW_PARTIAL",
+      "cpu_seconds": 19.757034,
+      "evidence": "research/v7/c3_actual100_reliability.md",
+      "scope": "explicitly measured partial administration only; target CPU not recounted; untimed overhead unmetered"
+    },
+    {
+      "id": "V7_TO100_RAW_ARCHIVE_20261206T201118758111Z",
+      "cpu_seconds": 11.611833,
+      "evidence": "logs/v7/to100_archive_receipt.json",
+      "scope": "explicitly measured partial administration only; target CPU not recounted; untimed overhead unmetered"
+    },
+    {
+      "id": "V7_TO100_SAFE_EXTRACT_PARTIAL",
+      "cpu_seconds": 1.368818,
+      "evidence": "logs/v7/to100_safe_extract_receipt.json",
+      "scope": "explicitly measured partial administration only; target CPU not recounted; untimed overhead unmetered"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:43:20.886Z",
+      "cpu_seconds": 0.121985,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:44:17.557Z",
+      "cpu_seconds": 0.114493,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:45:12.393Z",
+      "cpu_seconds": 0.115701,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:46:10.561Z",
+      "cpu_seconds": 0.11313999999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:47:05.768Z",
+      "cpu_seconds": 0.11787500000000001,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:48:05.790Z",
+      "cpu_seconds": 0.117363,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:50:21.588Z",
+      "cpu_seconds": 0.117602,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:51:16.368Z",
+      "cpu_seconds": 0.11004099999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:52:14.658Z",
+      "cpu_seconds": 0.11195499999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:53:10.180Z",
+      "cpu_seconds": 0.11625799999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:54:05.067Z",
+      "cpu_seconds": 0.118345,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:55:00.021Z",
+      "cpu_seconds": 0.118712,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:55:55.224Z",
+      "cpu_seconds": 0.11970199999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:56:53.816Z",
+      "cpu_seconds": 0.118091,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:57:49.242Z",
+      "cpu_seconds": 0.11941099999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:58:44.732Z",
+      "cpu_seconds": 0.124972,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T18:59:39.665Z",
+      "cpu_seconds": 0.113294,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:00:35.760Z",
+      "cpu_seconds": 0.117408,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:01:30.506Z",
+      "cpu_seconds": 0.109406,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:02:26.404Z",
+      "cpu_seconds": 0.12751,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:03:25.020Z",
+      "cpu_seconds": 0.118185,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:04:21.737Z",
+      "cpu_seconds": 0.118427,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:05:22.718Z",
+      "cpu_seconds": 0.114348,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:06:17.729Z",
+      "cpu_seconds": 0.110246,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:23:51.040Z",
+      "cpu_seconds": 0.12996,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:24:46.123Z",
+      "cpu_seconds": 0.11807799999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:25:42.289Z",
+      "cpu_seconds": 0.11768299999999998,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:26:38.621Z",
+      "cpu_seconds": 0.11338300000000001,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:27:34.424Z",
+      "cpu_seconds": 0.11889399999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:28:29.968Z",
+      "cpu_seconds": 0.11563699999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:29:25.983Z",
+      "cpu_seconds": 0.11620599999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:30:20.516Z",
+      "cpu_seconds": 0.11523699999999998,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:31:16.231Z",
+      "cpu_seconds": 0.11615699999999998,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:32:13.513Z",
+      "cpu_seconds": 0.12389899999999998,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:33:08.516Z",
+      "cpu_seconds": 0.117575,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:34:04.214Z",
+      "cpu_seconds": 0.114282,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:35:00.118Z",
+      "cpu_seconds": 0.12743,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:35:55.743Z",
+      "cpu_seconds": 0.11643099999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:36:51.409Z",
+      "cpu_seconds": 0.11773599999999998,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:37:45.901Z",
+      "cpu_seconds": 0.114785,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:39:03.152Z",
+      "cpu_seconds": 0.12578999999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:39:58.312Z",
+      "cpu_seconds": 0.114241,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:47:40.629Z",
+      "cpu_seconds": 0.12719999999999998,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:48:35.059Z",
+      "cpu_seconds": 0.115932,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:49:29.854Z",
+      "cpu_seconds": 0.116046,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:50:24.687Z",
+      "cpu_seconds": 0.144874,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:51:19.933Z",
+      "cpu_seconds": 0.131193,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:52:14.968Z",
+      "cpu_seconds": 0.11621599999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:53:10.195Z",
+      "cpu_seconds": 0.116993,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:54:05.333Z",
+      "cpu_seconds": 0.125423,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:55:00.584Z",
+      "cpu_seconds": 0.117496,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:55:55.121Z",
+      "cpu_seconds": 0.118938,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:56:50.333Z",
+      "cpu_seconds": 0.12657200000000002,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:57:47.170Z",
+      "cpu_seconds": 0.119215,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:58:42.090Z",
+      "cpu_seconds": 0.12013599999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T19:59:37.178Z",
+      "cpu_seconds": 0.120295,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T20:00:32.084Z",
+      "cpu_seconds": 0.115449,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T20:01:27.058Z",
+      "cpu_seconds": 0.122725,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T20:02:22.248Z",
+      "cpu_seconds": 0.117783,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
+    },
+    {
+      "id": "V7_MONITOR_2026-12-06T20:03:17.824Z",
+      "cpu_seconds": 0.11712399999999999,
+      "evidence": "logs/v7/training_monitor_reads.jsonl",
+      "scope": "reader self + local logger preappend only; excludes target_sample CPU"
     }
   ],
   "note": "Do not merge into live server budget while learning runner owns an in-memory budget snapshot; reconcile each unique ID once after terminal receipt. Reviewer measured portions added only from finalized reports.",
@@ -120,5 +567,12 @@
       "training_starts": 0,
       "note": "Terminated only functions metadata-monitor script; no training process stop or change. All main training progress and wait4 ledger stay durable. Do not sum a printed0 from missing session storage as actualCPU."
     }
-  ]
+  ],
+  "append_only_monitor_log_to_reconcile": {
+    "path": "logs/v7/training_monitor_reads.jsonl",
+    "status": "PAID_UNIQUE_IDS_AFTER100",
+    "billing_rule": "after terminal, aggregate unique previously unpaid poll_id reader_measured_cpu_seconds + local_logger_measured_cpu_preappend_seconds; target_sample CPU NEVER charged; mark paidIDs once in administration receipt",
+    "scope": "reader selfstartup/imports throughpreprint plus localwriter self throughpreappend; finalexit/SSH/provider unmetered"
+  },
+  "reconciliation_receipt": "logs/v7/after100_admin_reconciliation.json"
 }

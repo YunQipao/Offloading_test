@@ -1,0 +1,978 @@
+--- /dev/null
++++ b/methods/v7_c_support_eft.py
+@@ -0,0 +1,251 @@
++"""ISOLATED SOURCE PROPOSAL ONLY. No live registration or execution approval.
++
++C0 static-offset support -> untouched SEPARATE temporal_eft via a scoring-only
++view facade. No physical model, seed, evaluator labels, fit, or shadow policy.
++"""
++import math
++from types import MappingProxyType
++
++from methods.v7_route_c import (
++    Contradiction, number, project_credit, current_projection,
++)
++
++
++class PhaseSupportHistory:
++    """C0 sufficient state, omitting replay-only diagnostic computations.
++
++    Projection/quantizer/chronology rules are the C0 rules; no new constraints.
++    ``seen`` deliberately retains all distinct sequence IDs for the episode.
++    No latest-only relaxation, forecasts, anchors, debt reconstruction or widths
++    are computed here. Independent source conformance review remains required.
++    """
++    def __init__(self, quota, period, phases, quantum):
++        self.quota, self.period, self.quantum = number(quota), period, number(quantum)
++        self.intervals = {phi: (self.quota, self.quota) for phi in phases}
++        self.last_snapshot = 0
++        self.last_usage = number(0)
++        self.last_sequence = 0
++        self.last_throttle = number(0)
++        self.last_throttle_count = 0
++        self.seen = set()
++        self.older_unseen = 0
++
++    def ingest(self, report):
++        sequence, at = report['sequence'], report['snapshot_ms']
++        if type(sequence) is not int or sequence <= 0 or type(at) is not int:
++            raise Contradiction('invalid public report identity/time')
++        if sequence in self.seen:
++            return 'DUPLICATE'
++        self.seen.add(sequence)
++        if at <= self.last_snapshot or sequence <= self.last_sequence:
++            self.older_unseen += 1
++            return 'OLDER_NOT_REWOUND'
++        usage = number(report['usage_cpu_ms'])
++        throttle = number(report['own_throttle_ms'])
++        tc = report['own_throttle_count']
++        if type(tc) is not int or tc < self.last_throttle_count:
++            raise Contradiction('decreasing/invalid throttle count')
++        dt = at - self.last_snapshot
++        du = usage - self.last_usage
++        dth = throttle - self.last_throttle
++        if du < 0 or dth < 0 or dth > dt:
++            raise Contradiction('decreasing or impossible public counters')
++        low = max(number(0), du - (self.quantum if self.last_sequence else number(0)))
++        high = du + self.quantum
++        if low + dth > dt + self.quantum:
++            raise Contradiction('usage+throttle exceeds elapsed time')
++        next_intervals = {}
++        for phase, interval in self.intervals.items():
++            candidate = project_credit(
++                interval, self.last_snapshot, at, phase,
++                self.quota, self.period, low, high,
++            )
++            if candidate is not None:
++                next_intervals[phase] = candidate
++        if not next_intervals:
++            raise Contradiction('all public-law phase hypotheses infeasible')
++        self.intervals = next_intervals
++        self.last_snapshot, self.last_usage, self.last_sequence = at, usage, sequence
++        self.last_throttle, self.last_throttle_count = throttle, tc
++        return 'INGESTED'
++
++    def support(self, now, public_order):
++        if now < self.last_snapshot:
++            raise ValueError('future report')
++        surviving = tuple(
++            phase for phase in public_order
++            if phase in self.intervals and current_projection(
++                self.intervals[phase], self.last_snapshot, now, phase,
++                self.quota, self.period,
++            ) is not None
++        )
++        if not surviving:
++            raise Contradiction('current projected support empty')
++        return surviving
++
++
++class _PhaseScoringView:
++    """Read-only facade; every mutable state/method stays on the shared view.
++
++    Only this local law overlay changes, never view.law or helper.scalar.law.
++    It cannot escape into common finish()/M0 because callers retain base view.
++    ``temporal_eft`` and its _bucket_proxy use this law only while scoring.
++    """
++    def __init__(self, base, survivors):
++        self._base = base
++        local_law = dict(base.law)
++        local_law['phase_support_ms'] = survivors
++        local_law['phase_probabilities'] = (1.0 / len(survivors),) * len(survivors)
++        self.law = MappingProxyType(local_law)
++
++    def __getattr__(self, name):
++        return getattr(self._base, name)
++
++
++def support_temporal_eft(view, job_id, destination, supports):
++    """Only scorer injection: static phi lists/weights, original support order.
++
++    Full support delegates EXACTLY to original function with the original view,
++    original probabilities and summation; no reconstructed equal float weights.
++    Partial support still calls that function, via a private law facade. No
++    credit endpoints or interval midpoints from this filter reach the score.
++    """
++    from baselines.v6_policies import temporal_eft
++    if destination == 0 or view.law['v6_cpu_mode'] == 'smooth':
++        return temporal_eft(view, job_id, destination)
++    survivors = supports[destination]
++    full_support = tuple(view.law['phase_support_ms'])
++    if survivors == full_support:
++        return temporal_eft(view, job_id, destination)
++    if not survivors or survivors != tuple(p for p in full_support if p in survivors):
++        raise ValueError('invalid or unordered static support')
++    return temporal_eft(_PhaseScoringView(view, survivors), job_id, destination)
++
++
++class CSupportEFT:
++    """Proposed actor. Fresh instance per episode; no reset/recovery shortcut.
++
++    Exactly one common begin_view/callback. Contradiction fallback is latched
++    before any virtual binding. All other faults are terminal and re-raised;
++    especially no restart after a partially mutated virtual batch.
++    """
++    def __init__(self):
++        from simulator.v7_platform.actor_only_baseline import ActorOnlyBaseline
++        self.common = ActorOnlyBaseline('SEPARATE', 'M0_COMMON')
++        self.histories = None
++        self.law_hash = None
++        self.fallback_latched = False
++        self.first_filter_fault = None
++        self.terminal_fault = False
++        self.invocations = 0
++        self.last_supports = None
++
++    def _validate_temporal_contract(self, law):
++        # The common bridge separately validates the complete public-law hash,
++        # dimensions, speeds, masks and clock metadata. This narrows to the
++        # exact prospective two-arm probe and theory's producer assumptions.
++        if (law['v7_application'], law['v7_nominal_local_rho'],
++            law['v6_cost_regime']) != ('MOBILENET', .6, 'ACTUAL_WALL'):
++            raise ValueError('isolated proposal is MN/.6 ACTUAL only')
++        if law['host_values'] != [1] or law['host_pi'] != [1] or law['delta_ms'] != 1:
++            raise ValueError('outer-coverage producer assumption mismatch')
++        if law['phase_support_ms'] != list(range(100)) or law['phase_probabilities'] != [.01]*100:
++            raise ValueError('frozen static phase law mismatch')
++        if (law['counter_quantum_ms'], law['reports_cpu_ms'], law['initialization']) != (
++            .001, .1,
++            'cold queues/full ideal caps, hidden uniform phase0..99, host1; not Linux service guarantee',
++        ):
++            raise ValueError('quantizer/report/origin producer mismatch')
++        if self.law_hash is not None and law['v6_law_sha256'] != self.law_hash:
++            raise ValueError('public law changed')
++        self.law_hash = law['v6_law_sha256']
++
++    def _prepare_supports(self, public):
++        law, now = public['public_model'], public['time_ms']
++        if self.histories is None:
++            self.histories = {
++                edge: PhaseSupportHistory(
++                    law['edge_Q_ms'][edge-1], law['edge_P_ms'][edge-1],
++                    law['phase_support_ms'], law['counter_quantum_ms'],
++                ) for edge in range(1, law['edges']+1)
++            }
++        reports = sorted(public['reports'], key=lambda r: (
++            r['snapshot_ms'], r['worker_kind'], r['worker_id'], r['sequence'],
++        ))
++        for report in reports:
++            if report['snapshot_ms'] > now or report['received_ms'] > now:
++                raise ValueError('future public report')
++            if report['worker_kind'] == 'edge':
++                if report['worker_id'] not in self.histories:
++                    raise ValueError('unknown edge identity')
++                self.histories[report['worker_id']].ingest(report)
++        return {
++            edge: history.support(now, law['phase_support_ms'])
++            for edge, history in self.histories.items()
++        }
++
++    def __call__(self, public):
++        if self.terminal_fault:
++            raise RuntimeError('terminal actor fault; new episode instance required')
++        try:
++            # No second begin_view in fallback or scoring. No shadow controller.
++            view = self.common.begin_view(public)
++            self.invocations += 1
++            self._validate_temporal_contract(public['public_model'])
++            self.last_supports = None
++            if not self.fallback_latched:
++                try:
++                    self.last_supports = self._prepare_supports(public)
++                except Contradiction as fault:
++                    self.fallback_latched = True
++                    self.first_filter_fault = dict(
++                        invocation=self.invocations, time_ms=public['time_ms'],
++                        reason=str(fault),
++                    )
++            from baselines.v6_policies import _best
++            while not view.done:
++                head = view.current()
++                jid, mask = head['job_id'], head['mask']
++                score = view.average_eft if self.fallback_latched else (
++                    lambda j, d: support_temporal_eft(view, j, d, self.last_supports)
++                )
++                values = [score(jid, d) if mask[d] else math.inf for d in range(4)]
++                # +inf is the existing legal infeasible-route sentinel. NaN or
++                # -inf is a fault; _best retains its existing all-infinite stop.
++                if any(math.isnan(v) or v == -math.inf for v in values):
++                    raise ArithmeticError('invalid route score')
++                destination = _best(values, mask)
++                view.virtual_commit(jid, destination)
++            common = view.finish()  # untouched common M0 including idle
++            chosen = common['uplink_job_id']
++            if chosen not in public['upload_choices']:
++                chosen = None  # same existing M0 observed-choice guard
++            return dict(assignments=common['assignments'], uplink_job_id=chosen)
++        except Exception:
++            self.terminal_fault = True
++            raise  # preserve programming/schema/score error; never AVG restart
++
++    def audit_status(self):
++        """Pure public state only; runner decides separately gated logging cost.
++
++        No score recomputation, history replay, file I/O or evaluator truth.
++        These few values do not prove rank/flow attribution or containment.
++        """
++        return dict(
++            fallback_latched=self.fallback_latched,
++            first_filter_fault=self.first_filter_fault,
++            terminal_fault=self.terminal_fault,
++            mechanism_valid=not self.fallback_latched and not self.terminal_fault,
++            invocations=self.invocations,
++            static_supports=self.last_supports,
++        )
++
++
++def make_full_calendar():
++    """Comparator is the existing actor, not a C actor forced to full support."""
++    from simulator.v7_platform.actor_only_baseline import ActorOnlyBaseline
++    return ActorOnlyBaseline('SEPARATE', 'M0_COMMON')
++
++
++if __name__ == '__main__':
++    raise SystemExit('HELD: isolated unreviewed proposal; no launch/test approval')
+--- a/scripts/v7_b_fit.py
++++ b/scripts/v7_b_fit.py
+@@ -14,7 +14,7 @@
+ import random
+ 
+ SCHEMA='v7-B-joint-residual-85-rev1'
+-ARTIFACT_SCHEMA='v7-B-frozen-inference-v1'
++ARTIFACT_SCHEMA='v7-B-frozen-inference-v2'
+ BITS=frozenset([9,10,18,20]+list(range(26,33))+[33,44,45,56,57,65,73])
+ 
+ def digest(x):
+@@ -37,7 +37,7 @@
+     if method=='CELL':base.update(normalization='none; six-field public support-key fixed effects',l2=0.,intercept=False,cell_key='public_support_key_6',solver='weighted minimum-norm least squares',identification='same TRAIN pairgraph component and both keys support>=3',selection='none; TRAIN-only pair-incidence solve')
+     elif method=='RIDGE':base.update(l2=1.,intercept=False)
+     elif method=='MLP':base.update(widths=[85,32,16,1],activation='ReLU',optimizer='Adam',lr=.001,
+-        weight_decay=.0001,batch_states=32,max_epochs=100,seed=31001,selection='earliest tied epoch by grouped heldout paired-realization regret')
++        weight_decay=.0001,batch_states=32,max_epochs=100,initialization_seeds=[31001,31002,31003],selection='earliest tied epoch by grouped heldout paired-realization regret')
+     else:raise ValueError('one declared Ridge, MLP or mature CELL only')
+     return base
+ 
+@@ -246,10 +246,10 @@
+         mean_parent_anchor_gain_ms=sum(p['anchor_gain_ms'] for p in reports)/len(reports),
+         evidence_scope='paired original-future samples, clustered by parent; no causal-optimum or deployment netgain claim')
+ 
+-def artifact_payload(method,mean,std,support,parameters,*,config,source_manifest,dataset_hash):
++def artifact_payload(method,mean,std,support,parameters,*,config,source_manifest,dataset_hash,model_seed):
+     return dict(artifact_schema=ARTIFACT_SCHEMA,feature_schema=SCHEMA,method=method,mean=mean,std=std,
+         support=[dict(key=list(k),distinct_fitting_parents=v) for k,v in sorted(support.items(),key=lambda kv:repr(kv[0]))],
+-        parameters=parameters,logical_configuration=config,logical_configuration_sha256=digest(config),
++        parameters=parameters,model_seed=model_seed,logical_configuration=config,logical_configuration_sha256=digest(config),
+         training_source_manifest=source_manifest,dataset_manifest_sha256=dataset_hash,
+         training_parent_count=12,heldout_signal_count=8,signal_role=('diagnostic only; no fitted coefficient/normalization/support/selection uses signal' if method=='CELL' else 'early epoch selection only, never fit normalization/support/gradients'))
+ 
+@@ -267,6 +267,12 @@
+     if not permit.get('launch_gate') or not permit.get('learning_ready') or not spec.get('launch_authorized'):raise PermissionError('HELD')
+     if permit.get('spec_identity')!=digest(spec) or permit.get('run_id')!=spec['run_id']:raise PermissionError('exact fit identity')
+     config=logical_config(spec['method'])
++    model_seed=spec.get('model_seed')
++    if spec['method']=='MLP':
++        if config['seed'] is not None or config['initialization_seeds']!=[31001,31002,31003] or type(model_seed) is not int or model_seed not in config['initialization_seeds']:
++            raise ValueError('one independently metered MLP replica from fixed initialization allowlist')
++    elif model_seed is not None or config['seed'] is not None:
++        raise ValueError('deterministic Ridge/CELL has no initialization seed')
+     if spec['logical_configuration']!=config or spec['logical_configuration_sha256']!=digest(config) or permit.get('logical_configuration_sha256')!=digest(config):raise ValueError('one fixed declared config')
+     identity=permit.get('source_manifest_sha256','')
+     if type(identity) is not str or len(identity)!=64 or any(c not in '0123456789abcdef' for c in identity):raise ValueError('actual exact training source identity')
+@@ -281,7 +287,7 @@
+         zero_predictor=SupportCellArtifact(cell_keys,[0.]*len(cell_keys),cell_components)
+     else:zero_predictor=Zero()
+     zero=grouped_metrics(groups['heldout_signal'],zero_predictor,support)
+-    append(output/'training_curve.jsonl',dict(stage='before_fit',support_matched_zero=zero))
++    append(output/'training_curve.jsonl',dict(stage='before_fit',model_seed=model_seed,logical_configuration_sha256=digest(config),support_matched_zero=zero))
+     if spec['method']=='CELL':
+         import numpy as np
+         keys,components=cell_keys,cell_components;positions={k:i for i,k in enumerate(keys)}
+@@ -309,7 +315,7 @@
+             indices=[i for i,c in enumerate(components) if c==component]
+             offset=float(coefficients[indices].mean());coefficients[indices]-=offset
+         parameters=dict(keys=[list(k) for k in keys],values=coefficients.tolist(),components=components)
+-        payload=artifact_payload('CELL',mean,std,support,parameters,config=config,source_manifest=permit['source_manifest_sha256'],dataset_hash=reader.hashes[manifest_path])
++        payload=artifact_payload('CELL',mean,std,support,parameters,config=config,source_manifest=permit['source_manifest_sha256'],dataset_hash=reader.hashes[manifest_path],model_seed=model_seed)
+         fitted=predictor_from_payload(payload);metrics=grouped_metrics(groups['heldout_signal'],fitted,support)
+         append(output/'training_curve.jsonl',dict(stage='cell_minimum_norm_weighted_ls',linear_solves=1,optimizer_updates=0,
+             cells=len(keys),components=len(set(components)),rank=int(rank),expected_rank=expected_rank,pairs=fitted_pairs,
+@@ -328,7 +334,7 @@
+                     dx=values[pair['a']]-values[pair['b']];y=pair['residual_target']
+                     matrix+=weight*np.outer(dx,dx);rhs+=weight*dx*y
+         weights=np.linalg.solve(matrix,rhs).tolist();parameters=dict(weights=weights)
+-        payload=artifact_payload('RIDGE',mean,std,support,parameters,config=config,source_manifest=permit['source_manifest_sha256'],dataset_hash=reader.hashes[manifest_path])
++        payload=artifact_payload('RIDGE',mean,std,support,parameters,config=config,source_manifest=permit['source_manifest_sha256'],dataset_hash=reader.hashes[manifest_path],model_seed=model_seed)
+         fitted=predictor_from_payload(payload);metrics=grouped_metrics(groups['heldout_signal'],fitted,support)
+         append(output/'training_curve.jsonl',dict(stage='ridge_solved',linear_solves=1,optimizer_updates=0,signal=metrics))
+         selected_epoch=None;updates=0
+@@ -337,8 +343,8 @@
+         from torch import nn
+         torch.set_num_threads(1);torch.set_num_interop_threads(1)
+         with torch.random.fork_rng(devices=[]):
+-            torch.manual_seed(31001);model=nn.Sequential(nn.Linear(85,32),nn.ReLU(),nn.Linear(32,16),nn.ReLU(),nn.Linear(16,1)).double()
+-        optimizer=torch.optim.Adam(model.parameters(),lr=.001,weight_decay=.0001);rng=random.Random(31001)
++            torch.manual_seed(model_seed);model=nn.Sequential(nn.Linear(85,32),nn.ReLU(),nn.Linear(32,16),nn.ReLU(),nn.Linear(16,1)).double()
++        optimizer=torch.optim.Adam(model.parameters(),lr=.001,weight_decay=.0001);rng=random.Random(model_seed)
+         states=[]
+         for parent in groups['fitting']:
+             for state in parent['states']:
+@@ -358,7 +364,7 @@
+                 if not torch.isfinite(loss) or any(p.grad is not None and not torch.isfinite(p.grad).all() for p in model.parameters()):raise FloatingPointError('MLP gradient/loss')
+                 optimizer.step();updates+=1;losses.append(float(loss.detach()))
+             parameters=dict(mats=[model[i].weight.detach().tolist() for i in (0,2,4)],biases=[model[i].bias.detach().tolist() for i in (0,2,4)])
+-            current=artifact_payload('MLP',mean,std,support,parameters,config=config,source_manifest=permit['source_manifest_sha256'],dataset_hash=reader.hashes[manifest_path])
++            current=artifact_payload('MLP',mean,std,support,parameters,config=config,source_manifest=permit['source_manifest_sha256'],dataset_hash=reader.hashes[manifest_path],model_seed=model_seed)
+             fitted=predictor_from_payload(current);metrics=grouped_metrics(groups['heldout_signal'],fitted,support)
+             score=metrics['mean_parent_regret_ms']
+             if score<best:best=score;selected_epoch=epoch;payload=current
+@@ -383,7 +389,7 @@
+     if spec['method']=='CELL':
+         if any(fitted.predict_key(k)!=loaded.predict_key(k) for k in support):raise AssertionError('JSON cell lookup roundtrip')
+     elif any(fitted.predict(x)!=loaded.predict(x) for x in samples):raise AssertionError('JSON predictor roundtrip')
+-    exclusive(output/'result.json',dict(status='COMPLETE',method=spec['method'],training_starts=1,training_configurations=1,
++    exclusive(output/'result.json',dict(status='COMPLETE',method=spec['method'],model_seed=model_seed,training_starts=1,training_configurations=1,
+         environment_steps=0,counterfactual_branches_created=0,cf_label_branches=cf_total,optimizer_updates=updates,
+         selected_epoch=selected_epoch,coverage=coverage,signal=metrics,support_matched_zero=zero,
+         artifact_sha256=hashlib.sha256((output/'artifact.json').read_bytes()).hexdigest(),
+@@ -391,12 +397,20 @@
+         performance_scope='offline labeled-action diagnostic only; no closed-loop/independent confirmation claim'))
+     return payload
+ 
+-def load_policy(path,*,expected_artifact_sha256,expected_config_sha256,expected_training_source_sha256,support_matched_zero=False):
++def load_policy(path,*,expected_artifact_sha256,expected_config_sha256,expected_training_source_sha256,expected_model_seed,support_matched_zero=False):
+     """Pure-Python deployment; no torch/numpy/labels/trainer optimizer needed."""
+     raw=Path(path).read_bytes()
+     if hashlib.sha256(raw).hexdigest()!=expected_artifact_sha256:raise ValueError('artifact identity')
+     payload=json.loads(raw)
+     if payload['logical_configuration_sha256']!=expected_config_sha256 or digest(payload['logical_configuration'])!=expected_config_sha256 or payload['training_source_manifest']!=expected_training_source_sha256:raise ValueError('training lineage')
++    if payload['artifact_schema']!=ARTIFACT_SCHEMA or payload['feature_schema']!=SCHEMA:raise ValueError('B v2 artifact/feature schema')
++    method=payload['method'];actual_seed=payload['model_seed'];configuration=payload['logical_configuration']
++    if method not in ('RIDGE','MLP','CELL') or configuration!=logical_config(method):raise ValueError('B fixed logical family')
++    if method=='MLP':
++        if configuration['seed'] is not None or configuration['initialization_seeds']!=[31001,31002,31003] or type(actual_seed) is not int or type(expected_model_seed) is not int or actual_seed not in configuration['initialization_seeds'] or actual_seed!=expected_model_seed:
++            raise ValueError('B MLP replica seed mismatch or outside fixed allowlist')
++    elif actual_seed is not None or expected_model_seed is not None or configuration['seed'] is not None:
++        raise ValueError('B deterministic Ridge/CELL seed must be None')
+     from methods.v7_route_b import Actor
+     if any(type(r['distinct_fitting_parents']) is not int or not 1<=r['distinct_fitting_parents']<=12 for r in payload['support']):raise ValueError('support parent counts')
+     support={support_tuple(r['key']):r['distinct_fitting_parents'] for r in payload['support']}
+--- a/scripts/v7_b_fit_entry.py
++++ b/scripts/v7_b_fit_entry.py
+@@ -51,7 +51,10 @@
+         fit=importlib.import_module('scripts.v7_b_fit')
+         configuration=fit.logical_config(spec['method'])
+         require(spec['logical_configuration']==configuration and digest(configuration)==permit['logical_configuration_sha256'],'fixedlogicalconfiguration')
+-        require(spec.get('model_seed')==configuration['seed'],'declaredseed')
++        if spec['method']=='MLP':
++            require(configuration['seed'] is None and configuration.get('initialization_seeds')==[31001,31002,31003], 'fixed MLP replica family')
++            require(type(spec.get('model_seed')) is int and spec['model_seed'] in configuration['initialization_seeds'], 'declared one MLP initialization')
++        else: require(spec.get('model_seed') is None and configuration['seed'] is None,'deterministic Ridge/CELL seedNone')
+         # Exact, documented alias for the author's sealed Reader interface.
+         # No new variables, training settings, datasets or seed are selected.
+         author_spec=dict(spec,inputs_sha256=spec['source_inputs'])
+@@ -74,8 +77,10 @@
+             author_result=json.loads((output/'fit/result.json').read_text())
+             require(author_result['status']=='COMPLETE' and author_result['method']==spec['method'],'authorfitnotcomplete')
+             require(author_result['logical_configuration_sha256']==digest(configuration),'fitconfigurationchanged')
++            require(author_result['model_seed']==spec.get('model_seed'),'fit replica provenance changed')
+             artifact=output/'fit/artifact.json'
+             require(artifact.is_file() and hashlib.sha256(artifact.read_bytes()).hexdigest()==author_result['artifact_sha256'],'missingorinvalidartifact')
++            require(json.loads(artifact.read_text())['model_seed']==spec.get('model_seed'),'artifact replica provenance changed')
+             coverage=author_result['coverage'];model_available=True
+             scientific='OFFLINE_FIT_ONLY_CLOSED_LOOP_INCONCLUSIVE'
+         status='COMPLETE'
+@@ -83,7 +88,7 @@
+     finally:
+         append(journal,dict(event='FINAL',status=status,learning_related_steps=0))
+         exclusive(output/'runner_summary.json',dict(status=status,error=error,scientific_status=scientific,
+-            scientific_INCONCLUSIVE=True,model_available=model_available,deployment_allowed=False,
++            scientific_INCONCLUSIVE=True,model_available=model_available,deployment_allowed=False,model_seed=spec.get('model_seed'),
+             author_result_path='fit/result.json' if author_result is not None else None,
+             artifact_path='fit/artifact.json' if model_available else None,coverage=coverage,
+             optimizer_updates=author_result['optimizer_updates'] if author_result is not None else 0,
+--- /dev/null
++++ b/scripts/v7_c_support_audit.py
+@@ -0,0 +1,415 @@
++"""HELD SOURCE TEXT: prospective finite C_SUPPORT_AUDIT payload.
++
++Not an executable target, plugin loader or launch wrapper. Future integration
++must be a narrow scripts.v7_public_replay mode with registrar (1,0,0,0).
++Fixed imports below name the FUTURE reviewed promotion path, absent until then.
++No Kernel/JointEpisode/generator/advance/fit/physical replay is used.
++"""
++import copy
++import hashlib
++import json
++import math
++from fractions import Fraction as F
++from types import SimpleNamespace
++from unittest.mock import patch
++
++PARENT = 'V7_TEACHER_FIT_02'
++CANDIDATE_SHA = 'f02de38dda2f2aa003a427798953c0b7165f6049804914ddfaca49dbf8fb3c75'
++
++
++def digest(x):
++    return hashlib.sha256(json.dumps(x, sort_keys=True, separators=(',', ':'),
++                                     allow_nan=False).encode()).hexdigest()
++
++
++def check(ok, reason):
++    if not ok:
++        raise AssertionError(reason)
++
++
++def expect_error(call, typ=Exception):
++    try:
++        call()
++    except typ:
++        return
++    raise AssertionError('expected failure absent')
++
++
++def numeric_equal(a, b):
++    # Preserve exact float identity for same-state full-support controls.
++    check(type(a) == type(b), 'score type changed')
++    if isinstance(a, float):
++        check(a.hex() == b.hex(), 'float score changed')
++    else:
++        check(a == b, 'score changed')
++
++
++def public_payload(row):
++    check(row['public_sha256'] == digest(row['public']), 'public digest')
++    p = copy.deepcopy(row['public'])
++    forbidden = {'seed', 'actual_work_ms', 'work_remaining', 'bucket',
++                 'bucket_ms', 'phase_ms', 'hidden_state', 'reward', 'evaluator_state',
++                 'host_series', 'uplink_series', 'holding'}
++    def walk(x):
++        if isinstance(x, dict):
++            check(not (set(x) & forbidden), 'private actor input key')
++            for v in x.values(): walk(v)
++        elif isinstance(x, list):
++            for v in x: walk(v)
++    walk(p)
++    return p
++
++
++def synthetic_actual_fixture(public):
++    # Public-only lawcopy, NOT an ACTUAL trajectory or a physical config recipe.
++    from simulator.v7_platform.clock_config import with_clock
++    from simulator.v7_platform.public_bridge import validate_law
++    p = copy.deepcopy(public)
++    check(p['public_model']['v6_cost_regime'] == 'FIXED_5MS', 'teacher must stay FIXED')
++    cfg = with_clock({'public_model': p['public_model']}, 'ACTUAL_WALL')
++    p['public_model'] = cfg['public_model']
++    validate_law(p['public_model'])
++    return p
++
++
++def necessary_state(h):
++    return (h.intervals, h.last_snapshot, h.last_usage, h.last_sequence,
++            h.last_throttle, h.last_throttle_count, h.seen, h.older_unseen)
++
++
++def stream_conformance(rows):
++    from methods import v7_route_c as C0
++    from methods import v7_c_support_eft as C  # future exact promotion only
++    from simulator.v7_platform.public_bridge import validate_law
++    check(rows and len(rows) == 145, 'exact paid FIT02 count; no padding')
++    law = rows[0]['public']['public_model']
++    full = tuple(law['phase_support_ms'])
++    old = {e: C0.CreditHistory(50, 100, full, .001) for e in (1, 2, 3)}
++    new = {e: C.PhaseSupportHistory(50, 100, full, .001) for e in (1, 2, 3)}
++    records = []  # evaluator-owned audit material; never an actor input
++    previous_time = -1
++    for i, row in enumerate(rows, 1):
++        p = public_payload(row)
++        check(row['invocation_ordinal'] == i and p['time_ms'] > previous_time, 'stream order')
++        previous_time = p['time_ms']
++        validate_law(p['public_model'])
++        check(p['public_model'] == law, 'public law changed across paid stream')
++        check(law['v6_cost_regime'] == 'FIXED_5MS', 'raw paid stream relabeled')
++        for r in sorted(p['reports'], key=lambda r: (r['snapshot_ms'], r['worker_kind'], r['worker_id'], r['sequence'])):
++            check(r['snapshot_ms'] <= r['received_ms'] <= p['time_ms'], 'report causality')
++            if r['worker_kind'] != 'edge': continue
++            e = r['worker_id']
++            old_status, new_status = old[e].ingest(r), new[e].ingest(r)
++            check(old_status == new_status, 'ingest status mismatch')
++            check(necessary_state(old[e]) == necessary_state(new[e]), 'C0 state mismatch')
++            if new_status == 'INGESTED':
++                records.append(dict(kind='snapshot', edge=e, time=r['snapshot_ms'],
++                                    intervals=dict(new[e].intervals)))
++        for e in (1, 2, 3):
++            a = old[e].projection(p['time_ms'])
++            b = {phi: C.current_projection(v, new[e].last_snapshot, p['time_ms'], phi, 50, 100)
++                 for phi, v in new[e].intervals.items()}
++            b = {phi: v for phi, v in b.items() if v is not None}
++            check(a == b, 'current intervals mismatch')
++            check(tuple(a) == new[e].support(p['time_ms'], full), 'static support/order mismatch')
++            records.append(dict(kind='current', edge=e, time=p['time_ms'], intervals=b))
++    return records, dict(rows=len(rows), comparison='necessary Fraction states + projection',
++                         seen_ids=sum(len(h.seen) for h in new.values()))
++
++
++def helper_boundaries():
++    from methods import v7_route_c as O
++    from methods import v7_c_support_eft as C
++    for cls in (O.CreditHistory, C.PhaseSupportHistory):
++        h = cls(50, 100, range(100), .001)
++        r = dict(sequence=1, snapshot_ms=1, usage_cpu_ms=.1,
++                 own_throttle_count=0, own_throttle_ms=0)
++        h.ingest(r)
++        check(h.intervals[2] == (F('49.899'), F('49.9')), 'bootstrap phi2')
++        check(C.current_projection(h.intervals[1], 1, 1, 1, F(50), 100) == (F(50), F(50)), 'snapshot/reset phi1')
++        check(h.ingest(r) == 'DUPLICATE', 'bare filter duplicate')
++        h.ingest(dict(r, sequence=3, snapshot_ms=201, usage_cpu_ms=.3))
++        check(h.ingest(dict(r, sequence=2, snapshot_ms=101, usage_cpu_ms=.2)) == 'OLDER_NOT_REWOUND', 'bare late old')
++    # Pure helper witnesses: [a,b) includes a, excludes b; fractional idle,
++    # multiple resets. These are algebraic fixtures, not claimed producer traces.
++    check(O.reset_span(1, 101, 1, 100) == (1, 1, 1), 'reset endpoint convention')
++    check(O.reset_span(1, 301, 1, 100) == (1, 201, 3), 'multiple reset count')
++    check(O.project_credit((F('49.9'), F('49.9')), 1, 2, 2, F(50), 100, F(0), F(0)) == (F('49.9'), F('49.9')), 'idle no reset')
++    return {'bootstrap_and_bare_ingestion': True, 'purity': 'synthetic helper fixtures only'}
++
++
++class CountView:
++    def __init__(self, base, counts): self.base, self.counts = base, counts
++    def __getattr__(self, name): return getattr(self.base, name)
++    def virtual_commit(self, *args):
++        self.counts['virtual'] += 1
++        return self.base.virtual_commit(*args)
++    def finish(self):
++        self.counts['finish'] += 1
++        return self.base.finish()
++
++
++class CountCommon:
++    def __init__(self, base):
++        self.base = base
++        self.counts = dict(begin=0, virtual=0, finish=0)
++    def begin_view(self, public):
++        self.counts['begin'] += 1
++        return CountView(self.base.begin_view(public), self.counts)
++
++
++def complete_manual_action(view, score, public):
++    from baselines.v6_policies import _best
++    while not view.done:
++        h = view.current(); jid, mask = h['job_id'], h['mask']
++        d = _best([score(view, jid, d) if mask[d] else math.inf for d in range(4)], mask)
++        view.virtual_commit(jid, d)
++    result = view.finish()
++    if result['uplink_job_id'] not in public['upload_choices']: result['uplink_job_id'] = None
++    return result
++
++
++def scoring_and_actions(fixture):
++    from methods import v7_c_support_eft as C
++    from baselines import v6_policies as V
++    from simulator.v7_platform.actor_only_baseline import ActorOnlyBaseline as B
++    from simulator.v7_public_api import validate_action
++    p = synthetic_actual_fixture(fixture)
++    original = digest(p)
++    full = {e: tuple(p['public_model']['phase_support_ms']) for e in (1, 2, 3)}
++    views = [B('SEPARATE', 'M0_COMMON').begin_view(copy.deepcopy(p)) for _ in range(2)]
++    view = views[0]
++    before_laws = digest([view.law, view.scalar.law])
++    score_checks = 0; margins = []
++    while not view.done:
++        h = view.current(); jid, mask = h['job_id'], h['mask']
++        direct = [V.temporal_eft(view, jid, d) if mask[d] else math.inf for d in range(4)]
++        def spy(v, j, d):
++            check(v is view, 'fullsupport failed original-view delegation')
++            return original_eft(v, j, d)
++        original_eft = V.temporal_eft
++        with patch.object(V, 'temporal_eft', spy):
++            got = [C.support_temporal_eft(view, jid, d, full) if mask[d] else math.inf for d in range(4)]
++        for a, b in zip(direct, got): numeric_equal(a, b); score_checks += 1
++        # Deterministic correctness subsets; not chosen from private phase/flow.
++        subsets = {1: tuple(range(0, 100, 2)), 2: tuple(range(1, 100, 2)), 3: (0, 1, 99)}
++        for e in (1, 2, 3):
++            if not mask[e]: continue
++            ref = copy.copy(view)
++            ref.law = copy.deepcopy(view.law)
++            S = subsets[e]
++            weights = [F(str(view.law['phase_probabilities'][phi])) for phi in S]
++            z = sum(weights)
++            ref.law['phase_support_ms'] = S
++            ref.law['phase_probabilities'] = tuple(float(w/z) for w in weights)
++            numeric_equal(C.support_temporal_eft(view, jid, e, subsets), V.temporal_eft(ref, jid, e))
++            score_checks += 1
++        finite = sorted(x for x in got if math.isfinite(x))
++        if len(finite) >= 2: margins.append(finite[1]-finite[0])
++        d = V._best(got, mask); view.virtual_commit(jid, d)
++    got_action = view.finish()
++    if got_action['uplink_job_id'] not in p['upload_choices']: got_action['uplink_job_id'] = None
++    expected = complete_manual_action(views[1], V.temporal_eft, p)
++    check(got_action == expected, 'complete fullsupport action mismatch')
++    check(digest([view.law, view.scalar.law]) == before_laws, 'global law mutated')
++    check(digest(p) == original, 'public/mask mutated')
++    validate_action(copy.deepcopy(p), got_action)
++    # Whole wrapper path with forced full keys; width values do not enter score.
++    actor = C.CSupportEFT(); actor.common = CountCommon(actor.common)
++    actor._prepare_supports = lambda public: full
++    actor_input = copy.deepcopy(p); actor_input_digest = digest(actor_input)
++    actual = actor(actor_input)
++    check(actual == B('SEPARATE', 'M0_COMMON')(copy.deepcopy(p)), 'whole actor action mismatch')
++    check(actor.common.counts == dict(begin=1, virtual=len(p['location_job_order']), finish=1), 'callback counts')
++    check(digest(actor_input) == actor_input_digest, 'actor input/mask mutated')
++    # Width-only synthetic latent-summary fixtures: no extra actor observations.
++    wide = C.PhaseSupportHistory(50,100,range(100),.001)
++    narrow = C.PhaseSupportHistory(50,100,range(100),.001)
++    narrow.intervals = {phi:(F(1),F(1)) for phi in range(100)}
++    check(wide.support(p['time_ms'],range(100)) == narrow.support(p['time_ms'],range(100)) == tuple(range(100)), 'width-only keys changed')
++    # Explicit EPS tie tests use mature _best itself, no fake raw teacher stream.
++    check(V._best([1.,1.+V.EPS/2,2.,3.],[True]*4) == 0, 'EPS tie order')
++    return dict(score_checks=score_checks, heads=len(p['location_job_order']),
++                fullsupport_actions_equal=True, synthetic_non_tie_margins=margins,
++                efficacy=False, clock='SYNTHETIC_ACTUAL_LAW_INTERFACE_FIXTURE')
++
++
++def fault_paths(fixture):
++    from methods import v7_c_support_eft as C
++    from baselines import v6_policies as V
++    from simulator.v7_platform.actor_only_baseline import ActorOnlyBaseline as B
++    p = synthetic_actual_fixture(fixture)
++    check(len(p['location_job_order']) >= 2, 'multi-position fixture unavailable')
++    full = {e: tuple(range(100)) for e in (1, 2, 3)}
++    def contradiction(public): raise C.Contradiction('injected affected check')
++    a = C.CSupportEFT(); a.common = CountCommon(a.common); a._prepare_supports = contradiction
++    action = a(copy.deepcopy(p))
++    check(action == B('AVG_EFT','M0_COMMON')(copy.deepcopy(p)), 'prebinding AVG equivalence')
++    check(a.fallback_latched and not a.audit_status()['mechanism_valid'], 'fallback not latched')
++    check(a.common.counts == dict(begin=1, virtual=len(p['location_job_order']), finish=1), 'fallback double begin')
++    next_p = copy.deepcopy(p); next_p['time_ms'] += 1
++    a._prepare_supports = lambda public: (_ for _ in ()).throw(AssertionError('filter revived'))
++    a(next_p)
++    check(a.common.counts['begin'] == 2 and a.fallback_latched, 'latch episode persistence')
++    for position in (0, 1):
++        a = C.CSupportEFT(); a.common = CountCommon(a.common); a._prepare_supports = lambda public: full
++        def broken(view, j, d, supports):
++            if view.position == position: raise ArithmeticError('injected score fault')
++            return V.temporal_eft(view, j, d)
++        with patch.object(C, 'support_temporal_eft', broken):
++            expect_error(lambda: a(copy.deepcopy(p)), ArithmeticError)
++        check(a.terminal_fault and a.common.counts['begin'] == 1 and
++              a.common.counts['virtual'] == position and a.common.counts['finish'] == 0,
++              'partial action restart or commit')
++        expect_error(lambda: a(copy.deepcopy(next_p)), RuntimeError)
++        check(a.common.counts['begin'] == 1, 'terminal callback reentered')
++    a = C.CSupportEFT(); a.common = CountCommon(a.common)
++    expect_error(lambda: a(copy.deepcopy(fixture)), ValueError)  # untouched FIXED input
++    check(a.terminal_fault and a.common.counts['virtual'] == 0, 'ACTUAL guard bypass')
++    return dict(latched_before_binding=True, terminal_fault_positions=[0,1],
++                fixed_teacher_rejected_by_actor=True, executed_physics=False)
++
++
++def unpatched_actor_wiring(rows):
++    """Real C preprocessing/filter/scorer wiring, public synthetic fixtures only.
++
++    No patch of _prepare_supports, histories, scoring or returned actions. Only
++    CountCommon wraps the unchanged common chain to count calls. Reference
++    histories are independently built with C0 on the same public prefix. Stop
++    at the FIRST partial-support callback, never selected by flow or truth.
++    These teacher-generated public facts are interface inputs; returned actions
++    are never issued or used to claim a new causal/physical trajectory.
++    """
++    from methods import v7_route_c as O
++    from methods import v7_c_support_eft as C
++    from simulator.v7_platform.actor_only_baseline import ActorOnlyBaseline as B
++    from simulator.v7_public_api import validate_action
++    actor = C.CSupportEFT()
++    actor.common = CountCommon(actor.common)
++    reference_common = B('SEPARATE', 'M0_COMMON')
++    full = tuple(range(100))
++    histories = {e:O.CreditHistory(50,100,full,.001) for e in (1,2,3)}
++    expected_virtuals = 0
++    for ordinal, row in enumerate(rows, 1):
++        raw_digest = digest(row)
++        p = synthetic_actual_fixture(public_payload(row))
++        expected = {}
++        for report in sorted(p['reports'], key=lambda r:(r['snapshot_ms'],r['worker_kind'],r['worker_id'],r['sequence'])):
++            if report['worker_kind'] == 'edge': histories[report['worker_id']].ingest(report)
++        for e in (1,2,3):
++            expected[e] = tuple(histories[e].projection(p['time_ms']))
++        actor_input = copy.deepcopy(p)
++        input_digest = digest(actor_input)
++        action = actor(actor_input)  # real, UNPATCHED _prepare_supports path
++        status = actor.audit_status()
++        check(status['mechanism_valid'] and not status['fallback_latched'] and not status['terminal_fault'],
++              'unpatched wiring fixture silently fell back or failed')
++        check(status['static_supports'] == expected, 'real actor prepared static supports differ from C0 prefix')
++        for e in (1,2,3):
++            check(necessary_state(actor.histories[e]) == necessary_state(histories[e]),
++                  'real actor edge/report/snapshot state differs from C0 prefix')
++        expected_virtuals += len(p['location_job_order'])
++        check(actor.common.counts == dict(begin=ordinal, virtual=expected_virtuals, finish=ordinal),
++              'unpatched wiring one-begin/virtual/finish counts')
++        check(digest(actor_input) == input_digest and digest(row) == raw_digest,
++              'unpatched actor mutated input/mask or original FIXED row')
++        validate_action(copy.deepcopy(p), action)
++        # Independent common history/view, same wrapped scoring with independently
++        # derived static supports; no actor state/support value seeds reference.
++        ref_view = reference_common.begin_view(copy.deepcopy(p))
++        expected_action = complete_manual_action(
++            ref_view, lambda v,j,d:C.support_temporal_eft(v,j,d,expected), p)
++        check(action == expected_action, 'real actor vs independent support/common-view action mismatch')
++        if any(expected[e] != full for e in (1,2,3)):
++            return dict(prefix_rows=ordinal, first_partial_ordinal=ordinal,
++                        prepared_support_sizes={e:len(expected[e]) for e in expected},
++                        whole_C_actor_forwards=ordinal, counts=dict(actor.common.counts),
++                        genuine_prepare_supports=True, fallback=False,
++                        action_reference='independent C0 prefix + common view + wrapped scoring',
++                        clock='SYNTHETIC_ACTUAL_LAW_INTERFACE_PREFIX', efficacy=False,
++                        physics_created=False)
++    raise AssertionError('partial-support wiring fixture NOT_AVAILABLE in paid prefix; no fake PASS')
++
++
++def audit_public_payload(rows):
++    """Future payload worker: PUBLIC ONLY input; no private recipe argument.
++
++    Whole-actor calls here are synthetic interface tests, not closed-loop runs.
++    Returns evaluator-only interval records plus ordinary correctness evidence.
++    No success writer/ledger/permit/launch capability is implemented here.
++    """
++    records, stream = stream_conformance(rows)
++    helpers = helper_boundaries()
++    pubs = [public_payload(row) for row in rows]
++    multi = next((p for p in pubs if len(p['location_job_order']) >= 2), None)
++    check(multi is not None, 'no multi-head paid snapshot fixture; do not fabricate PASS')
++    empty = next((p for p in pubs if not p['location_job_order']), None)
++    scoring = [scoring_and_actions(multi)]
++    if empty is not None: scoring.append(scoring_and_actions(empty))
++    return dict(stream=stream, helpers=helpers, scoring=scoring,
++                faults=fault_paths(multi), unpatched_wiring=unpatched_actor_wiring(rows),
++                empty_fixture_available=empty is not None,
++                efficacy=False, actual_physical_latency_tested=False), records
++
++
++def evaluator_coverage(rows, records, recipe, physical):
++    """Evaluator-owned, called only AFTER public actor/helper tests finish.
++
++    Private values never forwarded to audit_public_payload, scoring or actor.
++    No restore_private_config, radio realization or environment reconstruction.
++    Interval records are evaluator-owned copies from the original FIXED stream.
++    """
++    check(recipe['private_recipe_sha256'] == digest({k:v for k,v in recipe.items() if k != 'private_recipe_sha256'}), 'recipe checksum')
++    cfg = recipe['physical_config']; law = cfg['public_model']
++    check(recipe['public_model_sha256'] == digest(law), 'recipe public-law hash')
++    check((cfg['service'],cfg['delta_ms']) == ('ideal_bucket',1), 'private producer mismatch')
++    for row in rows:
++        check(row['public_sha256'] == digest(row['public']), 'row digest')
++        check(row['public']['public_model'] == law, 'every-row recipe law mismatch')
++    check(physical['status'] == 'COMPLETE' and physical['required_jobs'] == 200, 'matching paid parent incomplete')
++    check(physical['v6_law_sha256'] == law['v6_law_sha256'], 'physical law mismatch')
++    check(len(physical['decisions']) == len(rows), 'paid parent decision count differs')
++    for row, decision in zip(rows, physical['decisions']):
++        check(row['public']['time_ms'] == decision['start_ms'] and
++              row['teacher_action'] == decision['proposed_action'], 'parent public-time/action mismatch')
++    snapshots = {(r['worker_kind'],r['worker_id'],r['sequence']):r for r in physical['report_snapshots']}
++    for row in rows:
++        for r in row['public']['reports']:
++            canonical = snapshots[(r['worker_kind'],r['worker_id'],r['sequence'])]
++            check(all(r[k] == value for k,value in canonical.items()), 'parent report mismatch')
++    slots = {(r['worker'][1],r['time_ms']):r['bucket_ms'] for r in physical['trace']
++             if r['event']=='cpu_slot' and r['worker'][0]=='edge'}
++    phases = {i:edge['phase_ms'] for i,edge in enumerate(cfg['edges'],1)}
++    quotas = {i:F(str(edge['Q_ms'])) for i,edge in enumerate(cfg['edges'],1)}
++    phase_count = credit_count = ambiguous = 0
++    for record in records:
++        e,t = record['edge'],record['time']; phi = phases[e]
++        check(phi in record['intervals'], 'true static phi excluded')
++        phase_count += 1
++        # Trace bucket is AFTER [t-1,t) service, BEFORE t reset. At callback t,
++        # use Q exactly when t is a reset; snapshot t always uses preceding slot.
++        if record['kind']=='current' and t >= phi and (t-phi)%100 == 0:
++            true_lo = true_hi = quotas[e]
++        elif t == 0:
++            true_lo = true_hi = quotas[e]
++        else:
++            value = slots[(e,t-1)]
++            if type(value) is int:
++                true_lo = true_hi = F(value)
++            else:
++                # Existing trace wire is float, not the internal exact Fraction.
++                # Bound rounding conservatively by adjacent binary64 values;
++                # an interval overlap alone is AMBIGUOUS, never exact coverage.
++                true_lo = F.from_float(math.nextafter(value,-math.inf))
++                true_hi = F.from_float(math.nextafter(value, math.inf))
++        lo,hi = record['intervals'][phi]
++        check(not (true_hi < lo or true_lo > hi), 'credit containment false negative')
++        if lo <= true_lo <= true_hi <= hi: credit_count += 1
++        else: ambiguous += 1
++    return dict(static_phase_checks=phase_count, credit_proved_from_wire_bounds=credit_count,
++                credit_wire_ambiguous=ambiguous, true_values_exported=False,
++                posterior_claim=False, scope='FIXED paid parent static phase + trace-wire credit audit only')
++
++
++if __name__ == '__main__':
++    raise SystemExit('HELD TEXT: requires independent C_SUPPORT_AUDIT integration/source/config/resource approvals')
+--- a/scripts/v7_candidate_entry.py
++++ b/scripts/v7_candidate_entry.py
+@@ -73,7 +73,13 @@
+             if spec.get('b_zero_scope')!=expected_scope:raise ValueError('explicit zero comparator mask scope required')
+         return load_policy(artifact,expected_artifact_sha256=spec['artifact_sha256'],
+             expected_config_sha256=spec['training_config_hash'],expected_training_source_sha256=spec['training_source_hash'],
+-            support_matched_zero=variant=='SUPPORT_ZERO')
++            expected_model_seed=spec['training_model_seed'],support_matched_zero=variant=='SUPPORT_ZERO')
++    if policy=='ROUTE_C':
++        # The actor independently validates the fixed public producer law.
++        if (spec['application'],spec['rho'],spec['clock'],spec['upload_rule'])!=('MOBILENET',.6,'ACTUAL_WALL','M0_COMMON'):
++            raise ValueError('C support EFT requires MN/.6 ACTUAL/M0')
++        from methods.v7_c_support_eft import CSupportEFT
++        return CSupportEFT()
+     if policy=='ROUTE_D':
+         from methods.v7_route_d_training import load_actor_only
+         artifact=root/spec['artifact_path']
+--- a/scripts/v7_learning_runner.py
++++ b/scripts/v7_learning_runner.py
+@@ -196,7 +196,12 @@
+         require(config_hash == spec['logical_configuration_sha256'] == approval['logical_configuration_sha256'], 'logical config identity')
+         require(usage['training_configurations']+int(config_hash not in identities) <= limits['training_configurations'], 'config cap')
+         if operation == 'b_fit':
+-            require(target_spec.get('model_seed') == target_spec['logical_configuration']['seed'] == spec.get('model_seed'), 'B fixed deterministic/MLP seed')
++            method=target_spec['method'];configuration=target_spec['logical_configuration']
++            require(method==configuration['method'] and method in ('RIDGE','CELL','MLP'),'B method/config identity')
++            if method=='MLP':
++                require(configuration['seed'] is None and configuration.get('initialization_seeds')==[31001,31002,31003], 'B one fixed MLP logical family')
++                require(type(target_spec.get('model_seed')) is int and target_spec['model_seed'] in configuration['initialization_seeds'] and spec.get('model_seed')==target_spec['model_seed'], 'single separately metered B MLP initialization')
++            else: require(target_spec.get('model_seed') is None and configuration['seed'] is None and spec.get('model_seed') is None, 'B deterministic Ridge/CELL seedNone')
+         else: require(type(target_spec['model_seed']) is int and spec['model_seed'] == target_spec['model_seed'], 'single model seed')
+     cpu_cap, wall_cap = spec['cpu_limit_seconds'], spec['wall_limit_seconds']
+     require(type(cpu_cap) is int and 1 <= cpu_cap <= 14400 and type(wall_cap) is int and cpu_cap <= wall_cap <= 21600, 'finite resource ceilings')
+--- a/scripts/v7_public_replay.py
++++ b/scripts/v7_public_replay.py
+@@ -39,14 +39,100 @@
+         stream.write(json.dumps(row,sort_keys=True,allow_nan=False)+'\n');stream.flush();os.fsync(stream.fileno())
+ 
+ 
++def c_support_audit(root,spec,output):
++    """Fixed paid-data audit. Public computations precede evaluator parsing.
++
++    No registrar, target/module selector, CLI, world creation or actor-private
++    argument. One-process call direction is not OS permission isolation.
++    """
++    import gzip
++    import resource
++    import time
++    started_cpu,started_wall=time.process_time(),time.monotonic()
++    metrics={'status':'FAILED'}
++    try:
++        parent='results/v7/raw/V7_TEACHER_FIT_02'
++        recipe_path='results/v7/raw/V7_B_LABEL_FIT_02/target/private_parent_recipe.json'
++        physical_path='results/v7/raw/V7_B_LABEL_FIT_02/target/parent.physical.json.gz'
++        require(spec['parent_path']==parent,'fixed paid public parent only')
++        require(spec['evaluator_recipe_path']==recipe_path and spec['evaluator_physical_path']==physical_path,'fixed evaluator-only files')
++        fixed_inputs={'results/v7/raw/V7_TEACHER_FIT_02/receipt.json': '7f750e70b12f27dc0daa12de88f80455cab43e29b74ffd06fab837bbdd74e406', 'results/v7/raw/V7_TEACHER_FIT_02/target/provenance.json': 'db121e1fe06586e6d7ac824a3bf4526cdebebe5610e7ac245b6d09f265f3f8f3', 'results/v7/raw/V7_TEACHER_FIT_02/target/result.json': '4f06196a9d9b788b74776d595da15fee0f91e2d644513632407b9e1e4047dbc7', 'results/v7/raw/V7_TEACHER_FIT_02/target/public_stream.jsonl': 'a161832e7dcf88d0bbc14d34ab7cb20a42436d851d80df151392fca1d37db41e', 'results/v7/raw/V7_B_LABEL_FIT_02/target/private_parent_recipe.json': '53aeb84b6f8b401897725d44276acfd562475b895a04a28f79a2e87065fd93c6', 'results/v7/raw/V7_B_LABEL_FIT_02/target/parent.physical.json.gz': '634ff06c34c477244fefc0b004a1fbfa1120a1119103e57fe362cc390f974968'}
++        require(all(spec['source_inputs'].get(p)==h for p,h in fixed_inputs.items()),'fixed paid input seals')
++        required_sources=('scripts/v7_teacher_data.py','scripts/v7_c_support_audit.py','methods/v7_c_support_eft.py',
++            'methods/v7_route_c.py','baselines/v6_policies.py','methods/v6_features.py',
++            'baselines/v5_simple_controls.py','simulator/v7_public_api.py',
++            'simulator/v7_platform/actor_only_baseline.py','simulator/v7_platform/public_bridge.py',
++            'simulator/v7_platform/clock_config.py','simulator/v7_platform/stepping.py',
++            'simulator/v5_kernel.py','simulator/v7_application_workload.py')
++        require(all(p in spec['source_inputs'] for p in required_sources),'full C dependency seal')
++        require(spec['source_inputs']['scripts/v7_c_support_audit.py']=='40f4e90f7b7f37c9cb50f943204f65e67ac23c17f2e80e26549d0cf918965cd6','fixed audit bytes')
++        require(spec['source_inputs']['methods/v7_c_support_eft.py']=='f02de38dda2f2aa003a427798953c0b7165f6049804914ddfaca49dbf8fb3c75','fixed actor bytes')
++        reference=spec['canonical_publichash_audit_reference']
++        require(isinstance(reference,dict) and set(reference)=={'path','sha256'},'canonical publichash reference unresolved')
++        require(reference['path'].startswith('research/v7/') and reference['path'].endswith(('.md','.json')),'audit reference namespace')
++        require(spec['source_inputs'].get(reference['path'])==reference['sha256'],'audit reference seal')
++        checked(root,spec,reference['path'])  # source review must establish its actual coverage
++        receipt=json.loads(checked(root,spec,parent+'/receipt.json').read_text())
++        provenance=json.loads(checked(root,spec,parent+'/target/provenance.json').read_text())
++        result=json.loads(checked(root,spec,parent+'/target/result.json').read_text())
++        require(receipt['run_id']=='V7_TEACHER_FIT_02' and receipt['status']=='SUCCEEDED','paid parent receipt')
++        require(result['status']=='COMPLETE' and result['completed_parent_episode'] is True and result['required_jobs']==200 and result['upload_heads']==145,'paid parent completion/count')
++        require((provenance['run_id'],provenance['application'],provenance['rho'],provenance['environment_seed'],provenance['split'],provenance['parent_group'],provenance['teacher'],provenance['clock'])==
++            ('V7_TEACHER_FIT_02','MOBILENET',.6,4459031696940688,'training','fitting','AVG_EFT/M0_COMMON','FIXED_5MS'),'paid public provenance')
++        # Frozen collector lineage identifier is distinct from source-file SHA256.
++        require(provenance['generator_source_sha256']==spec['generator_lineage_sha256']=='dcd9f9f312627738b878b6ceaaec173741d38ce96358e37b9cc03848cf9906a8','generator lineage identity')
++        with checked(root,spec,parent+'/target/public_stream.jsonl').open() as stream:
++            rows=[json.loads(line) for line in stream]
++        require(len(rows)==145,'fixed paid row count')
++        # teacher_action/provenance/seed/private values stay evaluator-side.
++        public_rows=[{k:row[k] for k in ('invocation_ordinal','public_sha256','public')} for row in rows]
++        payload=importlib.import_module('scripts.v7_c_support_audit')
++        public_evidence,records=payload.audit_public_payload(public_rows)
++        exclusive(output/'c_support_public_evidence.json',public_evidence)
++        # Only now parse private truth; never pass it into public helpers/actors.
++        recipe=json.loads(checked(root,spec,recipe_path).read_text())
++        with gzip.open(checked(root,spec,physical_path),'rt') as stream:
++            physical=json.load(stream)
++        coverage=payload.evaluator_coverage(rows,records,recipe,physical)
++        checks={'public_fixture_assertions':'COMPLETED_NO_BLANKET_ALL_PASS',
++            'empty_location_fixture':'CHECKED' if public_evidence['empty_fixture_available'] else 'NOT_AVAILABLE',
++            'static_phase':'CHECKED',
++            'credit_wire':'AMBIGUOUS' if coverage['credit_wire_ambiguous'] else 'WIRE_BOUND_CHECKED',
++            'NaN_minus_inf_plus_inf_score_faults':'NOT_IMPLEMENTED',
++            'virtual_commit_and_finish_fault_injection':'NOT_IMPLEMENTED',
++            'whole_actor_FIFO_and_changed_duplicate_faults':'NOT_IMPLEMENTED',
++            'partial_support_non_tie_ranking_witness':'NOT_IMPLEMENTED',
++            'total_whole_actor_and_manual_view_call_instrumentation':'NOT_IMPLEMENTED',
++            'actual_physical_latency_and_J':'NOT_TESTED_DATA_ONLY'}
++        metrics['status']='COMPLETE'
++        return dict(public_evidence=public_evidence,coverage=coverage,check_status=checks,
++            rows_processed=len(rows),interval_records=len(records),
++            canonical_publichash_audit_reference=reference,affected_gate_closed=False,
++            actor_private_input=False,OS_permission_isolation=False,
++            scientific_status='INCONCLUSIVE',efficacy=False,
++            scope='fixed paid public fixtures followed by evaluator-only trace matching/coverage; missing fixtures stay open')
++    finally:
++        metrics.update(process_cpu_seconds=time.process_time()-started_cpu,
++            wall_seconds=time.monotonic()-started_wall,
++            peak_rss=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
++            peak_rss_units='KiB on required Linux runtime',
++            measurement_scope='whole helper including public fixtures and evaluator; runner wait4 remains authoritative, do not double count')
++        exclusive(output/'c_support_audit_resources.json',metrics)
++
++
+ def run_one(*,root,spec,output,permit):
+     root,output=Path(root).resolve(),Path(output)
+     require(permit.get('launch_gate') is True and spec.get('launch_authorized') is True,'held')
+     require(permit['spec_identity']==digest(spec) and permit['run_id']==spec['run_id'],'exact run/spec')
+     require((spec['phase'],spec['operation'],spec['ordinary_units'],spec['training_starts'],spec['counterfactual_branches'],spec['max_learning_related_steps'])==('V7','public_replay',1,0,0,0),'oneofflineordinary')
+-    require(spec['mode'] in ('C_HISTORY_REPLAY','B_SAMPLING_PLAN'),'finite mode whitelist')
++    require(spec['mode'] in ('C_HISTORY_REPLAY','B_SAMPLING_PLAN','C_SUPPORT_AUDIT'),'finite mode whitelist')
+     require(digest(spec['source_inputs'])==spec['source_sha256'],'dependency identity')
+-    for relative in spec['source_inputs']:checked(root,spec,relative)
++    for relative in spec['source_inputs']:
++        if spec['mode']=='C_SUPPORT_AUDIT' and relative in (
++            'results/v7/raw/V7_B_LABEL_FIT_02/target/private_parent_recipe.json',
++            'results/v7/raw/V7_B_LABEL_FIT_02/target/parent.physical.json.gz'):
++            continue  # evaluator phase checks them after all public fixtures
++        checked(root,spec,relative)
+     require(not output.exists(),'fresh output');output.mkdir(parents=True)
+     journal=output/'registration_progress.jsonl'
+     append(journal,dict(event='REGISTER',kind='offline_public_processing',mode=spec['mode'],ordinary_units=1,physical_worlds_created=0))
+@@ -77,6 +163,9 @@
+             evidence=dict(parent_run_id=receipt['run_id'],rows_processed=rows,contraction_invocations=replay.contractions,
+                 public_model_contradiction=contradiction,decision_witness=None,coverage=None,
+                 scope='public feasibility intervals/prequential counter prediction only; no actor/ranking/net flow-time claim')
++        elif spec['mode']=='C_SUPPORT_AUDIT':
++            evidence=c_support_audit(root,spec,output)
++            rows=evidence['rows_processed']
+         else:
+             require('scripts/v7_b_sampling.py' in spec['source_inputs'],'sampler source unsealed')
+             sampler=importlib.import_module('scripts.v7_b_sampling')
