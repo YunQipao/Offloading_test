@@ -1,0 +1,103 @@
+{
+  "accounting_note": "Partial process CPU for this standard-library copy/hash/diff/AST operation only. Other read/tool/startup/report writing costs are unmetered, not zero.",
+  "audit_integration_partial_source_preparation_AST_process_cpu_seconds": 0.017442,
+  "base_full_source_sha256_snapshot": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+  "base_source_file_count_including_lock": 78,
+  "checks": {
+    "AST_parse_only_files": [
+      "methods/v7_c_support_eft.py",
+      "scripts/v7_b_fit.py",
+      "scripts/v7_b_fit_entry.py",
+      "scripts/v7_candidate_entry.py",
+      "scripts/v7_learning_runner.py",
+      "scripts/v7_c_support_audit.py",
+      "scripts/v7_public_replay.py"
+    ],
+    "B_three_files_byte_identical": true,
+    "C_actor_byte_identical_f02de38": true,
+    "C_audit_payload_byte_identical_6871d954": true,
+    "candidate_entry_minus_exact_C_branch_equals_B_proposal": true,
+    "initial_five_staged_files_unchanged_during_audit_integration": true,
+    "new_runtime_test_or_import": false,
+    "runtime_import_fit_forward_physics_tests": false
+  },
+  "files": {
+    "methods/v7_c_support_eft.py": {
+      "base_sha256": null,
+      "origin": "work/v7_learning_proposals/c_support_eft/proposal.py",
+      "origin_sha256": "f02de38dda2f2aa003a427798953c0b7165f6049804914ddfaca49dbf8fb3c75",
+      "proposed_sha256": "f02de38dda2f2aa003a427798953c0b7165f6049804914ddfaca49dbf8fb3c75"
+    },
+    "scripts/v7_b_fit.py": {
+      "base_sha256": "1825359eabadb8d1f5134aaf900bb400a1fdb5564d95f153746bde9065612ec3",
+      "origin": "work/v7_learning_proposals/b_replica_accounting/v7_b_fit.py",
+      "origin_sha256": "e5f86386be6289a0a454deb6c85481749bbfe2d9e4f51bbc7aa7845073cc2d62",
+      "proposed_sha256": "e5f86386be6289a0a454deb6c85481749bbfe2d9e4f51bbc7aa7845073cc2d62"
+    },
+    "scripts/v7_b_fit_entry.py": {
+      "base_sha256": "564c98281f5e67d92f7406d3fb89c068599de151b2c93d5f6f463556f9356311",
+      "origin": "work/v7_learning_proposals/b_replica_accounting/v7_b_fit_entry.py",
+      "origin_sha256": "0b1f192a1e4d53a0d290d316e2c8c7cdd6b87376a512b6dc499511b1205b4ff7",
+      "proposed_sha256": "0b1f192a1e4d53a0d290d316e2c8c7cdd6b87376a512b6dc499511b1205b4ff7"
+    },
+    "scripts/v7_c_support_audit.py": {
+      "base_sha256": null,
+      "origin": "work/v7_learning_proposals/c_support_audit/c_support_audit.py.txt",
+      "origin_sha256": "6871d9540a96aff1bbcc8ee862c7e8e394c52c303f12592309707bf28af5619f",
+      "proposed_sha256": "6871d9540a96aff1bbcc8ee862c7e8e394c52c303f12592309707bf28af5619f"
+    },
+    "scripts/v7_candidate_entry.py": {
+      "base_sha256": "c653df7f0d75ba84c7d3778938cc18f18c4ababd8ed907df26e4301d50e7b220",
+      "origin": "work/v7_learning_proposals/b_replica_accounting/v7_candidate_entry.py",
+      "origin_sha256": "c992b0f43f6404c86888b69ccf82ff47cb86115460018df083d3ca848aa9dba1",
+      "proposed_sha256": "23939cd63b92007616dc35ecfa77ef44f01fdea7d2cd3a964c81aa5dca51146e"
+    },
+    "scripts/v7_learning_runner.py": {
+      "base_sha256": "8d1bf288b4577baae432673c40852243c29e19ba4d281d1a64b74080edc2220e",
+      "origin": "work/v7_learning_proposals/b_replica_accounting/v7_learning_runner.py",
+      "origin_sha256": "9dbbccd9e59bb3851f4c500a1cce8aee67059090ec4e55eaf5a8ee508ccc71f2",
+      "proposed_sha256": "9dbbccd9e59bb3851f4c500a1cce8aee67059090ec4e55eaf5a8ee508ccc71f2"
+    },
+    "scripts/v7_public_replay.py": {
+      "base_sha256": "586eadf3152b9bf5021198b0da105ae570daee1d2c90f4d3d9c4cfc79f6546fc",
+      "origin": "scripts/v7_public_replay.py",
+      "origin_sha256": "586eadf3152b9bf5021198b0da105ae570daee1d2c90f4d3d9c4cfc79f6546fc",
+      "proposed_sha256": "a9879e09e6ff2ebf31b2a7877f4c55be974110bf11a59059da26977de3f017b4"
+    }
+  },
+  "generator_lineage_identity": {
+    "distinct_from_source_byte_hash": true,
+    "future_spec_field": "generator_lineage_sha256",
+    "literal_from": "scripts/v7_teacher_data.py:GENERATOR_SHA",
+    "value": "dcd9f9f312627738b878b6ceaaec173741d38ce96358e37b9cc03848cf9906a8"
+  },
+  "lineage_fix_partial_source_preparation_AST_process_cpu_seconds": 0.008328999999999996,
+  "partial_source_preparation_and_AST_process_cpu_seconds": 0.013392999999999995,
+  "pending": [
+    "audit-owner replacement payload: current6871d954 lacks successful unpatched support-filter-to-actor connection fixture",
+    "explicit canonical publichash audit reference and exact reviewed input/config seals",
+    "independent whole-overlay source and finite affected audit review including missing fixtures/counters",
+    "completion of entire MF538 D same-source first240 phase and idle reconciliation",
+    "final new source epoch/full manifest and fresh approvals"
+  ],
+  "prospective_seven_file_source_sha256_NOT_APPROVED": "288d26688fee8fc063efd00aac52624a45b252f7f94d2831da962448759ed6a9",
+  "prospective_source_file_count_including_lock": 80,
+  "reference_document_sha256": {
+    "research/v7/b_replica_accounting_source_review.md": "05cd513e8de1ced1d90411bf6e8d63916b2ecf20ff179d3cf20b9fc80d916195",
+    "research/v7/c_affected_audit_plan.md": "731da8fbe69d879df11de5370074c251a113c8b224445fb023d8fb9bee54528f",
+    "research/v7/c_support_eft_source_review.md": "b381d29f4d84b2edaeb7ca6e8adb1ae217df8aa687f5ad9367f88ea7cbad2f7c",
+    "research/v7/c_support_extraction_theory_review.md": "037fcd6844347accb0f3e5c5b6ea8c53bcab7029c2db00209de5cddc90f4fe41",
+    "scripts/v7_teacher_data.py": "37f12f6c36ee3760408a666e309f2b5679b315fa2791712fa7c66724f09358cc",
+    "work/v7_learning_proposals/b_replica_accounting/CONTRACT.md": "4acdced520c57e45ab7211379c40eeac3e4de9a61d0876bac18e67ab6c125e83",
+    "work/v7_learning_proposals/b_replica_accounting/source_manifest.json": "2137d0243be0542c13d8ac9cab9786893e91db5a8b8cb48033a53980025c5c63",
+    "work/v7_learning_proposals/c_support_audit/CONTRACT.md": "3695510b2ad6667f1170af5a5da21eee2521cd990536f65e24b9626940857b0b",
+    "work/v7_learning_proposals/c_support_audit/c_support_audit.py.txt": "6871d9540a96aff1bbcc8ee862c7e8e394c52c303f12592309707bf28af5619f",
+    "work/v7_learning_proposals/c_support_audit/integration_design.json": "2c8da83ac4c6d3081fafc30173d0c4d4a2f87c2f63369cd9bc6072b7db6082fb",
+    "work/v7_learning_proposals/c_support_audit/source_manifest.json": "ecd5931946de89abf69051729088a84b6750a046cdc2888feaab465e62b1aa8e",
+    "work/v7_learning_proposals/c_support_eft/CONTRACT.md": "2f4364aab4105b4ea9224e2ffb10931b7c0cce9698b1eabbab4f41571a7b5e2a",
+    "work/v7_learning_proposals/c_support_eft/probe_preregistration.json": "8fa996e63e533775c179727b6272cde84856c0d574ab2fc3d21ffcb9b8c59024",
+    "work/v7_learning_proposals/c_support_eft/source_manifest.json": "5dd175ef75042e4d59b4bedf3e7d02b76bfd42e8c790f22638013dcb188c8c76"
+  },
+  "status": "SOURCE_PREPARATION_ONLY_HELD_NOT_ADOPTED_NOT_EXECUTED",
+  "superseded_five_file_preview_sha256": "81cd9f2ebb38e63038bec574c2aea31e2a29e7fd052015ef86854d2b281f3741"
+}

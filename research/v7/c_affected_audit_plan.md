@@ -1,0 +1,43 @@
+# C-rev1 affected composite audit — SOURCE-ONLY计划
+
+**建议提交独立exact审查；当前未激活、未执行、未promote。** 已按C源评与抽取理论评写held审计源码及契约：`work/v7_learning_proposals/c_support_audit/`。新源为`.py.txt`，不在执行白名单；actor保持f02de38，C revision仍0/1。D538当前同源第一240段未结束，不能换核心树或利用chunk空隙promote。执行还须完整段结束、noactive、资源/保留额核对、exactsource/config/runner批准。
+
+## 单独检查：计费与集成路线
+
+仅提议在现`public_replay`加有限C_SUPPORT_AUDIT mode：1ordinary、0trainingstarts/CF/newphysics/steps/fit。现mode白名单不含此项，必须后续独立审核精确集成；不提供genericrunner/独立启动脚本。`model_check`现会收1trainstart，不能拿它伪报0。一个audit内的手工fixture、helper调用及wholeactorforward次数如实记录为计算工作，不冒充physicalsteps或独立episode。失败/超时同样登记，无自动重跑。当前保留180ordinary/43200CPU seconds/750ksteps，userhardfloor150不是自动release。
+
+## 单独检查：公开流与私有truth角色
+
+固定原paid FIT02 publicstream（145rows、FIXED、training/fitting、MN.6）；不读sealed。C0与抽取PhaseSupportHistory在原FIXED流上对照全部必要Fractionstate/currentprojection。原teachercollector未保存recipe；Director提供既有paidcanonical `V7_B_LABEL_FIT_02/target/private_parent_recipe.json` 与 `parent.physical.json.gz`。它是canonical paid父复跑，不等于同seed即可匹配。未来逐row核publiclaw与recipe完全相等、decisiontime/action及全部可见reports与physical相等；复用已完成选定publichash审计须显式封其报告/哈希，不能泛称全canonical publicprogress已逐字节核验。
+
+公开payload入口不接受recipe/physical/truephi。公开actor/helperfixture全部结束后才evaluator读privateJSON/gzip，拿此前保存的intervalcopies核静态phi与credit，不重建环境/调用generator/restore radio或shadowphysics。当前只为确定schema查看该两个文件的根键、记录键/长度/类型；没有运行truth覆盖核验或公开/私有匹配计算，不输出真实phi/credit。过程隔离实现和输入清单由exactreview封口，不声称OS权限隔离。
+
+## 单独检查：fullsupport与partial scorer
+
+fixed原流只供filterconformance。wholeactor fixture从确定性的第一multihead/第一empty paid publicstate派生；纯with_clock lawcopy重建canonicalhash，**明确标SYNTHETIC_ACTUAL_LAW_INTERFACE_FIXTURE**，不是ACTUAL历史/物理轨迹。fullsupport spy确认直接原viewdelegate；hex比分数、独立commonviews比分批动作/M0；publiclaw/mask前后digest。width-only keys不变为负对照。partial固定子集以原.01prior的Fraction精确重归一化作独立reference，不用浮点累加误差制造失败。subsets不取决privatephi/flow，内部facade不当新认证publiclaw。
+
+## 单独检查：bootstrap、fallback与终止
+
+裸filter检查.1report/.001quantization、phi1snapshot先于reset、[a,b)与currentreset、multiple reset、missing/duplicate/late。不把barefilter容忍late扩大为wholeactorFIFO承诺。audit注入Contradiction验证virtualbinding前latchAVG、onebegin/virtual=N/finish=1及下一call不复活filter；在position0/1评分异常时terminal、无finish/返回partialaction、无AVG重算/第二begin。wholeactor拒绝原FIXEDlaw，接受合成ACTUALmetadata。NaN/-inf/commit/finish/FIFO等未实现变体不能宣称PASS，exactreview可有限选补充；不重跑无关14/84。
+
+## 单独检查：真phase/credit覆盖和计时边界
+
+evaluator真phi必须存活。pre-reset snapshot s从slot(s-1)取bucket；post-reset callback若t正中reset则Q，其余取precedingslot，t0取Q。仅读已有trace，不simulate。tracecredit是floatwire，非内部Fraction：相邻binary64值包围，完全落在滤波interval才wire-proven；重叠边界为AMBIGUOUS；不相交为false-negative，不能调epsilon/扩大filter。staticphi检测精确，creditwire含糊不冒充全部实测coveragePASS。
+
+本audit不验证物理ACTUAL delay/J；它审producer ACTUALguard及继承timer链源hash/调用路径。所有必要filter/scorer成本未来在真实ACTUAL guard内，auditwall或FIXED记录不能被改称actualphysical latency，也不能timer减法。后续2physicalprobe另门，保持MN.6 firstPUBLICvalidation seed783974200425960、Calendar后C、M0、seen开发；审计不是 efficacy/confirmation。
+
+## 精确review前尚需封口
+
+1. 将heldpayload窄接`public_replay`、完整input/sourcehash与outer/innerregister/summary字段、exactcheck计数、资源caps/runid/permit；不可仅改字段白名单后允许任意payload。
+2. evaluator匹配身份（包括已有canonical publichash reader审计的明确来源）、privatephysical浮点creditwire界、snapshot/callback索引和processboundary。若输入缺失/不匹配，FAIL_MATCH/NOT_AVAILABLE，不生成recipe或新world。
+3. 明确emptyfixture缺失与未实现fault变体的summary状态，不能返回笼统ALL_PASS。source没有执行/编译/AST/import；本目录manifest仅字节hash。
+
+原patchedfixture最多12wholeactorforward，新增未patch接线prefix最多145次并在首个partial-support callback停止，总上限157次；设计上限不是已执行计数；原145行历史不是145新episode。optional真实同state增量ranking见证当前没有实现，不能用synthetic margin宣称decisionvalue。结果只能帮助独立审者决定是否关闭本次affected correctnessgate，不能自行批准C/adoptrev1/两ACTUAL，更不GO-CONFIRM/SCALE。
+
+## 独立B源评后的唯一auditfixture补充
+
+新增未patch whole Cactor公开prefix检查，原_prepare_supports不替换、history不注入、scorer/action不patch。独立C0 history从满Q逐报告建立expected静态support，逐callback比较真实preparedsupports与各edge必要状态、公共输入/mask不变、onebegin/virtual/finish计数、原action合法性，并与独立commonview+expectedsupports直接wrappedscoring的动作一致。任何fallback不能当正常通过。按第一条公开partial-support callback停止；没找到就NOT_AVAILABLE/阻断，不要求或声称flow收益。所有输入仍明确syntheticACTUAL lawcopy，返回动作不送环境，不新增physics/eventreplay。旧6871源/契约/manifest与补丁保留，更新hash交integrator刷新heldcopy后再独立审查；不更改f02deactor或D538核心，不执行。
+
+## 计数报告封口（无新增检查）
+
+成功源输出actual_call_accounting，分别给wholeactorattempts/进入begin次数/manualbaseviews/manualheads/manuallegalroutequeries/numericcomparisonitems；static157只保留作上限。fixedfault8attempts有2次terminalprebegin拒绝，因此begin6。opaqueactor全部内部scalarcalls未hook，明确null/NOT_INSTRUMENTED，不冒充已计。早失败partialcounts未知时null/UNKNOWN_PARTIAL_ON_EARLY_FAILURE，不写0/ALLPASS；runnerCPU/wall记账不变。只改报告计数和透传字段，旧40f4源及diff保留，无新fixture/actor/算法/执行。

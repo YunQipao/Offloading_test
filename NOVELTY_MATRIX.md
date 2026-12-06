@@ -188,3 +188,15 @@ Source: research/v7/application_novelty_update.md; independent fresh literature 
 |Hamid et al.,Network2026,10.3390/network6030069|PARTIAL III–IV|Stale broadcasts, EWM/AR/Kalman adaptation|Finite upload/CPU queues with irreversible binding, notgenericprediction novelty|
 
 Known period is not automatically a fixed exogenous service calendar: residual budget depends on earlier job/report consumption; under continuous saturation it may collapse to ordinary periodic availability. Delayed counters are not exact current credit. Further evidence must isolate placement/upload interaction or state-estimation value against phase-aware budget/queue predictors. No information-query action is currently legal. Future scientist designs must challenge these mature mechanisms rather than rename them.
+
+
+## V7 nearest-work body deepening for actual B/D contracts
+Fresh primary-source report: research/v7/nearest_work_deepening.md. Allthree remain PARTIAL_FULL_TEXT; TC2026 body access unresolved. No blanket originality/NO-GO decision is inferred.
+
+|Work|Covered mechanism|Concrete current distinction and necessary challenge|
+|---|---|---|
+|Hybrid Online–Offline, arXiv2402.11743v2/TWC10.1109/TWC.2023.3335362|Completed selected-task delay MSE, dynamic capability history, predicted server ranking feeding DDQN|V7 legal resumable upload control/full required returned-result flow differs; generic prediction+DRL is covered. Same public history and actual timing required.|
+|Ross/Bagnell2014, AggreVaTe, arXiv1406.5979|Explore action then expert continuation, cost-sensitive regression/ranking, interactive aggregation|B's single teacher-prefix batch/paired residual/support mask is a bounded adaptation, not new cost-to-go learning. No no-regret theorem transfers; challenge matchedZERO and matureCELL.|
+|Li etal.,TMC2024 SMDRL10.1109/TMC.2024.3383041|Partial-observation placement, communication-constrained learned interagent message scheduler|TopK selects messages, not resumable payload jobs; V7 fixedreports are not learned telemetry. D joint placement/upload alone does not establish originality; compare fastteacher, IL-only and resource-feasible scratch.|
+
+Further actual fitting/training and closed-loop cost comparisons remain justified under scoped research admission; mature tools need not be original. Do not claim residualization sample efficiency without direct-ablation evidence or use one-realized-future labels as causal-optimal targets.

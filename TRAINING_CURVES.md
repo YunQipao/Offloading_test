@@ -8,3 +8,9 @@ Raw curve: results/v7/raw/V7_D_C1_PREFIX12_SEED1/target/progress.jsonl. CPU1458.
 ![Exploratory training probe; not policy evaluation](figures/v7/d_rev1_probe12.png)
 
 Figure data/sourcehash/cost: figures/v7/d_rev1_probe12_data.json; first12mixed-condition returns do not establish convergence, causal repair benefit, greedy performance or generalization. Different modelseed fromD0prevents a paired numerical-repair effect claim. Every required task completed in each trainingepisode. Absolute100is the next approved resource boundary; the principal effectiveness target remains240if actually affordable.
+
+
+## Prospective intermediate validation, not best-checkpoint selection
+Independent designer preregistration research/v7/d_learning_curve_protocol.md conditionally admits max6extraordinary physical evaluations: PPO100andPPO200actor on fixed publicMN.6/MN.9/GRAY.9 cells under shared FIXED5ms. Exact futureartifact/config/independentreliability/livebudget gates remain held. Principal selection staysfinal240; intermediate negative or positive results cannot retune/cancel horizon for efficacy or selectbestcheckpoint. No such evaluation executed yet. Baseline matrix prospectively adds AVG_EFT/M1_REMAINING_AIRTIME; unchanged mandatory prior and masks/control costs. No confirmation payload accessed.
+
+When reporting interaction scale, distinguish all paid public advances, actual location/upload heads, nonforced heads, actor-valid macro records, no-invocation advances and derived no-effective-choice invocations. C3PREFIX12 independently verified20754macros−20641actor-valid=113no-effective-choice invocations; originalnoop_advances0 means no-invocationonly. All20754advances remain charged. Optimizer step count does not assert every parameter/step has nonzero gradient.

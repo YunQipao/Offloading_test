@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "V7_BENCHMARK_READY_SCOPED",
-  "stage": "V7_PRE_METHOD_FOUNDATIONS",
+  "status": "V7_LEARNING_STAGE_ACTIVE",
+  "stage": "V7_B_DATA_REVIEWED_D_C3_TO100_RUNNING",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -184,7 +184,7 @@
   "last_verified_at_utc": "2026-12-04T14:08:23.546937+00:00",
   "delivery_prepared_at_utc": "2026-12-03T16:26:21.476973+00:00",
   "total_session_wall_seconds_at_archive": 3412.621384,
-  "active_experiment_tasks": 0,
+  "active_experiment_tasks": 1,
   "github_publication_authorization": {
     "repository": "YunQipao/Offloading_test",
     "visibility": "public",
@@ -920,8 +920,8 @@
     "verification": "git ls-remote branch ref plus GitHub connector fetch_commit match; metadata follow-up may fast-forward; final head recorded in delivery receipt"
   },
   "active_phase": "V7",
-  "active_phase_started_at_utc": "2026-12-04T12:53:05+00:00",
-  "active_phase_deadline_utc": "2026-12-07T12:53:05+00:00",
+  "active_phase_started_at_utc": "2026-12-06T07:02:01+00:00",
+  "active_phase_deadline_utc": "2026-12-09T07:02:01+00:00",
   "v6": {
     "inherited_checkpoint": "43e418a1fa7bf117035e90c54a3206cbaa5b4c6b",
     "inherited_legacy_units": 177,
@@ -1101,7 +1101,7 @@
     "commit_url": "https://github.com/YunQipao/Offloading_test/commit/075b6498714f9fb190421f81a0ce58b34053b6a5",
     "verification": "Git push succeeded; git ls-remote exact branch SHA equals localHEAD; publication status metadata may fast-forward; final delivery receipt records finalverifiedhead."
   },
-  "experiments_allowed_scope": "Legacy177 closed; only exact TRAINING_BUDGET.execution controls V6",
+  "experiments_allowed_scope": "No blanket approval; only exact named V7 run under authoritative server runner gates. Legacy top-level budgets/usage preserved.",
   "github_push_permission_scope": "Current V6 runtime unpublished/private; old completed source publication remains historical only",
   "usage_scope": "Top-level usage/budgets preserve legacy177/200; V6 separate authoritative TRAINING_BUDGET and experiments/v6/REGISTRY",
   "completed_v6_runtime_publication": {
@@ -3023,13 +3023,50 @@
       "research/v7/model_readiness_reliability.md"
     ],
     "GO-CONFIRM": false,
-    "GO-SCALE": false
+    "GO-SCALE": false,
+    "inherited_active_phase_metadata_preserved": {
+      "active_phase_started_at_utc": "2026-12-04T12:53:05+00:00",
+      "active_phase_deadline_utc": "2026-12-07T12:53:05+00:00",
+      "status": "V7_BENCHMARK_READY_SCOPED",
+      "stage": "V7_PRE_METHOD_FOUNDATIONS",
+      "active_experiment_tasks": 0
+    },
+    "B_data_review": {
+      "status": "CONDITIONAL_ADMIT_FIXED_OFFLINE_FITTING_DATA_ONLY",
+      "reports": [
+        "research/v7/b_full20_value.md",
+        "research/v7/b_full20_reliability.md"
+      ],
+      "parents": 20,
+      "fitting_parents": 12,
+      "signal_parents": 8,
+      "states": 389,
+      "counterfactuals": 1040,
+      "paired_labels": 1134,
+      "fit_executed": false,
+      "execution_held": "same-source Dphase and future exact B source/data/seed gates"
+    },
+    "workload_scope_audit": "research/v7/contention_scope_audit.md",
+    "next_source_epoch": {
+      "status": "EXACT_HELD_SOURCE_CONDITIONAL_REVIEWED_NOT_PROMOTED",
+      "bundle": "research/v7/postD_source_bundle",
+      "manifest_sha256": "4dd47dc216c9e89fc082514e4c3928373c578b1208f081b4254074b793c7adca",
+      "prospective_full_source_sha256": "207a1030bc30ac599c3efb33d91644ba266b7272c331f291a36534b45c773861",
+      "review": "research/v7/c_affected_audit_source_reliability.md",
+      "hold": "firstsame-sourceD240phasecomplete and noactive; exact futuregates"
+    },
+    "intermediate_validation": {
+      "protocol": "research/v7/d_learning_curve_protocol.md",
+      "extra_ordinary_ceiling": 6,
+      "executed": 0,
+      "status": "PREREGISTERED_ONLY_UNKNOWN_FUTURE_ARTIFACT_CONFIG_HELD"
+    }
   },
   "active_budget": "TRAINING_BUDGET_V7.json",
   "active_deadline_utc": "2026-12-09T07:02:01+00:00",
   "historical_top_level_budget_scope": "V1-V5 preserved; active V7 ledger supersedes for new work",
   "v7_runtime_snapshot": {
-    "at_utc": "2026-12-06T17:15:01.352259+00:00",
+    "at_utc": "2026-12-06T17:54:18.722540+00:00",
     "server_ledger_authoritative": true,
     "active": [
       "V7_D_C3_TO100_SEED1"
@@ -3394,11 +3431,21 @@
       "pid": 281903,
       "status": "RUNNING",
       "start_utc": "2026-12-06T16:52:34.025410+00:00",
-      "last_observed_episode_started_ordinal": 22,
+      "last_observed_episode_started_ordinal": 40,
       "absolute_episode_target": 100,
       "logical_horizon": 240,
       "BC_repeated": false,
-      "source_manifest_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081"
+      "source_manifest_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+      "last_observed_completed_episodes": 40,
+      "last_observed_cumulative_model_training_advances": 65459,
+      "last_observed_actor_updates": 2128,
+      "last_observed_BC_updates": 60,
+      "last_observed_self_partial_cpu_seconds": 3440.837130676,
+      "child_pid": 281904,
+      "child_threads_observed": 1,
+      "child_rss_kib_observed": 682292,
+      "observation_scope": "one ps sample and last fully completed progress record; not settled wait4/peakRSS",
+      "principal_endpoint": 240
     }
   },
   "v7_next_action": "Independent raw CF gate review; integrate reviewed CELL baseline and sole D critic-unit revision; affected C3 model audit before actual revised training",

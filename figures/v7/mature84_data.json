@@ -1,0 +1,684 @@
+{
+  "source": "results/v7/processed/application_load_summary.json",
+  "source_sha256": "96b76f367c6d9284593a86ca23b5615382fc894bafeffdaa250013ffd59db0ad",
+  "points": [
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_ALL_LOCAL_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "All local",
+      "J_model_ms": 94.055
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_ALL_LOCAL_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "All local",
+      "J_model_ms": 95.145
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_ALL_LOCAL_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "All local",
+      "J_model_ms": 93.99
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_ALL_LOCAL_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "All local",
+      "J_model_ms": 94.795
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_ALL_LOCAL_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "All local",
+      "J_model_ms": 95.365
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_ALL_LOCAL_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "All local",
+      "J_model_ms": 95.285
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_AVG_EFT_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "Average EFT / common upload",
+      "J_model_ms": 77.275
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_AVG_EFT_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "Average EFT / common upload",
+      "J_model_ms": 81.87
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_AVG_EFT_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "Average EFT / common upload",
+      "J_model_ms": 84.48
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_AVG_EFT_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "Average EFT / common upload",
+      "J_model_ms": 88.465
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_AVG_EFT_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "Average EFT / common upload",
+      "J_model_ms": 96.495
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_AVG_EFT_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "Average EFT / common upload",
+      "J_model_ms": 96.84
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_AVG_EFT_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "Average EFT / SRPT upload",
+      "J_model_ms": 77.095
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_AVG_EFT_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "Average EFT / SRPT upload",
+      "J_model_ms": 82.345
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_AVG_EFT_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "Average EFT / SRPT upload",
+      "J_model_ms": 85.335
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_AVG_EFT_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "Average EFT / SRPT upload",
+      "J_model_ms": 88.98
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_AVG_EFT_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "Average EFT / SRPT upload",
+      "J_model_ms": 97.325
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_AVG_EFT_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "Average EFT / SRPT upload",
+      "J_model_ms": 97.26
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_CPU_ONLY_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "CPU only / common upload",
+      "J_model_ms": 162.8
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_CPU_ONLY_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "CPU only / common upload",
+      "J_model_ms": 181.215
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_CPU_ONLY_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "CPU only / common upload",
+      "J_model_ms": 125.24
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_CPU_ONLY_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "CPU only / common upload",
+      "J_model_ms": 125.945
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_CPU_ONLY_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "CPU only / common upload",
+      "J_model_ms": 147.135
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_CPU_ONLY_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "CPU only / common upload",
+      "J_model_ms": 154.86
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_CPU_ONLY_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "CPU only / SRPT upload",
+      "J_model_ms": 166.185
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_CPU_ONLY_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "CPU only / SRPT upload",
+      "J_model_ms": 180.535
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_CPU_ONLY_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "CPU only / SRPT upload",
+      "J_model_ms": 124.195
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_CPU_ONLY_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "CPU only / SRPT upload",
+      "J_model_ms": 126.65
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_CPU_ONLY_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "CPU only / SRPT upload",
+      "J_model_ms": 148.58
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_CPU_ONLY_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "CPU only / SRPT upload",
+      "J_model_ms": 164.645
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_SEPARATE_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "Separate / common upload",
+      "J_model_ms": 80.48
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_SEPARATE_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "Separate / common upload",
+      "J_model_ms": 85.51
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_SEPARATE_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "Separate / common upload",
+      "J_model_ms": 89.89
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_SEPARATE_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "Separate / common upload",
+      "J_model_ms": 92.27
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_SEPARATE_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "Separate / common upload",
+      "J_model_ms": 97.72
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_SEPARATE_M0_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "Separate / common upload",
+      "J_model_ms": 99.02
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_SEPARATE_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "Separate / SRPT upload",
+      "J_model_ms": 80.83
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_SEPARATE_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "Separate / SRPT upload",
+      "J_model_ms": 85.735
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_SEPARATE_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "Separate / SRPT upload",
+      "J_model_ms": 88.735
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_SEPARATE_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "Separate / SRPT upload",
+      "J_model_ms": 92.06
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_SEPARATE_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "Separate / SRPT upload",
+      "J_model_ms": 98.4
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_SEPARATE_M1_1",
+      "app": "MOBILENET",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "Separate / SRPT upload",
+      "J_model_ms": 97.62
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S1_ALL_LOCAL_M0_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "All local",
+      "J_model_ms": 18.575
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S2_ALL_LOCAL_M0_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "All local",
+      "J_model_ms": 18.53
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_ALL_LOCAL_M0_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "All local",
+      "J_model_ms": 19.415
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_ALL_LOCAL_M0_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "All local",
+      "J_model_ms": 19.63
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S1_ALL_LOCAL_M0_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "All local",
+      "J_model_ms": 20.86
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S2_ALL_LOCAL_M0_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "All local",
+      "J_model_ms": 20.935
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S1_AVG_EFT_M0_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "Average EFT / common upload",
+      "J_model_ms": 18.575
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S2_AVG_EFT_M0_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "Average EFT / common upload",
+      "J_model_ms": 18.53
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_AVG_EFT_M0_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "Average EFT / common upload",
+      "J_model_ms": 19.415
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_AVG_EFT_M0_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "Average EFT / common upload",
+      "J_model_ms": 19.63
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S1_AVG_EFT_M0_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "Average EFT / common upload",
+      "J_model_ms": 20.86
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S2_AVG_EFT_M0_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "Average EFT / common upload",
+      "J_model_ms": 20.935
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S1_AVG_EFT_M1_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "Average EFT / SRPT upload",
+      "J_model_ms": 18.575
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S2_AVG_EFT_M1_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "Average EFT / SRPT upload",
+      "J_model_ms": 18.53
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_AVG_EFT_M1_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "Average EFT / SRPT upload",
+      "J_model_ms": 19.415
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_AVG_EFT_M1_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "Average EFT / SRPT upload",
+      "J_model_ms": 19.63
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S1_AVG_EFT_M1_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "Average EFT / SRPT upload",
+      "J_model_ms": 20.86
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S2_AVG_EFT_M1_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "Average EFT / SRPT upload",
+      "J_model_ms": 20.935
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S1_CPU_ONLY_M0_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "CPU only / common upload",
+      "J_model_ms": 124.765
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S2_CPU_ONLY_M0_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "CPU only / common upload",
+      "J_model_ms": 134.25
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_CPU_ONLY_M0_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "CPU only / common upload",
+      "J_model_ms": 182.665
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_CPU_ONLY_M0_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "CPU only / common upload",
+      "J_model_ms": 206.16
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S1_CPU_ONLY_M0_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "CPU only / common upload",
+      "J_model_ms": 297.77
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S2_CPU_ONLY_M0_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "CPU only / common upload",
+      "J_model_ms": 360.44
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S1_CPU_ONLY_M1_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "CPU only / SRPT upload",
+      "J_model_ms": 125.015
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S2_CPU_ONLY_M1_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "CPU only / SRPT upload",
+      "J_model_ms": 131.01
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_CPU_ONLY_M1_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "CPU only / SRPT upload",
+      "J_model_ms": 173.45
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_CPU_ONLY_M1_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "CPU only / SRPT upload",
+      "J_model_ms": 216.72
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S1_CPU_ONLY_M1_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "CPU only / SRPT upload",
+      "J_model_ms": 303.91
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S2_CPU_ONLY_M1_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "CPU only / SRPT upload",
+      "J_model_ms": 377.55
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S1_SEPARATE_M0_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "Separate / common upload",
+      "J_model_ms": 18.575
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S2_SEPARATE_M0_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "Separate / common upload",
+      "J_model_ms": 18.53
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_SEPARATE_M0_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "Separate / common upload",
+      "J_model_ms": 19.415
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_SEPARATE_M0_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "Separate / common upload",
+      "J_model_ms": 19.63
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S1_SEPARATE_M0_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "Separate / common upload",
+      "J_model_ms": 20.86
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S2_SEPARATE_M0_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "Separate / common upload",
+      "J_model_ms": 20.935
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S1_SEPARATE_M1_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710201,
+      "policy": "Separate / SRPT upload",
+      "J_model_ms": 18.575
+    },
+    {
+      "run_id": "V7_APP_PANEL_R02_GRAY_S2_SEPARATE_M1_1",
+      "app": "GRAY",
+      "rho": 0.2,
+      "seed": 710202,
+      "policy": "Separate / SRPT upload",
+      "J_model_ms": 18.53
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_SEPARATE_M1_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710201,
+      "policy": "Separate / SRPT upload",
+      "J_model_ms": 19.415
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_SEPARATE_M1_1",
+      "app": "GRAY",
+      "rho": 0.6,
+      "seed": 710202,
+      "policy": "Separate / SRPT upload",
+      "J_model_ms": 19.63
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S1_SEPARATE_M1_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710201,
+      "policy": "Separate / SRPT upload",
+      "J_model_ms": 20.86
+    },
+    {
+      "run_id": "V7_APP_PANEL_R09_GRAY_S2_SEPARATE_M1_1",
+      "app": "GRAY",
+      "rho": 0.9,
+      "seed": 710202,
+      "policy": "Separate / SRPT upload",
+      "J_model_ms": 20.935
+    }
+  ],
+  "figure_sha256": "0be9ff4484f592a911421b4f5c0bdbdfaf26271c19200f5a7b5adcb251c85a20",
+  "svg_sha256": "c8bb11586d9ee1b499914341a4fb654471dab7460424d4144145ee2f07f9bf24",
+  "partial_cpu_seconds": 0.35131199999999996,
+  "wall_seconds": 0.399357291,
+  "scope": "afterstdlibimports through actual parse/render; excludes finalJSONwrite/tool/provider; zero new physical/model/fit runs",
+  "matplotlib": "3.9.4"
+}

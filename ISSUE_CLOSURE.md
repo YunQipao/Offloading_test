@@ -73,3 +73,26 @@ Clone prefix audits are not complete200-job episodes; only06–14 full trajector
 
 ## B stochastic-replica accounting audit (pre-fit)
 OPEN_BLOCKER for claiming/starting three independent MLP replicas under one logical hyperparameter configuration: the current unexecuted Bfitter hardcodes31001 both inside logical_config and RNG initialization; wrapper/runner equate seed to that configuration field. This supports one exploratory seed only, not the user's intended separation of logical configurations and training starts. No Bfit/start/config has occurred, so no historical bill or result may be reclassified. A narrowly scoped proposed repair will separate an a priori seed allowlist from fixed hyperparameters, bill every replica start, record actual seeds, and preserve every network/data/loss/optimizer/epoch choice. This is metadata/accounting readiness, not new mechanism or additional budget. Current538source and ongoing labels/C3continuation remain frozen; work-only proposals do not authorize execution or change source during a live run.
+
+
+## Current scope register after full20 data and actual C3 prefix (supersedes earlier open lists only within stated scope)
+Earlier chronological tables remain history. No unaffected test was rerun for this update.
+
+|Issue|Current status|Actual evidence and boundary|
+|---|---|---|
+|V6 sparse local load|FIXED_VERIFIED|V7 frozen measured-work-based nominal rho.2/.6/.9,20×10jobs/3edges,84mature evaluations; finite arrivals remain synthetic, not trace or stationary stability proof.|
+|Shared M1 causal masks/clock/interface|FIXED_VERIFIED|14scoped affected platform cases plus actual callbacks; FIXED same4+1training/structure; ACTUAL inclusive actor-only baseline verified. New C/B adapters still require own affected checks.|
+|Public hidden boundary for revised D|FIXED_VERIFIED|C3audit8assertions plus actual12complete episodes/probability/action/map audit; no hidden future policy feature. This is scoped source/raw evidence, not a formal universal information-flow proof.|
+|Full200-task same-information optimum|CONTROLLED_LIMITATION|Tiny legal M1 J27 attains independent lower bound; full200 causal optimum unsolved. No mature-policy-to-loose-bound gap is called achievable headroom.|
+|V6 selected-route-only labels|FIXED_VERIFIED|Full20paired clone dataset389states/1040branches; all200jobs complete,389anchors byte-identical,exact1134pair differences and metering independently checked. Single original future/fixed teacher is controlled target limitation.|
+|TRAIN/SIGNAL/confirmation isolation|FIXED_VERIFIED|Exact12fit/8development signal groups,TRAIN-onlysupport, no shared seeds, sealedconfirmation unread. SIGNALepoch selection means it cannot be final independent test.|
+|Revised D critic units/observer/checkpoint|FIXED_VERIFIED|Affected C3audit and actual12prefix raw checks; clean same-source continuation currently running. This establishes no efficacy or completed100/240checkpoint.|
+|Full20 B coverage|CONTROLLED_LIMITATION|79TRAINkeys/41support≥3;208/278signal nonanchors support-eligible,202CELL-eligible;12informativefit/8supportedsignal passes frozen minimum, not full state coverage.|
+|B seed/config provenance|OPEN_BLOCKER|Independent source-only seed-accounting repair held outside core; no Bfit. Exact future source,seed,data,config and live readiness approval still required.|
+|History-to-decision value|OPEN_BLOCKER|C0 chronological contraction and conditional Fraction outer-containment proof exist; narrowed Cactor and one affected check/two actual probes unexecuted. No GRU or flow-gain claim.|
+|Downstream learned gains and independent evaluation|OPEN_BLOCKER|Actual training/data are necessary evidence only. Candidate closed-loop full comparator matrix and actual cost reruns not yet performed; confirmation gates remain closed.|
+|Resource accounting|FIXED_VERIFIED|Wait4 target/descendant and separate runner counters; each CF/attempt accounted; full20andC3prefix journals independently verified. Active reservations, partially metered administration and unobservable provider work remain separately disclosed.|
+
+
+## New contention-scope evidence, no model reopening
+CONTROLLED_LIMITATION: nominalrho.9 is not a verified strong local-queue stress. Actual readonly all12ALLLOCAL audit found zero MobileNet localCPUqueue at.2/.6 and only.605/.545ms at.9; IAT/service CV narrow. Earlier FIXED_VERIFIED nominal-duty calibration is retained in that exact scope, not interpreted as bursty competition fidelity. Existing network/edge competition witnesses remain valid. The frozenmodel and planned240training are unchanged; broad bursty/local-queue-generalization claim is disallowed. Real deployment trace or independently justified new application facts would be needed for future reopening; no automatic V8 or posthoc favorableworkload modification.

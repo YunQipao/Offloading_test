@@ -1,0 +1,352 @@
+{
+  "scope": "DESCRIPTIVE_ALREADY_PAID_LABEL_ANALYSIS_NOT_MODEL_EVALUATION",
+  "limitations": [
+    "Actions compared under one original keyed future and fixed continuation, not causal expected Q or deployable oracle.",
+    "389correlated states/1134pairs grouped by20parent worlds, not independentreplicas.",
+    "A realized minimum is evaluator-only envelope; sign mismatch does not prove predictable residual or originality.",
+    "No new physicalbranch/fit/forward/training or sealedcondition access."
+  ],
+  "parents": [
+    {
+      "parent_id": "V7_TEACHER_FIT_01",
+      "group": "fitting",
+      "application": "MOBILENET",
+      "rho": 0.2,
+      "states": 25,
+      "pair_advantage_signs": {
+        "negative": 23,
+        "zero": 2,
+        "positive": 41
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 11,
+      "strict_agreements": 53,
+      "one_or_both_tied": 2,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 2,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.017799999999999996
+    },
+    {
+      "parent_id": "V7_TEACHER_FIT_02",
+      "group": "fitting",
+      "application": "MOBILENET",
+      "rho": 0.6,
+      "states": 25,
+      "pair_advantage_signs": {
+        "negative": 23,
+        "zero": 3,
+        "positive": 64
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 15,
+      "strict_agreements": 71,
+      "one_or_both_tied": 4,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 5,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.0212
+    },
+    {
+      "parent_id": "V7_TEACHER_FIT_03",
+      "group": "fitting",
+      "application": "MOBILENET",
+      "rho": 0.9,
+      "states": 25,
+      "pair_advantage_signs": {
+        "negative": 22,
+        "zero": 7,
+        "positive": 29
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 14,
+      "strict_agreements": 36,
+      "one_or_both_tied": 8,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 6,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.1268
+    },
+    {
+      "parent_id": "V7_TEACHER_FIT_04",
+      "group": "fitting",
+      "application": "GRAY",
+      "rho": 0.2,
+      "states": 24,
+      "pair_advantage_signs": {
+        "negative": 16,
+        "zero": 8,
+        "positive": 32
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 0,
+      "strict_agreements": 48,
+      "one_or_both_tied": 8,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 0,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.0
+    },
+    {
+      "parent_id": "V7_TEACHER_FIT_05",
+      "group": "fitting",
+      "application": "GRAY",
+      "rho": 0.6,
+      "states": 8,
+      "pair_advantage_signs": {
+        "negative": 4,
+        "zero": 2,
+        "positive": 9
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 0,
+      "strict_agreements": 13,
+      "one_or_both_tied": 2,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 0,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.0
+    },
+    {
+      "parent_id": "V7_TEACHER_FIT_06",
+      "group": "fitting",
+      "application": "GRAY",
+      "rho": 0.9,
+      "states": 6,
+      "pair_advantage_signs": {
+        "negative": 4,
+        "zero": 2,
+        "positive": 8
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 0,
+      "strict_agreements": 12,
+      "one_or_both_tied": 2,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 0,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.0
+    },
+    {
+      "parent_id": "V7_TEACHER_FIT_07",
+      "group": "fitting",
+      "application": "MOBILENET",
+      "rho": 0.2,
+      "states": 25,
+      "pair_advantage_signs": {
+        "negative": 30,
+        "zero": 4,
+        "positive": 50
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 15,
+      "strict_agreements": 64,
+      "one_or_both_tied": 5,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 4,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.0424
+    },
+    {
+      "parent_id": "V7_TEACHER_FIT_08",
+      "group": "fitting",
+      "application": "MOBILENET",
+      "rho": 0.6,
+      "states": 25,
+      "pair_advantage_signs": {
+        "negative": 18,
+        "zero": 5,
+        "positive": 69
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 11,
+      "strict_agreements": 74,
+      "one_or_both_tied": 7,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 5,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.017599999999999998
+    },
+    {
+      "parent_id": "V7_TEACHER_FIT_09",
+      "group": "fitting",
+      "application": "MOBILENET",
+      "rho": 0.9,
+      "states": 25,
+      "pair_advantage_signs": {
+        "negative": 45,
+        "zero": 6,
+        "positive": 43
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 30,
+      "strict_agreements": 58,
+      "one_or_both_tied": 6,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 8,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.3152
+    },
+    {
+      "parent_id": "V7_TEACHER_FIT_10",
+      "group": "fitting",
+      "application": "GRAY",
+      "rho": 0.2,
+      "states": 24,
+      "pair_advantage_signs": {
+        "negative": 16,
+        "zero": 8,
+        "positive": 32
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 0,
+      "strict_agreements": 48,
+      "one_or_both_tied": 8,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 0,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.0
+    },
+    {
+      "parent_id": "V7_TEACHER_FIT_11",
+      "group": "fitting",
+      "application": "GRAY",
+      "rho": 0.6,
+      "states": 8,
+      "pair_advantage_signs": {
+        "negative": 4,
+        "zero": 2,
+        "positive": 9
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 0,
+      "strict_agreements": 13,
+      "one_or_both_tied": 2,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 0,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.0
+    },
+    {
+      "parent_id": "V7_TEACHER_FIT_12",
+      "group": "fitting",
+      "application": "GRAY",
+      "rho": 0.9,
+      "states": 6,
+      "pair_advantage_signs": {
+        "negative": 4,
+        "zero": 2,
+        "positive": 8
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 0,
+      "strict_agreements": 12,
+      "one_or_both_tied": 2,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 0,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.0
+    },
+    {
+      "parent_id": "V7_TEACHER_SIGNAL_01",
+      "group": "heldout_signal",
+      "application": "MOBILENET",
+      "rho": 0.2,
+      "states": 25,
+      "pair_advantage_signs": {
+        "negative": 20,
+        "zero": 3,
+        "positive": 34
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 10,
+      "strict_agreements": 44,
+      "one_or_both_tied": 3,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 3,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.0054
+    },
+    {
+      "parent_id": "V7_TEACHER_SIGNAL_02",
+      "group": "heldout_signal",
+      "application": "MOBILENET",
+      "rho": 0.6,
+      "states": 25,
+      "pair_advantage_signs": {
+        "negative": 39,
+        "zero": 6,
+        "positive": 44
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 27,
+      "strict_agreements": 56,
+      "one_or_both_tied": 6,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 11,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.1618
+    },
+    {
+      "parent_id": "V7_TEACHER_SIGNAL_03",
+      "group": "heldout_signal",
+      "application": "MOBILENET",
+      "rho": 0.9,
+      "states": 25,
+      "pair_advantage_signs": {
+        "negative": 23,
+        "zero": 2,
+        "positive": 33
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 19,
+      "strict_agreements": 34,
+      "one_or_both_tied": 5,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 6,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.11879999999999999
+    },
+    {
+      "parent_id": "V7_TEACHER_SIGNAL_04",
+      "group": "heldout_signal",
+      "application": "GRAY",
+      "rho": 0.2,
+      "states": 24,
+      "pair_advantage_signs": {
+        "negative": 16,
+        "zero": 8,
+        "positive": 32
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 0,
+      "strict_agreements": 48,
+      "one_or_both_tied": 8,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 0,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.0
+    },
+    {
+      "parent_id": "V7_TEACHER_SIGNAL_05",
+      "group": "heldout_signal",
+      "application": "GRAY",
+      "rho": 0.6,
+      "states": 8,
+      "pair_advantage_signs": {
+        "negative": 4,
+        "zero": 2,
+        "positive": 9
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 0,
+      "strict_agreements": 13,
+      "one_or_both_tied": 2,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 0,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.0
+    },
+    {
+      "parent_id": "V7_TEACHER_SIGNAL_06",
+      "group": "heldout_signal",
+      "application": "GRAY",
+      "rho": 0.9,
+      "states": 6,
+      "pair_advantage_signs": {
+        "negative": 4,
+        "zero": 2,
+        "positive": 8
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 0,
+      "strict_agreements": 12,
+      "one_or_both_tied": 2,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 0,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.0
+    },
+    {
+      "parent_id": "V7_TEACHER_SIGNAL_07",
+      "group": "heldout_signal",
+      "application": "MOBILENET",
+      "rho": 0.6,
+      "states": 25,
+      "pair_advantage_signs": {
+        "negative": 35,
+        "zero": 3,
+        "positive": 53
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 31,
+      "strict_agreements": 55,
+      "one_or_both_tied": 5,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 11,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.1356
+    },
+    {
+      "parent_id": "V7_TEACHER_SIGNAL_08",
+      "group": "heldout_signal",
+      "application": "MOBILENET",
+      "rho": 0.9,
+      "states": 25,
+      "pair_advantage_signs": {
+        "negative": 52,
+        "zero": 7,
+        "positive": 41
+      },
+      "nominal_vs_realized_strict_sign_disagreements": 38,
+      "strict_agreements": 54,
+      "one_or_both_tied": 8,
+      "states_with_realized_nonanchor_lower_cost_than_anchor": 15,
+      "realized_future_minimum_gain_vs_anchor_mean_model_ms": 0.2884
+    }
+  ],
+  "partial_analysis_cpu_seconds": 0.079203
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PREREGISTERED_HELD_NO_LIVE_RESERVE_CHANGE",
+  "at_utc": "2026-12-06T18:08:44.920971+00:00",
+  "proposal": "research/v7/clock_tradeoff_amendment.md",
+  "proposal_sha256": "97bfe4f38f5205d8ab7d90e8347cd7c664ae0b92fecee40c162312adc6a3ff57",
+  "canonical_upload_rule": "M1_REMAINING_AIRTIME",
+  "prose_only_alias": "M1_SRPT",
+  "actor_only_source_sha256": "15a485edc6c71ea85e8a5d7f9e7632d48f25012e53951c5436dcc4053a382b16",
+  "remote_metadata_scan": {
+    "checked_target_spec_files": 31,
+    "candidate_eval_policy_counts": {
+      "ROUTE_A": 5,
+      "AVG_EFT": 2,
+      "ALL_LOCAL": 1
+    },
+    "ROUTE_B_or_D_target_specs": [],
+    "partial_own_cpu_seconds": 0.151222091,
+    "scope": "source-controlled output metadata, not universal off-book proof"
+  },
+  "current_run": "V7_D_C3_TO100_SEED1",
+  "current_run_scope": "train, not candidate_eval",
+  "future_execution": "exact actualartifact/source/config/independent review/terminal ledger and resource gates; no blanket permit"
+}

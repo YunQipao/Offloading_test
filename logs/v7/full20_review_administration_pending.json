@@ -26,7 +26,99 @@
       "cpu_seconds": 0.156733,
       "scope": "three reviewer stdlib partial timings .087504+.064468+.004761; other work unmetered",
       "evidence": "research/v7/b_full20_value.md"
+    },
+    {
+      "id": "V7_B_LABEL_DESCRIPTIVE_PARTIAL",
+      "cpu_seconds": 0.079203,
+      "scope": "stdlib JSON/Fraction label summaries afterimports tobeforefinalserialization only; no projectmethods/physics/fit",
+      "evidence": "results/v7/processed/b_full20_label_descriptive.json"
+    },
+    {
+      "id": "V7_MATURE84_FIGURE_RENDER1_PARTIAL",
+      "cpu_seconds": 0.469159,
+      "scope": "afterstdlibimports through actual parse/render; excludes finalJSONwrite/tool/provider; zero new physical/model/fit runs",
+      "evidence": "figures/v7/render_history.jsonl"
+    },
+    {
+      "id": "V7_MATURE84_FIGURE_RENDER2_PARTIAL",
+      "cpu_seconds": 0.35131199999999996,
+      "scope": "afterstdlibimports through actual parse/render; excludes finalJSONwrite/tool/provider; zero new physical/model/fit runs",
+      "evidence": "figures/v7/mature84_data.json"
+    },
+    {
+      "id": "V7_POSTD_INTEGRATION_PREP1_PARTIAL",
+      "cpu_seconds": 0.013393,
+      "scope": "author5file sourcecopy/hash/diff/AST afterimports only, no projectexecution",
+      "evidence": "research/v7/postD_integration_plan.md"
+    },
+    {
+      "id": "V7_POSTD_INTEGRATION_EXTENSION_PARTIAL",
+      "cpu_seconds": 0.025771,
+      "scope": "author extension/correction sourceadministration only, before subsequent refresh; otherworkunmetered",
+      "evidence": "research/v7/postD_integration_plan.md"
+    },
+    {
+      "id": "V7_POSTD_INTEGRATION_REFRESH2_PARTIAL",
+      "cpu_seconds": 0.017593,
+      "scope": "author40f4refresh AST/source afterimports only",
+      "evidence": "research/v7/postD_integration_plan.md"
+    },
+    {
+      "id": "V7_POSTD_INTEGRATION_FINAL_PARTIAL",
+      "cpu_seconds": 0.018198,
+      "scope": "author72a999final AST/source afterimports only",
+      "evidence": "research/v7/postD_integration_plan.md"
+    },
+    {
+      "id": "V7_CONTENTION_SCOPE_AUDIT_PARTIAL",
+      "cpu_seconds": 1.6284669999999999,
+      "scope": "three explicitly measured readonly stdlib analysis/report/verification scopes; no physical/modelrun; otherworkunmetered",
+      "evidence": "research/v7/contention_scope_audit.md"
+    },
+    {
+      "id": "V7_B_DESCRIPTIVE_REVIEW_PARTIAL",
+      "cpu_seconds": 0.075849,
+      "scope": "reviewer storedlabel/stdlib recalculation afterimports only; checkfinalreport for anyseparateadditional measuredscope",
+      "evidence": "research/v7/b_full20_value.md"
+    },
+    {
+      "id": "V7_D_CURVE_PROTOCOL_REVIEW_PARTIAL",
+      "cpu_seconds": 0.000301,
+      "scope": "reviewer JSON snapshot parse/print only; otherworkunmetered",
+      "evidence": "research/v7/d_learning_curve_protocol.md"
+    },
+    {
+      "id": "V7_CLOCK_PROTOCOL_B_REVIEW_PARTIAL",
+      "cpu_seconds": 0.000878,
+      "scope": "reviewer stdlib metadata three successful timedintervals only",
+      "evidence": "research/v7/clock_tradeoff_reliability_review.md"
+    },
+    {
+      "id": "V7_CLOCK_PREREG_TARGET_METADATA_SCAN_PARTIAL",
+      "cpu_seconds": 0.151222091,
+      "scope": "remote stdlib actualspec metadata only afterimports",
+      "evidence": "research/v7/clock_tradeoff_preregistration_receipt.json"
+    },
+    {
+      "id": "V7_CLOCK_PROTOCOL_FINAL_B_REVIEW_PARTIAL",
+      "cpu_seconds": 0.000356,
+      "scope": "reviewer final readonlyJSON metadata timings only, no runtime",
+      "evidence": "research/v7/clock_tradeoff_reliability_review.md"
     }
   ],
-  "note": "Do not merge into live server budget while learning runner owns an in-memory budget snapshot; reconcile each unique ID once after terminal receipt. Reviewer measured portions added only from finalized reports."
+  "note": "Do not merge into live server budget while learning runner owns an in-memory budget snapshot; reconcile each unique ID once after terminal receipt. Reviewer measured portions added only from finalized reports.",
+  "unmeasured_capacity_records": [
+    {
+      "id": "V7_CANCELLED_READONLY_MONITOR_ADMIN_1",
+      "measured_cpu_seconds": null,
+      "status": "MONITOR_CPU_READINGS_NOT_RETAINED_NOT_ZERO",
+      "capacity_reserved_seconds": 831,
+      "capacity_scope": "conservative whole elapsed interval since earlier preregistration receipt until this record+30s, serial single-thread remote stdlib reader only; most wall was sleep, NOT measuredCPU; imports/shell/SSH/provider excluded and unmetered",
+      "earliest_known_before_monitor_utc": "2026-12-06T18:08:44.920971+00:00",
+      "recorded_at_utc": "2026-12-06T18:22:05.814952+00:00",
+      "ordinary_evaluations": 0,
+      "training_starts": 0,
+      "note": "Terminated only functions metadata-monitor script; no training process stop or change. All main training progress and wait4 ledger stay durable. Do not sum a printed0 from missing session storage as actualCPU."
+    }
+  ]
 }

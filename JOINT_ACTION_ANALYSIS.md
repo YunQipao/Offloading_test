@@ -28,3 +28,9 @@ Do not credit M1−M0 gain to new algorithm originality. Candidate vs strongest 
 ## Counters
 
 Every public env step: elapsed_ms, reward integral, no-action advance, observations. Every actor invocation: mask hash/content, legal location and upload option counts, proposed/effective actions, rejection reason, action-repeat flag, per-component wall, separately actual location heads and upload selections. Log CPU/critic/actor updates separately. A PAUSE is a genuine upload choice if alternatives exist, not a successful byte transmission. Snapshot bookkeeping outside rollout does not invent a physical evaluation.
+
+
+## Observed action-factor evidence, with limits
+Under paired FIXED application worlds, expanding upload choice is not uniformly beneficial: MobileNet medium AVG/M1 J85.335/88.980 versus AVG/M0 84.480/88.465; SEPARATE/M1 88.735/92.060 versusM0 89.890/92.270. This is a named rule comparison, not optimal M1 versus optimal M0 (legal superset cannot worsen the ideal optimum). Full7×12conditions and actual payload competition witnesses are in research/v7/application_load_analysis.md.
+RouteA's independently inspected medium validation factorial is AVG89.41, placement86.91, upload89.40, both87.045 FIXEDmodelms; interaction +.145 is not evidence of a useful synergistic improvement there. Its actual-cost outcomes107.39/139.82/153.33 for AVG/placement/both withdraw this implementation's practical claim. Do not infer all joint control is useless or alter the frozen distribution after outcome.
+B1040branches include legal submitted route/upload combinations with allrequired downstream costs;72late adjustments are retained, not counted as guaranteed payload actions. D actually trains both location and upload heads under common M1 API; its family binds all pending routes and does not represent every possible deferral policy. No full M1 policy-optimality claim is made.
