@@ -131,9 +131,11 @@ def validate(root,run_id,b):
     stage=c['collection_stage'];require(stage==spec['collection_stage'] and stage in ('dependency_gate','labels'),'explicit stage')
     if stage=='dependency_gate':
         require(not e.get('route_B_cf_gate_passed',False),'dependency already closed; no repeated gate tests')
-        require(u.get('route_B_dependency_parent_attempts',0)+1<=2,'at most2 dependency parents')
-        require(u.get('route_B_dependency_cf_attempts',0)+u.get('route_B_dependency_cf_reserved',0)+cf<=8,'at most8 dependency CF')
+        require(u.get('route_B_dependency_parent_attempts',0)+1<=3,'final once-repaired cap3 parent attempts INCLUDING original charged failure')
+        require(u.get('route_B_dependency_cf_attempts',0)+u.get('route_B_dependency_cf_reserved',0)+cf<=12,'final once-repaired cap12 CF INCLUDING original failed attempts')
         require(spec['max_states']==1 and cf<=4,'one state/max4actions dependency parent')
+        require(spec['source_parent_run_id'] in ('V7_TEACHER_FIT_01','V7_TEACHER_FIT_02'),'same two frozen dependency worlds only; no third world')
+        require(c['cpu_limit_seconds']==240 and c['wall_limit_seconds']==360,'whole dependency task240CPU/360wall unchanged')
     else:
         require(e.get('route_B_cf_gate_passed') is True,'CF dependency gate absent')
         for key in ('route_B_cf_gate_review_A','route_B_cf_gate_review_B'):
@@ -272,7 +274,8 @@ def child(root,run_id):
     for relative,expected in c['inputs_sha256'].items():require(sha(safe_path(root,relative))==expected,'child input changed')
     spec=json.loads(safe_path(root,c['target_spec']).read_text());require(digest(spec)==permit['spec_identity'],'child spec changed')
     module=importlib.import_module(TARGET)
-    return module.collect_one(root=root,spec=spec,output=out/'target',permit=permit)
+    module.collect_one(root=root,spec=spec,output=out/'target',permit=permit)
+    return 0  # sys.exit(dict) would falsely signal failure after complete target
 
 
 def main():

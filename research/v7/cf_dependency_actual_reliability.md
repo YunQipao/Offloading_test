@@ -1,0 +1,65 @@
+# Route B CF dependency — independent actual reliability gate
+
+2026-12-06, Reviewer B. Read Gate2 receipt/spec/plan/state/labels/full journal, decompressed/verified all5physical projections; cross-checked completedGate1costretry, original censored failure, independent exit reconciliation and experiments/v7/RECONCILIATIONS.jsonl. Standard-library JSON/hash/gzip/Fraction only; no simulator/actor import, forward/fit/test, new physical call, source/raw/budget change or sealed access. Only this report is written. Gate1physical details already independently recomputed in cf_exit_reconciliation_reliability.md remain unchanged.
+
+## Exact provenance and preserved failure
+
+Gate2 actual sourceMF `e0915e29d9438c1660d17146d720c34ae735060ef167f1d311b84d618cfd77a8`, current full source/input bytes and inner canonical dependency map all verify. Target is frozen originalFIT02MobileNet.6/seed4459031696940688/fitting/public state eligible3 at50ms, matching sealed gate plan/public snapshot1c2fbc45…. Source retains fixed4+1, original keyed future, deterministicAVG/M0teacher,30CPU/60wall cooperative branch threshold/whole240CPU360wall and restricted no-pending clone. No resampled future, oracle state feature or newworld selection.
+
+OriginalGate1remains genuine FAILED/cost-censored1CF with28unfinished and unusable labels. Costretryouterreceipt likewise remains FAILED because oldchildsys.exit(dict), while its actual target was complete. The separate RECONCILIATIONS.jsonl entry records TARGET_COMPLETE_RUNNER_EXIT_ADAPTER_BUG, preserves original receipt, repeats no completed branch and adds0ordinary/CF/start. It is administrative evidence, not a new terminalSUCCEEDEDreceipt or refund. That matches independent raw reconciliation. Corrected437d3317runner allows Gate2normal exit0without changing collection semantics. No historical row is relabeledPASS.
+
+## Actual complete clone/teacher/label checks
+
+Gate2 SUCCEEDED/exit0, targetCOMPLETE/labels_usable=true/parent_complete=true;4registeredCF all settledCOMPLETE,1selected state/1substantiateda0identity, no errors/timeouts/unknown/in-flight tail. Each physical artifact's compressed and uncompressed SHA agrees with branch/parent receipt. Every projection is COMPLETE200with200per-job entries/emptyunfinished, and independent sum of all per-job flows equals holding.
+
+| Gate2world | Whole holding(job-ms) | J(ms) | Suffix advances |
+|---|---:|---:|---:|
+| parent |17322|86.610|145wholeparent|
+| CF1/a0 |17322|86.610|140|
+| CF2 |17439|87.195|140|
+| CF3 |17332|86.660|140|
+| CF4 |17320|86.600|140|
+
+Parent andCF1are identical full JSON physical projections, SHA `36d73d5597a0533fa7bc7fd877f812da48f6010d9f60b098b260cf74d5b069b0`, not merely equalmeans. All four branches end at1443ms with full inherited environment step count145, matching this parent; their140advance suffix starts at50ms. Snapshot/action indices/hashes and first actual proposed action at50ms match state.actions. Exact wholeJ minus remainingJ gives identical prefix67/100ms for all4. All6unique paired realized costs/residual formulas independently recompute from physical holding and nominal terms; no selected-route missing alternative is filled. Nominal predicted differences and sampled realized differences need not have same sign.
+
+Gate1costretry likewise has parent+a0full-projection equality SHA52b6454d…, complete alternateJ80.70vsanchor80.51, shared prefix1673/200ms and exact+19/100pair. Its two actual branch costs17.22/17.32CPU seconds validate the finite30second correction for that tested low-load snapshot; Gate2branch costs6.34–6.38CPU seconds are below threshold. Both original source parents reproduce their paid teacherJ80.51/86.61, consistent with original-keyed replay.
+
+This actual evidence substantiates whole-clone/fingerprint compatibility, preview→paid callback identity and first-ingestion/causalAVGcontinuation under the tested fixed/no-pending teacher scope. Shared lazy-cache independence is supported by prior direct platformcache test and unchanged clone source; no new generic proof for arbitrary objects/pending actions/RNG/ACTUAL mode is asserted. All branch reward/wholeholding consistency is retained; these are one-realization conditional interventions, not exact posterior/conditional expectations or globally optimalQ.
+
+## Accounting and resource closure
+
+Gate2journal independently scanned:145parent+560CF=705attempts=705completions,4CFregistered/4settled, no pending; ticks1443+4×(1443−50)=7015.988locationactions,705uploadheads,643nonNoneproposals agree FINAL/result/receipt. Whole targetCPU33.881440seconds, own partial runner.193638210seconds, wall35.360145345seconds, RSS102,694,912bytes. Oldcostfailure13.406857+costretry58.480780+Gate233.881440=105.769077targetCPU seconds once, never adding branch-component timings again.
+
+Threeparent attempts total,7CFactualattempts: originalfailed1+completecostretry2+Gate2complete4. Thus6completeCF/1cost-censoredCF and2completecanonicalparents, not7complete labels or3independent worlds. CFgateparent595+branch1606=2201chargedattempts across allthree. Current341ordinary/174globalCF/Bfamily7/dependencyparents3/dependencyCF7, training18792/data2374/aggregate24560steps and2starts/1config coherent. No active/unknown/reservedBtail. Reconciliation has0cost/step increment. Lifetime dependencyparent cap3is exhausted; no more dependencycost retry or cap extension. Reserve180ordinary/750ksteps/43200CPU/1250CF and600/5000/48h/3m/globaldeadline unchanged.
+
+## Readiness decision: collection only
+
+**PASS for the scoped mechanical CFdependency gate**, using authenticated completecostretrytarget plus explicit preserved-FAILED reconciliation and cleanGate2. Root may adopt this and the independent companion review to set route_B_cf_gate_passed for DATA COLLECTION ONLY. It is not residual_learning_ready or model fit authorization, innovation, useful signal, GO-CONFIRM/SCALE or a learned-policy result. At only twofittingparents, current coarse support>=3independentFITworlds is not established; gate2'sbestalternate−.01ms is one tiny realized sample, not empiricalgeneralization.
+
+**Conditional GO to prepare/request labels for the already frozen20canonicalparents only**,12fit/8signal, originalpublicplans/teacher/actions/target/law, finite per-parentCF/steps/CPU and exact newseals/approvals. Not automatic execution of20parents/2000branches: each exactrun still needs live gates/reserves and no unresolved failure. B2000TOTALincludes already7attempts, leaving<=1993before any newlabels; per-call/maxplan coverage can lower actual feasible budget. Existingglobal174CF includes them. Every newly physicalreplayedparent costsordinary1and all advances;20more would project361ordinary if all genuinely needed/approved, not an entitlement.
+
+Preserve canonical originalsourceparent grouping across dependency/replay/labeldirs; no support-parent inflation from newpaid IDs or crossrho correlated variants. Exact label plans must document reuse/exclusion of already complete state/action evidence and prevent an exitfix from triggering redundant physicalreplays. Changing a plan only to avoid alreadymeasuredduplicates is a declared bookkeeping matter, never permission to choose positive labels or newfavorable worlds. ReconciledGate1labels remainvalid dependency evidence; current strictfitReaderstill rejects its outerFAILEDreceipt unless a future explicit authenticated reconciliationconsumer is independentlyreviewed. Do not forgePASS to bypass it or treat this gateas that consumerapproval.
+
+Full20collection cost/coverage remains uncertain beyond these twoMobileNetstates; preserveGray/negative/signal cases, completeallrequiredresults, no partial-Q/zero-fill/easierhorizon/capextension. Missing support/failures areINCONCLUSIVE, not selectionuntilNNhelps. Eightheldoutsignalworlds never normalize/fit/support/gradient; iflaterMLPusesepochselectiontheyaredevelopmentvalidation, notunusedconfirmation. Allfits requireseparateB-specificraw/schema/support/resource/readiness/exactsourceapproval and globalconfig/startcharges. Dreadiness/training decision is separate and receives no new240episode permissionfromthisgate.
+
+## Gate2raw hashes
+
+- receipt: `d1c13c17ca5a51c1d72af8dd9042a752fc4480f3349b85e2cd0597a9c09b4da1`
+- targetresult: `e700181abcd258a25709939599de81719c1d8291de238ef4589c5df64ec9209e`
+- parentresult: `6f012caf124c3fba920202c131e8070d065704ca18173799406c05d57e389188`
+- labels: `c7d711b1e86a84e4009a82f676bb0bb475a40975432d8269c6e18fed165ba083`
+- journal: `90590474d998b6fcc5797779f9f689630817ea25ac8a8db26ce51f70d4065d68`
+
+## Latest next-stage protocol and declared overlap — independent addendum
+
+Read the CURRENT `next_stage_protocol.md` after its pre-execution capacity correction: label-stage20canonicalparents/389preselectedstates/at most1556new branches, targetCPUtotal24000seconds, each parent3600CPU/5400wall, fixedbranch30CPU/60wall,50000attempted advances/parent and1000000total allocated new advances. The older12000step draft is superseded before execution; no result criterion/physical law or label membership was retuned.
+
+The correction is necessary: using original paid streams only and hypothetically four branches/state with each same-length suffix as its parent, FIT01's25states require23249advances including parent. Across20this baseline diagnostic totals131430, maximum FIT01. These are arithmetic diagnostics, not upper service bounds for alternative actions.12000would artificially censor even a plausible fair FIT01matrix;50000is a reasonable finite conservative allocation, not permission to spend unused capacity. Current aggregate24560plus1mmaximum would remain below2.25mdevelopment step ceiling, preserving750kconfirmation. Actual reliable journal consumption, not allocation, is charged; unknown tails remain reserved.
+
+CPU24000(6.667h) is a stage targetCPUcap, not guaranteed funding of worst-case1556×30=46680cooperative branchseconds/tails. Existing6complete branches show costs6.34–17.32CPU; later snapshots may be cheaper and alternate outcomes may be longer. Thus the finite request is plausible but not proven sufficient for every app/load/state, especially untestedGray. First full canonicalFIT01cost/full coverage must be independently reviewed before19remaining, with CPU/step projections and currentglobalreserve reconciliation. Wholeparent3600CPU/5400wall can cover100×30cooperative branch thresholds plus some overhead but cannot guarantee no threshold/censoring. Keep fixedmatrix/thresholds acrossapps; if any state/parent fails, preserve all partial evidence and stop the collection beforefitting, never discard hardstates or fit only successful cells. COMPLETE parentprocess alone is insufficient if selected_states falls short of the exact planned count.
+
+The existingCF runner enforces globalCPU/reserves and per-parentcaps, not an automatic24000label-familyCPU counter. Root must seal and reconcile a stage cumulative measured/reservedCPU account before each approval, refusing furthercalls when the stagecap cannot fund their declared allocation. This can be a bounded administrative approval check; no new generic infrastructure or physical test is needed. Independent data/coverage review still precedes Bfit. Current341+20ordinaryprojects361, B7+max1556=1563TOTALincluding oldfailure, global174+1556<=1730; no2000/5000/600cap expansion.
+
+Root explicitly proposes collecting each unchanged complete25stateplan rather than constructing a special cross-FAILED-reconciliation fitReader. **Accepted as a transparent prespecified dataset construction choice**: the6complete gatebranches may be repeated inside the full masterdataset, paid in full and included within the1556newbranch ceiling, while all prior7attempts remain charged. This is not rerunning the oldtarget merely to repair its exitcode, nor free independent evidence. Keep originalplans unchanged and record that the full dataset intentionally overlaps the two gate states; do not select duplicates by label sign. Fitmanifest must contain only the NEW coherent one-directory/canonicalparent dataset, excluding old gate rows from loss/normalization/support and avoiding duplicate weighting. CanonicalFIT01/02stillcount as one independentworldeach, regardless of gate/fullreplay IDs; outcome-identical repeats do not increase replication. This avoids forging a SUCCEEDEDreceipt or silently weakening the current strictReader. No blocker requiring a new reconciliation-consumer source or skip-state machinery is imposed.
+
+Accordingly conditional20parent label-stage design GO remains limited: firstfullFIT01thenraw/cost/fullmatrixcheck before remaining19exactapprovals; fixedoriginalfuture, no newworld/outcome selection, actualalljob+a0identity, no furthercapextension and no fitting/innovation/GO-CONFIRM release. Dnext remains source review plus affectedchecks only under its sole adoptedrevision; this label-stage budget does not allocate Dtraining chunks or all3seeds/scratch. ProtocolCELL/fits likewise retain their separate source/config/start/data/readiness gates.

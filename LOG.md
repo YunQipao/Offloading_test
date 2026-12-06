@@ -179,3 +179,6 @@ V7: 完成84次全负载基线，保留两条开发流的有限性；共享平�
 V7平台修复后14项检查全部PASS，含5实际CF；原失败保留，累计304ordinary/167CF，无训练。新旧7组baseline在相同公开流动作完全一致；实际时钟基线接口全200任务完成。只关闭接口范围，学习特征、roundtrip、梯度与训练计数仍待审查。
 
 V7新增20完整教师父世界(12fit/8signal)、2374公共交互；模型8项实际审计通过(1ordinary/1start/C1cfg，syntheticupdates不可参评)。独立A/B限定LEARNING-READY允许C1同配置12集成本前缀，完整240未放行。A四臂同一publicval：AVG89.41/BOTH87.045/PLACE86.91/UPLOAD89.4ms，结构收益主要位置部分；callback wall均值约10.58/19.29/17.52/14.94ms，需ACTUAL重评不可扣减推算。ordinary329/CF167，正式物理训练尚0。teacher19管理import失败与3s未测容量单列保留，恢复19均完成。
+
+## V7 actual joint training and counterfactual gate checkpoint
+2026-12-06T14:09:00.158513+00:00 — D0 C1 actual12episode probe completed:18792 advances,2400 location heads,620actor/620critic updates,1458.762458 measured targetCPU s. Critic final-head bound9.58315ms versus observedMC initial returns−10331..−13898ms motivates sole Drev1 critic-coordinate conditioning, subject affected checks; no physical reward/objective changes. CF_GATE_2 SUCCEEDED four branches,705advances,33.88144targetCPU s; prior retry target complete/outer exit-adapter failure remains immutable and reconciled separately. Full labels/fits/new training not automatically admitted. Confirmation payload unopened.

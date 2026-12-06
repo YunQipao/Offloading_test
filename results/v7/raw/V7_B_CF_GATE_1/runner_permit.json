@@ -1,0 +1,12 @@
+{
+  "B_used_plus_reserved": 4,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "launch_gate": true,
+  "reserved_cf_for_this_run": 4,
+  "run_id": "V7_B_CF_GATE_1",
+  "source_review_A": "research/v7/cf_source_value.md",
+  "source_review_B": "research/v7/cf_source_reliability.md",
+  "source_sha256": "b9dd4c128215313ddfd354c152ee55f6221ab0e5257fb92908d97b3bbeb952e9",
+  "spec_identity": "7465a6eb2c056b2f2fb2f016790f3523ef3f07414fb1c2da4a3121a2c5cd436a",
+  "steps_available": 4000
+}

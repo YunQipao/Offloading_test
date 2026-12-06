@@ -179,23 +179,24 @@
   "deadline_utc": "2026-12-09T07:02:01+00:00",
   "execution": {
     "approved_code_hashes": [
-      "1cabeaa8c21b98d0aca7990ff79919755105edfc2b4bffdac12a1d590f3a98e3"
+      "e0915e29d9438c1660d17146d720c34ae735060ef167f1d311b84d618cfd77a8",
+      "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081"
     ],
     "approved_config_hashes": [
-      "4dece8c01fd4144119b4d47209afd2ba493a8fc9804dc47b8568e400cc8ce5cb",
-      "afbdbecd2a76388ac18822cc66f971fea546ab22e40616297de1f14a72e4b8db",
-      "ccd203257dc708b51f4fadfc6df18aaaa443f77a56e46fe5aeb187bed5664534",
-      "2681d886be9f314993a521966d9b4b63de2ceddc56e2b901682ff79055889cb3"
+      "1294ed1cbbcd7b8f52f5bf26cce32e16e2903ad4c8ac5511483a4107f7b541aa",
+      "579e0d58a2ee6c7d6fa9e90e70d942afee0971553ea7e270c3e2635eb6502014"
     ],
     "confirmation_open": false,
     "hold": true,
     "learning_ready": false,
+    "learning_ready_scope": "ONLY THIS C1 SAMECONFIG PREFIX12; full240/otherseeds held",
     "publication_allowed": false,
+    "residual_learning_ready": false,
     "run_approvals": {}
   },
   "gates": {
     "BENCHMARK-READY": "SCOPED_84_COMPLETE_PAIR_EVALS_VALID_BOUNDS_AND_TINY_M1_CERTIFICATE; no200task causaloptimum",
-    "LEARNING-READY": "PENDING_CANDIDATE_MODEL_AUDIT_AND_SHARED_DATA",
+    "LEARNING-READY": "SCOPED_D_C1_PREFIX12_ONLY, actual20data+8audit, freshA/B",
     "MODEL-READY": "SCOPED_E2_APP20x10_EDGES3_RHO.2/.6/.9; referencehost CPU calibrated; synthetic network/ideal cap, not Linux service guarantee"
   },
   "inherited_commit": "08efe553e4ebdb2b8ddc9913c8eb6e438f1cfbf0",
@@ -270,30 +271,39 @@
         "seconds": 10
       }
     ],
-    "counterfactual_branches": 167,
+    "counterfactual_branch_environment_steps": 1606,
+    "counterfactual_branches": 174,
+    "counterfactual_parent_environment_steps": 595,
     "counterfactual_reserved_branches": 0,
-    "cpu_reserved_seconds": 3306.0,
+    "cpu_reserved_seconds": 3446.0,
     "data_generation_environment_steps": 2374,
     "evaluation_environment_steps": 30083,
     "evaluation_location_actions": 21513,
     "evaluation_no_action_advances": 43,
     "evaluation_upload_proposals": 14368,
     "gpu_seconds": 0,
-    "learning_completed_environment_steps": 2950,
-    "learning_completed_location_actions": 4800,
-    "learning_completed_no_action_advances": 0,
-    "learning_completed_upload_heads": 2950,
-    "learning_completed_upload_proposals": 1992,
-    "learning_evaluation_environment_steps": 576,
-    "learning_related_environment_steps": 2950,
+    "learning_completed_actualphysicalticks": 21954,
+    "learning_completed_environment_steps": 24560,
+    "learning_completed_location_actions": 9723,
+    "learning_completed_no_action_advances": 309,
+    "learning_completed_upload_heads": 24251,
+    "learning_completed_upload_proposals": 22231,
+    "learning_evaluation_environment_steps": 1193,
+    "learning_related_environment_steps": 24560,
     "learning_steps_reserved": 0,
     "logical_training_config_hashes": [
-      "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a"
+      "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a",
+      "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc"
     ],
     "measured_administration_cpu_seconds": 58.93132795,
-    "measured_experiment_cpu_seconds": 1657.8062550000002,
-    "measured_runner_cpu_seconds": 14.447825792,
-    "ordinary_evaluations": 329,
+    "measured_experiment_cpu_seconds": 3266.519713,
+    "measured_runner_cpu_seconds": 17.079818852,
+    "ordinary_evaluations": 342,
+    "route_B_cf_reserved_branches": 0,
+    "route_B_counterfactual_branches": 7,
+    "route_B_dependency_cf_attempts": 7,
+    "route_B_dependency_cf_reserved": 0,
+    "route_B_dependency_parent_attempts": 3,
     "runner_tail_reservations": [
       {
         "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
@@ -1934,10 +1944,80 @@
         "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
         "run_id": "V7_A_FIRST_UPLOAD",
         "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_A_ACTUAL_AVG",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_A_ACTUAL_PLACE",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_A_ACTUAL_BOTH",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_C_REPLAY_FIT_02",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_C_REPLAY_FIT_03",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_C_REPLAY_SIGNAL_02",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_C_REPLAY_SIGNAL_03",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_B_SAMPLING_PLAN_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_A_ACTUAL_LOCAL",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_B_CF_GATE_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_B_CF_GATE_1_COST_RETRY",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_D_C1_PREFIX12_SEED1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_B_CF_GATE_2",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_D_C3_MODEL_AUDIT_1",
+        "seconds": 10
       }
     ],
-    "training_configurations": 1,
-    "training_environment_steps": 0,
-    "training_starts": 1
+    "training_configurations": 2,
+    "training_environment_steps": 18792,
+    "training_starts": 3
   }
 }

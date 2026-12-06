@@ -1,4 +1,4 @@
-"""HELD one-start offline B Ridge/MLP adapter; no physical/data generation.
+"""HELD one-start offline B Ridge/MLP/CELL adapter; no physical/data generation.
 
 Original author fit outputs are nested under fit/, never rewritten. This entry
 adds a separate runner_summary.json and canonical zero-interaction journal.
@@ -37,7 +37,7 @@ def run_one(*,root,spec,output,permit):
     require(permit.get('residual_learning_ready') is True,'B-specific data/method LEARNING-READY absent')
     require(permit['spec_identity']==digest(spec) and permit['run_id']==spec['run_id'],'exactidentity')
     require((spec['phase'],spec['operation'],spec['ordinary_units'],spec['training_starts'],spec['counterfactual_branches'],spec['max_learning_related_steps'])==('V7','b_fit',0,1,0,0),'singleofflinefitstart')
-    require(spec['method'] in ('RIDGE','MLP'),'finite method whitelist')
+    require(spec['method'] in ('RIDGE','MLP','CELL'),'finite method whitelist')
     require(digest(spec['source_inputs'])==spec['source_sha256'],'dependencyidentity')
     for relative,expected in spec['source_inputs'].items():
         p=Path(relative)
@@ -87,7 +87,7 @@ def run_one(*,root,spec,output,permit):
             author_result_path='fit/result.json' if author_result is not None else None,
             artifact_path='fit/artifact.json' if model_available else None,coverage=coverage,
             optimizer_updates=author_result['optimizer_updates'] if author_result is not None else 0,
-            linear_solves=1 if model_available and spec['method']=='RIDGE' else 0,
+            linear_solves=1 if model_available and spec['method'] in ('RIDGE','CELL') else 0,
             selected_epoch=author_result['selected_epoch'] if author_result is not None else None,
             ordinary_units=0,training_starts=1,training_configurations=1,counterfactual_branches_created=0,
             environment_steps=0,learning_related_steps=0,location_actions=0,upload_heads=0,upload_proposals=0,no_action_advances=0,

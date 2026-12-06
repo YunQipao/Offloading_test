@@ -1,0 +1,6 @@
+{
+  "at_utc": "2026-12-06T13:02:20.578356+00:00",
+  "pid": 279944,
+  "run_id": "V7_D_C1_PREFIX12_SEED1",
+  "scope": "REAL BC+jointPPO12full200jobepisodes costprobe;1newstart/sameC1cfg/0ordinary, allinteractions charged;1800CPU/2400wall/2GB/core1"
+}

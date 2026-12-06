@@ -1,0 +1,10 @@
+[
+  {
+    "promoted": "scripts/v7_cf_runner.py",
+    "sha256": "a6ab28f3c85751722ab74b7dd97a8037f32bf5e25474cb6a34eed838aca03a9b"
+  },
+  {
+    "promoted": "scripts/v7_b_counterfactual.py",
+    "sha256": "f63f007a005cb4414199e2a274f039a22bfd6609ce06bcd4b17eb8fb92613aa4"
+  }
+]

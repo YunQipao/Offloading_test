@@ -1,0 +1,12 @@
+--- before/cf_runner.py
++++ after/cf_runner.py
+@@ -274,7 +274,8 @@
+     for relative,expected in c['inputs_sha256'].items():require(sha(safe_path(root,relative))==expected,'child input changed')
+     spec=json.loads(safe_path(root,c['target_spec']).read_text());require(digest(spec)==permit['spec_identity'],'child spec changed')
+     module=importlib.import_module(TARGET)
+-    return module.collect_one(root=root,spec=spec,output=out/'target',permit=permit)
++    module.collect_one(root=root,spec=spec,output=out/'target',permit=permit)
++    return 0  # sys.exit(dict) would falsely signal failure after complete target
+ 
+ 
+ def main():

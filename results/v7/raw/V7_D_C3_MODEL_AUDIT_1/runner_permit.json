@@ -1,0 +1,15 @@
+{
+  "cpu_seconds_available": 120,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "learning_ready": false,
+  "logical_configuration_sha256": "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc",
+  "operation": "model_check",
+  "residual_learning_ready": false,
+  "resource_receipt": "results/v7/raw/V7_D_C3_MODEL_AUDIT_1/registration.json",
+  "run_id": "V7_D_C3_MODEL_AUDIT_1",
+  "source_review_A": "research/v7/next_stage_value_admission.md",
+  "source_review_B": "research/v7/c3_affected_audit_source_reliability.md",
+  "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+  "steps_available": 0,
+  "target_spec_sha256": "f2e77bb568b65e8c49bd4494caff2f9f366b5004a6516161e7f76c6a35d4c15c"
+}

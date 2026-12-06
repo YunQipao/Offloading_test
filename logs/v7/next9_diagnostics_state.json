@@ -1,0 +1,31 @@
+{
+  "completed": [
+    "V7_A_ACTUAL_AVG",
+    "V7_A_ACTUAL_PLACE",
+    "V7_A_ACTUAL_BOTH",
+    "V7_C_REPLAY_FIT_02",
+    "V7_C_REPLAY_FIT_03",
+    "V7_C_REPLAY_SIGNAL_02",
+    "V7_C_REPLAY_SIGNAL_03",
+    "V7_B_SAMPLING_PLAN_1",
+    "V7_A_ACTUAL_LOCAL"
+  ],
+  "current": null,
+  "measured_partial_own_cpu_seconds": 0.010311935000000001,
+  "pid": 279597,
+  "run_ids": [
+    "V7_A_ACTUAL_AVG",
+    "V7_A_ACTUAL_PLACE",
+    "V7_A_ACTUAL_BOTH",
+    "V7_C_REPLAY_FIT_02",
+    "V7_C_REPLAY_FIT_03",
+    "V7_C_REPLAY_SIGNAL_02",
+    "V7_C_REPLAY_SIGNAL_03",
+    "V7_B_SAMPLING_PLAN_1",
+    "V7_A_ACTUAL_LOCAL"
+  ],
+  "scope": "own parent afterimports only; children separately counted, startup/finalwrite/tool/provider unmeasured",
+  "started_at_utc": "2026-12-06T12:26:39.536352+00:00",
+  "status": "SUCCEEDED",
+  "wall_seconds": 44.70954083651304
+}

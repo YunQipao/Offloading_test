@@ -1,0 +1,6 @@
+{
+  "at_utc": "2026-12-06T12:48:46.201980+00:00",
+  "pid": 279834,
+  "run_id": "V7_B_CF_GATE_1_COST_RETRY",
+  "scope": "onefinalresourceonlyretry sameworld/state;30/60 coop,240/360 hard,<=4CF; nofurthercaprepair"
+}

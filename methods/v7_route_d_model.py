@@ -238,10 +238,12 @@ class JointActor(nn.Module):
         for i,jid in enumerate(public['location_job_order']):
             d=choose('route',[snap.candidate(jid,d) for d in range(4)],snap.v.legal_mask(jid),
                      forced['assignments'][i]['destination'] if forced is not None else None)
+            if record: heads[-1].update(job_id=jid,choice_ids=list(range(4)))
             snap.v.virtual_commit(jid,d)
         choices=public['upload_choices']
         target=choices.index(forced['uplink_job_id']) if forced is not None else None
         u=choices[choose('upload',[snap.candidate(j,upload=True) for j in choices],[True]*len(choices),target)]
+        if record: heads[-1].update(job_id=None,choice_ids=list(choices))
         action=dict(assignments=[dict(r) for r in snap.v.assignments],uplink_job_id=u)
         features.previous=u
         if not record: return action
@@ -260,9 +262,18 @@ class JointActor(nn.Module):
 
 
 class PublicCritic(nn.Module):
+    # Fixed SI conversion, not fitted/tuned from workload scores. Network's
+    # scalar coordinate is seconds; public forward remains physical model ms.
+    value_unit_ms = 1000
     def __init__(self):
         super().__init__(); self.value=nn.Sequential(nn.Linear(128,32),nn.Tanh(),nn.Linear(32,1))
-    def forward(self,public_context): return self.value(public_context.detach()).squeeze(-1)
+        # Preserve the original physical initial V at matched draws in real
+        # arithmetic; float32 division/multiplication can have roundoff.
+        with torch.no_grad():
+            self.value[-1].weight.div_(self.value_unit_ms)
+            self.value[-1].bias.div_(self.value_unit_ms)
+    def forward(self,public_context):
+        return self.value_unit_ms*self.value(public_context.detach()).squeeze(-1)
 
 
 class ActorOnlyPolicy:

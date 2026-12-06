@@ -40,3 +40,8 @@ Earlier entries above are preserved history; old launch plans do not authorize n
 ## V6 进行中补充
 
 V6新增（源码草稿，未运行）：实际小MLP路线完成时间预测、标准Masked PPO全批次位置决策、预测+共同合法argmin混合。成熟算法名不算原创贡献，但允许实际训练。每种至多一次科学修正；当前接口缺口修复发生于任何目标结果之前，不作为事后调参。各稿及独立审查见research/v6/。
+
+## V7 one D revision / necessary mature B challenger
+Drev1/1 is now adopted at source only: critic network outputs seconds, physical forward multiplies1000 and critic MSE divides1000²; all environment rewards/returns/raw advantages remainmodelms, standardizedadvantagesdimensionless. C3BC+jointPPO/C4scratch new logical identities and fresh seeds; no old critic migration. This is numerical conditioning of a mature PPO baseline, not an originalRLcontribution. Affected model audit and actual revised training pending; D0C1prefix12 immutable.
+
+B includes λ0 weighted minimum-norm support-key CELL as a mature identifiability-aware fixed-effect challenger; comparisons use the same support+component mask for CELL and CELLZERO, support-only mask for Ridge/MLP and theirZERO. It adds no research route or new originality claim. Ridge/MLP fixed settings unchanged; no fitting has occurred. Narrow wrapper whitelist/solve-accounting changes independently reviewed. Whole-dataset support and finite exact fits remain separately gated.

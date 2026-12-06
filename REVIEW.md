@@ -100,3 +100,8 @@ Two independent source/raw-first value/reliability reviews support MODEL-READY o
 
 ## V7 latest raw-first A/B scope decisions
 Both independent reviews (research/v7/latest_measurements_value.md and latest_measurements_reliability.md) confirm tiny API-constrained M1 optimum27 and warm CPU application measurements. No BENCHMARK-READY, LEARNING-READY, GO-CONFIRM or GO-SCALE granted; no new trained method exists. Lazy generation direction is source-only CONDITIONAL-ADMIT, not launch-approved.
+
+## V7 actual training and CF dependency review checkpoint
+Fresh independent ReviewerA/B reports cf_dependency_actual_{value,reliability}.md support narrowly closing mechanical data-collection gate from the two fixed canonical target completions, including preserved FAILED receipt plus explicit exit-adapter reconciliation. Six actual branches are complete with a0 physical identity; this does not certify all upload intervention paths, signal coverage, fitting or innovation. next_stage_value_admission.md permits a finite predeclared20parent matrix, first full FIT01cost review before remaining19, all failures/overlap billed.
+
+Actual D0C1prefix was independently reviewed in d_prefix_actual_reliability.md. One numerical-unit revision has conditional source review rl_rev1_source_reliability.md and value admission rl_rev1_value_admission.md; new affected C3modelaudit still required. CELL fitter/evaluation source and finite wrapper independently reviewed in cell_baseline_source_review.md/cell_wrapper_source_review.md. Source/design GO is not executablePASS or GO-CONFIRM. No method currently admitted to independent confirmation or scale.

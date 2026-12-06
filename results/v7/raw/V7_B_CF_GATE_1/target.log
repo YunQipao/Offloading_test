@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/luot/luotao/Offloading_TMC_Research/scripts/v7_cf_runner.py", line 286, in <module>
+    if __name__=='__main__':sys.exit(main())
+                                     ^^^^^^
+  File "/luot/luotao/Offloading_TMC_Research/scripts/v7_cf_runner.py", line 283, in main
+    return run(root,args.run) if args.run else child(root,args.child)
+                                               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/luot/luotao/Offloading_TMC_Research/scripts/v7_cf_runner.py", line 275, in child
+    return module.collect_one(root=root,spec=spec,output=out/'target',permit=permit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/luot/luotao/Offloading_TMC_Research/scripts/v7_b_counterfactual.py", line 265, in collect_one
+    if time.process_time()-cpu0>12 or time.monotonic()-wall0>20:raise RuntimeError('branch feasibility stop cap')
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: branch feasibility stop cap

@@ -899,7 +899,7 @@
     "future_unpublished_results_private_only": true
   },
   "active_agents": [],
-  "updated_at_utc": "2026-12-06T12:17:43.626457+00:00",
+  "updated_at_utc": "2026-12-06T14:09:00.158513+00:00",
   "phase": "V6 independent diagnosis, learning environment and new-budget gate",
   "next_action": "Read V6_REPORT and final A/B. Read-only model/information/application contract triage only; no automatic training, confirmation, scale, topic switch or public push.",
   "github_v5_publication": {
@@ -1120,9 +1120,9 @@
     "deadline_utc": "2026-12-09T07:02:01+00:00",
     "history": "research/history/v7_start_20261206",
     "gates": {
-      "BENCHMARK-READY": "PENDING",
-      "LEARNING-READY": "PENDING",
-      "MODEL-READY": "SCOPED_E2_IDEAL_CAP_S20x10_L3x2; no Linux calibration, no L20 certificate"
+      "BENCHMARK-READY": "SCOPED_84_COMPLETE_PAIR_EVALS_VALID_BOUNDS_AND_TINY_M1_CERTIFICATE; no200task causaloptimum",
+      "LEARNING-READY": "SCOPED_D_C1_PREFIX12_ONLY, actual20data+8audit, freshA/B",
+      "MODEL-READY": "SCOPED_E2_APP20x10_EDGES3_RHO.2/.6/.9; referencehost CPU calibrated; synthetic network/ideal cap, not Linux service guarantee"
     },
     "publication": "PRIVATE",
     "legacy_hashes": {
@@ -1132,17 +1132,58 @@
     },
     "usage": {
       "active_run_ids": [],
-      "counterfactual_branches": 162,
-      "cpu_reserved_seconds": 1880.0,
-      "evaluation_environment_steps": 3528,
-      "evaluation_location_actions": 895,
-      "evaluation_no_action_advances": 0,
-      "evaluation_upload_proposals": 342,
+      "administration_failure_reservations": [
+        {
+          "id": "V7_LOAD56_ADMIN_PRETARGET_FAILURE_1",
+          "measurement": "UNMEASURED_CAPACITY_NOT_ACTUAL",
+          "seconds": 3
+        },
+        {
+          "id": "V7_TEACHER19_PREIMPORT_ADMIN_FAILURE_1",
+          "measurement": "UNMEASURED_CAPACITY_NOT_ACTUAL",
+          "seconds": 3
+        }
+      ],
+      "administration_tail_reservations": [
+        {
+          "id": "V7_APP_ENV_SETUP_1",
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "seconds": 10
+        }
+      ],
+      "counterfactual_branch_environment_steps": 1606,
+      "counterfactual_branches": 174,
+      "counterfactual_parent_environment_steps": 595,
+      "counterfactual_reserved_branches": 0,
+      "cpu_reserved_seconds": 3446.0,
+      "data_generation_environment_steps": 2374,
+      "evaluation_environment_steps": 30083,
+      "evaluation_location_actions": 21513,
+      "evaluation_no_action_advances": 43,
+      "evaluation_upload_proposals": 14368,
       "gpu_seconds": 0,
-      "measured_administration_cpu_seconds": 0.005519,
-      "measured_experiment_cpu_seconds": 76.625969,
-      "measured_runner_cpu_seconds": 6.203236162,
-      "ordinary_evaluations": 188,
+      "learning_completed_actualphysicalticks": 21954,
+      "learning_completed_environment_steps": 24560,
+      "learning_completed_location_actions": 9723,
+      "learning_completed_no_action_advances": 309,
+      "learning_completed_upload_heads": 24251,
+      "learning_completed_upload_proposals": 22231,
+      "learning_evaluation_environment_steps": 1193,
+      "learning_related_environment_steps": 24560,
+      "learning_steps_reserved": 0,
+      "logical_training_config_hashes": [
+        "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a",
+        "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc"
+      ],
+      "measured_administration_cpu_seconds": 58.93132795,
+      "measured_experiment_cpu_seconds": 3266.519713,
+      "measured_runner_cpu_seconds": 17.079818852,
+      "ordinary_evaluations": 342,
+      "route_B_cf_reserved_branches": 0,
+      "route_B_counterfactual_branches": 7,
+      "route_B_dependency_cf_attempts": 7,
+      "route_B_dependency_cf_reserved": 0,
+      "route_B_dependency_parent_attempts": 3,
       "runner_tail_reservations": [
         {
           "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
@@ -2078,11 +2119,786 @@
           "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
           "run_id": "V7_WORKLOAD_COST_L_1",
           "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_RGB_GRAY_CPU_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_WORKLOAD_COST_L20_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_FAST_EQ_PATH_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_FAST_EQ_STALL_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_FAST_EQ_CENSORED_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_FAST_EQ_S20_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_RGB_GRAY_BATCH_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_MOBILENET_CPU_SMOOTH_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_MOBILENET_CPU_MIXED_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_MOBILENET_CPU_NOISE_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_MATCHED_ANCHOR_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_LAZY_EQUIV_VARIABLE_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_LAZY_EQUIV_CONSTANT_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_LAZY_EQUIV_S20_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_LAZY_EQUIV_L3_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_COST_MOBILENET_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_COST_GRAY_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S1_AVG_EFT_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S1_AVG_EFT_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S1_ALL_LOCAL_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S1_CPU_ONLY_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S1_CPU_ONLY_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S1_SEPARATE_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S1_SEPARATE_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S2_ALL_LOCAL_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S2_AVG_EFT_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S2_AVG_EFT_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S2_CPU_ONLY_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S2_CPU_ONLY_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S2_SEPARATE_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_MOBILENET_S2_SEPARATE_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S1_ALL_LOCAL_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S1_AVG_EFT_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S1_AVG_EFT_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S1_CPU_ONLY_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S1_CPU_ONLY_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S1_SEPARATE_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S1_SEPARATE_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S2_ALL_LOCAL_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S2_AVG_EFT_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S2_AVG_EFT_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S2_CPU_ONLY_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S2_CPU_ONLY_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S2_SEPARATE_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_GRAY_S2_SEPARATE_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_ALL_LOCAL_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_AVG_EFT_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_AVG_EFT_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_CPU_ONLY_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_CPU_ONLY_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_SEPARATE_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S1_SEPARATE_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_ALL_LOCAL_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_AVG_EFT_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_AVG_EFT_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_CPU_ONLY_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_CPU_ONLY_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_SEPARATE_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_MOBILENET_S2_SEPARATE_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S1_ALL_LOCAL_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S1_AVG_EFT_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S1_AVG_EFT_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S1_CPU_ONLY_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S1_CPU_ONLY_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S1_SEPARATE_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S1_SEPARATE_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S2_ALL_LOCAL_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S2_AVG_EFT_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S2_AVG_EFT_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S2_CPU_ONLY_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S2_CPU_ONLY_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S2_SEPARATE_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R02_GRAY_S2_SEPARATE_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_ALL_LOCAL_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_AVG_EFT_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_AVG_EFT_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_CPU_ONLY_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_CPU_ONLY_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_SEPARATE_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_SEPARATE_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_ALL_LOCAL_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_AVG_EFT_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_AVG_EFT_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_CPU_ONLY_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_CPU_ONLY_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_SEPARATE_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_MOBILENET_S2_SEPARATE_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S1_ALL_LOCAL_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S1_AVG_EFT_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S1_AVG_EFT_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S1_CPU_ONLY_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S1_CPU_ONLY_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S1_SEPARATE_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S1_SEPARATE_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S2_ALL_LOCAL_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S2_AVG_EFT_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S2_AVG_EFT_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S2_CPU_ONLY_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S2_CPU_ONLY_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S2_SEPARATE_M0_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_APP_PANEL_R09_GRAY_S2_SEPARATE_M1_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_01_PUBLIC_BOUNDARY_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_01_PUBLIC_BOUNDARY_1_RETRY",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_02_FIXED_STEP_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_03_CLONE_REPLAY_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_04_LAZY_CLONE_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_05_CLOCK_METADATA_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_06_DIRECT_DRIVER_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_07_THIN_LEGACY_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_08_THIN_LEGACY_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_09_THIN_LEGACY_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_10_THIN_LEGACY_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_11_THIN_LEGACY_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_12_THIN_LEGACY_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_13_THIN_LEGACY_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_PLATFORM_14_ACTUAL_CLOCK_RUN_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_FIT_02",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_FIT_01",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_FIT_03",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_FIT_04",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_FIT_05",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_FIT_06",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_FIT_07",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_FIT_08",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_FIT_09",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_FIT_10",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_FIT_11",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_FIT_12",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_SIGNAL_01",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_SIGNAL_02",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_SIGNAL_03",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_SIGNAL_04",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_SIGNAL_05",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_SIGNAL_06",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_SIGNAL_07",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_TEACHER_SIGNAL_08",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_D_MODEL_AUDIT_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_A_FIRST_AVG",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_A_FIRST_BOTH",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_A_FIRST_PLACE",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_A_FIRST_UPLOAD",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_A_ACTUAL_AVG",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_A_ACTUAL_PLACE",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_A_ACTUAL_BOTH",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_C_REPLAY_FIT_02",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_C_REPLAY_FIT_03",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_C_REPLAY_SIGNAL_02",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_C_REPLAY_SIGNAL_03",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_SAMPLING_PLAN_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_A_ACTUAL_LOCAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_CF_GATE_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_CF_GATE_1_COST_RETRY",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_D_C1_PREFIX12_SEED1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_CF_GATE_2",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_D_C3_MODEL_AUDIT_1",
+          "seconds": 10
         }
       ],
-      "training_configurations": 0,
-      "training_environment_steps": 0,
-      "training_starts": 0
+      "training_configurations": 2,
+      "training_environment_steps": 18792,
+      "training_starts": 3
     },
     "first_probe": "V7_COST_LOCAL_MEDIUM_1 SUCCEEDED cost-only",
     "interface_audits": {
@@ -2098,45 +2914,31 @@
     "model_reviews": [
       "research/v7/model_readiness_value.md",
       "research/v7/model_readiness_reliability.md"
-    ]
+    ],
+    "GO-CONFIRM": false,
+    "GO-SCALE": false
   },
   "active_budget": "TRAINING_BUDGET_V7.json",
   "active_deadline_utc": "2026-12-09T07:02:01+00:00",
   "historical_top_level_budget_scope": "V1-V5 preserved; active V7 ledger supersedes for new work",
   "v7_runtime_snapshot": {
-    "counterfactual_branches": 167,
-    "counterfactual_reserved_branches": 0,
-    "cpu_reserved_seconds": 3306.0,
-    "data_generation_environment_steps": 2374,
-    "evaluation_environment_steps": 30083,
-    "evaluation_location_actions": 21513,
-    "evaluation_no_action_advances": 43,
-    "evaluation_upload_proposals": 14368,
-    "gpu_seconds": 0,
-    "learning_completed_environment_steps": 2950,
-    "learning_completed_location_actions": 4800,
-    "learning_completed_no_action_advances": 0,
-    "learning_completed_upload_heads": 2950,
-    "learning_completed_upload_proposals": 1992,
-    "learning_evaluation_environment_steps": 576,
-    "learning_related_environment_steps": 2950,
-    "learning_steps_reserved": 0,
-    "measured_administration_cpu_seconds": 58.93132795,
-    "measured_experiment_cpu_seconds": 1657.8062550000002,
-    "measured_runner_cpu_seconds": 14.447825792,
-    "ordinary_evaluations": 329,
+    "at_utc": "2026-12-06T14:09:00.158513+00:00",
+    "ordinary_evaluations": 341,
+    "counterfactual_branches": 174,
+    "training_starts": 2,
     "training_configurations": 1,
-    "training_environment_steps": 0,
-    "training_starts": 1
+    "training_environment_steps": 18792,
+    "learning_related_environment_steps": 24560,
+    "measured_cpu_seconds": 3337.0077053920004,
+    "capacity_reserved_not_measured_cpu_seconds": 3436.0,
+    "active_run_ids": []
   },
-  "v7_next_action": "Freeze final execution sources, then exact12episode C1 realcostprobe; actualclockA costcheck and firstCFdependencygate; noGO-CONFIRM/SCALE",
-  "v7_current_queue": {
-    "status": "COMPLETE",
-    "id": "A4",
-    "ordinary": 329,
-    "models_audit_only": 1,
-    "research_training_starts": 0
-  },
+  "v7_next_action": "Independent raw CF gate review; integrate reviewed CELL baseline and sole D critic-unit revision; affected C3 model audit before actual revised training",
+  "v7_current_queue": [
+    "Exact first full CF parent / C3 actual prefix approvals",
+    "First full CF parent measured cost",
+    "Actual revised C3 12episode training probe"
+  ],
   "v7_confirmation_metadata": {
     "manifest": "research/v7/confirmation_manifest.json",
     "status": "UNUSED_SEALED_BEFORE_METHOD_DESIGN",
@@ -2151,6 +2953,8 @@
     "methods_implemented": 0,
     "methods_experimented": 0,
     "review_status": "FRESH_A_B_PENDING",
-    "worktree_base": "735654a3a45cc6f7348f8b58b866b4ac76d8786c"
+    "worktree_base": "735654a3a45cc6f7348f8b58b866b4ac76d8786c",
+    "D_scientific_revisions": 1,
+    "D_current_revision": "critic SI coordinate only; affected audit actualPASS; physical training held"
   }
 }

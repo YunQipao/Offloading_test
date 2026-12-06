@@ -1,0 +1,36 @@
+--- before/scripts/v7_cf_runner.py
++++ after/scripts/v7_cf_runner.py
+@@ -131,9 +131,11 @@
+     stage=c['collection_stage'];require(stage==spec['collection_stage'] and stage in ('dependency_gate','labels'),'explicit stage')
+     if stage=='dependency_gate':
+         require(not e.get('route_B_cf_gate_passed',False),'dependency already closed; no repeated gate tests')
+-        require(u.get('route_B_dependency_parent_attempts',0)+1<=2,'at most2 dependency parents')
+-        require(u.get('route_B_dependency_cf_attempts',0)+u.get('route_B_dependency_cf_reserved',0)+cf<=8,'at most8 dependency CF')
++        require(u.get('route_B_dependency_parent_attempts',0)+1<=3,'final once-repaired cap3 parent attempts INCLUDING original charged failure')
++        require(u.get('route_B_dependency_cf_attempts',0)+u.get('route_B_dependency_cf_reserved',0)+cf<=12,'final once-repaired cap12 CF INCLUDING original failed attempts')
+         require(spec['max_states']==1 and cf<=4,'one state/max4actions dependency parent')
++        require(spec['source_parent_run_id'] in ('V7_TEACHER_FIT_01','V7_TEACHER_FIT_02'),'same two frozen dependency worlds only; no third world')
++        require(c['cpu_limit_seconds']==240 and c['wall_limit_seconds']==360,'whole dependency task240CPU/360wall unchanged')
+     else:
+         require(e.get('route_B_cf_gate_passed') is True,'CF dependency gate absent')
+         for key in ('route_B_cf_gate_review_A','route_B_cf_gate_review_B'):
+--- before/scripts/v7_b_counterfactual.py
++++ after/scripts/v7_b_counterfactual.py
+@@ -179,7 +179,7 @@
+     for k in ('application','rho','seed','parent_group'):
+         if matches[0][k]!=spec[k]:raise ValueError('parent-group or law mismatch')
+     if spec['run_id']==spec['source_parent_run_id']:raise ValueError('fresh replay must have new paid ID')
+-    if spec['branch_cpu_cap_seconds']!=12 or spec['branch_wall_cap_seconds']!=20:raise ValueError('initial feasibility stop caps')
++    if spec['branch_cpu_cap_seconds']!=30 or spec['branch_wall_cap_seconds']!=60:raise ValueError('final once-repaired feasibility stop caps30CPU/60wall; no further extension')
+     plan_path=spec['public_sampling_plan_path']
+     if plan_path not in inputs:raise ValueError('sampling plan must be input-sealed')
+     plan=json.loads((root/plan_path).read_text())
+@@ -262,7 +262,7 @@
+                     start_holding=branch._env.holding;start_ms=branch._env.t
+                     policy=Intervention(bt,ph,c['action']);reward=Fraction()
+                     while not (branch._env.terminated or branch._env.truncated):
+-                        if time.process_time()-cpu0>12 or time.monotonic()-wall0>20:raise RuntimeError('branch feasibility stop cap')
++                        if time.process_time()-cpu0>30 or time.monotonic()-wall0>60:raise RuntimeError('branch feasibility stop cap')
+                         rr,_,_,_=meter.step(branch,policy,ident);reward+=rr
+                     if branch._env.truncated or policy.first:raise RuntimeError('unfinished/unused intervention: no complete label')
+                     value=Fraction(branch._env.holding-start_holding,len(branch._env.jobs))

@@ -1,0 +1,15 @@
+{
+  "cpu_seconds_available": 120,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "learning_ready": false,
+  "logical_configuration_sha256": null,
+  "operation": "public_replay",
+  "residual_learning_ready": false,
+  "resource_receipt": "results/v7/raw/V7_C_REPLAY_SIGNAL_02/registration.json",
+  "run_id": "V7_C_REPLAY_SIGNAL_02",
+  "source_review_A": "research/v7/shared_data_value_review.md",
+  "source_review_B": "research/v7/final_learning_source_reliability.md",
+  "source_sha256": "b9dd4c128215313ddfd354c152ee55f6221ab0e5257fb92908d97b3bbeb952e9",
+  "steps_available": 0,
+  "target_spec_sha256": "1e0842e982fda32573fe905494b3912bbc69f6022dfea715d2b7a943522506ce"
+}

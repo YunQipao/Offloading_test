@@ -1,0 +1,40 @@
+{
+  "old_source_sha256": "e0915e29d9438c1660d17146d720c34ae735060ef167f1d311b84d618cfd77a8",
+  "old_jobs_complete": true,
+  "files": [
+    {
+      "path": "methods/v7_route_d_model.py",
+      "before_sha256": "8be5456c5fc7ef74d636f9cfb73f3c560cd4b85b93eac0b8661ccd3ca7609ad6",
+      "after_sha256": "e128e4e46421c4cc27414492d82954836f45081fb39eebe2781487e8f5d8fa67"
+    },
+    {
+      "path": "methods/v7_route_d_training.py",
+      "before_sha256": "c832806a826ab3ab06b2952f52fcd2a75b32fc925d27502a553e99491c4c574b",
+      "after_sha256": "15a1e07700b01f79fb4c1513dfddc3e81d942823c17678f46282a2fd48c98af1"
+    },
+    {
+      "path": "scripts/v7_route_d_entry.py",
+      "before_sha256": "6cca9e44ff918d51f646a82f58fc29bc042d21a5bdbaf847681f1dc1c2b2e773",
+      "after_sha256": "4af9b99ba25cb19c8e8fe494d64888e4c74bab09207f0a82dfa001544658519f"
+    },
+    {
+      "path": "scripts/v7_b_fit.py",
+      "before_sha256": "0a8462e00f2d88571a445abbe0a1398ffe629f8f57e7dd6ab8c0fadf6a0175b3",
+      "after_sha256": "1825359eabadb8d1f5134aaf900bb400a1fdb5564d95f153746bde9065612ec3"
+    },
+    {
+      "path": "scripts/v7_candidate_entry.py",
+      "before_sha256": "a66f087b0029a3b166c1412fd315c7c96a47af7ab4fbff92ec2cedae733b10ac",
+      "after_sha256": "c653df7f0d75ba84c7d3778938cc18f18c4ababd8ed907df26e4301d50e7b220"
+    },
+    {
+      "path": "scripts/v7_b_fit_entry.py",
+      "before_sha256": "36c7603dc8ba9633c4af3e22ce258fa7246cd0ccb2cbfc3bfcb07cbccf03935b",
+      "after_sha256": "564c98281f5e67d92f7406d3fb89c068599de151b2c93d5f6f463556f9356311"
+    }
+  ],
+  "hold": true,
+  "affected_model_check_pending": true,
+  "D_scientific_revision": "1/1",
+  "CELL": "mature required baseline, not fifth route"
+}

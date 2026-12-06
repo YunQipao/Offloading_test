@@ -1,0 +1,17 @@
+{
+  "bc_batch": 256,
+  "bc_epochs": 10,
+  "clip": 0.2,
+  "entropy_coefficient": 0.005,
+  "family": "C3_BC_JOINT_PPO_VALUE_SECONDS",
+  "gae_lambda": 1.0,
+  "gamma": 1.0,
+  "grad_norm": 0.5,
+  "lr": 0.0003,
+  "max_episodes": 240,
+  "ppo_batch": 128,
+  "ppo_epochs": 4,
+  "schema_hash": "50b5ec2b2d462ddf319b8cee42a46f447ee14337cf59b65c48e4b1109f063335",
+  "value_coefficient": 0.5,
+  "value_unit_ms": 1000
+}

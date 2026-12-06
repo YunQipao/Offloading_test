@@ -1,4 +1,4 @@
-"""HELD source proposal: one B Ridge OR fixed MLP fitting start.
+"""HELD source proposal: one B Ridge, fixed MLP OR mature CELL fitting start.
 
 No author imports/tests/fits. Requires complete paired-CF evidence from the
 20 globally grouped parents; selected-route320 labels are not accepted.
@@ -34,10 +34,11 @@ def logical_config(method):
     base=dict(schema=SCHEMA,method=method,normalization='TRAIN-only equalparent/state/action signed-log85; bitsraw',
         support_min_distinct_fitting_parents=3,objective='paired residual MSE equalparent then equalstate',
         fit_parent_count=12,signal_parent_count=8,seed=None)
-    if method=='RIDGE':base.update(l2=1.,intercept=False)
+    if method=='CELL':base.update(normalization='none; six-field public support-key fixed effects',l2=0.,intercept=False,cell_key='public_support_key_6',solver='weighted minimum-norm least squares',identification='same TRAIN pairgraph component and both keys support>=3',selection='none; TRAIN-only pair-incidence solve')
+    elif method=='RIDGE':base.update(l2=1.,intercept=False)
     elif method=='MLP':base.update(widths=[85,32,16,1],activation='ReLU',optimizer='Adam',lr=.001,
         weight_decay=.0001,batch_states=32,max_epochs=100,seed=31001,selection='earliest tied epoch by grouped heldout paired-realization regret')
-    else:raise ValueError('one declared Ridge or MLP only')
+    else:raise ValueError('one declared Ridge, MLP or mature CELL only')
     return base
 
 class Reader:
@@ -142,23 +143,105 @@ def normalize(x,mean,std):return [v if i in BITS else (v-mean[i])/std[i] for i,v
 class Zero:
     def predict(self,x):return 0.
 
+def cell_structure(fitting):
+    """TRAIN-only pair graph; no target magnitudes or signal labels used."""
+    keys=sorted({support_tuple(a['support_key']) for p in fitting for s in p['states'] for a in s['actions']},key=repr)
+    positions={k:i for i,k in enumerate(keys)};roots=list(range(len(keys)))
+    def find(i):
+        while roots[i]!=i:
+            roots[i]=roots[roots[i]];i=roots[i]
+        return i
+    for parent in fitting:
+        for state in parent['states']:
+            for pair in state['pairs']:
+                i=positions[support_tuple(state['actions'][pair['a']]['support_key'])]
+                j=positions[support_tuple(state['actions'][pair['b']]['support_key'])]
+                a,b=find(i),find(j)
+                if a!=b:roots[max(a,b)]=min(a,b)
+    labels={};components=[]
+    for i in range(len(keys)):
+        root=find(i)
+        if root not in labels:labels[root]=len(labels)
+        components.append(labels[root])
+    return keys,components
+
+
+class SupportCellArtifact:
+    """Mature identified public-key fixed effects; no85vector at inference."""
+    def __init__(self,keys,values,components):
+        if len(keys)!=len(values) or len(components)!=len(keys) or len({support_tuple(k) for k in keys})!=len(keys):raise ValueError('cell artifact dimensions/duplicates')
+        if not all(math.isfinite(float(v)) for v in values) or any(type(c) is not int or c<0 for c in components):raise ValueError('invalid cell coefficient/component')
+        self.values={support_tuple(k):float(v) for k,v in zip(keys,values)}
+        self.components={support_tuple(k):c for k,c in zip(keys,components)}
+    def predict_key(self,key):return self.values.get(support_tuple(key),0.)
+    def component(self,key):return self.components.get(support_tuple(key))
+    def zero(self):
+        keys=list(self.values)
+        return SupportCellArtifact(keys,[0.]*len(keys),[self.components[k] for k in keys])
+
+
+def cell_actor(lookup,support):
+    """Independent mature baseline; frozen original B.Actor is unmodified.
+
+    Same helpers/action class, with explicit cell-identifiability restriction.
+    Arbitrary minimum-norm constants never compare disconnected components.
+    No85features/throttle-history are constructed when not needed by lookup.
+    """
+    from methods import v7_route_b as B
+    class CellActor(B.Actor):
+        def __init__(self):super().__init__(residual=None,support=support)
+        def __call__(self,public):
+            base=self.common.begin_view(public)
+            a0,items=B.candidates(public,base);self.last_fallback=None
+            try:
+                anchor=next(c for c in items if c['anchor']);anchor_key=B.support_key(public,anchor)
+                component=lookup.component(anchor_key)
+                if component is None or self.support.get(anchor_key,0)<B.SUPPORT_MIN_PARENTS:
+                    self.last_fallback='cell_anchor_not_identified';return a0
+                q0=B.nominal_parent(public,anchor)
+                eligible=[c for c in items if c['anchor'] or (self.support.get(B.support_key(public,c),0)>=B.SUPPORT_MIN_PARENTS and lookup.component(B.support_key(public,c))==component)]
+                ga=lookup.predict_key(anchor_key);ranked=[]
+                for c in eligible:
+                    q=B.nominal_parent(public,c)
+                    value=q-q0+public['public_model']['delta_ms']*(lookup.predict_key(B.support_key(public,c))-ga)
+                    if not math.isfinite(value):raise ValueError('nonfinite cell potential')
+                    ranked.append((value,not c['anchor'],B._action_key(c['action']),c['action']))
+                return min(ranked,key=lambda item:item[:3])[3]
+            except (ValueError,ArithmeticError):
+                self.last_fallback='nominal_or_predictor_unavailable';return a0
+    return CellActor()
+
+
 def grouped_metrics(parents,predictor,support):
     reports=[]
     for parent in parents:
-        regrets=[];anchor_gains=[];rank_correct=[];fallback=0;eligible_total=0
+        regrets=[];anchor_gains=[];rank_correct=[];fallback=0;eligible_total=0;component_exclusions=0;unidentified_anchor=0
         for state in parent['states']:
             actions=state['actions'];eligible=[i for i,a in enumerate(actions) if a['anchor'] or support.get(support_tuple(a['support_key']),0)>=3]
+            if isinstance(predictor,SupportCellArtifact):
+                key=support_tuple(actions[0]['support_key']);component=predictor.component(key)
+                if component is None or support.get(key,0)<3:
+                    component_exclusions+=len(eligible)-1;eligible=[0];unidentified_anchor+=1
+                else:
+                    kept=[i for i in eligible if i==0 or predictor.component(actions[i]['support_key'])==component]
+                    component_exclusions+=len(eligible)-len(kept);eligible=kept
             eligible_total+=len(eligible);fallback+=int(len(eligible)==1)
-            ga=predictor.predict(actions[0]['transformed85']);q0=actions[0]['nominal_q']
+            q0=actions[0]['nominal_q']
+            if isinstance(predictor,SupportCellArtifact):
+                ga=predictor.predict_key(actions[0]['support_key'])
+                potentials={i:predictor.predict_key(actions[i]['support_key']) for i in eligible}
+            else:
+                ga=predictor.predict(actions[0]['transformed85'])
+                potentials={i:predictor.predict(actions[i]['transformed85']) for i in eligible}
             def action_key(action):
                 return (tuple((r['job_id'],r['destination']) for r in action['assignments']),-1 if action['uplink_job_id'] is None else action['uplink_job_id'])
-            scores=[(actions[i]['nominal_q']-q0+state['delta_ms']*(predictor.predict(actions[i]['transformed85'])-ga),not actions[i]['anchor'],action_key(actions[i]['action']),i) for i in eligible]
+            scores=[(actions[i]['nominal_q']-q0+state['delta_ms']*(potentials[i]-ga),not actions[i]['anchor'],action_key(actions[i]['action']),i) for i in eligible]
             chosen=min(scores)[3];best=min(state['costs'][i] for i in eligible);value=state['costs'][chosen]
             regrets.append(value-best);anchor_gains.append(state['costs'][0]-value)
             rank_correct.append(abs(value-best)<=1e-12)
         reports.append(dict(parent=parent['id'],states=len(parent['states']),mean_paired_realization_regret_ms=sum(regrets)/len(regrets),
             anchor_gain_ms=sum(anchor_gains)/len(anchor_gains),best_labeled_action_accuracy=sum(rank_correct)/len(rank_correct),
-            anchor_only_states=fallback,eligible_actions=eligible_total))
+            anchor_only_states=fallback,eligible_actions=eligible_total,cell_component_excluded_actions=component_exclusions,cell_unidentified_anchor_states=unidentified_anchor))
     return dict(parent_reports=reports,mean_parent_regret_ms=sum(p['mean_paired_realization_regret_ms'] for p in reports)/len(reports),
         mean_parent_anchor_gain_ms=sum(p['anchor_gain_ms'] for p in reports)/len(reports),
         evidence_scope='paired original-future samples, clustered by parent; no causal-optimum or deployment netgain claim')
@@ -168,12 +251,13 @@ def artifact_payload(method,mean,std,support,parameters,*,config,source_manifest
         support=[dict(key=list(k),distinct_fitting_parents=v) for k,v in sorted(support.items(),key=lambda kv:repr(kv[0]))],
         parameters=parameters,logical_configuration=config,logical_configuration_sha256=digest(config),
         training_source_manifest=source_manifest,dataset_manifest_sha256=dataset_hash,
-        training_parent_count=12,heldout_signal_count=8,signal_role='early epoch selection only, never fit normalization/support/gradients')
+        training_parent_count=12,heldout_signal_count=8,signal_role=('diagnostic only; no fitted coefficient/normalization/support/selection uses signal' if method=='CELL' else 'early epoch selection only, never fit normalization/support/gradients'))
 
 def predictor_from_payload(payload):
     from methods.v7_route_b import LinearArtifact,MLPArtifact
     if payload['artifact_schema']!=ARTIFACT_SCHEMA or payload['feature_schema']!=SCHEMA:raise ValueError('artifact schema')
     params=payload['parameters']
+    if payload['method']=='CELL':return SupportCellArtifact(params['keys'],params['values'],params['components'])
     if payload['method']=='RIDGE':return LinearArtifact(SCHEMA,payload['mean'],payload['std'],params['weights'])
     if payload['method']=='MLP':return MLPArtifact(SCHEMA,payload['mean'],payload['std'],params['mats'],params['biases'])
     raise ValueError('unknown fitted method')
@@ -191,9 +275,48 @@ def fit_one(*,root,spec,output,permit):
     groups,cf_total=load_dataset(reader,manifest);support=support_counts(groups['fitting']);coverage=coverage_gate(groups,support)
     output.mkdir(parents=True,exist_ok=False);exclusive(output/'coverage.json',coverage)
     if not coverage['pass_gate']:raise RuntimeError('INCONCLUSIVE_DATA_SUPPORT: no optimizer/fit rescue')
-    mean,std=normalization(groups['fitting']);zero=grouped_metrics(groups['heldout_signal'],Zero(),support)
+    mean,std=([0.]*85,[1.]*85) if spec['method']=='CELL' else normalization(groups['fitting'])
+    if spec['method']=='CELL':
+        cell_keys,cell_components=cell_structure(groups['fitting'])
+        zero_predictor=SupportCellArtifact(cell_keys,[0.]*len(cell_keys),cell_components)
+    else:zero_predictor=Zero()
+    zero=grouped_metrics(groups['heldout_signal'],zero_predictor,support)
     append(output/'training_curve.jsonl',dict(stage='before_fit',support_matched_zero=zero))
-    if spec['method']=='RIDGE':
+    if spec['method']=='CELL':
+        import numpy as np
+        keys,components=cell_keys,cell_components;positions={k:i for i,k in enumerate(keys)}
+        rows=[];targets=[];within_cell_pairs=0;within_cell_weighted_constant_loss=0.;fitted_pairs=0
+        for parent in groups['fitting']:
+            for state in parent['states']:
+                if not state['pairs']:continue
+                weight=1/(12*len(parent['states'])*len(state['pairs']))
+                for pair in state['pairs']:
+                    ki=support_tuple(state['actions'][pair['a']]['support_key'])
+                    kj=support_tuple(state['actions'][pair['b']]['support_key'])
+                    dx=np.zeros(len(keys),dtype=np.float64)
+                    dx[positions[ki]]+=1.;dx[positions[kj]]-=1.
+                    y=pair['residual_target'];rows.append(math.sqrt(weight)*dx);targets.append(math.sqrt(weight)*y)
+                    fitted_pairs+=1
+                    if ki==kj:
+                        within_cell_pairs+=1;within_cell_weighted_constant_loss+=weight*y*y
+        design=np.stack(rows);response=np.asarray(targets,dtype=np.float64)
+        coefficients,_,rank,singular=np.linalg.lstsq(design,response,rcond=None)
+        expected_rank=len(keys)-len(set(components))
+        if int(rank)!=expected_rank:raise ArithmeticError('cell pairgraph numerical rank unresolved')
+        # Lstsq supplies minimum norm; remove tiny roundoff in the component
+        # mean without changing any identifiable within-component difference.
+        for component in sorted(set(components)):
+            indices=[i for i,c in enumerate(components) if c==component]
+            offset=float(coefficients[indices].mean());coefficients[indices]-=offset
+        parameters=dict(keys=[list(k) for k in keys],values=coefficients.tolist(),components=components)
+        payload=artifact_payload('CELL',mean,std,support,parameters,config=config,source_manifest=permit['source_manifest_sha256'],dataset_hash=reader.hashes[manifest_path])
+        fitted=predictor_from_payload(payload);metrics=grouped_metrics(groups['heldout_signal'],fitted,support)
+        append(output/'training_curve.jsonl',dict(stage='cell_minimum_norm_weighted_ls',linear_solves=1,optimizer_updates=0,
+            cells=len(keys),components=len(set(components)),rank=int(rank),expected_rank=expected_rank,pairs=fitted_pairs,
+            within_cell_pairs=within_cell_pairs,within_cell_weighted_constant_loss=within_cell_weighted_constant_loss,
+            regularization=0.,signal=metrics))
+        selected_epoch=None;updates=0
+    elif spec['method']=='RIDGE':
         import numpy as np
         matrix=np.eye(85,dtype=np.float64);rhs=np.zeros(85,dtype=np.float64)
         for parent in groups['fitting']:
@@ -257,7 +380,9 @@ def fit_one(*,root,spec,output,permit):
     # Model payload roundtrip identity is necessary, not deployment validation.
     loaded=predictor_from_payload(json.loads((output/'artifact.json').read_text()))
     samples=[a['transformed85'] for p in groups['heldout_signal'] for s in p['states'] for a in s['actions']][:32]
-    if any(fitted.predict(x)!=loaded.predict(x) for x in samples):raise AssertionError('JSON predictor roundtrip')
+    if spec['method']=='CELL':
+        if any(fitted.predict_key(k)!=loaded.predict_key(k) for k in support):raise AssertionError('JSON cell lookup roundtrip')
+    elif any(fitted.predict(x)!=loaded.predict(x) for x in samples):raise AssertionError('JSON predictor roundtrip')
     exclusive(output/'result.json',dict(status='COMPLETE',method=spec['method'],training_starts=1,training_configurations=1,
         environment_steps=0,counterfactual_branches_created=0,cf_label_branches=cf_total,optimizer_updates=updates,
         selected_epoch=selected_epoch,coverage=coverage,signal=metrics,support_matched_zero=zero,
@@ -275,7 +400,11 @@ def load_policy(path,*,expected_artifact_sha256,expected_config_sha256,expected_
     from methods.v7_route_b import Actor
     if any(type(r['distinct_fitting_parents']) is not int or not 1<=r['distinct_fitting_parents']<=12 for r in payload['support']):raise ValueError('support parent counts')
     support={support_tuple(r['key']):r['distinct_fitting_parents'] for r in payload['support']}
-    predictor=None if support_matched_zero else predictor_from_payload(payload)
+    if support_matched_zero:
+        if payload['method']=='CELL':return cell_actor(predictor_from_payload(payload).zero(),support)
+        return Actor(residual=None,support=support)
+    predictor=predictor_from_payload(payload)
+    if payload['method']=='CELL':return cell_actor(predictor,support)
     return Actor(residual=predictor,support=support)
 
 if __name__=='__main__':raise SystemExit('HELD: exact one-config/one-start offline fitting runner required')

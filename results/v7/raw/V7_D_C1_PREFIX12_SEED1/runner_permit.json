@@ -1,0 +1,15 @@
+{
+  "cpu_seconds_available": 1800,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "learning_ready": true,
+  "logical_configuration_sha256": "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a",
+  "operation": "train",
+  "residual_learning_ready": false,
+  "resource_receipt": "results/v7/raw/V7_D_C1_PREFIX12_SEED1/registration.json",
+  "run_id": "V7_D_C1_PREFIX12_SEED1",
+  "source_review_A": "research/v7/learning_readiness_value.md",
+  "source_review_B": "research/v7/model_audit_raw_reliability.md",
+  "source_sha256": "e0915e29d9438c1660d17146d720c34ae735060ef167f1d311b84d618cfd77a8",
+  "steps_available": 20000,
+  "target_spec_sha256": "a5da875502d9834c88f8cd92235216ce1437b29ab69fdacc0d06bf7c0b4210c2"
+}

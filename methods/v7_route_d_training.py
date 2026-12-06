@@ -4,6 +4,7 @@ ONE config/ONE model seed per run_one call. No automatic multi-seed execution.
 No reward shaping, clone, selected-route Q labels or sealed input support.
 """
 import argparse
+import copy
 from dataclasses import asdict, dataclass
 from fractions import Fraction
 import hashlib
@@ -28,7 +29,7 @@ def digest(x):
 
 @dataclass(frozen=True)
 class Config:
-    family: str = 'C1_BC_JOINT_PPO'
+    family: str = 'C3_BC_JOINT_PPO_VALUE_SECONDS'
     max_episodes: int = 240
     bc_epochs: int = 10
     bc_batch: int = 256
@@ -41,9 +42,11 @@ class Config:
     grad_norm: float = .5
     gamma: float = 1.
     gae_lambda: float = 1.
+    value_unit_ms: int = 1000
     schema_hash: str = SCHEMA_HASH
     def validate(self):
-        if self.family not in ('C1_BC_JOINT_PPO','C2_SCRATCH_JOINT_PPO'): raise ValueError('family')
+        if self.family not in ('C3_BC_JOINT_PPO_VALUE_SECONDS','C4_SCRATCH_JOINT_PPO_VALUE_SECONDS'): raise ValueError('family')
+        if type(self.value_unit_ms) is not int or self.value_unit_ms!=1000: raise ValueError('fixed SI milliseconds per second only')
         fixed=Config(family=self.family)
         if self != fixed: raise ValueError('changed logical configuration requires new review')
     @property
@@ -136,7 +139,9 @@ class SampleCollector:
                     'switch' if self.previous is not None else 'resume' if selected in self.seen else 'start')
         self.records.append(dict(trace=trace,old_logp=float(lp.item()),old_value=value,
                                  proposed_upload=selected,proposal_transition=transition,
-                                 valid_heads=valid,reward=Fraction(0),elapsed=0))
+                                 valid_heads=valid,reward=Fraction(0),elapsed=0,
+                                 proposed_action=copy.deepcopy(action),public_time_ms=public['time_ms'],
+                                 old_entropy=float(entropy.item())))
         if selected is not None: self.seen.add(selected)
         self.previous=selected
         return action
@@ -242,6 +247,8 @@ def behavior_clone(actor,dataset,optimizer,cfg,rng,counters):
 
 
 def ppo_update(actor,critic,records,actor_optimizer,critic_optimizer,cfg,rng,counters):
+    if getattr(critic,'value_unit_ms',None)!=cfg.value_unit_ms or cfg.value_unit_ms!=1000:
+        raise ValueError('critic/config unit mismatch; legacy raw-ms critic forbidden')
     if not records: return
     valid=[r for r in records if r['valid_heads']>0]
     advantages=[r['return']-r['old_value'] for r in valid]
@@ -256,7 +263,7 @@ def ppo_update(actor,critic,records,actor_optimizer,critic_optimizer,cfg,rng,cou
             for idx in order[start:start+cfg.ppo_batch]:
                 r=records[idx];ctx=actor.context(r['trace']['base'])
                 prediction=critic(ctx)  # critic detaches encoder; no critic-only actor updates
-                value_losses.append((prediction-r['return']).square())
+                value_losses.append((prediction-r['return']).square()/(cfg.value_unit_ms**2))
                 if not r['valid_heads']: continue
                 lp,entropy,n=actor.evaluate(r['trace'])
                 if n!=r['valid_heads']: raise AssertionError('forced-head count drift')
@@ -300,7 +307,8 @@ def checkpoint(actor,critic,actor_optimizer,critic_optimizer,cfg,model_seed,repl
                enrollment,completed,counters,generator,rng,stage):
     return dict(schema_hash=SCHEMA_HASH,config=asdict(cfg),config_hash=cfg.identity,
         model_seed=model_seed,replica=replica,enrollment_hash=enrollment.identity,stage=stage,
-        completed_episodes=completed,counters=dict(counters),actor=actor.state_dict(),critic=critic.state_dict(),
+        completed_episodes=completed,counters=dict(counters),value_unit_ms=cfg.value_unit_ms,
+        critic_coordinate='seconds network; physical-ms forward and actor advantages',actor=actor.state_dict(),critic=critic.state_dict(),
         actor_optimizer=actor_optimizer.state_dict(),critic_optimizer=critic_optimizer.state_dict(),
         sampler_rng=generator.get_state(),shuffle_rng=rng.getstate(),torch_rng=torch.get_rng_state())
 
@@ -339,7 +347,7 @@ def export_actor(actor,cfg,path,*,source_manifest):
 
 
 def run_one(*,cfg,permit,model_seed,replica,enrollment,teacher_data,episode_factory,
-            output_dir,resume=None,prefix_episodes=None):
+            output_dir,resume=None,prefix_episodes=None,stop_after_episode=None,rollout_observer=None):
     """One charged start. Caller enforces wait4/affinity/RSS, locks and fsynced ledger.
 
     prefix_episodes=12 is a runtime checkpoint boundary, not changed cfg/horizon.
@@ -347,13 +355,17 @@ def run_one(*,cfg,permit,model_seed,replica,enrollment,teacher_data,episode_fact
     No validation runs, sealed inputs or next-seed loops are launched here.
     """
     cfg.validate();permit.require(cfg)
+    if model_seed==7308001: raise ValueError('Drev1 requires fresh seed; archived D0 seed forbidden')
     if type(model_seed) is not int or model_seed in {x['seed'] for split in enrollment.groups.values() for v in split.values() for x in v}:
         raise ValueError('model initialization seed must be separate from environment seeds')
-    if (cfg.family=='C1_BC_JOINT_PPO' and replica not in (0,1,2)) or (cfg.family=='C2_SCRATCH_JOINT_PPO' and replica!=3):
+    if (cfg.family=='C3_BC_JOINT_PPO_VALUE_SECONDS' and replica not in (0,1,2)) or (cfg.family=='C4_SCRATCH_JOINT_PPO_VALUE_SECONDS' and replica!=3):
         raise ValueError('replica/family enrollment')
     if prefix_episodes not in (None,12): raise ValueError('only predeclared same-config prefix12')
-    if prefix_episodes is not None and (replica!=0 or resume is not None): raise ValueError('prefix only initial C1seed0')
-    if cfg.family=='C1_BC_JOINT_PPO':
+    if prefix_episodes is not None and (replica!=0 or resume is not None): raise ValueError('prefix only initial C3seed0')
+    if stop_after_episode not in (None,12,100,120,200,240): raise ValueError('finite resource stop boundaries only')
+    if prefix_episodes is not None and stop_after_episode is not None: raise ValueError('one resource stop selector only')
+    if rollout_observer is not None and not callable(rollout_observer): raise TypeError('observer must be callable')
+    if cfg.family=='C3_BC_JOINT_PPO_VALUE_SECONDS':
         if not teacher_data or (teacher_data.get('schema_hash'),teacher_data.get('enrollment_hash'),
             teacher_data.get('teacher'),teacher_data.get('completed_parent_episodes')) != (SCHEMA_HASH,enrollment.identity,'AVG_EFT/M0_COMMON',12):
             raise ValueError('causal teacher data schema/lineage')
@@ -389,18 +401,21 @@ def run_one(*,cfg,permit,model_seed,replica,enrollment,teacher_data,episode_fact
             payload=torch.load(resume,map_location='cpu',weights_only=False)  # trusted OWN checkpoint only
             if (payload['config_hash'],payload['schema_hash'],payload['model_seed'],payload['replica'],payload['enrollment_hash']) != (cfg.identity,SCHEMA_HASH,model_seed,replica,enrollment.identity):
                 raise ValueError('checkpoint lineage differs')
+            if payload.get('value_unit_ms')!=1000 or payload['config'].get('value_unit_ms')!=1000:
+                raise ValueError('raw-ms/unknown-unit critic checkpoint cannot resume Drev1')
             if payload['stage'] not in ('episode_boundary','prefix_complete'): raise ValueError('not resumable boundary')
             actor.load_state_dict(payload['actor']);critic.load_state_dict(payload['critic'])
             actor_optimizer.load_state_dict(payload['actor_optimizer']);critic_optimizer.load_state_dict(payload['critic_optimizer'])
             generator.set_state(payload['sampler_rng']);rng.setstate(payload['shuffle_rng']);torch.set_rng_state(payload['torch_rng'])
             completed=payload['completed_episodes'];counters=payload['counters']
         else:
-            if cfg.family=='C1_BC_JOINT_PPO': behavior_clone(actor,teacher_data['records'],actor_optimizer,cfg,rng,counters)
-            export_actor(actor,cfg,output_dir/'bc_only_actor.pt' if cfg.family=='C1_BC_JOINT_PPO' else output_dir/'scratch_initial_actor.pt',source_manifest=permit.exact_source_manifest)
+            if cfg.family=='C3_BC_JOINT_PPO_VALUE_SECONDS': behavior_clone(actor,teacher_data['records'],actor_optimizer,cfg,rng,counters)
+            export_actor(actor,cfg,output_dir/'bc_only_actor.pt' if cfg.family=='C3_BC_JOINT_PPO_VALUE_SECONDS' else output_dir/'scratch_initial_actor.pt',source_manifest=permit.exact_source_manifest)
             # Keep PPO optimizer state identical in C1/C2: BC initializes weights only.
             actor_optimizer=torch.optim.Adam(actor.parameters(),lr=cfg.lr)
             save('episode_boundary')
-        target=12 if prefix_episodes is not None else cfg.max_episodes
+        target=stop_after_episode if stop_after_episode is not None else (12 if prefix_episodes is not None else cfg.max_episodes)
+        if not completed < target <= cfg.max_episodes: raise ValueError('resource boundary must advance clean episodes within unchanged240 horizon')
         schedule=enrollment.schedule(replica)
         while completed<target:
             entry=schedule[completed]
@@ -409,6 +424,10 @@ def run_one(*,cfg,permit,model_seed,replica,enrollment,teacher_data,episode_fact
             # Only this injected runner-side factory sees the env seed/config.
             episode=episode_factory(entry,'training')
             records,counts,reward=run_training_episode(episode,collector,tick)
+            if rollout_observer is not None:
+                observer_evidence=rollout_observer(episode_ordinal=completed+1,entry=entry,records=records,
+                    counts=counts,reward=reward,actor=actor,critic=critic,episode=episode)
+                journal.append('rollout_persisted',episode_ordinal=completed+1,evidence=observer_evidence)
             ppo_update(actor,critic,records,actor_optimizer,critic_optimizer,cfg,rng,counters)
             for key,value in counts.items(): counters[key]+=value
             completed+=1;save('episode_boundary')
@@ -416,9 +435,9 @@ def run_one(*,cfg,permit,model_seed,replica,enrollment,teacher_data,episode_fact
                            exact_reward_num=reward.numerator,exact_reward_den=reward.denominator,
                            local_partial_cpu_seconds=time.process_time()-cpu_start)
         export_actor(actor,cfg,output_dir/'ppo_actor.pt',source_manifest=permit.exact_source_manifest)
-        save('prefix_complete' if prefix_episodes is not None else 'complete')
-        journal.append('stop',status='PREFIX_COMPLETE' if prefix_episodes else 'COMPLETE',completed=completed)
-        return dict(completed=completed,config_hash=cfg.identity,counters=counters)
+        save('prefix_complete' if target<cfg.max_episodes else 'complete')
+        journal.append('stop',status='PREFIX_COMPLETE' if target<cfg.max_episodes else 'COMPLETE',completed=completed,resource_stop_target=target,logical_horizon=cfg.max_episodes)
+        return dict(completed=completed,config_hash=cfg.identity,counters=counters,resource_stop_target=target,logical_horizon=cfg.max_episodes)
     except BaseException as exc:
         # Do NOT overwrite last clean episode-boundary checkpoint with a partial
         # episode. Failed STARTED episode must be inspected; no silent replay.

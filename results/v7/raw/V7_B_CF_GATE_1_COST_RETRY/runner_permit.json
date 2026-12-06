@@ -1,0 +1,12 @@
+{
+  "B_used_plus_reserved": 5,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "launch_gate": true,
+  "reserved_cf_for_this_run": 4,
+  "run_id": "V7_B_CF_GATE_1_COST_RETRY",
+  "source_review_A": "research/v7/cf_cost_recovery_value.md",
+  "source_review_B": "research/v7/cf_cost_recovery_reliability.md",
+  "source_sha256": "6437387d18dec9e5c125269999a23de5e755590ceaf673f75ee1b04bd7971153",
+  "spec_identity": "ba9b806545dfb0418338a6575c4441d706cc5a3ae766ec7b4ccadd15d2c5e00e",
+  "steps_available": 4000
+}

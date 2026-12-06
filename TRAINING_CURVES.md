@@ -1,0 +1,3 @@
+
+## Actual D0C1 probe — 12 full episodes
+Raw curve: results/v7/raw/V7_D_C1_PREFIX12_SEED1/target/progress.jsonl. CPU1458.762458s,18792trueadvances and620Actorupdates. Full240episodes were not run. Actor parameters changed after BC; this establishes optimization occurred, not generalization or superiority. Initial-state MCreturn magnitude10331–13898modelms contrasted with critic's current global bound9.58315modelms motivates exactly one predeclared numerical revision. Old12episodes are not pooled with new-unit configurations as a single uninterrupted learning curve. No confirmation outcomes have been seen.

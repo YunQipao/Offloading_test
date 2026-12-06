@@ -1,0 +1,14 @@
+{
+  "source_sha256": "b9dd4c128215313ddfd354c152ee55f6221ab0e5257fb92908d97b3bbeb952e9",
+  "run_ids": [
+    "V7_B_CF_GATE_1",
+    "V7_B_CF_GATE_2"
+  ],
+  "ordinary_max": 2,
+  "cf_max": 8,
+  "steps_max": 8000,
+  "train_starts": 0,
+  "source_unchanged": true,
+  "hold": true,
+  "not_fitting_or_value_confirmation": true
+}

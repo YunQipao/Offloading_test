@@ -58,6 +58,22 @@ def actor_from_spec(root,spec):
         from methods.v7_route_a import RouteA
         if type(spec['placement']) is not bool or type(spec['upload']) is not bool:raise ValueError('ablation')
         return RouteA(placement=spec['placement'],upload=spec['upload'])
+    if policy=='ROUTE_B':
+        from scripts.v7_b_fit import load_policy
+        variant=spec['b_variant']
+        if variant not in ('RIDGE','MLP','CELL','SUPPORT_ZERO'):raise ValueError('unreviewed B variant')
+        relative=Path(spec['artifact_path'])
+        if relative.is_absolute() or '..' in relative.parts:raise ValueError('B artifact path')
+        artifact=root/relative;raw=artifact.read_bytes()
+        if hashlib.sha256(raw).hexdigest()!=spec['artifact_sha256']:raise ValueError('B artifact identity')
+        payload=json.loads(raw)
+        if variant!='SUPPORT_ZERO' and payload['method']!=variant:raise ValueError('B model variant/artifact mismatch')
+        if variant=='SUPPORT_ZERO':
+            expected_scope='CELL_COMPONENT_AND_SUPPORT' if payload['method']=='CELL' else 'SUPPORT_ONLY'
+            if spec.get('b_zero_scope')!=expected_scope:raise ValueError('explicit zero comparator mask scope required')
+        return load_policy(artifact,expected_artifact_sha256=spec['artifact_sha256'],
+            expected_config_sha256=spec['training_config_hash'],expected_training_source_sha256=spec['training_source_hash'],
+            support_matched_zero=variant=='SUPPORT_ZERO')
     if policy=='ROUTE_D':
         from methods.v7_route_d_training import load_actor_only
         artifact=root/spec['artifact_path']

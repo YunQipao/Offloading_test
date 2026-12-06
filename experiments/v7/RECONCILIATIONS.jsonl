@@ -1,0 +1,1 @@
+{"at_utc": "2026-12-06T13:02:20.551360+00:00", "counterfactual_delta": 0, "event": "RECONCILIATION", "ordinary_delta": 0, "original_receipt_preserved": true, "repeat_completed_branches": false, "review": "research/v7/cf_exit_reconciliation_reliability.md", "run_id": "V7_B_CF_GATE_1_COST_RETRY", "status": "TARGET_COMPLETE_RUNNER_EXIT_ADAPTER_BUG", "training_starts_delta": 0}

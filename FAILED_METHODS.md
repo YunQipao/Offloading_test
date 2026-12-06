@@ -36,3 +36,10 @@ Independent analysis will determine whether a bounded, semantics-preserving comp
 NO-GO scope is frozen A-QN1 calendar actual net benefit and fixed additional-search advantage. Actual J7813.85/22699.5 vs separate1043.425/1635.875; fixed both179.275/169.35 exactly. Not failure of every joint algorithm/calendar implementation. No RL training or HDC fit occurred, so neither is an experimentally failed method. No source/clock/load/tail/weight repair justified. Old negative evidence remains.
 
 Earlier entries above are preserved history; old launch plans do not authorize new calls.
+
+
+## V7-A current implementation stopped after actual-cost falsifier
+Four FIXED arms, one PUBLICvalidationMN/.6world: AVG89.41, A-both87.045, placement-only86.91, upload-only89.4ms. Positive fixed placement signal is retained, not independently confirmed. ACTUAL sameworld: AVG107.39, A-place139.82, A-both153.33, cheapALL_LOCAL100.55ms. All200taskscomplete. Current implementation loses after paid controller latency; no cache/tie/weight/sourceoptimization rescue or extra positivefixedseedsearch. Stop applies currentAimplementation/serialcontrollercostscope, not allM1 or alloffloading. RouteA scientificrevision0/1 remains unused, not an invitation to retune. Raw V7_A_FIRST_* andV7_A_ACTUAL_* retained.
+
+## V7-B initial CF resource probe is censored, not a mechanism failure
+V7_B_CF_GATE_1 charged1ordinary/1CF, CPU13.406857s; parent41+branch310advances,28tasksunfinished, no complete labels. Clone/preview steps progressed but fullanchoridentity notverified. Original12s branchcap was below knownfullFIT01teacher17.066s. One prospectively reviewed technicalresourceamendment30CPU/60wall, whole240/360 unchanged, allfailurecountspreserved, no nextcapextension; user600/5kCF/48h andB2000 unchanged. RemainsINCONCLUSIVE until complete dependencygate.

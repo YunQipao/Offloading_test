@@ -1,0 +1,15 @@
+# C3 affected composite audit — independent source gate
+
+2026-12-06, Reviewer B. Static review only; no reviewed import/compile/test/forward/backward/optimizer/physical or sealed access. Source SHA `bdaa81e4c345a7c62cf2ca47257867563e52fd263fff248b6a62f330e1ce0181` verified; literal archivedD0reference8be5456 and promoted revised model e128e4e/training15a1e077/entry4af9b99 match reviewed identities.
+
+**SCOPED SOURCE GO for this one affected C3audit; no blocking defect found.** Root may promote/seal one ordinary+one start+newC3logicalconfig/0physics/0steps audit for exact execution review. No unrelated14/84rerun or actual100episode test is required before this small audit.
+
+Three affected categories are correctly delimited:
+
+1. Matched seeded old/new initialization verifies actor state and draw-count equality, only head÷1000 and physical initialV roundoff. Loss gradients compare normalized physical-ms loss with explicit seconds-u loss and correct head1/S versus hidden1/S² chain rule. Actual PPO loss expression is AST-matched; critic detaches actor context. One actual critic-only synthetic Adam step is counted, not candidate training; oldfamily/wrongunit/type/schema reject.
+2. One paid public prefix compares old/new actors and revised record=True/False under equal sampler state: action, feature/head/mask/logp/entropy and candidate-ID mappings. RealCollector/Observer run on explicitly synthetic rational rewards/evaluator facade, verifying gzip/footer/mapping/entropy/raw-advantage and state/RNG purity. No simulator is constructed. The facade is explicitly not200jobcompletion; first real revisedepisode must still verify actual physical logger evidence. This controlled limitation is not a blocker to the synthetic correctness audit.
+3. Actual checkpoint helper roundtrips unit/weights/Adam/RNG/counters using AUDIT_SYNTHETIC checkpoint. Exact-known AST conditions and pure controlled expressions verify absolute12→100 means88remaining, whitelist/nonadvancing rejection, unit rejection, same-source/ownsuccessfultrainreceipt and restore-withoutBC guards. This is control/serialization evidence, not a claim that100episodes were physically trained or real resume fully tested.
+
+SourceFileLoader can execute only an input-sealed reference additionally matching hardcoded knownD0SHA; no arbitrary code/source path authority is introduced. No old trained critic/checkpoint migrates. Synthetic artifacts must stay excluded from research starts/curves/resume initialization. Existing runner still bills failures/start/config/CPU and holds on malformed summary. Actual runtime PASS remains to be read after exact approval; source review launches nothing.
+
+No extra algorithm/reward/features/gradient update, hidden metadata input, RNG sampling or scope expansion found. Normalized advantage remains dimensionless; rawMC/oldvalue/rawadvantage arems. Newaudit weights/RNG are local derivative evidence. C3/C4research training and full240remain held pending actual audit/raw/cost gates; this scoped source GO is not formal LEARNING-READY or an execution approval.

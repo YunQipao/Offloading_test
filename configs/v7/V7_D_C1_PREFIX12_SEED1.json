@@ -76,7 +76,8 @@
     "research/v7/route_D_C1_configuration.json": "f1c45413f85630a6f655cdcac32d74209e33fc0731f2ec5d42c94c776cd70fb3",
     "research/v7/learning_readiness_value.md": "1fa51c4cde4bd9ec47dd2c327122a97da0f92e496c4f0c7cc29672a5887042da",
     "research/v7/model_audit_raw_reliability.md": "407a74e59d06278162733606fe958cf256b35958df678ecfb6e76957053db271",
-    "configs/v7/learning_target_V7_D_C1_PREFIX12_SEED1.json": "c91e90c88e3a6376e77f3381e1968434cd3f621e17fe3d9910919bb49c5786cb"
+    "research/v7/cf_cost_recovery_reliability.md": "6e890822325421bd38d6aced979e3a5b97191dc493cd151fa578251325a1a9b8",
+    "configs/v7/learning_target_V7_D_C1_PREFIX12_SEED1.json": "59fa062890ae1d83eb3fb9da57616fe74958399e8eac0ecb887ea92db076183e"
   },
   "logical_configuration_sha256": "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a",
   "model_seed": 7308001

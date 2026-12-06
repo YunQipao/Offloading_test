@@ -1,0 +1,17 @@
+{
+  "at_utc": "2026-12-06T12:26:39.459003+00:00",
+  "pid": 279597,
+  "run_ids": [
+    "V7_A_ACTUAL_AVG",
+    "V7_A_ACTUAL_PLACE",
+    "V7_A_ACTUAL_BOTH",
+    "V7_C_REPLAY_FIT_02",
+    "V7_C_REPLAY_FIT_03",
+    "V7_C_REPLAY_SIGNAL_02",
+    "V7_C_REPLAY_SIGNAL_03",
+    "V7_B_SAMPLING_PLAN_1",
+    "V7_A_ACTUAL_LOCAL"
+  ],
+  "scope": "4ACTUAL+4Coffline+1metadata,0training/CF; stopanyfailure/noautoretry",
+  "source_sha256": "24a7d122b62961480f890496e0be614f4824fd71f5ce99ae7e979b3fff1113ef"
+}

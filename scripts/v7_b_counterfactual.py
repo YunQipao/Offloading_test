@@ -179,7 +179,7 @@ def validate(root,spec,permit):
     for k in ('application','rho','seed','parent_group'):
         if matches[0][k]!=spec[k]:raise ValueError('parent-group or law mismatch')
     if spec['run_id']==spec['source_parent_run_id']:raise ValueError('fresh replay must have new paid ID')
-    if spec['branch_cpu_cap_seconds']!=12 or spec['branch_wall_cap_seconds']!=20:raise ValueError('initial feasibility stop caps')
+    if spec['branch_cpu_cap_seconds']!=30 or spec['branch_wall_cap_seconds']!=60:raise ValueError('final once-repaired feasibility stop caps30CPU/60wall; no further extension')
     plan_path=spec['public_sampling_plan_path']
     if plan_path not in inputs:raise ValueError('sampling plan must be input-sealed')
     plan=json.loads((root/plan_path).read_text())
@@ -262,7 +262,7 @@ def collect_one(*,root,spec,output,permit):
                     start_holding=branch._env.holding;start_ms=branch._env.t
                     policy=Intervention(bt,ph,c['action']);reward=Fraction()
                     while not (branch._env.terminated or branch._env.truncated):
-                        if time.process_time()-cpu0>12 or time.monotonic()-wall0>20:raise RuntimeError('branch feasibility stop cap')
+                        if time.process_time()-cpu0>30 or time.monotonic()-wall0>60:raise RuntimeError('branch feasibility stop cap')
                         rr,_,_,_=meter.step(branch,policy,ident);reward+=rr
                     if branch._env.truncated or policy.first:raise RuntimeError('unfinished/unused intervention: no complete label')
                     value=Fraction(branch._env.holding-start_holding,len(branch._env.jobs))
