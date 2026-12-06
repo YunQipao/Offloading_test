@@ -1,0 +1,21 @@
+{
+  "measured_partial_self_cpu_seconds": 0.048679,
+  "resource_amendment_sha256": "02cb4f02f412ebf23e416b53dc36cdd17956d4937185167a4d0e940e311e5df6",
+  "review_hashes": {
+    "research/v7/c3_actual120_next200_reliability.md": "54b61247abe636c8120d0468710065c257f9686676b61850615eeb09fc9ecb7e",
+    "research/v7/c3_actual120_next200_value.md": "9ee3103af866c357ea7a111f60fa7d51ac96edc649ccb28f2fc9e3c3b4a09da7",
+    "research/v7/c3_next200_resource200k_value_amendment.md": "8889e86d71cf8b6805e732b913fa105622b86d064cd91bf60e05e33c21f153f7"
+  },
+  "rows": [
+    {
+      "config_sha256": "35ea981ddc70e62c589d4c6cf123b8a5ec0b4726781e578aee69eff5ea6aee3f",
+      "logical_configuration_sha256": "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc",
+      "run_id": "V7_D_C3_TO200_SEED1",
+      "source_review_A": "research/v7/c3_next200_resource200k_value_amendment.md",
+      "source_review_B": "research/v7/c3_actual120_next200_reliability.md",
+      "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+      "target_spec_sha256": "f86d083087c1d069f038b09ca9e7f948e9e4692fed42533517a0e815df54d1d7"
+    }
+  ],
+  "status": "PROMOTED_NOT_LIVE_APPROVAL"
+}

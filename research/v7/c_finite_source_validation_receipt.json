@@ -1,0 +1,12 @@
+{
+  "status": "SOURCE_ONLY_UNRUN_AST_VALID",
+  "generator_invoked": false,
+  "project_imports": false,
+  "target_operations": false,
+  "files": {
+    "work/v7_learning_proposals/c_finite_packets/generate_c_finite_packets.py.txt": "0b67cdb3b0a73a57d70f1df8a935725fa268a1ef5fd517e2ce66080a2467baa1",
+    "research/v7/c_finite_packet_plan.md": "bc688051b77d6144cedcd76cfd18d470c09eba40097aebfd5cd914eb885f04ed"
+  },
+  "partial_own_cpu_seconds": 0.002584000000000003,
+  "accounting_scope": "AST/hash receipt preparation only; other administration unmetered, no target cost claim"
+}

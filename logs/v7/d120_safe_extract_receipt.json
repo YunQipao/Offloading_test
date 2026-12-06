@@ -1,0 +1,10 @@
+{
+  "status": "VERIFIED_SAFE_EXTRACTED",
+  "run_id": "V7_D_C3_TO120_SEED1",
+  "archive_sha256": "661c06e380ab0c24cf0088cd946c6065639adc8fae120e432a9d3990cd6cb24e",
+  "members": 37,
+  "measured_partial_self_cpu_seconds": 0.258599,
+  "peak_rss_bytes": 44941312,
+  "wall_afterimports_seconds": 0.216009917,
+  "scope": "localDarwin self hash+safeextractthroughprewrite; no target/forward/child; SCP/tool/provider/exit unmetered"
+}

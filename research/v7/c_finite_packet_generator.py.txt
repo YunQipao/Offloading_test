@@ -1,0 +1,265 @@
+"""UNRUN SOURCE-ONLY administration. Standard library; no target launch/import.
+Two invocations: affected first; pair only after actual audit and independent PASS.
+All emitted specs remain HELD. This generator never adopts C or changes reserves.
+"""
+import argparse
+import datetime
+import hashlib
+import json
+import os
+from pathlib import Path
+
+MF = '550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256'
+D_MF = '538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081'
+D_CFG = '346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc'
+GENERATOR = 'dcd9f9f312627738b878b6ceaaec173741d38ce96358e37b9cc03848cf9906a8'
+APPLICATION = 'db597b2ed35d1774672dbf5c8991ce00aaca9fbb388dbdf5a6589f32b9bb451b'
+OWN = 'work/v7_learning_proposals/c_finite_packets'
+AUDIT = 'V7_C_SUPPORT_AUDIT_FIT02'
+BASE = 'V7_SHARED_SEPARATE_MN06_ACTUAL'
+CANDIDATE = 'V7_C_SUPPORT_MN06_ACTUAL'
+PUBLIC = 'results/v7/raw/V7_TEACHER_FIT_02'
+PRIVATE = 'results/v7/raw/V7_B_LABEL_FIT_02/target/'
+RECIPE = PRIVATE+'private_parent_recipe.json'
+PHYSICAL = PRIVATE+'parent.physical.json.gz'
+FIXED = {
+ PUBLIC+'/receipt.json': '7f750e70b12f27dc0daa12de88f80455cab43e29b74ffd06fab837bbdd74e406',
+ PUBLIC+'/target/provenance.json': 'db121e1fe06586e6d7ac824a3bf4526cdebebe5610e7ac245b6d09f265f3f8f3',
+ PUBLIC+'/target/result.json': '4f06196a9d9b788b74776d595da15fee0f91e2d644513632407b9e1e4047dbc7',
+ PUBLIC+'/target/public_stream.jsonl': 'a161832e7dcf88d0bbc14d34ab7cb20a42436d851d80df151392fca1d37db41e',
+ RECIPE: '53aeb84b6f8b401897725d44276acfd562475b895a04a28f79a2e87065fd93c6',
+ PHYSICAL: '634ff06c34c477244fefc0b004a1fbfa1120a1119103e57fe362cc390f974968'}
+DOCS = ['research/v7/c_affected_audit_source_reliability.md',
+ 'research/v7/c_support_extraction_theory_review.md', 'research/v7/c_support_eft_source_review.md',
+ 'research/v7/c_temporal_revision_admission_value.md', 'research/v7/c_affected_audit_plan.md',
+ 'research/v7/shared_C_calendar_control_role.json', 'research/v7/shared_C_calendar_control_review.md',
+ 'research/v7/clock_tradeoff_amendment.md', 'research/v7/development_validation6_manifest.json',
+ 'research/v7/train_validation_seed_pools.json', 'research/v7/c_finite_packet_plan.md',
+ 'work/v7_learning_proposals/c_support_eft/probe_preregistration.json',
+ 'research/v7/postD_source_bundle_v2/source_manifest.json',
+ 'logs/v7/candidate_eval_cost_receipt_scan.json']
+
+
+def require(ok, message):
+    if not ok:
+        raise RuntimeError(message)
+
+
+def digest(value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(',', ':'), allow_nan=False).encode()).hexdigest()
+
+
+def safe(root, relative):
+    p = Path(relative)
+    require(not p.is_absolute() and '..' not in p.parts, 'unsafe relative path')
+    require(not any('sealed' in x.lower() or 'reserved_confirmation' in x.lower() for x in p.parts), 'forbidden confirmation path')
+    p = (root/p).resolve()
+    require(p.is_relative_to(root), 'outside root')
+    return p
+
+
+def sha(root, relative):
+    h = hashlib.sha256()
+    with safe(root, relative).open('rb') as stream:
+        for chunk in iter(lambda: stream.read(1024*1024), b''):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def read(root, relative):
+    return json.loads(safe(root, relative).read_text())
+
+
+def full_source(root):
+    result = {str(p.relative_to(root)): sha(root, str(p.relative_to(root)))
+              for directory in ('simulator', 'baselines', 'methods', 'scripts')
+              for p in sorted((root/directory).rglob('*.py')) if not p.name.startswith('._')}
+    result['requirements-v6-lock.txt'] = sha(root, 'requirements-v6-lock.txt')
+    return result
+
+
+def write(path, value):
+    with path.open('x') as stream:
+        json.dump(value, stream, sort_keys=True, indent=2, allow_nan=False)
+        stream.write('\n'); stream.flush(); os.fsync(stream.fileno())
+
+
+def successful(root, run_id, source):
+    require(Path(run_id).name == run_id and run_id.startswith('V7_'), 'literal run ID')
+    prefix = 'results/v7/raw/'+run_id
+    receipt = read(root, prefix+'/receipt.json')
+    require(receipt['run_id'] == run_id and receipt['status'] == 'SUCCEEDED' and
+            receipt['exit_code'] == 0 and receipt['source_sha256'] == source and
+            not receipt.get('timed_out') and not receipt.get('partial_counter_unknown') and
+            not receipt.get('unresolved_step_capacity'), 'missing/incomplete actual receipt')
+    return prefix, receipt
+
+
+def add(root, inputs, relative):
+    inputs[relative] = sha(root, relative)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root', required=True)
+    parser.add_argument('--d240-run-id', required=True)
+    parser.add_argument('--stage', choices=('affected', 'pair'), required=True)
+    parser.add_argument('--packet-name', required=True)
+    parser.add_argument('--canonical-reference', required=True)
+    parser.add_argument('--audit-pass-review-a')
+    parser.add_argument('--audit-pass-review-b')
+    args = parser.parse_args()
+    root = Path(args.root).resolve()
+    require(Path(args.packet_name).name == args.packet_name and args.packet_name not in ('', '.', '..'), 'fresh directory name')
+    full = full_source(root)
+    require(digest(full) == MF, 'actual promoted MF550b required, never a chunk idle gap')
+    require(full['simulator/v7_application_workload.py'] == APPLICATION, 'application FILE identity distinct from generator lineage')
+    bundle = read(root, 'research/v7/postD_source_bundle_v2/source_manifest.json')
+    require(len(bundle['files']) == 7 and all(full[k] == v['proposed_sha256'] for k,v in bundle['files'].items()), 'seven exact promoted files')
+    inputs = dict(full)
+    # Actual source dependencies and unchanged public calibration assets use the
+    # existing paid replay spec shape. Do not inherit stale CODE hash values.
+    old = read(root, 'configs/v7/learning_target_V7_C_REPLAY_FIT_02.json')
+    for relative, expected in old['source_inputs'].items():
+        if relative not in full:
+            require(sha(root, relative) == expected, 'paid asset changed: '+relative)
+            inputs[relative] = expected
+    for relative in DOCS:
+        add(root, inputs, relative)
+    require(args.canonical_reference.startswith('research/v7/') and args.canonical_reference.endswith(('.md', '.json')), 'scoped canonical audit reference')
+    add(root, inputs, args.canonical_reference)
+    reference = dict(path=args.canonical_reference, sha256=inputs[args.canonical_reference])
+    # Opaque private evidence is only byte-hashed by administration. The audit
+    # itself parses recipe/trace ONLY after its entire public computation phase.
+    for relative, expected in FIXED.items():
+        require(sha(root, relative) == expected, 'fixed FIT02 input changed')
+        inputs[relative] = expected
+    prefix, receipt = successful(root, args.d240_run_id, D_MF)
+    result = read(root, prefix+'/target/result.json'); outcome = result['outcome']
+    require(result['status'] == 'COMPLETE' and result['error'] is None and not result['incomplete_advance_accounting'], 'D240 incomplete')
+    require((outcome['trained_episodes_total'], outcome['logical_horizon'], outcome['model_seed'], outcome['replica'], outcome['logical_configuration_sha256']) ==
+            (240, 240, 7308101, 0, D_CFG) and receipt['config']['operation'] == 'train', 'actual full D240 principal required')
+    for relative in (prefix+'/receipt.json', prefix+'/target/result.json'):
+        add(root, inputs, relative)
+    audit_evidence_hashes = {}
+    if args.stage == 'pair':
+        ap, ar = successful(root, AUDIT, MF)
+        require(ar['config']['operation'] == 'public_replay', 'actual affected operation')
+        summary = read(root, ap+'/target/runner_summary.json')
+        evidence = read(root, ap+'/target/offline_evidence.json')
+        resources = read(root, ap+'/target/c_support_audit_resources.json')
+        calls = evidence['actual_call_accounting']; cov = evidence['coverage']; public = evidence['public_evidence']
+        require(summary['status'] == 'COMPLETE' and summary['error'] is None and summary['mode'] == 'C_SUPPORT_AUDIT' and
+                summary['ordinary_units'] == 1 and summary['training_starts'] == 0 and
+                summary['environment_steps'] == summary['learning_related_steps'] == summary['physical_worlds_created'] == 0 and
+                resources['status'] == 'COMPLETE', 'audit actual completion/accounting')
+        require(evidence['rows_processed'] == 145 and public['empty_fixture_available'] and
+                cov['static_phase_checks'] > 0 and cov['credit_proved_from_wire_bounds'] + cov['credit_wire_ambiguous'] > 0,
+                'missing containment evidence')
+        require(calls['status'] == 'EXACT_COMPLETED_BRANCH_COUNTS; not physical episodes/steps' and
+                type(calls['whole_actor_call_attempts']) is int and 0 < calls['whole_actor_call_attempts'] <= 157 and
+                0 < public['unpatched_wiring']['whole_C_actor_forwards'] <= 145 and
+                public['unpatched_wiring']['genuine_prepare_supports'] is True and
+                public['unpatched_wiring']['fallback'] is False, 'actual finite call/normal wiring evidence')
+        for name in ('receipt.json', 'target/runner_summary.json', 'target/offline_evidence.json',
+                     'target/c_support_public_evidence.json', 'target/c_support_audit_resources.json',
+                     'target/c_support_call_accounting.json', 'target/registration_progress.jsonl'):
+            relative = ap+'/'+name
+            add(root, inputs, relative); audit_evidence_hashes[relative] = inputs[relative]
+        reviewers = []
+        # These are explicitly defined administrative review receipts, not
+        # invented runtime fields: the real helper intentionally never says PASS.
+        for path in (args.audit_pass_review_a, args.audit_pass_review_b):
+            require(path is not None and path.startswith('research/v7/') and path.endswith('.json'), 'fresh independent PASS review required')
+            review = read(root, path)
+            require(review['schema'] == 'C_AFFECTED_ACTUAL_DISPOSITION_V1' and
+                    review['run_id'] == AUDIT and review['source_sha256'] == MF and
+                    review['decision'] == 'PASS' and review['containment'] == 'CONDITIONAL_THEORY_NO_DEMONSTRATED_COUNTEREXAMPLE' and
+                    review['wire_ambiguity_count'] == cov['credit_wire_ambiguous'] and
+                    review['wire_ambiguity_disposition'] == ('NONE' if cov['credit_wire_ambiguous'] == 0 else 'ACCEPTED_WITHIN_EXACT_PROOF_SCOPE_NOT_EMPIRICAL_PASS') and
+                    review['audit_evidence_sha256'] == audit_evidence_hashes and
+                    review['canonical_publichash_audit_reference'] == reference and
+                    review['missing_fixture_disposition'] == 'PREAPPROVED_SCOPE_ACCEPTED_NO_EXTRA_CHECKS', 'actual audit disposition unresolved')
+            reviewers.append(review['independent_reviewer_id']); add(root, inputs, path)
+        require(reviewers[0] != reviewers[1] and args.audit_pass_review_a != args.audit_pass_review_b, 'two independent actual reviews')
+    else:
+        require(args.audit_pass_review_a is None and args.audit_pass_review_b is None, 'affected first, no claimed future PASS')
+    budget_bytes = safe(root, 'TRAINING_BUDGET_V7.json').read_bytes()
+    budget = json.loads(budget_bytes); usage = budget['usage']; reserve = budget['confirmation_reserve']; limits = budget['limits']
+    require(budget['phase'] == 'V7' and not usage['active_run_ids'] and not usage.get('blocking_records') and
+            not usage.get('learning_steps_reserved') and not usage.get('counterfactual_reserved_branches') and
+            not usage.get('cpu_reserved_seconds'), 'idle/reconciled authoritative ledger required')
+    require(datetime.datetime.now(datetime.timezone.utc) < datetime.datetime.fromisoformat(budget['deadline_utc']), 'deadline')
+    require(reserve['ordinary_evaluations'] >= 150 and reserve['cpu_seconds'] >= 43200 and reserve['training_environment_steps'] >= 750000, 'protected reserves')
+    count = 1 if args.stage == 'affected' else 2
+    measured = sum(usage[k] for k in ('measured_experiment_cpu_seconds', 'measured_runner_cpu_seconds', 'measured_administration_cpu_seconds'))
+    require(usage['ordinary_evaluations']+count <= limits['ordinary_evaluations']-reserve['ordinary_evaluations'], 'ordinary capacity without reserve modification')
+    require(measured+count*360 <= limits['cpu_seconds']-reserve['cpu_seconds'], 'CPU ceilings plus runner capacity')
+    require(usage['learning_related_environment_steps']+(0 if count == 1 else 10000) <= limits['training_environment_steps']-reserve['training_environment_steps'], 'step capacity')
+    registry_bytes = safe(root, 'experiments/v7/REGISTRY.jsonl').read_bytes()
+    attempted = {json.loads(line).get('run_id') for line in registry_bytes.splitlines() if line}
+    ids = [AUDIT] if args.stage == 'affected' else [BASE, CANDIDATE]
+    packets = []
+    for run_id in ids:
+        require(run_id not in attempted and not safe(root, 'results/v7/raw/'+run_id).exists() and
+                not safe(root, 'configs/v7/'+run_id+'.json').exists(), 'existing attempt/config: no replay or duplicate shared baseline')
+        operation = 'public_replay' if args.stage == 'affected' else 'candidate_eval'
+        steps = 0 if args.stage == 'affected' else 5000
+        inner = dict(run_id=run_id, phase='V7', operation=operation, launch_authorized=False,
+                     ordinary_units=1, physical_episodes=0 if steps == 0 else 1,
+                     training_starts=0, counterfactual_branches=0, max_learning_related_steps=steps)
+        if steps == 0:
+            inner.update(mode='C_SUPPORT_AUDIT', parent_path=PUBLIC, evaluator_recipe_path=RECIPE,
+                         evaluator_physical_path=PHYSICAL, generator_lineage_sha256=GENERATOR,
+                         canonical_publichash_audit_reference=reference)
+        else:
+            pool = 'research/v7/train_validation_seed_pools.json'
+            world = ('MOBILENET', .6, 783974200425960)
+            require(sum((x['application'],x['rho'],x['seed']) == world for x in read(root,pool)['validation']) == 1, 'exact public world')
+            inner.update(policy='SEPARATE' if run_id == BASE else 'ROUTE_C', upload_rule='M0_COMMON',
+                         application=world[0], rho=world[1], seed=world[2], clock='ACTUAL_WALL',
+                         public_pool_path=pool, split='validation', users=20, jobs_per_user=10,
+                         generator_source_sha256=GENERATOR)
+        inner.update(source_inputs=dict(inputs), source_sha256=digest(inputs))
+        target = 'configs/v7/learning_target_'+run_id+'.json'
+        outer = dict(run_id=run_id, phase='V7', operation=operation, launch_authorized=False,
+                     target_module='scripts.v7_public_replay' if steps == 0 else 'scripts.v7_candidate_entry',
+                     target_spec=target, ordinary_units=1, training_starts=0, counterfactual_branches=0,
+                     max_learning_related_steps=steps, cpu_limit_seconds=300, wall_limit_seconds=900,
+                     logical_cpus=1, memory_mib=2048, source_review_A=None, source_review_B=None)
+        packets.append((run_id, target, inner, outer))
+    require(safe(root,'TRAINING_BUDGET_V7.json').read_bytes() == budget_bytes and
+            safe(root,'experiments/v7/REGISTRY.jsonl').read_bytes() == registry_bytes and full_source(root) == full, 'mutable snapshot changed')
+    require(all(sha(root,p) == h for p,h in inputs.items()), 'input changed before packet output')
+    out = safe(root, OWN+'/'+args.packet_name); require(not out.exists(), 'fresh HELD directory only')
+    out.mkdir(parents=True)
+    for run_id, target, inner, outer in packets:
+        directory = out/run_id; directory.mkdir()
+        write(directory/'inner.HELD.json', inner)
+        outer['inputs_sha256'] = dict(inputs, **{target: hashlib.sha256((directory/'inner.HELD.json').read_bytes()).hexdigest()})
+        write(directory/'outer.HELD.json', outer)
+    write(out/'provenance.HELD.json', dict(status='HELD_NOT_APPROVAL', stage=args.stage, run_order=ids,
+        source_sha256=MF, actual_audit_evidence_sha256=audit_evidence_hashes,
+        budget_sha256=hashlib.sha256(budget_bytes).hexdigest(), reserve_snapshot=reserve,
+        reserve_modified=False, maximum_target_cpu_seconds=count*300, runner_guard_capacity_seconds=count*60,
+        maximum_advances=0 if count == 1 else 10000, actual_future_costs=None,
+        cost_basis='pair:11 actual candidate receipts maximum9.06849CPU; audit:finite safety ceiling, no empirical C measurement',
+        holds=['fresh independent A/B exact final source/inner/outer/input/config gates; no self-certification',
+               'Root adoption spends sole C revision; generator never adopts or activates',
+               'live Linux fresh CPU/memory/disk affinity/rlimit/thread preflight and lock; authoritative idle reconciled ledger',
+               'Root reseal final launch_authorized bytes and exact permit; recheck source/budget/deadline immediately before each attempt',
+               'pair baseline then C immediately; no intervening source/load/config change apart from policy identity',
+               'main matrix SAME BASE raw identity only; no second registration/launch or additional independent observation',
+               'all failures/timeouts retained/charged; no retry, replacement seed, extra NN or old14/84 rerun',
+               'C mechanism.jsonl + mechanism_final.json + result error/completeness required; missing/errors =>unknown',
+               'fallback AVG result retained as physical result but never C mechanism gain; terminal false =>invalid'],
+        audit_design_caps=dict(patched_calls_max=12, public_prefix_max=145, total_max=157,
+            actual_counts=None, original_stream='FIXED_5MS', fixture_only='SYNTHETIC_ACTUAL_LAW_INTERFACE_FIXTURE',
+            extra_checks=0, scalar_internal_calls='NOT_INSTRUMENTED_UNKNOWN')))
+    fd = os.open(out, os.O_RDONLY)
+    try: os.fsync(fd)
+    finally: os.close(fd)
+
+
+if __name__ == '__main__':
+    main()

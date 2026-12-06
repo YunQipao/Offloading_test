@@ -45,3 +45,7 @@ V6源码收尾：A/B已验证报告的接口/源码安全缺口修复；实际�
 ## V7实际更新：完整有限反事实数据与同源续训
 B：20个预登记父世界全部成功，389状态/1040独立分支；12拟合与8开发验证整世界隔离。所有分支数据仍是原配对未来下固定AVG后续策略的实现代价，不是期望最优Q，8开发世界不是最终确认集。正在独立原始数据/支持覆盖审查，未开始拟合。
 D：C3_PREFIX12真实完成12完整200任务episode；20754环境推进，676 eligible Actor步骤，676 Critic步骤，BC60。数值修正仅改变Critic单位和损失尺度；环境物理奖励仍以模型ms定义。独立raw审查后批准的C3_TO100已在授权服务器运行，resume12到100且不重复BC。100为资源结算边界而非完整效能训练或选优点；当前无性能优越、收敛或可扩展性结论。
+
+## V7 C3 cumulative100: first deployed curve, development only
+
+The three preregistered FIXED_5MS actor-only evaluations all completed200required jobs. MN/.6:95.515ms, MN/.9:94.930ms, GRAY/.9:21.080ms mean all-task flow; seed IDs783974200425960/960675681931159/8714264879169262. All600 final routes were local/device_result, with zero uploaded application bytes or payload slots. This is observed deployment behavior at100, distinct from stochastic training entropy/action sampling; no cause or convergence claim follows. New evaluations used251advances,17.177841targetCPU seconds and.475515796runnerCPU seconds, billed3ordinary. Raw IDs V7_D_C3_CURVE100_MN06/MN09/GRAY09; independent reports research/v7/d_curve100_analysis.md and d_curve100_reliability.md. Historical same-world FIRST_AVG89.410ms is contextual only until exact reuse certification; full current matrix remains pending. No confidence interval/training-seed replication/independent confirmation is supplied by these3development worlds. Principal240unchanged, resource100→120active, no efficacy stopping/retuning.

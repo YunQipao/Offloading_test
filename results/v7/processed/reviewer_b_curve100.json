@@ -1,0 +1,186 @@
+{
+  "errors": [],
+  "rows": [
+    {
+      "run_id": "V7_D_C3_CURVE100_MN06",
+      "local_registry_statuses": [
+        "STARTED",
+        "SUCCEEDED"
+      ],
+      "cell": [
+        "MOBILENET",
+        0.6
+      ],
+      "seed": 783974200425960,
+      "J_ms": 95.515,
+      "holding_job_ms": 19103,
+      "advances": 144,
+      "ticks": 1433,
+      "commits": 143,
+      "uncommitted": 1,
+      "all_local_routes": 200,
+      "upload_proposals": 0,
+      "latewall_ns_total": 4195344,
+      "latecpu_ns_total": 2074473,
+      "target_cpu_s": 9.06849,
+      "runner_cpu_s": 0.14852817000000001,
+      "wall_s": 13.334777476266026,
+      "peak_rss_bytes": 260587520,
+      "recipe_hash": "b5205cbf1e9f9f9cbdccc9ac53225989954a5e616840ad3912212e3c8d6f63ef",
+      "airtime_ms": {
+        "downlink": 1.024,
+        "forward": 0,
+        "reverse": 0.089088,
+        "uplink": 42.73102222222222
+      },
+      "trace_events": {
+        "release": 200,
+        "cpu_slot": 32959,
+        "network_slot": 5732,
+        "report_snapshot": 664,
+        "message_delivered": 1462,
+        "cpu_start": 200,
+        "usable": 200,
+        "cpu_complete": 200
+      },
+      "byte_serialized": {
+        "command": 12800,
+        "command_ack": 6400,
+        "delivery_ack": 6336,
+        "descriptor": 25600,
+        "report": 88160
+      },
+      "file_hashes": {
+        "receipt.json": "f7a921972eae782c453a81ce435c3715949330cb72d8df79b97cc93ed93ebc63",
+        "target/result.json": "f0a9a04f71d9ed6199c9bff575681e6591b8f632c3ae312b683372b28f17062d",
+        "target/physical_result.json": "0aeb654ec092d795d0a883b323903027ace8d2d063de9768a8736391e2a08882",
+        "target/physical_config_recipe.json": "3eab675e5ddbc848b0a60f3a337dea9ad93989935379c244ae59b867139d44dd",
+        "target/registration_progress.jsonl": "1367ced1595cf84a0b53c2095d2a19f2760a34a3df75249c3961dd65859ea577"
+      }
+    },
+    {
+      "run_id": "V7_D_C3_CURVE100_MN09",
+      "local_registry_statuses": [
+        "STARTED",
+        "SUCCEEDED"
+      ],
+      "cell": [
+        "MOBILENET",
+        0.9
+      ],
+      "seed": 960675681931159,
+      "J_ms": 94.93,
+      "holding_job_ms": 18986,
+      "advances": 99,
+      "ticks": 989,
+      "commits": 99,
+      "uncommitted": 0,
+      "all_local_routes": 200,
+      "upload_proposals": 0,
+      "latewall_ns_total": 3113828,
+      "latecpu_ns_total": 0,
+      "target_cpu_s": 6.088195,
+      "runner_cpu_s": 0.16430715299999998,
+      "wall_s": 6.823555699549615,
+      "peak_rss_bytes": 250384384,
+      "recipe_hash": "33297a5f1c3f2c4f69cc9cf3a836b8d4a273f1f5fdb55e1d45d7da65f60624e1",
+      "airtime_ms": {
+        "downlink": 1.024,
+        "forward": 0,
+        "reverse": 0.06144,
+        "uplink": 30.438933333333335
+      },
+      "trace_events": {
+        "cpu_slot": 22747,
+        "network_slot": 3956,
+        "report_snapshot": 456,
+        "message_delivered": 1252,
+        "release": 200,
+        "cpu_start": 200,
+        "usable": 200,
+        "cpu_complete": 200
+      },
+      "byte_serialized": {
+        "command": 12800,
+        "command_ack": 6400,
+        "delivery_ack": 6272,
+        "descriptor": 25600,
+        "report": 61648
+      },
+      "file_hashes": {
+        "receipt.json": "58c64ce29f21a15aacd1ae44916d0b1f002df852ac7e329423797d06ac86a2d3",
+        "target/result.json": "a2bce2d65660682d6826240719c87dfe9b26dfe83b67c816b1674b60b8bb98be",
+        "target/physical_result.json": "e530318dc7cba474080c21c29a76fa2cb9ccda09398c51e3573f9fa23eecb2ea",
+        "target/physical_config_recipe.json": "697f12b2f118d5a641f27e26e277d0d55e599ae9b69e8bdcf1ca0cfe44e31cab",
+        "target/registration_progress.jsonl": "1be163f8db10e37e2c8a31c1e8771a416ea5e2a0b7d23bebd8707b7301e92152"
+      }
+    },
+    {
+      "run_id": "V7_D_C3_CURVE100_GRAY09",
+      "local_registry_statuses": [
+        "STARTED",
+        "SUCCEEDED"
+      ],
+      "cell": [
+        "GRAY",
+        0.9
+      ],
+      "seed": 8714264879169262,
+      "J_ms": 21.08,
+      "holding_job_ms": 4216,
+      "advances": 8,
+      "ticks": 73,
+      "commits": 7,
+      "uncommitted": 1,
+      "all_local_routes": 200,
+      "upload_proposals": 0,
+      "latewall_ns_total": 509666,
+      "latecpu_ns_total": 0,
+      "target_cpu_s": 2.021156,
+      "runner_cpu_s": 0.162680473,
+      "wall_s": 2.618188607506454,
+      "peak_rss_bytes": 230567936,
+      "recipe_hash": "2acf06c26ece1192717491f42b07facc09e195177c6149d36c1b6bde0f33205a",
+      "airtime_ms": {
+        "downlink": 1.024,
+        "forward": 0,
+        "reverse": 0.006144,
+        "uplink": 18.58222222222222
+      },
+      "trace_events": {
+        "release": 200,
+        "cpu_slot": 1679,
+        "network_slot": 292,
+        "report_snapshot": 46,
+        "message_delivered": 833,
+        "cpu_start": 200,
+        "usable": 200,
+        "cpu_complete": 200
+      },
+      "byte_serialized": {
+        "command": 12800,
+        "command_ack": 6400,
+        "delivery_ack": 6080,
+        "descriptor": 25600,
+        "report": 8560
+      },
+      "file_hashes": {
+        "receipt.json": "49567a293fe92feca63dd8b56f1423d81885b73f36092ecdc3df5eae33fee44a",
+        "target/result.json": "e00b76876da435de151282ddb62311b7f3d5cae07e1df3bca70a9222d9388e60",
+        "target/physical_result.json": "f95c43e7a1ee33f9b24f699d8026a03bfd46020d70c95ec687c5369c5d8a63ce",
+        "target/physical_config_recipe.json": "ab67c0da3a8341bc92f11bd1f6775a951d70d318fd3ee16e5765b62dbb51896d",
+        "target/registration_progress.jsonl": "0e83d082c3e71f5b0277bde4b55faaafc9ca2365363f16da5b3ae6ddfaf1d6a1"
+      }
+    }
+  ],
+  "partial_own_process_cpu_seconds": 0.17857,
+  "peak_rss_native_bytes": 119635968,
+  "scope": "stdlib raw JSON/source/hash only; no project imports, Torch/model/physics calls",
+  "registry_reconciled": {
+    "sha256": "bfec6666f65c8f6f59588640aea83e3059a15cdf68e0a31501a41d56b87b69c1",
+    "records": 737,
+    "curve_receipts_exact": true,
+    "observed120": "STARTED"
+  },
+  "registry_sync_partial_process_cpu_seconds": 0.0184
+}

@@ -1,0 +1,253 @@
+"""UNRUN SOURCE-ONLY administrative proposal, not a launcher or approval.
+Future invocation requires completed D240 and B fits plus actual MF550b promotion.
+Reads JSON metadata and opaque artifact bytes for hashes only; never decodes models.
+Writes fresh HELD work-directory drafts only. No project imports or subprocess.
+"""
+import argparse
+import datetime
+import hashlib
+import json
+import os
+from pathlib import Path
+
+MF = '550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256'
+D_MF = '538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081'
+D_CFG = '346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc'
+BC = 'results/v7/raw/V7_D_C3_PREFIX12_SEED1/target/bc_only_actor.pt'
+BC_SHA = '0caad1f16d9390e35b6ffb505407d587823de7ff3aa094b87409a865e4409332'
+GENERATOR = 'dcd9f9f312627738b878b6ceaaec173741d38ce96358e37b9cc03848cf9906a8'
+OWN = 'work/v7_learning_proposals/development_matrix'
+MANIFEST = 'research/v7/development_validation6_manifest.json'
+WORLD_SHA = 'af581e0d1dfb1ba3aab7fb3895ce229f14df14eb41e30a9911a6b7031fe8232b'
+CELLS = [('MN06', 'MOBILENET', .6, 783974200425960),
+         ('MN09', 'MOBILENET', .9, 960675681931159),
+         ('GRAY09', 'GRAY', .9, 8714264879169262)]
+ROLES = [('ALL_LOCAL', 'ALL_LOCAL', None), ('AVG_M0', 'AVG_EFT', 'M0_COMMON'),
+         ('AVG_M1', 'AVG_EFT', 'M1_REMAINING_AIRTIME'),
+         ('CPU_M0', 'CPU_ONLY', 'M0_COMMON'), ('SEP_M0', 'SEPARATE', 'M0_COMMON'),
+         ('SEP_M1', 'SEPARATE', 'M1_REMAINING_AIRTIME'),
+         ('DEV_PRIOR', 'DEV_PRIOR_SELECTOR', None), ('D_BC', 'ROUTE_D', None),
+         ('D_PPO240', 'ROUTE_D', None), ('B_RIDGE', 'ROUTE_B', None),
+         ('B_MLP31001', 'ROUTE_B', None), ('B_CELL', 'ROUTE_B', None),
+         ('B_SUPPORT_ZERO', 'ROUTE_B', None), ('B_COMPONENT_ZERO', 'ROUTE_B', None)]
+DOCS = ['research/v7/clock_tradeoff_amendment.md', 'research/v7/development_evaluation_protocol.md',
+        'research/v7/fixed_prior_reuse_proof.md', 'research/v7/shared_C_calendar_control_role.json',
+        'research/v7/shared_C_calendar_control_review.md', 'research/v7/b_finite_fit_packet_plan.md',
+        'research/v7/development_matrix_packet_plan.md', MANIFEST,
+        'research/v7/train_validation_seed_pools.json', 'research/v7/train_validation_gray_amendment.json',
+        'research/v7/shared_teacher_enrollment.json', 'logs/v7/candidate_eval_cost_receipt_scan.json']
+
+
+def require(condition, message):
+    if not condition:
+        raise RuntimeError(message)
+
+
+def digest(value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(',', ':'), allow_nan=False).encode()).hexdigest()
+
+
+def safe(root, relative):
+    p = Path(relative)
+    require(not p.is_absolute() and '..' not in p.parts, 'unsafe relative path')
+    require(not any('sealed' in x.lower() or 'reserved_confirmation' in x.lower() for x in p.parts), 'confirmation forbidden')
+    p = (root/p).resolve()
+    require(p.is_relative_to(root), 'outside project')
+    return p
+
+
+def sha(root, relative):
+    h = hashlib.sha256()
+    with safe(root, relative).open('rb') as stream:
+        for block in iter(lambda: stream.read(1024*1024), b''):
+            h.update(block)
+    return h.hexdigest()
+
+
+def read(root, relative):
+    return json.loads(safe(root, relative).read_text())
+
+
+def full_source(root):
+    result = {str(p.relative_to(root)): sha(root, str(p.relative_to(root)))
+              for directory in ('simulator', 'baselines', 'methods', 'scripts')
+              for p in sorted((root/directory).rglob('*.py')) if not p.name.startswith('._')}
+    result['requirements-v6-lock.txt'] = sha(root, 'requirements-v6-lock.txt')
+    return result
+
+
+def write(path, value):
+    with path.open('x') as stream:
+        json.dump(value, stream, sort_keys=True, indent=2, allow_nan=False)
+        stream.write('\n'); stream.flush(); os.fsync(stream.fileno())
+
+
+def terminal(root, run_id, expected_source):
+    require(Path(run_id).name == run_id and run_id.startswith('V7_'), 'literal run ID only')
+    prefix = 'results/v7/raw/'+run_id
+    receipt = read(root, prefix+'/receipt.json')
+    require(receipt['status'] == 'SUCCEEDED' and receipt['exit_code'] == 0 and
+            receipt['source_sha256'] == expected_source and not receipt.get('timed_out') and
+            not receipt.get('partial_counter_unknown') and not receipt.get('unresolved_step_capacity'), 'incomplete/wrong-source parent')
+    return prefix, receipt
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root', required=True)
+    parser.add_argument('--d240-run-id', required=True)
+    parser.add_argument('--packet-name', required=True)
+    args = parser.parse_args()
+    root = Path(args.root).resolve()
+    require(Path(args.packet_name).name == args.packet_name and args.packet_name not in ('', '.', '..'), 'fresh single directory name')
+    full = full_source(root); require(digest(full) == MF, 'actual promoted MF550b required; no idle-gap promotion')
+    require(sha(root, MANIFEST) == WORLD_SHA, 'public worlds changed')
+    inputs = dict(full)
+    for relative in DOCS:
+        inputs[relative] = sha(root, relative)
+    prefix, dr = terminal(root, args.d240_run_id, D_MF)
+    result = read(root, prefix+'/target/result.json'); outcome = result['outcome']
+    require(result['status'] == 'COMPLETE' and result['error'] is None and
+            not result['incomplete_advance_accounting'], 'D240 target incomplete')
+    require((outcome['trained_episodes_total'], outcome['logical_horizon'], outcome['model_seed'],
+             outcome['replica'], outcome['value_unit_ms'], outcome['logical_configuration_sha256']) ==
+            (240, 240, 7308101, 0, 1000, D_CFG), 'wrong D principal artifact')
+    require(dr['config']['operation'] == 'train' and dr['config']['logical_configuration_sha256'] == D_CFG, 'D parent identity')
+    for relative in (prefix+'/receipt.json', prefix+'/target/result.json', prefix+'/target/ppo_actor.pt',
+                     'results/v7/raw/V7_D_C3_PREFIX12_SEED1/receipt.json',
+                     'results/v7/raw/V7_D_C3_PREFIX12_SEED1/target/result.json', BC):
+        inputs[relative] = sha(root, relative)
+    require(inputs[BC] == BC_SHA, 'original own-seed BC changed; never use resumed PPO as BC')
+    bp, br = terminal(root, 'V7_D_C3_PREFIX12_SEED1', D_MF)
+    bc_result = read(root, bp+'/target/result.json')['outcome']
+    require((bc_result['model_seed'], bc_result['replica'], bc_result['logical_configuration_sha256']) ==
+            (7308101, 0, D_CFG), 'BC parent lineage')
+    d_bindings = {'D_BC': dict(artifact_path=BC, artifact_sha256=BC_SHA),
+                  'D_PPO240': dict(artifact_path=prefix+'/target/ppo_actor.pt',
+                                   artifact_sha256=inputs[prefix+'/target/ppo_actor.pt'])}
+    for binding in d_bindings.values():
+        binding.update(training_config_hash=D_CFG, training_source_hash=D_MF)
+    b_bindings = {}
+    for method, seed, run_id in [('RIDGE', None, 'V7_B_FULL20_RIDGE_1'),
+                                  ('MLP', 31001, 'V7_B_FULL20_MLP_SEED31001'),
+                                  ('CELL', None, 'V7_B_FULL20_CELL_1')]:
+        base, receipt = terminal(root, run_id, MF)
+        summary = read(root, base+'/target/runner_summary.json')
+        author = read(root, base+'/target/fit/result.json')
+        actual_seed = summary['model_seed']
+        require(actual_seed is None if seed is None else type(actual_seed) is int and actual_seed == seed, 'strict B seed')
+        require(summary['status'] == 'COMPLETE' and summary['error'] is None and summary['model_available'] is True,
+                'failed/coverage-inconclusive B cannot deploy')
+        author_seed = author['model_seed']; outer_seed = receipt['config']['model_seed']
+        require((author_seed is None and outer_seed is None) if seed is None else
+                type(author_seed) is int and type(outer_seed) is int and author_seed == outer_seed == seed,
+                'strict actual/author/outer B seed')
+        require(author['status'] == 'COMPLETE' and author['method'] == method,
+                'author metadata mismatch')
+        artifact = base+'/target/fit/artifact.json'
+        require(sha(root, artifact) == author['artifact_sha256'], 'actual B artifact hash')
+        require(receipt['config']['operation'] == 'b_fit' and receipt['config']['model_seed'] == seed and
+                receipt['config']['logical_configuration_sha256'] == author['logical_configuration_sha256'], 'B parent config')
+        for relative in (base+'/receipt.json', base+'/target/runner_summary.json', base+'/target/fit/result.json', artifact):
+            inputs[relative] = sha(root, relative)
+        b_bindings[method] = dict(artifact_path=artifact, artifact_sha256=author['artifact_sha256'],
+                                  training_config_hash=author['logical_configuration_sha256'],
+                                  training_source_hash=MF, training_model_seed=seed)
+    # Artifact JSON is opaque here. Actual v2/schema/mask/support equivalence is
+    # a mandatory fresh independent review hold, never inferred from role names.
+    budget_bytes = safe(root, 'TRAINING_BUDGET_V7.json').read_bytes()
+    budget = json.loads(budget_bytes); usage = budget['usage']; reserve = budget['confirmation_reserve']; limits = budget['limits']
+    require(budget['phase'] == 'V7' and not usage['active_run_ids'] and not usage.get('blocking_records') and
+            not usage.get('learning_steps_reserved') and not usage.get('counterfactual_reserved_branches'), 'active/unresolved work')
+    require(datetime.datetime.now(datetime.timezone.utc) < datetime.datetime.fromisoformat(budget['deadline_utc']), 'deadline')
+    require(reserve['ordinary_evaluations'] >= 150 and reserve['cpu_seconds'] >= 43200 and
+            reserve['training_environment_steps'] >= 750000, 'protected reserves')
+    measured = sum(usage[k] for k in ('measured_experiment_cpu_seconds', 'measured_runner_cpu_seconds', 'measured_administration_cpu_seconds'))
+    require(usage['ordinary_evaluations']+67 <= limits['ordinary_evaluations']-reserve['ordinary_evaluations'],
+            '67-attempt matrix does not fit actual reserve; do not release180 automatically')
+    # Prospectively revised resource-only ceilings: stored11candidate receipts
+    # max9.06849CPU; unseen B/post-D cost may still exceed300 and must stop.
+    require(measured+usage['cpu_reserved_seconds']+67*360 <= limits['cpu_seconds']-reserve['cpu_seconds'], 'whole matrix CPU capacity')
+    require(usage['learning_related_environment_steps']+67*5000 <= limits['training_environment_steps']-reserve['training_environment_steps'], 'whole matrix steps')
+    registry_bytes = safe(root, 'experiments/v7/REGISTRY.jsonl').read_bytes()
+    registry = [json.loads(line) for line in registry_bytes.splitlines() if line]
+    attempted = {row.get('run_id') for row in registry}
+    rows = []; packets = []; derivations = []
+    worlds = read(root, MANIFEST)['worlds']
+    for clock in ('FIXED_5MS', 'ACTUAL_WALL'):
+        for label, app, rho, seed in CELLS if clock == 'FIXED_5MS' else CELLS[:2]:
+            pool = 'research/v7/'+('train_validation_seed_pools.json' if app == 'MOBILENET' else 'train_validation_gray_amendment.json')
+            require(type(seed) is int and sum((x['application'], x['rho'], x['seed']) == (app, rho, seed) for x in worlds) == 1, 'exact manifest world')
+            require(sum((x['application'], x['rho'], x['seed']) == (app, rho, seed) for x in read(root, pool)['validation']) == 1, 'exact public pool world')
+            for role, policy, upload in ROLES:
+                run_id = 'V7_DEV_'+role+'_'+label+('_FIXED' if clock == 'FIXED_5MS' else '_ACTUAL')
+                if role == 'SEP_M0' and label == 'MN06' and clock == 'ACTUAL_WALL':
+                    run_id = 'V7_SHARED_SEPARATE_MN06_ACTUAL'
+                if role == 'DEV_PRIOR' and clock == 'FIXED_5MS':
+                    constituent = 'AVG_M0' if label == 'MN06' else 'ALL_LOCAL'
+                    derivations.append(dict(role=role, cell=label, clock=clock, seed=seed,
+                        status='DERIVATION_PENDING_NOT_A_RESULT_OR_CANDIDATE_SPEC',
+                        constituent_run_id='V7_DEV_'+constituent+'_'+label+'_FIXED',
+                        proof='research/v7/fixed_prior_reuse_proof.md', required_same_step_cap=5000,
+                        before_materialization=['actual successful constituent/full200task raw/recipe/source metadata proof',
+                            'independent positive physical projection review; exclude measured timing/resources/receipt/execution counts'],
+                        additional_physical_executions=0, resource_measurements='N/A not measured', independent_observation=False))
+                    rows.append(dict(role=role, cell=label, clock=clock, derived_requirement=True)); continue
+                require(run_id not in attempted and not safe(root, 'results/v7/raw/'+run_id).exists() and
+                        not safe(root, 'configs/v7/'+run_id+'.json').exists(), 'existing/attempted matrix ID: no replay')
+                inner = dict(run_id=run_id, phase='V7', operation='candidate_eval', launch_authorized=False,
+                    ordinary_units=1, physical_episodes=1, training_starts=0, counterfactual_branches=0,
+                    max_learning_related_steps=5000, policy=policy, application=app, rho=rho, seed=seed,
+                    clock=clock, public_pool_path=pool, split='validation', users=20, jobs_per_user=10,
+                    generator_source_sha256=GENERATOR)
+                if upload is not None:
+                    inner['upload_rule'] = upload
+                if role in d_bindings:
+                    inner.update(d_bindings[role])
+                if policy == 'ROUTE_B':
+                    method = {'B_RIDGE': 'RIDGE', 'B_MLP31001': 'MLP', 'B_CELL': 'CELL',
+                              'B_SUPPORT_ZERO': 'RIDGE', 'B_COMPONENT_ZERO': 'CELL'}[role]
+                    inner.update(b_bindings[method]); inner['b_variant'] = 'SUPPORT_ZERO' if 'ZERO' in role else method
+                    if 'ZERO' in role:
+                        inner['b_zero_scope'] = 'SUPPORT_ONLY' if role == 'B_SUPPORT_ZERO' else 'CELL_COMPONENT_AND_SUPPORT'
+                inner['source_inputs'] = dict(inputs); inner['source_sha256'] = digest(inputs)
+                target = 'configs/v7/learning_target_'+run_id+'.json'
+                outer = dict(run_id=run_id, phase='V7', operation='candidate_eval', launch_authorized=False,
+                    target_module='scripts.v7_candidate_entry', target_spec=target, ordinary_units=1,
+                    training_starts=0, counterfactual_branches=0, max_learning_related_steps=5000,
+                    cpu_limit_seconds=300, wall_limit_seconds=900, logical_cpus=1, memory_mib=2048,
+                    source_review_A=None, source_review_B=None)
+                packets.append((run_id, target, inner, outer))
+                rows.append(dict(role=role, cell=label, clock=clock, run_id=run_id, derived_requirement=False))
+    require(len(rows) == 70 and len(packets) == 67 and len(derivations) == 3, 'finite matrix count')
+    require(safe(root, 'TRAINING_BUDGET_V7.json').read_bytes() == budget_bytes and
+            safe(root, 'experiments/v7/REGISTRY.jsonl').read_bytes() == registry_bytes and full_source(root) == full, 'mutable snapshot changed')
+    out = safe(root, OWN+'/'+args.packet_name); require(not out.exists(), 'fresh output only')
+    out.mkdir(parents=True)
+    for run_id, target, inner, outer in packets:
+        directory = out/run_id; directory.mkdir()
+        write(directory/'inner.HELD.json', inner)
+        outer['inputs_sha256'] = dict(inputs, **{target: hashlib.sha256((directory/'inner.HELD.json').read_bytes()).hexdigest()})
+        write(directory/'outer.HELD.json', outer)
+    write(out/'matrix_requirements.json', dict(status='HELD_NOT_APPROVAL', rows=rows, prior_derivations=derivations,
+        physical_attempts=67, conceptual_fixed_rows=42, conceptual_actual_rows=28, source_sha256=MF,
+        authoritative_budget_sha256=hashlib.sha256(budget_bytes).hexdigest(), reserve_snapshot=reserve,
+        maximum_target_cpu_seconds=20100, maximum_runner_guard_capacity_seconds=4020,
+        maximum_advances=335000, artifact_binding_model_decode_performed=False,
+        holds=['fresh A/B actual v2 B artifacts and D/BC metadata/lineage/schema certification',
+               'prove Ridge/MLP support-only ZERO identical support/action paths on actual artifacts; otherwise14role envelope blocked',
+               'three fixed prior rows remain missing until successful constituent provenance and projection review',
+               'shared SEP ACTUAL must run immediately before separately gated C arm; one rawID, no second baseline',
+               'full future fair matrix/boundary/curve/C obligations and explicit reserve decision; no automatic150 activation',
+               'exact source/config/artifact review, Root activation/reseal and live Linux preflight'],
+        excluded=['boundary12 until selected primary and separate scoped approval', 'extra seeds/scratch/confirmation',
+                  'best checkpoint selection', 'ACTUAL ranking by FIXED outcomes', 'physical DERIVED timing/resource claims']))
+    fd = os.open(out, os.O_RDONLY)
+    try:
+        os.fsync(fd)
+    finally:
+        os.close(fd)
+
+
+if __name__ == '__main__':
+    main()

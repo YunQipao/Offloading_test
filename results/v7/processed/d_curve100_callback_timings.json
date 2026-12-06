@@ -1,0 +1,144 @@
+{
+  "status": "READONLY_STORED_TIMING_DESCRIPTIVE",
+  "worlds": {
+    "MN06": {
+      "run_id": "V7_D_C3_CURVE100_MN06",
+      "clock": "FIXED_5MS",
+      "status": "COMPLETE",
+      "measured_inclusive_callback_wall": {
+        "n_present": 144,
+        "n_missing": 0,
+        "first_ms": 3.126896,
+        "median_ms": 10.903191,
+        "p95_nearest_rank_ms": 16.701672,
+        "max_ms": 53.435585,
+        "sum_recorded_ms": 1621.8596750000004
+      },
+      "measured_inclusive_callback_cpu": {
+        "n_present": 144,
+        "n_missing": 0,
+        "first_ms": 0.674304,
+        "median_ms": 9.155035999999999,
+        "p95_nearest_rank_ms": 14.914413,
+        "max_ms": 53.368804,
+        "sum_recorded_ms": 1352.6082589999996
+      },
+      "measured_late_validation_wall": {
+        "n_present": 143,
+        "n_missing": 1,
+        "first_ms": 0.027623,
+        "median_ms": 0.029106,
+        "p95_nearest_rank_ms": 0.035142,
+        "max_ms": 0.055448,
+        "sum_recorded_ms": 4.195343999999999
+      },
+      "measured_late_validation_cpu": {
+        "n_present": 143,
+        "n_missing": 1,
+        "first_ms": 0.0,
+        "median_ms": 0.0,
+        "p95_nearest_rank_ms": 0.0,
+        "max_ms": 2.074473,
+        "sum_recorded_ms": 2.074473
+      },
+      "callback_scope": "INCLUSIVE first-stage observation/public bridge + features + actor forward + action schema PLUS any performed late validation already added into wall_ns/cpu_ns. Separate late summaries are diagnostic SUBSETS, NEVER add again; not isolated NN or model-load cold startup.",
+      "task_J_uses_declared_fixed_clock": true,
+      "not_ACTUAL_CLOCK_net_result": true,
+      "terminal_uncommitted": 1
+    },
+    "MN09": {
+      "run_id": "V7_D_C3_CURVE100_MN09",
+      "clock": "FIXED_5MS",
+      "status": "COMPLETE",
+      "measured_inclusive_callback_wall": {
+        "n_present": 99,
+        "n_missing": 0,
+        "first_ms": 3.163931,
+        "median_ms": 11.336841,
+        "p95_nearest_rank_ms": 16.829423,
+        "max_ms": 44.062629,
+        "sum_recorded_ms": 1142.6888249999997
+      },
+      "measured_inclusive_callback_cpu": {
+        "n_present": 99,
+        "n_missing": 0,
+        "first_ms": 2.980582,
+        "median_ms": 9.813678,
+        "p95_nearest_rank_ms": 16.197698,
+        "max_ms": 41.415516,
+        "sum_recorded_ms": 952.885703
+      },
+      "measured_late_validation_wall": {
+        "n_present": 99,
+        "n_missing": 0,
+        "first_ms": 0.027866,
+        "median_ms": 0.031711,
+        "p95_nearest_rank_ms": 0.040437,
+        "max_ms": 0.045647,
+        "sum_recorded_ms": 3.113828
+      },
+      "measured_late_validation_cpu": {
+        "n_present": 99,
+        "n_missing": 0,
+        "first_ms": 0.0,
+        "median_ms": 0.0,
+        "p95_nearest_rank_ms": 0.0,
+        "max_ms": 0.0,
+        "sum_recorded_ms": 0.0
+      },
+      "callback_scope": "INCLUSIVE first-stage observation/public bridge + features + actor forward + action schema PLUS any performed late validation already added into wall_ns/cpu_ns. Separate late summaries are diagnostic SUBSETS, NEVER add again; not isolated NN or model-load cold startup.",
+      "task_J_uses_declared_fixed_clock": true,
+      "not_ACTUAL_CLOCK_net_result": true,
+      "terminal_uncommitted": 0
+    },
+    "GRAY09": {
+      "run_id": "V7_D_C3_CURVE100_GRAY09",
+      "clock": "FIXED_5MS",
+      "status": "COMPLETE",
+      "measured_inclusive_callback_wall": {
+        "n_present": 8,
+        "n_missing": 0,
+        "first_ms": 3.05565,
+        "median_ms": 18.445265499999998,
+        "p95_nearest_rank_ms": 24.900616,
+        "max_ms": 24.900616,
+        "sum_recorded_ms": 137.903301
+      },
+      "measured_inclusive_callback_cpu": {
+        "n_present": 8,
+        "n_missing": 0,
+        "first_ms": 0.704488,
+        "median_ms": 15.0008725,
+        "p95_nearest_rank_ms": 21.934551,
+        "max_ms": 21.934551,
+        "sum_recorded_ms": 113.418959
+      },
+      "measured_late_validation_wall": {
+        "n_present": 7,
+        "n_missing": 1,
+        "first_ms": 0.027666,
+        "median_ms": 0.084009,
+        "p95_nearest_rank_ms": 0.089548,
+        "max_ms": 0.089548,
+        "sum_recorded_ms": 0.509666
+      },
+      "measured_late_validation_cpu": {
+        "n_present": 7,
+        "n_missing": 1,
+        "first_ms": 0.0,
+        "median_ms": 0.0,
+        "p95_nearest_rank_ms": 0.0,
+        "max_ms": 0.0,
+        "sum_recorded_ms": 0.0
+      },
+      "callback_scope": "INCLUSIVE first-stage observation/public bridge + features + actor forward + action schema PLUS any performed late validation already added into wall_ns/cpu_ns. Separate late summaries are diagnostic SUBSETS, NEVER add again; not isolated NN or model-load cold startup.",
+      "task_J_uses_declared_fixed_clock": true,
+      "not_ACTUAL_CLOCK_net_result": true,
+      "terminal_uncommitted": 1
+    }
+  },
+  "measured_partial_self_cpu_seconds": 0.106416,
+  "scope": "storedthreephysicalJSON read/summary only, no new controller/forward/physics; selfthroughprewrite, otheradminunmetered",
+  "previous_readonly_analysis_failure": "missing terminal late_validation_wall_ns caused KeyError; no project execution or output; partialCPU unmetered, not zero. Corrected summary retains missing counts, never zero fills.",
+  "timing_scope_correction": "Independent source review found inherited _invoke adds latevalidation times to wall_ns/cpu_ns; corrected scope before any ACTUAL net-benefit claim. Raw values and numerical summaries unchanged."
+}

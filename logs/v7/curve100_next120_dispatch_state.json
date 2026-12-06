@@ -1,0 +1,37 @@
+{
+  "completed": [
+    {
+      "exit_code": 0,
+      "run_id": "V7_D_C3_CURVE100_MN06",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_D_C3_CURVE100_MN09",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_D_C3_CURVE100_GRAY09",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_D_C3_TO120_SEED1",
+      "status": "SUCCEEDED"
+    }
+  ],
+  "current": null,
+  "measured_partial_dispatch_self_cpu_seconds": 0.7512329999999999,
+  "measurement_scope": "self only; waited runner/target CPU not counted again; finalwrite/exit/SSH unmetered",
+  "ordered_run_ids": [
+    "V7_D_C3_CURVE100_MN06",
+    "V7_D_C3_CURVE100_MN09",
+    "V7_D_C3_CURVE100_GRAY09",
+    "V7_D_C3_TO120_SEED1"
+  ],
+  "pid": 284977,
+  "runner_pid": 284984,
+  "started_at_utc": "2026-12-06T20:33:25.512402+00:00",
+  "status": "SUCCEEDED"
+}

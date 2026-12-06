@@ -1,0 +1,19 @@
+{
+  "actual_billing_unchanged": "new journal attempts only; unused reservation released on terminal",
+  "cpu_cap": 14400,
+  "inner_sha256": "12fe5ac4a4d0713faf57260de2016c4f6a1bf7f4d9a4f52539f4e4a26c612c05",
+  "kind": "RESOURCE_ALLOCATION_ONLY_NOT_SCIENTIFIC_REVISION",
+  "launch_authorized": false,
+  "mean_projection": 128136,
+  "new_advance_allowance": 200000,
+  "new_directory": "work/v7_learning_proposals/d_next_chunks/120_to_200_resource200k",
+  "observed_stratified_max_projection": 154780,
+  "old_advance_allowance": 170000,
+  "old_directory": "work/v7_learning_proposals/d_next_chunks/120_to_200",
+  "outer_sha256": "a406853cc1e6dd8456c95294eada4cf2962ad341c8524a60f785e77aadc07732",
+  "projection_not_future_guarantee": true,
+  "protected_confirmation_steps": 750000,
+  "remaining_episodes": 80,
+  "source_cfg_model_seed_horizon_reward_unchanged": true,
+  "wall_cap": 21600
+}
