@@ -2104,19 +2104,20 @@
   "active_deadline_utc": "2026-12-09T07:02:01+00:00",
   "historical_top_level_budget_scope": "V1-V5 preserved; active V7 ledger supersedes for new work",
   "v7_runtime_snapshot": {
-    "ordinary_evaluations": 199,
+    "ordinary_evaluations": 203,
     "counterfactual_branches": 162,
     "training_starts": 0,
     "training_steps": 0,
     "active_run_ids": [],
-    "measured_experiment_cpu_seconds": 498.470058,
-    "measured_runner_cpu_seconds": 7.034700918,
+    "measured_experiment_cpu_seconds": 541.254801,
+    "measured_runner_cpu_seconds": 7.307542561,
     "measured_administration_cpu_seconds": 44.770543866,
-    "unmeasured_tail_capacity_seconds": 2000.0,
+    "unmeasured_tail_capacity_seconds": 2040.0,
     "confirmation_ordinary_reserved": 150,
     "model_ready": "SCOPED_E2_S20_L3",
     "benchmark_ready": false,
     "learning_ready": false,
     "publication": "PRIVATE_NO_V7_AUTHORIZATION"
-  }
+  },
+  "v7_next_action": "Independent lazy raw review; application-grounded workload/baseline exact source and cost gates before paired headroom"
 }

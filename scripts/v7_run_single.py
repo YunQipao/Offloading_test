@@ -18,13 +18,19 @@ def main():
  m={str(p.relative_to(R)):sha(p) for d in ('simulator','baselines','methods','scripts') for p in sorted((R/d).rglob('*.py')) if not p.name.startswith('._')};m['requirements-v6-lock.txt']=sha(R/'requirements-v6-lock.txt');mh=hashlib.sha256(json.dumps(m,sort_keys=True,separators=(',',':')).encode()).hexdigest()
  assert m==a['source_manifest'] and mh==a['source_sha256'] and mh in e['approved_code_hashes']
  for n,h in b['legacy_hashes'].items():assert sha(R/n)==h
- assert c['operation'] in ('public_audit','exact_branch','physical_audit','workload_cost','application_measure','workload_scale_cost','fast_equiv','gray_batch','cnn_measure','matched_anchor')
+ assert c['operation'] in ('public_audit','exact_branch','physical_audit','workload_cost','application_measure','workload_scale_cost','fast_equiv','gray_batch','cnn_measure','matched_anchor','lazy_equivalence','application_benchmark')
  assert c['ordinary_units']==1 and c['counterfactual_branches']==(1 if c['operation']=='exact_branch' else 0)
- cpu_cap,wall_cap={'exact_branch':(30,60),'public_audit':(10,30),'physical_audit':(90,120),'workload_cost':(90,120),'application_measure':(30,60),'workload_scale_cost':(900,1200),'fast_equiv':(90,120),'gray_batch':(30,60),'cnn_measure':(60,120),'matched_anchor':(30,60)}[c['operation']]
+ cpu_cap,wall_cap={'exact_branch':(30,60),'public_audit':(10,30),'physical_audit':(90,120),'workload_cost':(90,120),'application_measure':(30,60),'workload_scale_cost':(900,1200),'fast_equiv':(90,120),'gray_batch':(30,60),'cnn_measure':(60,120),'matched_anchor':(30,60),'lazy_equivalence':(90,120),'application_benchmark':(180,240)}[c['operation']]
  cpu_reservation=cpu_cap+40
  mem_cap=2048 if c['operation']=='cnn_measure' else 1024
  assert c['cpu_limit_seconds']==cpu_cap and c['wall_limit_seconds']==wall_cap and c['memory_mib']==mem_cap
- if c['operation']=='cnn_measure':
+ if c['operation']=='application_benchmark':
+  assert c['app'] in ('MOBILENET','GRAY')
+  required='configs/v7/app_cost_'+c['app']+'.json'
+ elif c['operation']=='lazy_equivalence':
+  assert c['case_key'] in ('VARIABLE','CONSTANT','S20','L3')
+  required='configs/v7/lazy_equiv_'+c['case_key']+'.json'
+ elif c['operation']=='cnn_measure':
   assert c['case_key'] in ('smooth','mixed','noise')
   required='configs/v7/mobilenet_'+c['case_key']+'.json'
  elif c['operation']=='fast_equiv':
@@ -35,6 +41,13 @@ def main():
   required='configs/v7/workload_cost_'+c['family']+'.json'
  else:required={'exact_branch':'configs/v7/exact_anchor.json','public_audit':'tests/v7_public_cases.json','physical_audit':'configs/v7/physical_audit.json','application_measure':'configs/v7/application_measure.json','workload_scale_cost':'configs/v7/workload_scale_L20.json','gray_batch':'configs/v7/gray_batch.json','matched_anchor':'configs/v7/matched_anchor.json'}[c['operation']]
  expected_inputs={required}
+ if c['operation']=='application_benchmark':
+  ss=json.loads((R/required).read_text())
+  expected_inputs.update(n for n in ss['source_inputs'] if not n.endswith('.py'))
+ if c['operation']=='lazy_equivalence':
+  ss=json.loads((R/required).read_text())
+  expected_inputs.add('tests/v7_public_cases.json')
+  if 'reference' in ss:expected_inputs.update(ss['reference'][k]['path'] for k in ('physical_config','full_result','receipt'))
  if c['operation']=='cnn_measure':expected_inputs.update({'data/v7/app_assets/mobilenet_v2-7ebf99e0.pth','logs/v7/app_env_setup_1/cpu_environment_verified.json','requirements-v7-app-lock.txt'})
  if c['operation']=='fast_equiv':
   ss=json.loads((R/required).read_text())
@@ -52,6 +65,8 @@ def main():
  cpu=sorted(os.sched_getaffinity(0))[0];mem=int(next(x for x in Path('/proc/meminfo').read_text().splitlines() if x.startswith('MemAvailable:')).split()[1])*1024;v=os.statvfs(R);assert mem>=2*1024**3 and v.f_bavail*v.f_frsize>=1024**3
  out.mkdir(parents=True,exist_ok=False)
  if c['operation']=='public_audit':argv=[sys.executable,'-m','scripts.v7_public_audit','--case',c['case_id'],'--fixtures','tests/v7_public_cases.json']
+ elif c['operation']=='application_benchmark':argv=[sys.executable,'-m','scripts.v7_application_benchmark',required,str(out/'target')]
+ elif c['operation']=='lazy_equivalence':argv=[sys.executable,'-m','scripts.v7_lazy_equivalence',required,str(out/'target')]
  elif c['operation']=='matched_anchor':argv=[sys.executable,'-m','scripts.v7_matched_anchor',required,str(out/'target')]
  elif c['operation']=='gray_batch':argv=[sys.executable,'-m','scripts.v7_gray_batch',required,str(out/'target')]
  elif c['operation']=='cnn_measure':argv=[str(R/'.venv_v7/bin/python'),'-m','scripts.v7_mobilenet_measure',required,str(out/'target')]
@@ -82,14 +97,18 @@ def main():
    timeout=True;os.kill(pid,signal.SIGKILL);_,status,ru=os.wait4(pid,0);break
   time.sleep(.05)
  code=os.waitstatus_to_exitcode(status);pc=time.process_time()-start_cpu;tc=ru.ru_utime+ru.ru_stime
- counts={}
- if code==0 and c['operation'] in ('exact_branch','physical_audit','workload_cost','workload_scale_cost','fast_equiv','matched_anchor'):
-  br=json.loads((out/('target/branch_result.json' if c['operation']=='exact_branch' else 'target/result.json')).read_text());counts={k:br[k] for k in ('environment_steps','location_actions','upload_proposals','no_action_advances')}
-  u['evaluation_environment_steps']=u.get('evaluation_environment_steps',0)+counts['environment_steps']
-  u['evaluation_location_actions']=u.get('evaluation_location_actions',0)+counts['location_actions']
-  u['evaluation_upload_proposals']=u.get('evaluation_upload_proposals',0)+counts['upload_proposals']
-  u['evaluation_no_action_advances']=u.get('evaluation_no_action_advances',0)+counts['no_action_advances']
- final=dict(rec,status='SUCCEEDED' if code==0 and not timeout else 'FAILED',finished_at_utc=now(),exit_code=code,timed_out=timeout,wall_seconds=time.monotonic()-t,measured_target_cpu_seconds=tc,measured_runner_cpu_seconds=pc,peak_rss_bytes=ru.ru_maxrss*1024,interaction_counts=counts,tail_reservation_note='10s post-sample runner write tail, NOT measured; per-run addition separate from existing reservations')
+ counts={};postprocess_error=None
+ try:
+  if code==0 and c['operation'] in ('exact_branch','physical_audit','workload_cost','workload_scale_cost','fast_equiv','matched_anchor','lazy_equivalence','application_benchmark'):
+   br=json.loads((out/('target/branch_result.json' if c['operation']=='exact_branch' else 'target/result.json')).read_text());counts={k:br[k] for k in ('environment_steps','location_actions','upload_proposals','no_action_advances')}
+   u['evaluation_environment_steps']=u.get('evaluation_environment_steps',0)+counts['environment_steps']
+   u['evaluation_location_actions']=u.get('evaluation_location_actions',0)+counts['location_actions']
+   u['evaluation_upload_proposals']=u.get('evaluation_upload_proposals',0)+counts['upload_proposals']
+   u['evaluation_no_action_advances']=u.get('evaluation_no_action_advances',0)+counts['no_action_advances']
+ except Exception as ex:
+  postprocess_error={'type':type(ex).__name__,'message':str(ex),'scope':'target returned, result/interaction postprocessing failed; measured CPU still settled, counts unknown'}
+  counts={'status':'UNKNOWN_POSTPROCESS_FAILURE'}
+ final=dict(rec,status='SUCCEEDED' if code==0 and not timeout and postprocess_error is None else 'FAILED',finished_at_utc=now(),exit_code=code,timed_out=timeout,wall_seconds=time.monotonic()-t,measured_target_cpu_seconds=tc,measured_runner_cpu_seconds=pc,peak_rss_bytes=ru.ru_maxrss*1024,interaction_counts=counts,postprocess_error=postprocess_error,tail_reservation_note='10s post-sample runner write tail, NOT measured; per-run addition separate from existing reservations')
  atomic(out/'receipt.json',final);append(reg,final);u['measured_experiment_cpu_seconds']+=tc;u['measured_runner_cpu_seconds']=u.get('measured_runner_cpu_seconds',0)+pc;u['cpu_reserved_seconds']-=cpu_reservation;u['cpu_reserved_seconds']+=10;u.setdefault('runner_tail_reservations',[]).append({'run_id':run_id,'seconds':10,'measurement':'UNMEASURED_UPPER_BOUND_NOT_ACTUAL'});u['active_run_ids']=[];e['run_approvals'].pop(run_id);e['hold']=not bool(e['run_approvals']);atomic(bp,b)
  print(json.dumps({k:v for k,v in final.items() if k not in ('source_manifest','config','preflight')}));return 0 if final['status']=='SUCCEEDED' else 1
 if __name__=='__main__':sys.exit(main())

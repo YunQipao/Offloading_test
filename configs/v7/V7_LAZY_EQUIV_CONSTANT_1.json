@@ -1,0 +1,17 @@
+{
+  "case_key": "CONSTANT",
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 90,
+  "inputs_sha256": {
+    "configs/v7/lazy_equiv_CONSTANT.json": "c7f0f3512cddf4a57239abe58217bd91e3c545d7e71ef429b727c662e5bf67b8",
+    "tests/v7_public_cases.json": "17d8cf4978767cbcf14f1614c0394de00f825396b8b1077d5721634c737925f1"
+  },
+  "launch_authorized": true,
+  "memory_mib": 1024,
+  "operation": "lazy_equivalence",
+  "ordinary_units": 1,
+  "phase": "V7",
+  "run_id": "V7_LAZY_EQUIV_CONSTANT_1",
+  "seed": 710010,
+  "wall_limit_seconds": 120
+}

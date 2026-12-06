@@ -1,0 +1,3004 @@
+{
+  "schema": "v7-private-config-recipe-v1",
+  "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+  "path_encoding": "recipe, not eager realization",
+  "physical_config": {
+    "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+    "v6_law_sha256": "05dc70d281e494382b691b2adf78840f42cea0900e552bbfeff4790beed0edaf",
+    "v6_version": "v6-host1-burst-markov-v1",
+    "delta_ms": 1,
+    "decision_interval_ms": 10,
+    "fixed_decision_latency_ms": 4,
+    "fixed_late_validation_latency_ms": 1,
+    "users": 20,
+    "service": "ideal_bucket",
+    "arrival_window_ms": 1107,
+    "simulation_cap_ms": 499110,
+    "event_cap": 19485290,
+    "record_trace": false,
+    "public_model": {
+      "version": "main-law-v1",
+      "model_contract_sha256": "3e5857aebb934ae67fe9aab3eebabc2a5fabb431ad840b81a2b67f5b13ecdc9e",
+      "users": 20,
+      "edges": 3,
+      "required_jobs": 200,
+      "arrival_window_ms": 1107,
+      "delta_ms": 1,
+      "decision_interval_ms": 10,
+      "simulation_cap_ms": 499110,
+      "jobs_per_user": 10,
+      "arrival_slots": 1107,
+      "mark_input_bytes": [
+        100000,
+        550000,
+        1000000
+      ],
+      "mark_result_bytes": [
+        33334,
+        183334,
+        333334
+      ],
+      "mark_work_ms": [
+        24,
+        132,
+        240
+      ],
+      "mark_probabilities": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "work_multipliers": [
+        1
+      ],
+      "work_probabilities": [
+        1
+      ],
+      "edge_speed": [
+        32,
+        40,
+        48
+      ],
+      "edge_Q_ms": [
+        50,
+        50,
+        50
+      ],
+      "edge_P_ms": [
+        100,
+        100,
+        100
+      ],
+      "phase_support_ms": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "phase_probabilities": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "host_values": [
+        1
+      ],
+      "host_pi": [
+        1
+      ],
+      "persistence": 0.8,
+      "state_duration_ms": 20,
+      "uplink_scale_bytes_per_ms": [
+        5000,
+        7500,
+        5000,
+        7500,
+        5000,
+        7500,
+        5000,
+        7500,
+        5000,
+        7500,
+        5000,
+        7500,
+        5000,
+        7500,
+        5000,
+        7500,
+        5000,
+        7500,
+        5000,
+        7500
+      ],
+      "radio_factors": [
+        0.2,
+        0.6,
+        1
+      ],
+      "radio_pi": [
+        0.2,
+        0.4,
+        0.4
+      ],
+      "downlink_bytes_per_ms": 12500,
+      "forward_bytes_per_ms": 125000,
+      "reverse_bytes_per_ms": 125000,
+      "fabric_propagation_ms": 1,
+      "radio_propagation_ms": 1,
+      "feedback_ms": 1,
+      "local_speed": 2,
+      "local_host": 1,
+      "reports_period_ms": 50,
+      "reports_cpu_ms": 0.1,
+      "reports_base_bytes": 128,
+      "reports_bytes_per_id": 8,
+      "counter_quantum_ms": 0.001,
+      "descriptor_bytes": 128,
+      "grant_bytes": 64,
+      "command_receipt_ack_bytes": 32,
+      "delivery_ack_bytes": 32,
+      "progress_feedback_bytes": 32,
+      "progress_encoding": [
+        "job_id",
+        "uploaded_bytes",
+        "service_end_ms",
+        "positive_sequence"
+      ],
+      "buffers": {
+        "jobs_max": 200,
+        "device_input_bytes": 10000000,
+        "device_result_bytes": 3333340,
+        "gateway_input_bytes": 200000000,
+        "gateway_output_bytes": 66666800,
+        "edge_input_bytes": 200000000,
+        "edge_result_bytes": 66666800
+      },
+      "v6_version": "v6-host1-burst-markov-v1",
+      "v6_cpu_mode": "ideal_bucket",
+      "v6_radio_mode": "variable",
+      "v6_cost_regime": "FIXED_5MS",
+      "initialization": "cold queues/full ideal cap, hidden uniform phase; E2 no Linux fidelity claim",
+      "arrival_rule": "per-user k*meanIA plus keyed bounded jitter and keyed stagger; future releases evaluator-only",
+      "radio_mean_factor": 0.68,
+      "fixed_reference_stage_budgets_ms": [
+        4,
+        1
+      ],
+      "declared_controller_cost_regime": "COMMON_FIXED_5MS",
+      "finite_path_mean_caveat": "constant is equal stationary nominal mean; finite Markov realizations differ",
+      "v7_model_version": "v7-SL-e2-coupledmarks-staggered-v1",
+      "v7_family": "S",
+      "v7_nominal_local_rho": 0.6,
+      "v7_reference_cycles_per_work_ms": 1000000,
+      "v7_mean_interarrival_ms": 110.0,
+      "v7_work_input_coupling": "30cycles/bit deterministic per size mark",
+      "v7_result_contract": "ceil(input_bytes/3), generic synthetic return stress; not measured app output",
+      "v7_source": "research/v7/application_parameter_evidence.md",
+      "v7_radio_contract": "shared airtime at per-user 40/60Mbps nominal, Markov factors or stationary mean .68; synthetic",
+      "v7_buffer_contract": "finite workload sized upper capacities; bytes not preallocated memory",
+      "v7_horizon_contract": "conservative planning cap, not guaranteed under arbitrary idle; retain censoring",
+      "v7_model_sha256": "f2abd6272b400a91883b5006e832cf5f95c26e389b7e3a6e62b1af49623b0034",
+      "v6_law_sha256": "05dc70d281e494382b691b2adf78840f42cea0900e552bbfeff4790beed0edaf"
+    },
+    "network": {
+      "uplink_bytes_per_ms": 1,
+      "downlink_bytes_per_ms": 12500,
+      "uplink_step_ms": 20,
+      "forward_bytes_per_ms": 125000,
+      "reverse_bytes_per_ms": 125000,
+      "fabric_propagation_ms": 1,
+      "radio_propagation_ms": 1,
+      "feedback_ms": 1,
+      "uplink_series": {
+        "0": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 0,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 5000,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "35dbed91b6e36272047d6326ce6e669d0e7e052f561d4f4e0738c8c8207b7e6f"
+          }
+        },
+        "1": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 1,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 7500,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "dcd5181b0f305a2d89799f0b9aae809f592c18b3c2b29047d62d165efb7979cf"
+          }
+        },
+        "2": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 2,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 5000,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "db7b78c28f297561d233555cec253456efe31f4d7f06fdb8160e001311896d68"
+          }
+        },
+        "3": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 3,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 7500,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "e6c9da6ad086f5102e8ba02fd5169d2f36e651aa9094a217d22e031534d57cb9"
+          }
+        },
+        "4": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 4,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 5000,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "08f0f5795ddf4fa95891055c5f04d056867630cd218c8ad14fbd5f1a8fd3276c"
+          }
+        },
+        "5": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 5,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 7500,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "7b22feec5efd720975a8c2993efdd494ef1f349dbcea787e339aba4e5dfa2aec"
+          }
+        },
+        "6": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 6,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 5000,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "d475e2dd0a6f78c48ea96852a6dfd316e8a2910b79d3fe40cf0037c2c40b52a7"
+          }
+        },
+        "7": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 7,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 7500,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "5aef6aeace904b405a4bd18434dec5d85164db4f68680b65eee3bd154ba6b1c3"
+          }
+        },
+        "8": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 8,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 5000,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "48b1dfdac612e5ad0b6fe44dbbf6a293bc93f8db05471ad8a6c4577b3ced68cd"
+          }
+        },
+        "9": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 9,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 7500,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "d83f40afae022a0f15c7aef0be9c12d85163ac8f51904cf090dd8727d9e87e6a"
+          }
+        },
+        "10": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 10,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 5000,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "4d2ae09af66599de1059f0112ea11b51af6014f81a411152d5c434de65dd7a04"
+          }
+        },
+        "11": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 11,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 7500,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "1de63b23bed9590a0da65c57cecaf86fce8e76bd5f83f198f6ab492edcf5abdc"
+          }
+        },
+        "12": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 12,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 5000,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "5ddf234ae720c2c14876be1107d6f5b0aef820bb20909d9c5234f95001710072"
+          }
+        },
+        "13": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 13,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 7500,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "8b9bc54f65bd11d71dc44069132a02649bb459ec7925fedc22224439f57f098f"
+          }
+        },
+        "14": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 14,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 5000,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "73812f727e67c8b7744f5f802c70052aa4389628b8ccd8f493fb9a8dd878f3ca"
+          }
+        },
+        "15": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 15,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 7500,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "15e14e237bb22b44b850b01a41a722f97fc36888e8cabe86b7f975743685549b"
+          }
+        },
+        "16": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 16,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 5000,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "e8b7f5b7229420a8f47773f853324785f384d21b7a08ec78716e856bfcc71a1d"
+          }
+        },
+        "17": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 17,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 7500,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "7f57d5c428fd5e60545f31e2736564a21c1501169fd6c3da2d35ec7503ba5f77"
+          }
+        },
+        "18": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 18,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 5000,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "fb467785f1010710fb0d02b8d198cdc218e211b772ea011116262af579c04513"
+          }
+        },
+        "19": {
+          "__v7_lazy_radio__": {
+            "schema": "v7-lazy-keyed-radio-recipe-v1",
+            "parameters": {
+              "seed": 710010,
+              "tag": "v7-radio",
+              "ident": 19,
+              "count": 24956,
+              "values": [
+                0.2,
+                0.6,
+                1
+              ],
+              "pi": [
+                0.2,
+                0.4,
+                0.4
+              ],
+              "persistence": 0.8,
+              "scale": 7500,
+              "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+              "mode": "variable"
+            },
+            "semantics": "old choose/tagged_uniform Markov chain; physical-index keyed, cache omitted",
+            "fully_materialized": false,
+            "recipe_sha256": "e2129e6e96f72c5f0f0ade3dfaab37826ace94f6a42789d5b9cc1c1c3212c254"
+          }
+        }
+      }
+    },
+    "encoding": {
+      "descriptor_bytes": 128,
+      "grant_bytes": 64,
+      "command_receipt_ack_bytes": 32,
+      "delivery_ack_bytes": 32,
+      "progress_feedback_bytes": 32
+    },
+    "reports": {
+      "cpu_ms": 0.1,
+      "period_ms": 50,
+      "base_bytes": 128,
+      "bytes_per_id": 8
+    },
+    "jobs": [
+      {
+        "id": 0,
+        "user": 0,
+        "release_ms": 79,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 1,
+        "user": 0,
+        "release_ms": 188,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 2,
+        "user": 0,
+        "release_ms": 298,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 3,
+        "user": 0,
+        "release_ms": 409,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 4,
+        "user": 0,
+        "release_ms": 520,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 5,
+        "user": 0,
+        "release_ms": 625,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 6,
+        "user": 0,
+        "release_ms": 736,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 7,
+        "user": 0,
+        "release_ms": 843,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 8,
+        "user": 0,
+        "release_ms": 959,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 9,
+        "user": 0,
+        "release_ms": 1066,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 10,
+        "user": 1,
+        "release_ms": 105,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 11,
+        "user": 1,
+        "release_ms": 219,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 12,
+        "user": 1,
+        "release_ms": 326,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 13,
+        "user": 1,
+        "release_ms": 439,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 14,
+        "user": 1,
+        "release_ms": 550,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 15,
+        "user": 1,
+        "release_ms": 658,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 16,
+        "user": 1,
+        "release_ms": 763,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 17,
+        "user": 1,
+        "release_ms": 873,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 18,
+        "user": 1,
+        "release_ms": 987,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 19,
+        "user": 1,
+        "release_ms": 1095,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 20,
+        "user": 2,
+        "release_ms": 101,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 21,
+        "user": 2,
+        "release_ms": 217,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 22,
+        "user": 2,
+        "release_ms": 327,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 23,
+        "user": 2,
+        "release_ms": 437,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 24,
+        "user": 2,
+        "release_ms": 543,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 25,
+        "user": 2,
+        "release_ms": 650,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 26,
+        "user": 2,
+        "release_ms": 763,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 27,
+        "user": 2,
+        "release_ms": 871,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 28,
+        "user": 2,
+        "release_ms": 987,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 29,
+        "user": 2,
+        "release_ms": 1094,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 30,
+        "user": 3,
+        "release_ms": 14,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 31,
+        "user": 3,
+        "release_ms": 118,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 32,
+        "user": 3,
+        "release_ms": 229,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 33,
+        "user": 3,
+        "release_ms": 339,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 34,
+        "user": 3,
+        "release_ms": 452,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 35,
+        "user": 3,
+        "release_ms": 558,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 36,
+        "user": 3,
+        "release_ms": 674,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 37,
+        "user": 3,
+        "release_ms": 776,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 38,
+        "user": 3,
+        "release_ms": 885,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 39,
+        "user": 3,
+        "release_ms": 1002,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 40,
+        "user": 4,
+        "release_ms": 100,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 41,
+        "user": 4,
+        "release_ms": 202,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 42,
+        "user": 4,
+        "release_ms": 315,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 43,
+        "user": 4,
+        "release_ms": 423,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 44,
+        "user": 4,
+        "release_ms": 533,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 45,
+        "user": 4,
+        "release_ms": 642,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 46,
+        "user": 4,
+        "release_ms": 752,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 47,
+        "user": 4,
+        "release_ms": 863,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 48,
+        "user": 4,
+        "release_ms": 976,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 49,
+        "user": 4,
+        "release_ms": 1088,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 50,
+        "user": 5,
+        "release_ms": 72,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 51,
+        "user": 5,
+        "release_ms": 174,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 52,
+        "user": 5,
+        "release_ms": 287,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 53,
+        "user": 5,
+        "release_ms": 402,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 54,
+        "user": 5,
+        "release_ms": 508,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 55,
+        "user": 5,
+        "release_ms": 620,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 56,
+        "user": 5,
+        "release_ms": 732,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 57,
+        "user": 5,
+        "release_ms": 835,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 58,
+        "user": 5,
+        "release_ms": 946,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 59,
+        "user": 5,
+        "release_ms": 1056,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 60,
+        "user": 6,
+        "release_ms": 59,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 61,
+        "user": 6,
+        "release_ms": 159,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 62,
+        "user": 6,
+        "release_ms": 278,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 63,
+        "user": 6,
+        "release_ms": 382,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 64,
+        "user": 6,
+        "release_ms": 491,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 65,
+        "user": 6,
+        "release_ms": 606,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 66,
+        "user": 6,
+        "release_ms": 717,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 67,
+        "user": 6,
+        "release_ms": 827,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 68,
+        "user": 6,
+        "release_ms": 932,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 69,
+        "user": 6,
+        "release_ms": 1048,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 70,
+        "user": 7,
+        "release_ms": 77,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 71,
+        "user": 7,
+        "release_ms": 195,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 72,
+        "user": 7,
+        "release_ms": 305,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 73,
+        "user": 7,
+        "release_ms": 408,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 74,
+        "user": 7,
+        "release_ms": 516,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 75,
+        "user": 7,
+        "release_ms": 628,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 76,
+        "user": 7,
+        "release_ms": 741,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 77,
+        "user": 7,
+        "release_ms": 846,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 78,
+        "user": 7,
+        "release_ms": 962,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 79,
+        "user": 7,
+        "release_ms": 1071,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 80,
+        "user": 8,
+        "release_ms": 25,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 81,
+        "user": 8,
+        "release_ms": 137,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 82,
+        "user": 8,
+        "release_ms": 254,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 83,
+        "user": 8,
+        "release_ms": 356,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 84,
+        "user": 8,
+        "release_ms": 464,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 85,
+        "user": 8,
+        "release_ms": 576,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 86,
+        "user": 8,
+        "release_ms": 690,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 87,
+        "user": 8,
+        "release_ms": 802,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 88,
+        "user": 8,
+        "release_ms": 914,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 89,
+        "user": 8,
+        "release_ms": 1023,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 90,
+        "user": 9,
+        "release_ms": 89,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 91,
+        "user": 9,
+        "release_ms": 203,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 92,
+        "user": 9,
+        "release_ms": 315,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 93,
+        "user": 9,
+        "release_ms": 415,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 94,
+        "user": 9,
+        "release_ms": 534,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 95,
+        "user": 9,
+        "release_ms": 645,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 96,
+        "user": 9,
+        "release_ms": 749,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 97,
+        "user": 9,
+        "release_ms": 864,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 98,
+        "user": 9,
+        "release_ms": 975,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 99,
+        "user": 9,
+        "release_ms": 1080,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 100,
+        "user": 10,
+        "release_ms": 57,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 101,
+        "user": 10,
+        "release_ms": 171,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 102,
+        "user": 10,
+        "release_ms": 281,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 103,
+        "user": 10,
+        "release_ms": 397,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 104,
+        "user": 10,
+        "release_ms": 497,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 105,
+        "user": 10,
+        "release_ms": 615,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 106,
+        "user": 10,
+        "release_ms": 725,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 107,
+        "user": 10,
+        "release_ms": 833,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 108,
+        "user": 10,
+        "release_ms": 937,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 109,
+        "user": 10,
+        "release_ms": 1051,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 110,
+        "user": 11,
+        "release_ms": 105,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 111,
+        "user": 11,
+        "release_ms": 221,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 112,
+        "user": 11,
+        "release_ms": 332,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 113,
+        "user": 11,
+        "release_ms": 437,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 114,
+        "user": 11,
+        "release_ms": 549,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 115,
+        "user": 11,
+        "release_ms": 658,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 116,
+        "user": 11,
+        "release_ms": 771,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 117,
+        "user": 11,
+        "release_ms": 884,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 118,
+        "user": 11,
+        "release_ms": 983,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 119,
+        "user": 11,
+        "release_ms": 1101,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 120,
+        "user": 12,
+        "release_ms": 30,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 121,
+        "user": 12,
+        "release_ms": 131,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 122,
+        "user": 12,
+        "release_ms": 243,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 123,
+        "user": 12,
+        "release_ms": 359,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 124,
+        "user": 12,
+        "release_ms": 472,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 125,
+        "user": 12,
+        "release_ms": 575,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 126,
+        "user": 12,
+        "release_ms": 691,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 127,
+        "user": 12,
+        "release_ms": 798,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 128,
+        "user": 12,
+        "release_ms": 910,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 129,
+        "user": 12,
+        "release_ms": 1012,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 130,
+        "user": 13,
+        "release_ms": 109,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 131,
+        "user": 13,
+        "release_ms": 225,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 132,
+        "user": 13,
+        "release_ms": 330,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 133,
+        "user": 13,
+        "release_ms": 439,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 134,
+        "user": 13,
+        "release_ms": 554,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 135,
+        "user": 13,
+        "release_ms": 661,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 136,
+        "user": 13,
+        "release_ms": 771,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 137,
+        "user": 13,
+        "release_ms": 880,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 138,
+        "user": 13,
+        "release_ms": 984,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 139,
+        "user": 13,
+        "release_ms": 1094,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 140,
+        "user": 14,
+        "release_ms": 15,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 141,
+        "user": 14,
+        "release_ms": 123,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 142,
+        "user": 14,
+        "release_ms": 240,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 143,
+        "user": 14,
+        "release_ms": 351,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 144,
+        "user": 14,
+        "release_ms": 460,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 145,
+        "user": 14,
+        "release_ms": 566,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 146,
+        "user": 14,
+        "release_ms": 679,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 147,
+        "user": 14,
+        "release_ms": 789,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 148,
+        "user": 14,
+        "release_ms": 898,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 149,
+        "user": 14,
+        "release_ms": 1006,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 150,
+        "user": 15,
+        "release_ms": 92,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 151,
+        "user": 15,
+        "release_ms": 201,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 152,
+        "user": 15,
+        "release_ms": 314,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 153,
+        "user": 15,
+        "release_ms": 429,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 154,
+        "user": 15,
+        "release_ms": 537,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 155,
+        "user": 15,
+        "release_ms": 645,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 156,
+        "user": 15,
+        "release_ms": 749,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 157,
+        "user": 15,
+        "release_ms": 865,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 158,
+        "user": 15,
+        "release_ms": 974,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 159,
+        "user": 15,
+        "release_ms": 1085,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 160,
+        "user": 16,
+        "release_ms": 15,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 161,
+        "user": 16,
+        "release_ms": 131,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 162,
+        "user": 16,
+        "release_ms": 238,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 163,
+        "user": 16,
+        "release_ms": 348,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 164,
+        "user": 16,
+        "release_ms": 464,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 165,
+        "user": 16,
+        "release_ms": 575,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 166,
+        "user": 16,
+        "release_ms": 677,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 167,
+        "user": 16,
+        "release_ms": 795,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 168,
+        "user": 16,
+        "release_ms": 900,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 169,
+        "user": 16,
+        "release_ms": 1008,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 170,
+        "user": 17,
+        "release_ms": 71,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 171,
+        "user": 17,
+        "release_ms": 179,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 172,
+        "user": 17,
+        "release_ms": 291,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 173,
+        "user": 17,
+        "release_ms": 403,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 174,
+        "user": 17,
+        "release_ms": 511,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 175,
+        "user": 17,
+        "release_ms": 622,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 176,
+        "user": 17,
+        "release_ms": 733,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 177,
+        "user": 17,
+        "release_ms": 845,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 178,
+        "user": 17,
+        "release_ms": 949,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 179,
+        "user": 17,
+        "release_ms": 1068,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 180,
+        "user": 18,
+        "release_ms": 32,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 181,
+        "user": 18,
+        "release_ms": 143,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 182,
+        "user": 18,
+        "release_ms": 257,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 183,
+        "user": 18,
+        "release_ms": 364,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 184,
+        "user": 18,
+        "release_ms": 470,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 185,
+        "user": 18,
+        "release_ms": 588,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 186,
+        "user": 18,
+        "release_ms": 695,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 187,
+        "user": 18,
+        "release_ms": 809,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 188,
+        "user": 18,
+        "release_ms": 917,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 189,
+        "user": 18,
+        "release_ms": 1027,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 190,
+        "user": 19,
+        "release_ms": 40,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 191,
+        "user": 19,
+        "release_ms": 148,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 192,
+        "user": 19,
+        "release_ms": 260,
+        "input_bytes": 1000000,
+        "result_bytes": 333334,
+        "estimated_work_ms": 240,
+        "actual_work_ms": 240,
+        "class": "2"
+      },
+      {
+        "id": 193,
+        "user": 19,
+        "release_ms": 365,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 194,
+        "user": 19,
+        "release_ms": 472,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 195,
+        "user": 19,
+        "release_ms": 581,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 196,
+        "user": 19,
+        "release_ms": 696,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 197,
+        "user": 19,
+        "release_ms": 807,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      },
+      {
+        "id": 198,
+        "user": 19,
+        "release_ms": 919,
+        "input_bytes": 550000,
+        "result_bytes": 183334,
+        "estimated_work_ms": 132,
+        "actual_work_ms": 132,
+        "class": "1"
+      },
+      {
+        "id": 199,
+        "user": 19,
+        "release_ms": 1020,
+        "input_bytes": 100000,
+        "result_bytes": 33334,
+        "estimated_work_ms": 24,
+        "actual_work_ms": 24,
+        "class": "0"
+      }
+    ],
+    "local": {
+      "speed": 2,
+      "host": 1
+    },
+    "buffers": {
+      "jobs_max": 200,
+      "device_input_bytes": 10000000,
+      "device_result_bytes": 3333340,
+      "gateway_input_bytes": 200000000,
+      "gateway_output_bytes": 66666800,
+      "edge_input_bytes": 200000000,
+      "edge_result_bytes": 66666800
+    },
+    "v7_model_version": "v7-SL-e2-coupledmarks-staggered-v1",
+    "v7_model_sha256": "f2abd6272b400a91883b5006e832cf5f95c26e389b7e3a6e62b1af49623b0034",
+    "edges": [
+      {
+        "speed": 32,
+        "Q_ms": 50,
+        "P_ms": 100,
+        "phase_ms": 35,
+        "host": 1
+      },
+      {
+        "speed": 40,
+        "Q_ms": 50,
+        "P_ms": 100,
+        "phase_ms": 11,
+        "host": 1
+      },
+      {
+        "speed": 48,
+        "Q_ms": 50,
+        "P_ms": 100,
+        "phase_ms": 71,
+        "host": 1
+      }
+    ]
+  },
+  "public_model_sha256": "e4cbd93af60890fe016d9f6068ad76e04b651e3a8bb79d1bfc342c1571691043",
+  "private_recipe_sha256": "38210ba9c1e6aa533440fa4b863574b08f5324dd4f325d3afe421582b8b7c195"
+}

@@ -66,14 +66,13 @@
   "deadline_utc": "2026-12-09T07:02:01+00:00",
   "execution": {
     "approved_code_hashes": [
-      "98d6ad1d7eae303a51ccce2bb9d9eac08844d1e4421dbb2f0edd9178f713f458"
+      "4ea88efa149ff99e75cc316518150b08e248edbcac7840fc939a8468b177baa3"
     ],
     "approved_config_hashes": [
-      "6fd5836321b695cd9e439160f2dacd584857bb44157207d68af307d7ea7af1ae",
-      "fd44428d7b0de718769bdcf9ef9ac638da77be2427c366d4498526d82a984b99",
-      "b55ac614e4ac2257b9202ffc2204f7dae181d51bd6e3e59738fe35044fd9d37f",
-      "51d58725f5bffe1b02faf220bdd0b61e7903ec33318d48566d4100fadf281246",
-      "854c7eec45abc420853e860f4f48865494c8476840584e4583c384a2205974e5"
+      "b108002924599bccf1fe07e85c4d4dd47932fa6798f251c4881a021d91b28565",
+      "ac18ffcb31c36f8dc85216b3ed0c7614512bcf2e810a3028d1af236a755c3f72",
+      "e326a022f38154456df4eceb557a90492ef6703bd85ba6f4e7e5e553a48b6773",
+      "72f109eb257044204f6b479a1a1d3cd89b091bf0727e25896463e1aae7a54db4"
     ],
     "confirmation_open": false,
     "hold": true,
@@ -127,16 +126,16 @@
       }
     ],
     "counterfactual_branches": 162,
-    "cpu_reserved_seconds": 2000.0,
-    "evaluation_environment_steps": 10276,
-    "evaluation_location_actions": 1307,
+    "cpu_reserved_seconds": 2040.0,
+    "evaluation_environment_steps": 11995,
+    "evaluation_location_actions": 1513,
     "evaluation_no_action_advances": 0,
     "evaluation_upload_proposals": 347,
     "gpu_seconds": 0,
     "measured_administration_cpu_seconds": 44.770543866,
-    "measured_experiment_cpu_seconds": 498.470058,
-    "measured_runner_cpu_seconds": 7.034700918,
-    "ordinary_evaluations": 199,
+    "measured_experiment_cpu_seconds": 541.254801,
+    "measured_runner_cpu_seconds": 7.307542561,
+    "ordinary_evaluations": 203,
     "runner_tail_reservations": [
       {
         "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
@@ -1126,6 +1125,26 @@
       {
         "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
         "run_id": "V7_MATCHED_ANCHOR_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_LAZY_EQUIV_VARIABLE_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_LAZY_EQUIV_CONSTANT_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_LAZY_EQUIV_S20_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_LAZY_EQUIV_L3_1",
         "seconds": 10
       }
     ],

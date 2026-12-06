@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "case": "S20",
+  "physical_evaluations": 1,
+  "normative_projection_sha256": "e6efe6b95ad89d3ffb85b1bc65627b105cfb2fd35ddd729757c44fca72f5ee94",
+  "reference_projection_sha256": "e6efe6b95ad89d3ffb85b1bc65627b105cfb2fd35ddd729757c44fca72f5ee94",
+  "public_action_stream_sha256": "0343cf0b4c8870cffd5912467a7da41e25cdb9b58bce88f37f39cd61c7ef23d2",
+  "direct_old_public_stream_comparison": "UNAVAILABLE; never claimed tested",
+  "physical_ticks": 1240,
+  "environment_steps": 124,
+  "location_actions": 200,
+  "upload_proposals": 0,
+  "no_action_advances": 0,
+  "comparison": "entire normative result excluding only four measured timer fields; ALL_LOCAL/FIXED_CLOCK",
+  "runtime_scope": "includes full path equality materialization; not production speedup",
+  "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "training_starts": 0
+}

@@ -1,6 +1,6 @@
 # V7 shared model — independent proposed contract (not frozen)
 
-Status: draft submitted for independent review; MODEL-READY NOT granted. Old M0/source/results remain immutable. New code must be V7-specific. No algorithm or training may adopt this draft silently.
+Status: scoped E2 MODEL-READY granted by independent A/B for S20×10/L3×2; application-grounded extension is pending review. BENCHMARK-READY/LEARNING-READY remain pending. Earlier draft gaps below are preserved with explicit current corrections. Old M0/source/results remain immutable. New code must be V7-specific. No algorithm or training may adopt this draft silently.
 
 ## Objective and lifecycle
 
@@ -22,7 +22,7 @@ Quota/period configuration, measured cumulative own counters and report age may 
 
 Public Observation: current controller time; descriptors already delivered; acknowledged bindings; delivered byte progress with service/report timestamps; actual controller-owned reservations; last delivered CPU statistics and age; public configuration and distribution laws; legal past observations. Never evaluator seeds, unreleased tasks, true remaining work, hidden phase/budget, undelivered completion or future sample paths. History rights are common to all methods, even if different methods summarize differently.
 
-Action API: ordered full-batch location choices for delivered unbound jobs, updated virtual reservations, plus zero/one eligible upload target or explicit idle. Mask distinguishes current observed feasibility and late physical revalidation; it cannot encode hidden state as an extra information channel. If the controller law permits holding an upload choice until next decision, all methods have that ability. Log location decisions, upload decisions, actual change/resume, no-op transitions separately.
+Action API: ordered subset (possibly empty) location choices for delivered unbound jobs, updated virtual reservations, plus zero/one eligible upload target or explicit idle. Mask distinguishes current observed feasibility and late physical revalidation; it cannot encode hidden state as an extra information channel. If the controller law permits holding an upload choice until next decision, all methods have that ability. Log location decisions, upload decisions, actual change/resume, no-op transitions separately.
 
 FIXED_CLOCK: same frozen observation/feasibility/control timing for training and structural evaluation; physics progresses during control delay with old action. ACTUAL_CLOCK: timer includes public feature/snapshot, actor-only inference or optimization, schema/legality and shared control; no train-only critic or optimizer. Cold load measured separately. Returning an action after the fact and subtracting measured CPU from a completed simulation is invalid.
 
@@ -37,4 +37,9 @@ Specific M1 optimization space remains unverified; exposing more actions does no
 
 ## Concrete E2 candidate envelope after independent parameter review
 Actual code simulator/v7_workload.py, source evidence research/v7/application_parameter_evidence.md. Two paper-driven SYNTHETIC families; not hardware calibrated. S: 24/132/240 referenceCPUms (10^6 modeled cycles/ms), input100k/550k/1M bytes, local2,edges32/40/48 effectiveGcycles/s. L:7000/7500/8000 workms, input1/1.25/1.5MB,local2,edges5/8/12. Correlated three marks .25/.5/.25; all outputceil(input/3) synthetic. quota50ms/100ms, fixedFCFS, host1, unknownphase uniform; shared radio40/60Mbps×hiddenMarkov or stable.68, downlink100Mbps. rhos .2/.6/.9 defined via mean local service and bounded jitter/stagger. Public deadline uses distribution support, never realized future max. Finite buffers sized to all required jobs, overflow invariants retained. No same-model comparison against V6 different resources allowed.
-Only S20×10/L3×2,rho.6 variableFIXED5 ALL_LOCAL have cost evidence:200/6complete,28.01355/11.59875targetCPU seconds,87.081/45.195MB peakRSS (decimal). No full-scaleL20-user result or baseline headroom yet. This concrete candidate requires final scoped MODEL-READY, not certified by the cost result alone. No formal training.
+Only S20×10/L3×2,rho.6 variableFIXED5 ALL_LOCAL have cost evidence:200/6complete,28.01355/11.59875targetCPU seconds,87.081/45.195MB peakRSS (decimal). L20×10 cost-only result now completes200jobs with375.884875CPU seconds; baseline headroom remains unverified. This concrete candidate requires final scoped MODEL-READY, not certified by the cost result alone. No formal training.
+
+
+## Verified scope correction after latest raw reviews
+Reviewers A/B independently certify deterministic matched anchor J*=27 only in invocation-time PublicPolicyGuard M1 rights, fixed4+1ms/10ms grid, given fixture. Local per-job bounds25/27/29 achieved; remote optimistic bounds37/38/39. This is not a general stochastic causal optimality theorem. Ordered subset binding and deferral are legal; mature full-batch binding is a policy choice, not an API requirement. The older37 result remains a valid restricted-class optimum.
+CPU app raw measurements are verified, but application workload scaling/arrival/benchmark contracts remain prospective and separately reviewable; no automatic rewrite of S/L parameters.

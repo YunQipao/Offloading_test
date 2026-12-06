@@ -162,3 +162,5 @@ V7 Director adopts two-review scoped E2 MODEL-READY for S20×10/L3×2. All162res
 
 
 V7 latest evidence synchronized:199ordinary/162CF/0training, all current runs complete; targetCPU498.470058s and unmeasured tail capacity2000s distinct. Application CPU full-pipeline probes and matched API fixture completed, raw-first independent reviews pending. Corrected Director interpretation: ordered assignment subsets are legal; old162 waiting policies legal but restricted. New27 vs old37 is binding-start restriction, not joint scheduling contribution. Independent environment preserved V6 contents; no quota host changes or public push.
+
+V7 four sealed lazy audits complete once,203ordinary/162CF/0training. New targetCPU42.784743s, V7 cumulative541.254801s. Entire nonradio config/path and normative S20/L3 results match; old direct public-stream digest unavailable retained. No production speedup claim, no whole-env clone/learning certification. Raw-first independent checks pending/finalizing. Application protocol explicitly distinguishes peak2.5/4/6 from cap-average1.25/2/3 ratios; frozen physical values not changed.

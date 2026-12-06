@@ -1,0 +1,51 @@
+{
+  "run_id": "V7_LAZY_EQUIV_L3_1",
+  "phase": "V7",
+  "operation": "lazy_equivalence",
+  "case": "L3",
+  "seed": 710011,
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "training_starts": 0,
+  "training_steps": 0,
+  "cpu_limit_seconds": 90,
+  "wall_limit_seconds": 120,
+  "memory_mib": 1024,
+  "logical_cpus": 1,
+  "generator_dependencies": {
+    "simulator/v5_kernel.py": "8fc640da04f988c8265e8e30d3b04684433784662d6057b2bda50cbd3fb4e394",
+    "simulator/v5_workload.py": "b2740a9bba830ff385273b1591883e95f3feae8838ba0d715f5783c69a196534",
+    "simulator/v6_workload.py": "b20a15592f67ab9ffa6102394eca5b12196ea1b19c7ef2322f78f7c2026cf1cd",
+    "simulator/v7_lazy_radio.py": "cf44d2bea66953dcd155b5867b7c2fc3d7c9ee4a5299826f94ea19568295ef41",
+    "simulator/v7_lazy_workload.py": "f37f97f8a624e7e0f66b8ead8265b61f14d86b2b19f937c45959c3a072cb713d"
+  },
+  "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+  "source_inputs": {
+    "simulator/v7_workload.py": "2950f69a3fa670cb95e3075760cdaf39706b05481db4a31cc7d3eaa463156248",
+    "simulator/v7_fast.py": "a51bd784f7cffee1f952e72c341dd8aed0c95e3615ed188ff64a8b3cf3dfef01",
+    "simulator/v7_public_api.py": "575c98703135b5da8633fc24b89e34a8bce9d9a5cd011feab3ec4a61a694bf79",
+    "simulator/v6_env.py": "895f0ca4e06b59f1052eba5d3568afe8edfa1230863d895766f2aebaa7bd4d6c",
+    "baselines/v5_simple_controls.py": "6468e423eb84ac2dd6802841fa7816eab1a6cd78a96ab4eb9ce22a7143b5b84f",
+    "scripts/v7_lazy_equivalence.py": "be3a4e958b4318611303cab6fd6fa23d4a2f1cd78123514841b5a0ede066e1ac",
+    "tests/v7_public_cases.json": "17d8cf4978767cbcf14f1614c0394de00f825396b8b1077d5721634c737925f1"
+  },
+  "launch_authorized": false,
+  "family": "L",
+  "users": 3,
+  "jobs_per_user": 2,
+  "reference": {
+    "source_sha256": "4f22d6c267024c88d30850b733be06aca44b5e80e04f064c50ae347ed44b6246",
+    "physical_config": {
+      "path": "results/v7/raw/V7_WORKLOAD_COST_L_1/target/physical_config.json",
+      "sha256": "69a403eab10f71afc6e1a2e8b01dfd0becfa7bcb44be4ec2fb38fab135486f4e"
+    },
+    "full_result": {
+      "path": "results/v7/raw/V7_WORKLOAD_COST_L_1/target/full_result.json",
+      "sha256": "0a103f59e8f0d51e644b698d708a76ad6ee4df9d2479e3a8d5465dd3a136954f"
+    },
+    "receipt": {
+      "path": "results/v7/raw/V7_WORKLOAD_COST_L_1/receipt.json",
+      "sha256": "ca55a3cc38cbe799de4077ece13e8e7296e37073a8274c0c23aa45d201536de8"
+    }
+  }
+}

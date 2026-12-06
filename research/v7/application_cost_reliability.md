@@ -1,0 +1,39 @@
+# 应用grounded E2两次成本入口独立可靠性审查
+
+2026-12-06，Reviewer B。静态先读正式simulator/v7_application_workload.py、baselines/v7_policies.py、scripts/v7_application_benchmark.py、两app_cost specs及当前runner；回查methods/v6_features与baseline scalar/CPU服务/公共API合同。仅JSON/hash管理核所有generator/source/calibration文件身份，未导入、构造或执行模型、未改方法/raw/根状态，未读sealed。
+
+## 当前决定：REVISE一个具体launch blocker
+
+两次成本问题的科学scope可准入：MOBILENET seed710101、GRAY seed710102，各20×10/rho.6、ALL_LOCAL/M0_COMMON、固定5ms、1ordinary/0CF/0training，1核1GiB、180CPU240wall。不是28panel或训练许可。但当前入口summary与runner不兼容，修复前**不能实际启动**。
+
+runner把application_benchmark放进统一计数tuple，成功后强取environment_steps/location_actions/upload_proposals/no_action_advances。target summary只有environment_steps，另输出location_heads/upload_policy_invocations/advances_without_controller_invocation，缺后三个统一键。目标即使完成也会在parent读counts时KeyError，导致CPU结算/预留释放/active终结中断。这是确定接口错误，不是要求扩大平台或理论创新。
+
+作者应在summary增加正确语义字段：location_actions=execution.location_heads；no_action_advances=advances_without_controller_invocation；upload_proposals=本episode decisions中proposed_action.uplink_job_id非None个数。不能将upload_policy_invocations直接当upload_proposals，前者包含None/idle。保留原精细计数没有问题。修改后重新封source_inputs中driverSHA及完整manifest，再交独立复核；reviewer不改代码后自批。
+
+## 测量来源、work单位和整数截断
+
+两spec generator_source_sha256=dcd9f9f312627738b878b6ceaaec173741d38ce96358e37b9cc03848cf9906a8，由真实5文件path→SHA mapping canonical得到；所有generator_dependencies及source_inputs（含7个原应用测量JSON）实际SHA均匹配。
+
+MobileNet warm batchCPU总ns944289362/1014840637/1072433514各除50，得到18.88578724/20.29681274/21.44867028 reference-host CPU-ms，与原测量一致；对应JPEG13439/123121/232962、output4000bytes。Gray1181673758ns/1000=1.181673758CPU-ms、921600→307200bytes。没有把短CPU median0当work0，也没有将work取int。物理work float转换后以JSON十进制字符串为规范值，Kernel Fraction(str(value))精确保留该值；law同时保留原batch分子/调用数，充分区分测量provenance与规范数值。
+
+work单位是一台referencehost的温态processCPU-ms，不是cycles/GHz。local .25、edges .625/1/1.5是合成host倍率，quota50/100给名义CPU份额；报告/量化/隐藏phase/host固定1作用仍由旧core。nominal边缘/local比1.25/2/3只是模型供给比例，不是手机或Linux最低服务保证。MobileNet均匀1/3 mark是新合成频率，非自然图像分布；mark probabilities公开float1/3约数，而生成choose实际用Fraction1/3，law明确写exact uniform rule，不可声称float数组和为精确1。
+
+## arrivals、private path、buffer与cap
+
+IA=mean reference work/local倍率/rho，nominal app负载rho不含报告、协议或1ms量化；jitter/stagger及window支持上界沿用已审形式，不从future realizedmax取。低Graywork下1ms物理/10ms控制相对更大，这是公开模型效应，不能说真实环境deadline或radio已校准。输入已编码/已生成，MobileNet pre-release JPEGencoding和cold resident模型不属于温任务work，但原measurement外层成本保留。
+
+buffer逐finite job数量×实际maxinput/output，jobs_max200且device按10job容量，无旧40限额/无忽略Gray307200B输出。cap包含support、maxcpu/path/结果与quota/report余量，guard3M；它不是任意策略必排空证明。配置publiclaw不含seed、sampledfuturejobs/rates/phase；LazyKeyedRadio recipe明确private，原lazy hash依赖已审，未把完整samplepath交actor。不是直接据新cap放行未审大实验。
+
+## 公共策略、合法动作与完整奖励
+
+ApplicationFeatures显式校验新application version/dimensions/rates/hash，再调用scalar._ingest与DecisionView，不调用旧V6.begin的40任务门，也不伪装S/L。scalar floatwork估计没有int截断；遗留clipped featurevectors只属诊断传统scalar兼容，不能据此宣称学习schema有效。ALL_LOCAL路径公开描述符全部绑定0；future27panel的AVG/CPU/SEPARATE/SRPT评分不在本两cost效果认证范围。
+
+V7JointStepper为所有策略套相同调用时detached PublicPolicyGuard；baseline自身build_view+validate又检查动作，不能以policy改obs来修改guardview。upload来自调用时public mask，new assignment不能提前remote，需等待已付命令ACK；stale publiclylegal选择可lateprepare过滤但无新权力。M0 helper非法mask输出会显式filter None并计数，不可未来把修复后动作不经解释叫原helper合法成功。noAction、提案、commit和actual payload windows/trace分列，没有把mask竞争当正payload竞争。
+
+advance reward按所有released未usable积分/N，total_reward Fraction与全holding核对，required200；window关闭后sum全任务flow=holding，不取完成子集。censored meanNone、restrictedlowerbound/unfinished保留。结果status可能CENSORED但targetexit0表示成功完成一次测量，不代表完整episode成功；raw gate必须查status而非只看runnerSUCCEEDED。costprobe因此可保存有信息的censoring，不能报全部任务mean成功。
+
+## 来源冻结、独占持久化与后续门
+
+DurableEvidenceWriter独占创建run-owned目录，各文件open x/fsync并目录fsync；recipe/targetspec先保存，fullresult/summary后保存；失败保存decisions/trace/evidence，不覆盖旧raw。runner application_benchmark固定app白名单及requiredspec，固定-m入口，expectedinputs包含spec+非.py测量source_inputs，full代码manifest另锁全部真实依赖；1ordinary先扣、220CPU秒容量预留、wait4/1核/AS1GiB/180CPU/240wall/失败收费与尾预留沿用。source文件解析symlink后inside-root检查保证项目边界，不能用它声称OS身份隔离。
+
+当前launchfalse/reviewpending可在修复和独立review后由Director仅改true/status再重封spec/inputhash，外层hold/approval另控制；不能改target family/seed/app/ratio而沿用本报告。修复计数接口后才可具体放行两case，完成后再raw-first评估模型/成本。不授予应用全部MODEL/BENCHMARK/LEARNING-READY，无手机/cgroup/network实测结论、无新策略收益或大panel/训练授权。

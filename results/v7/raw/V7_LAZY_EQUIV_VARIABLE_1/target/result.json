@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "case": "VARIABLE",
+  "physical_evaluations": 0,
+  "comparison": "full non-radio config, all rate entries, indexing/deepcopy/JSON recipe",
+  "public_model_sha256": "9efe922f9145a1cda98195cd0773692630ec96a4fdfe1cd7e464d880e488483e",
+  "environment_steps": 0,
+  "location_actions": 0,
+  "upload_proposals": 0,
+  "no_action_advances": 0,
+  "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "training_starts": 0
+}

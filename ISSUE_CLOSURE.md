@@ -1,6 +1,6 @@
 # V7 issue closure — auditable initial register
 
-2026-12-06. Design is not verification. MODEL/BENCHMARK/LEARNING gates remain pending. V6 evidence is inherited only within its old scope. No confirmation payload opened. New failure evidence or an approved scientific contract change is required to reopen a FIXED_VERIFIED item.
+2026-12-06. Design is not verification. MODEL has scoped E2 admission; BENCHMARK/LEARNING gates remain pending. V6 evidence is inherited only within its old scope. No confirmation payload opened. New failure evidence or an approved scientific contract change is required to reopen a FIXED_VERIFIED item.
 
 |Issue|Root cause/evidence|Repair and required verification|Status|
 |---|---|---|---|
@@ -27,3 +27,11 @@ Public APIs, artifact roundtrip, data/RNG clone, reward-integral and termination
 - FIXED_VERIFIED: 162-policy restricted known-world class complete; no claim fullM1 or uncertain causal exactness, which remainsOPEN_BLOCKER.
 - CONTROLLED_LIMITATION: E2 cap model/dimensioned paper parameters, no cgroupwrite/truequota measurement; MODEL-READY onlycoveredS20/L3, not trueLinux service.
 - OPEN_BLOCKER: largeLcost/maturebaseline headroom, clone/RNG, actor-only actualclock learning interface/data coverage/normalization/roundtrip/splits. No formal training.
+
+
+## Latest scoped closures (raw-first A/B, 2026-12-06)
+- FIXED_VERIFIED: deterministic 3task API-legal M1 anchor J*=27, lower bound attained per task; scripts/v7_matched_anchor.py, V7_MATCHED_ANCHOR_1 raw and research/v7/latest_measurements_{value,reliability}.md. No general uncertain-instance optimum closure.
+- FIXED_VERIFIED: one-reference-host complete warm Gray/MobileNet task input/output and batched CPU/rusage cross-check. Five specific latest measurements, not mobile/cgroup/network calibration.
+- CONTROLLED_LIMITATION: short individual CPU segment readings sometimes zero; batch positive crosschecks available. Raw statement naming resolution artifacts is not independently proven root cause.
+- FIXED_VERIFIED: _buffers single-pass implementation agrees in PATH/STALL/CENSORED canonical physical projections and S20 complete normative result, four recorded paid cases. No ACTUAL_CLOCK/clone/training or meaningful speedup claim.
+- CONTROLLED_LIMITATION: L20cost375.884875CPU s is now known; training at this implementation cost is not yet demonstrated affordable. Proposed lazy exogenous generation requires targeted equivalence tests.

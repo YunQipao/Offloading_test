@@ -1,0 +1,20 @@
+{
+  "case_key": "S20",
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 90,
+  "inputs_sha256": {
+    "configs/v7/lazy_equiv_S20.json": "3c4dae426e7cbb16ee537edbc7ed4dd670ed23fd03a95e0a89f52b9e900a053f",
+    "results/v7/raw/V7_WORKLOAD_COST_S_1/receipt.json": "534852f2001a8e6ea5363c0e3d26153f28abc1738ca0ea2a90a69fe1163abd84",
+    "results/v7/raw/V7_WORKLOAD_COST_S_1/target/full_result.json": "0fb65e982415587dd6e1c2768d4a66ed6188d89b05368a05ca813c34a2a6a94f",
+    "results/v7/raw/V7_WORKLOAD_COST_S_1/target/physical_config.json": "759d280b4773b367f0f5b275cf7de2c63d35bad6c4e1bce2e77e08488592a638",
+    "tests/v7_public_cases.json": "17d8cf4978767cbcf14f1614c0394de00f825396b8b1077d5721634c737925f1"
+  },
+  "launch_authorized": true,
+  "memory_mib": 1024,
+  "operation": "lazy_equivalence",
+  "ordinary_units": 1,
+  "phase": "V7",
+  "run_id": "V7_LAZY_EQUIV_S20_1",
+  "seed": 710010,
+  "wall_limit_seconds": 120
+}

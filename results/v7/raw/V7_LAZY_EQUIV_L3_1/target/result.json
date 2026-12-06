@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "case": "L3",
+  "physical_evaluations": 1,
+  "normative_projection_sha256": "2cc2aa7d5c02d9ed336cf0c1227e53ea5eb3a76d642f6c5436dfa60c793306a1",
+  "reference_projection_sha256": "2cc2aa7d5c02d9ed336cf0c1227e53ea5eb3a76d642f6c5436dfa60c793306a1",
+  "public_action_stream_sha256": "f94a78422f2722b0bc59ab6f89af143fd6ca530ccace86958aae452b729650fb",
+  "direct_old_public_stream_comparison": "UNAVAILABLE; never claimed tested",
+  "physical_ticks": 15947,
+  "environment_steps": 1595,
+  "location_actions": 6,
+  "upload_proposals": 0,
+  "no_action_advances": 0,
+  "comparison": "entire normative result excluding only four measured timer fields; ALL_LOCAL/FIXED_CLOCK",
+  "runtime_scope": "includes full path equality materialization; not production speedup",
+  "generator_source_sha256": "7863427603249266c80cea74e8ec60a670310423c85338a74371f5c882320dc2",
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "training_starts": 0
+}

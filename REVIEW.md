@@ -96,3 +96,7 @@ V6检查点最终A/B均SOURCE-READY, CONDITIONAL，原始发现和修复过程�
 
 ## V7 scoped model stage — 2026-12-06
 Two independent source/raw-first value/reliability reviews support MODEL-READY only for abstract ideal-cap E2 S20×10/L3×2, not Linux measurement, L20 scale, benchmark, learning or method confirmation. Director adopts this scoped gate. 22literalAPIcases and one actual bytepause/resumefixture PASS, full162restrictedclass bestALL_LOCAL37; no fullM1 optimum. Preserve originalREVISE reports, exact repairs and raw negative evidence. Mature baseline preparation permitted, full84panel not yet released.
+
+
+## V7 latest raw-first A/B scope decisions
+Both independent reviews (research/v7/latest_measurements_value.md and latest_measurements_reliability.md) confirm tiny API-constrained M1 optimum27 and warm CPU application measurements. No BENCHMARK-READY, LEARNING-READY, GO-CONFIRM or GO-SCALE granted; no new trained method exists. Lazy generation direction is source-only CONDITIONAL-ADMIT, not launch-approved.
