@@ -1,0 +1,34 @@
+[
+  {
+    "route": "A",
+    "source_worktree": "/Users/palma/.codex/worktrees/v7-math-design/Offloading_TMC_Research/research/v7/method_designs/route_A.md",
+    "sha256": "f6bc0e48d02dfdc2d3ef8256dbb8ae077a71ec11f8b21f766a2a734dd627f93f",
+    "frozen_base": "735654a3a45cc6f7348f8b58b866b4ac76d8786c",
+    "experiments_executed": 0,
+    "scientific_revisions": 0
+  },
+  {
+    "route": "B",
+    "source_worktree": "/Users/palma/.codex/worktrees/v7-residual-design/Offloading_TMC_Research/research/v7/method_designs/route_B.md",
+    "sha256": "5e2154d961486de4a048ccb0248bd8ae5c8c02537bb703bf30b3081c444dddcb",
+    "frozen_base": "735654a3a45cc6f7348f8b58b866b4ac76d8786c",
+    "experiments_executed": 0,
+    "scientific_revisions": 0
+  },
+  {
+    "route": "C",
+    "source_worktree": "/Users/palma/.codex/worktrees/v7-temporal-design/Offloading_TMC_Research/research/v7/method_designs/route_C.md",
+    "sha256": "ee98b1abf1e8c2b592c912e2af8de4195f5981ea19d6f69eb771f28e1925ea07",
+    "frozen_base": "735654a3a45cc6f7348f8b58b866b4ac76d8786c",
+    "experiments_executed": 0,
+    "scientific_revisions": 0
+  },
+  {
+    "route": "D",
+    "source_worktree": "/Users/palma/.codex/worktrees/v7-rl-design/Offloading_TMC_Research/research/v7/method_designs/route_D.md",
+    "sha256": "78c3fc698074acb6bebbb63b15a8ca30afbac159386caae750b00f21ee8946a3",
+    "frozen_base": "735654a3a45cc6f7348f8b58b866b4ac76d8786c",
+    "experiments_executed": 0,
+    "scientific_revisions": 0
+  }
+]

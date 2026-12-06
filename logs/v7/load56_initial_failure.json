@@ -1,0 +1,15 @@
+{
+  "capacity_reserved_seconds": 3,
+  "capacity_scope": "conservative single-thread no-child timestamp envelope from source installation before spawn to final assertion stderr, plus2s cushion; realtime-clock assumption; NOT measured CPU",
+  "error_log_mtime_ns": 1796551222348964000,
+  "id": "V7_LOAD56_ADMIN_PRETARGET_FAILURE_1",
+  "ledger_ordinary_unchanged": 233,
+  "log_sha256": "c6a022e36fcbd2b7e270ac311b6cd5410f26d70185aa5afaeef74f78d313b671",
+  "measured_cpu_seconds": null,
+  "ordinary_evaluations": 0,
+  "pid_absent": true,
+  "source_mtime_ns": 1796551222136580000,
+  "source_sha256": "d96c2d7798f0658405edab0f110511065a431f13775791d9be9d64a8d98c1523",
+  "status": "ADMINISTRATION_FAILED_BEFORE_TARGET",
+  "training_starts": 0
+}

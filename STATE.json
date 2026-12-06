@@ -899,7 +899,7 @@
     "future_unpublished_results_private_only": true
   },
   "active_agents": [],
-  "updated_at_utc": "2026-12-05T10:45:23.440140+00:00",
+  "updated_at_utc": "2026-12-06T11:44:27.060261+00:00",
   "phase": "V6 independent diagnosis, learning environment and new-budget gate",
   "next_action": "Read V6_REPORT and final A/B. Read-only model/information/application contract triage only; no automatic training, confirmation, scale, topic switch or public push.",
   "github_v5_publication": {
@@ -2104,36 +2104,45 @@
   "active_deadline_utc": "2026-12-09T07:02:01+00:00",
   "historical_top_level_budget_scope": "V1-V5 preserved; active V7 ledger supersedes for new work",
   "v7_runtime_snapshot": {
-    "ordinary_evaluations": 233,
-    "counterfactual_branches": 162,
-    "training_starts": 0,
-    "training_steps": 0,
-    "active_run_ids": [],
-    "measured_experiment_cpu_seconds": 772.8441799999998,
-    "measured_runner_cpu_seconds": 8.689737594999995,
-    "measured_administration_cpu_seconds": 44.832336172,
-    "unmeasured_tail_capacity_seconds": 2340.0,
-    "confirmation_ordinary_reserved": 150,
-    "model_ready": "SCOPED_E2_APPLICATION_PLUS_S20_L3",
-    "benchmark_ready": "SCOPED_E2_APPS_RHO_0_6_ONLY",
-    "learning_ready": false,
-    "publication": "PRIVATE_NO_V7_AUTHORIZATION",
-    "snapshot_pending_remote_reconciliation": true
+    "counterfactual_branches": 167,
+    "counterfactual_reserved_branches": 0,
+    "cpu_reserved_seconds": 3053.0,
+    "evaluation_environment_steps": 30083,
+    "evaluation_location_actions": 21513,
+    "evaluation_no_action_advances": 43,
+    "evaluation_upload_proposals": 14368,
+    "gpu_seconds": 0,
+    "measured_administration_cpu_seconds": 58.897807955999994,
+    "measured_experiment_cpu_seconds": 1521.1570700000002,
+    "measured_runner_cpu_seconds": 12.713916028,
+    "ordinary_evaluations": 304,
+    "training_configurations": 0,
+    "training_environment_steps": 0,
+    "training_starts": 0
   },
-  "v7_next_action": "Independent lazy raw review; application-grounded workload/baseline exact source and cost gates before paired headroom",
+  "v7_next_action": "Read-only independent raw review then shared20 parent data + candidate-specific source/schema/checkpoint/gradient checks; no formal training until scoped LEARNING-READY",
   "v7_current_queue": {
-    "mode": "APPROVED_56_LIGHT_HEAVY_RUNNING",
-    "dispatcher_pid": 278138,
-    "state_path": "logs/v7/load56_dispatcher_state.json",
-    "source_manifest": "2f46e23f1e4684f2de00bec9216303dc93e627de298f20f4304fc9eec6e37c6c",
-    "last_reconciled_ordinary": 233,
-    "projected_if_all_succeed": 289,
-    "training_allowed": false
+    "status": "SUCCEEDED",
+    "id": "platform14_retry",
+    "completed": 14,
+    "historical_failed": 1,
+    "ordinary": 304,
+    "CF": 167
   },
   "v7_confirmation_metadata": {
     "manifest": "research/v7/confirmation_manifest.json",
     "status": "UNUSED_SEALED_BEFORE_METHOD_DESIGN",
     "payload_sha256": "9866f29eb90087051b84a9a21762ecdd263da1c35bfb2e13e296c28fc355c259",
     "root_read_payload": false
+  },
+  "v7_methods_initial": {
+    "manifest": "research/v7/methods_first_round/MANIFEST.json",
+    "count": 4,
+    "independent_native_authors": 4,
+    "independent_worktrees": 4,
+    "methods_implemented": 0,
+    "methods_experimented": 0,
+    "review_status": "FRESH_A_B_PENDING",
+    "worktree_base": "735654a3a45cc6f7348f8b58b866b4ac76d8786c"
   }
 }

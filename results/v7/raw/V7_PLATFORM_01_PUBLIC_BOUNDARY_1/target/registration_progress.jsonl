@@ -1,0 +1,2 @@
+{"case": "public_boundary", "event": "REGISTER", "id": "V7_PLATFORM_01_PUBLIC_BOUNDARY_1/ordinary", "kind": "ordinary"}
+{"event": "ATTACH", "id": "V7_PLATFORM_01_PUBLIC_BOUNDARY_1/ordinary", "inherited_environment_steps": 0, "inherited_ticks": 0, "start_ms": 0}

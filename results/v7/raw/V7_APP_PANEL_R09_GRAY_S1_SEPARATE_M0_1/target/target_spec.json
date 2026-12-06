@@ -1,0 +1,10 @@
+{
+  "app": "GRAY",
+  "cost_only": false,
+  "family": "SEPARATE",
+  "jobs_per_user": 10,
+  "rho": 0.9,
+  "seed": 710201,
+  "upload_rule": "M0_COMMON",
+  "users": 20
+}

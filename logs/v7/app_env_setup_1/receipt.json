@@ -1,0 +1,44 @@
+{
+  "id": "V7_APP_ENV_SETUP_1",
+  "status": "SUCCEEDED",
+  "purpose": "isolated CPU application dependency setup only; zero models/evals/training",
+  "reserved_cpu_seconds": 1200,
+  "measurement_status": "CAPACITY_RESERVATION_NOT_MEASURED",
+  "at_utc": "2026-12-06T08:24:45.275354+00:00",
+  "pid": 251452,
+  "receipt": "logs/v7/app_env_setup_1/receipt.json",
+  "assets_manifest_sha256": "5d25db12b1fafd2e90f46c0f851e4f781505836b3078b432eb92258e8c0b0ac4",
+  "steps": [
+    {
+      "name": "create",
+      "exit_code": 0,
+      "wall_seconds": 9.174035086296499
+    },
+    {
+      "name": "copy_install",
+      "exit_code": 0,
+      "wall_seconds": 111.60383176058531
+    },
+    {
+      "name": "verify",
+      "exit_code": 0,
+      "wall_seconds": 9.714700732380152
+    }
+  ],
+  "failure": null,
+  "measured_parent_cpu_seconds": 20.918896865999997,
+  "measured_waited_children_cpu_seconds": 23.374723000000003,
+  "measured_total_cpu_seconds": 44.293619866,
+  "wall_seconds": 225.83723543491215,
+  "self_peak_rss_bytes": 35848192,
+  "children_peak_rss_bytes": 305434624,
+  "scope": "whole main() parent process_time afterstdlibimports + once waitedchildren rusage delta; startup/finalwriting/tool/provider unmetered",
+  "old_environment_content_unchanged": true,
+  "no_automatic_retry": true,
+  "ordinary_evaluations": 0,
+  "training_starts": 0,
+  "training_steps": 0,
+  "capacity_reserved": true,
+  "ledger_reconciled": true,
+  "cpu_environment_receipt_sha256": "386fb01186acbfe928c83fddfda179bdd8d5e5b58f2d62b32157f4c25fea97a9"
+}

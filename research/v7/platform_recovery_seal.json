@@ -1,0 +1,25 @@
+{
+  "source_manifest_sha256": "3d47b4c9edd7aff4a0516acf71c501d675eac368ae23d1f8a222c89f78fc1d8a",
+  "run_ids": [
+    "V7_PLATFORM_01_PUBLIC_BOUNDARY_1_RETRY",
+    "V7_PLATFORM_02_FIXED_STEP_1",
+    "V7_PLATFORM_03_CLONE_REPLAY_1",
+    "V7_PLATFORM_04_LAZY_CLONE_1",
+    "V7_PLATFORM_05_CLOCK_METADATA_1",
+    "V7_PLATFORM_06_DIRECT_DRIVER_1",
+    "V7_PLATFORM_07_THIN_LEGACY_1",
+    "V7_PLATFORM_08_THIN_LEGACY_1",
+    "V7_PLATFORM_09_THIN_LEGACY_1",
+    "V7_PLATFORM_10_THIN_LEGACY_1",
+    "V7_PLATFORM_11_THIN_LEGACY_1",
+    "V7_PLATFORM_12_THIN_LEGACY_1",
+    "V7_PLATFORM_13_THIN_LEGACY_1",
+    "V7_PLATFORM_14_ACTUAL_CLOCK_RUN_1"
+  ],
+  "total_ordinary_after_success": 304,
+  "ordinary_new": 14,
+  "cf_max": 5,
+  "harness_sha256": "8907ee38b3996d87936ab0c175205ca60411f6c9a6f4433b7686eb07a6ac41a7",
+  "hold": true,
+  "source_only_seal_cpu_partial_seconds": 0.040349
+}

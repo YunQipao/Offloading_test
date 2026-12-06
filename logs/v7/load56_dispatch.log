@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/luot/luotao/Offloading_TMC_Research/logs/v7/dispatch_load56.py", line 11, in <module>
+    assert len(ids)==56 and len(set(ids))==26 and all(x.startswith('V7_APP_PANEL_') for x in ids)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

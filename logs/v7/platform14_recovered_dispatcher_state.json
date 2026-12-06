@@ -1,0 +1,31 @@
+{
+  "children_accounting": "only child run receipts count target+runnerCPU; do not sum waited children again",
+  "completed": [],
+  "cpu_scope": "parent only afterimports through main work, excludes startup/finalwrite/tool/provider; no child CPU doublecharge",
+  "current": "V7_PLATFORM_01_PUBLIC_BOUNDARY_1",
+  "error": "RuntimeError('STOP_NO_RETRY V7_PLATFORM_01_PUBLIC_BOUNDARY_1 code=1')",
+  "finished_at_utc": "2026-12-06T11:30:14.231027+00:00",
+  "measured_partial_own_cpu_seconds": 0.004054687000000001,
+  "pid": 278549,
+  "queue_sha256": "ad95cfc7a756f186cab17799148b7b687bb759cb14c383811c2b7f02fa2cee11",
+  "run_ids": [
+    "V7_PLATFORM_01_PUBLIC_BOUNDARY_1",
+    "V7_PLATFORM_02_FIXED_STEP_1",
+    "V7_PLATFORM_03_CLONE_REPLAY_1",
+    "V7_PLATFORM_04_LAZY_CLONE_1",
+    "V7_PLATFORM_05_CLOCK_METADATA_1",
+    "V7_PLATFORM_06_DIRECT_DRIVER_1",
+    "V7_PLATFORM_07_THIN_LEGACY_1",
+    "V7_PLATFORM_08_THIN_LEGACY_1",
+    "V7_PLATFORM_09_THIN_LEGACY_1",
+    "V7_PLATFORM_10_THIN_LEGACY_1",
+    "V7_PLATFORM_11_THIN_LEGACY_1",
+    "V7_PLATFORM_12_THIN_LEGACY_1",
+    "V7_PLATFORM_13_THIN_LEGACY_1",
+    "V7_PLATFORM_14_ACTUAL_CLOCK_RUN_1"
+  ],
+  "source_sha256": "e045b6b558668dd3d3746fc1238c7277e58995bca3dfd4f45f1f743cfc2d9eae",
+  "started_at_utc": "2026-12-06T11:30:13.586530+00:00",
+  "status": "FAILED",
+  "wall_seconds": 0.6446226043626666
+}

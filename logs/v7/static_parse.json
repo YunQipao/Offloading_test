@@ -1,0 +1,13 @@
+{
+  "purpose": "static AST only, no module import or execution",
+  "files": [
+    "scripts/v7_run_single.py",
+    "simulator/v7_exact_reference.py",
+    "scripts/v7_public_audit.py",
+    "simulator/v7_public_api.py"
+  ],
+  "measured_cpu_seconds": 0.003501999999999998,
+  "ordinary_units": 0,
+  "counterfactual": 0,
+  "training": 0
+}

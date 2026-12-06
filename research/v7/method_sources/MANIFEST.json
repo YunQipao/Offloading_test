@@ -1,0 +1,42 @@
+{
+  "research/v7/method_sources/A/proposal_A.py": {
+    "sha256": "dd93360ba320f192913b3009a39fc1edb99d74890b7c162cff364c1eb3a2c54f",
+    "source": "/Users/palma/.codex/worktrees/v7-math-design/Offloading_TMC_Research/research/v7/method_designs/proposal_A.py",
+    "executed": false
+  },
+  "research/v7/method_sources/A/implementation_handoff.md": {
+    "sha256": "7ae40b821166c276e6214b1c661aaea8c9103ab052b823ca3ba0bd2ef8a89572",
+    "source": "/Users/palma/.codex/worktrees/v7-math-design/Offloading_TMC_Research/research/v7/method_designs/implementation_handoff.md",
+    "executed": false
+  },
+  "research/v7/method_sources/A/mechanism_fixtures_A.json": {
+    "sha256": "9c5048965e5f04c9c190c075678d0a1bfae973a1d65499e63b8b3738a9e33acd",
+    "source": "/Users/palma/.codex/worktrees/v7-math-design/Offloading_TMC_Research/research/v7/method_designs/mechanism_fixtures_A.json",
+    "executed": false
+  },
+  "research/v7/method_sources/B/proposal_B.py": {
+    "sha256": "b4b7df0485279a0d7d80eb7c9096fd94a6addba288fc243bd057de8fe5a36a14",
+    "source": "/Users/palma/.codex/worktrees/v7-residual-design/Offloading_TMC_Research/research/v7/method_designs/proposal_B.py",
+    "executed": false
+  },
+  "research/v7/method_sources/B/route_B_rev1.md": {
+    "sha256": "8cf5480c0f7aebc9c3428be5cac1c3cfb3a5d5d5de7c62a7d7ea809a5aab0196",
+    "source": "/Users/palma/.codex/worktrees/v7-residual-design/Offloading_TMC_Research/research/v7/method_designs/route_B_rev1.md",
+    "executed": false
+  },
+  "research/v7/method_sources/D/propose_D_model.py": {
+    "sha256": "4d712521d9d0623c48d360891df50e54f86fb14bb988a80d614cf4ce17d91b1f",
+    "source": "/Users/palma/.codex/worktrees/v7-rl-design/Offloading_TMC_Research/research/v7/method_designs/propose_D_model.py",
+    "executed": false
+  },
+  "research/v7/method_sources/D/propose_D_training.py": {
+    "sha256": "3f803e7e2b0960ddce4ae6b057eacb5b0f5d63ae3853ed6965cbe910acbe76b3",
+    "source": "/Users/palma/.codex/worktrees/v7-rl-design/Offloading_TMC_Research/research/v7/method_designs/propose_D_training.py",
+    "executed": false
+  },
+  "research/v7/method_sources/D/implementation_handoff_D.md": {
+    "sha256": "5ab596b95c86537195870fd4ccf8ed4e491eda66206c5bd2cae3522f86f25636",
+    "source": "/Users/palma/.codex/worktrees/v7-rl-design/Offloading_TMC_Research/research/v7/method_designs/implementation_handoff_D.md",
+    "executed": false
+  }
+}

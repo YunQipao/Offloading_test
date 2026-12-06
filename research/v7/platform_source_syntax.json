@@ -1,0 +1,20 @@
+{
+  "purpose": "source syntax inspection only, no simulator/model imports or research fixture execution",
+  "files": {
+    "scripts/v7_run_single.py": "85d7609f72d5b9024b7945e89fdf152523735bc45b148a65414bcdbe518fa6d4",
+    "scripts/v7_platform_check.py": "b6ad103242a6ffdbdda647d60e1f2e22483ce445d2937f4fa6d35d796ce0f4e4",
+    "simulator/v7_platform/__init__.py": "293f9c22bbf94d8ad24e1ee81c13c6db29798f3ac49fa765315341e2b848fde7",
+    "simulator/v7_platform/actor_only_baseline.py": "15a485edc6c71ea85e8a5d7f9e7632d48f25012e53951c5436dcc4053a382b16",
+    "simulator/v7_platform/clock_config.py": "78f9e4a61208c437f2494bcbc3ef6c872dea835e381db253b5548a4778fd640c",
+    "simulator/v7_platform/features.py": "8903953036cc00e6be86a948bce95e11dccdcc9deb851085e176e1d3d035a3b1",
+    "simulator/v7_platform/fixtures.py": "c1a39a4189be4cdea3104c1681b7cc84fae482d31670514107620491fb6650a2",
+    "simulator/v7_platform/private_clone.py": "412926dfabf2c54cb84658463d9ec368d76641ead1cb15b785d1fa54dd201c74",
+    "simulator/v7_platform/public_bridge.py": "5b6a3f36436253e44d7e20b4502d24cd3938de125be341eb3432e44c04385f06",
+    "simulator/v7_platform/stepping.py": "4c6aa204446f8e271d14c485b3e248bcce2708c2d73edf352cd75f84fbdf9f02"
+  },
+  "measured_partial_process_cpu_seconds": 0.004803000000000002,
+  "scope": "afterstdlibimports source reading+AST parsing only; excludes startup/finalwrite/tool/provider",
+  "ordinary_evaluations": 0,
+  "physical_episodes": 0,
+  "training_starts": 0
+}

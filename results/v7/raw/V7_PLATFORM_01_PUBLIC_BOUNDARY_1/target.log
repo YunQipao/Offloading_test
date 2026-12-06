@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/luot/luotao/Offloading_TMC_Research/scripts/v7_platform_check.py", line 170, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/luot/luotao/Offloading_TMC_Research/scripts/v7_platform_check.py", line 165, in main
+    summary=journal.summary()
+            ^^^^^^^^^^^^^^^^^
+  File "/luot/luotao/Offloading_TMC_Research/scripts/v7_platform_check.py", line 102, in summary
+    rows=self.sample()
+         ^^^^^^^^^^^^^
+  File "/luot/luotao/Offloading_TMC_Research/scripts/v7_platform_check.py", line 95, in sample
+    continuation_reward_numerator=(-(env.holding-item['start_holding'])/len(env.jobs)).numerator,
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'numerator'

@@ -57,3 +57,9 @@ All current FIXED_VERIFIED entries have exact scope; future failures may reopen 
 |Interaction/resource accounting|233uniqueordinary/162CF; actual wait4 receipts; future training/CF action accounting notyetverified|OPEN_BLOCKER|
 
 Two independent raw-first reviews grant scoped BENCHMARK-READY for application rho.6, not LEARNING-READY or GO-CONFIRM. API/clock/dataset/model-roundtrip/clone/interaction checks must pass for actual new learning paths before formal training. Their absence now does not retroactively invalidate existing deterministic baseline evidence.
+
+
+## Shared platform actual14 recovery (2026-12-06)
+Old01FAILED retained/charged. New01RETRY and02–14 PASS with fullraw receipts, MF3d47b4c9. Narrow FIXED_VERIFIED: explicit public-law roundtrip/hidden-key invariance/mask mutation; exact Fractionstep reward; deterministic AVG/M0 safe-boundary wholeclone and lazycache paired prefixes; newcallback vs originaldriver fullphysical/action/reward equivalence; all7baselinepair actions equal on everyactualpublic invocation of one200-task world each; ACTUAL actor-only baseline200-job interface completes.
+
+Clone prefix audits are not complete200-job episodes; only06–14 full trajectories complete. Clone scope excludesACTUAL, pendingcontrol, RL sampler and conditionalfuture resampling. Modelsave-load/learnedfeatures/gradient-update/learner train-eval counters stillOPEN_BLOCKER; no blanketLEARNING-READY. Original Fraction defect reopened only harness telemetry, fixedreviewedsource now passed actual recovery.

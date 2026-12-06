@@ -1,0 +1,7 @@
+{
+  "log": "logs/v7/load56_dispatch.log",
+  "pid": 278138,
+  "scope": "56 preapproved ordinary cases, serial, stop on failure/no automatic retry",
+  "source_sha256": "d96c2d7798f0658405edab0f110511065a431f13775791d9be9d64a8d98c1523",
+  "state": "logs/v7/load56_dispatcher_state.json"
+}

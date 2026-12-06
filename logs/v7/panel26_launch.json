@@ -1,0 +1,7 @@
+{
+  "log": "logs/v7/panel26_dispatch.log",
+  "pid": 277896,
+  "scope": "26 preapproved ordinary single-run children, serial, no automatic retry",
+  "source_sha256": "49f20859e09a52b193bdec7bcfe0299e5221cfb999cfbe727d7b9bef61d85ab6",
+  "state": "logs/v7/panel26_dispatcher_state.json"
+}

@@ -1,0 +1,204 @@
+{
+  "status": "PUBLIC_FROZEN_SHARED_TEACHER_ENROLLMENT",
+  "parents": [
+    {
+      "run_id": "V7_TEACHER_FIT_01",
+      "application": "MOBILENET",
+      "rho": 0.2,
+      "seed": 784687017427791,
+      "split": "training",
+      "parent_group": "fitting",
+      "pool_index_within_cell": 0
+    },
+    {
+      "run_id": "V7_TEACHER_FIT_02",
+      "application": "MOBILENET",
+      "rho": 0.6,
+      "seed": 4459031696940688,
+      "split": "training",
+      "parent_group": "fitting",
+      "pool_index_within_cell": 0
+    },
+    {
+      "run_id": "V7_TEACHER_FIT_03",
+      "application": "MOBILENET",
+      "rho": 0.9,
+      "seed": 1982207591184343,
+      "split": "training",
+      "parent_group": "fitting",
+      "pool_index_within_cell": 0
+    },
+    {
+      "run_id": "V7_TEACHER_FIT_04",
+      "application": "GRAY",
+      "rho": 0.2,
+      "seed": 5054043101461742,
+      "split": "training",
+      "parent_group": "fitting",
+      "pool_index_within_cell": 0
+    },
+    {
+      "run_id": "V7_TEACHER_FIT_05",
+      "application": "GRAY",
+      "rho": 0.6,
+      "seed": 7976917068564678,
+      "split": "training",
+      "parent_group": "fitting",
+      "pool_index_within_cell": 0
+    },
+    {
+      "run_id": "V7_TEACHER_FIT_06",
+      "application": "GRAY",
+      "rho": 0.9,
+      "seed": 6124803179887885,
+      "split": "training",
+      "parent_group": "fitting",
+      "pool_index_within_cell": 0
+    },
+    {
+      "run_id": "V7_TEACHER_FIT_07",
+      "application": "MOBILENET",
+      "rho": 0.2,
+      "seed": 2637866316675683,
+      "split": "training",
+      "parent_group": "fitting",
+      "pool_index_within_cell": 1
+    },
+    {
+      "run_id": "V7_TEACHER_FIT_08",
+      "application": "MOBILENET",
+      "rho": 0.6,
+      "seed": 898803397059247,
+      "split": "training",
+      "parent_group": "fitting",
+      "pool_index_within_cell": 1
+    },
+    {
+      "run_id": "V7_TEACHER_FIT_09",
+      "application": "MOBILENET",
+      "rho": 0.9,
+      "seed": 3091078061702045,
+      "split": "training",
+      "parent_group": "fitting",
+      "pool_index_within_cell": 1
+    },
+    {
+      "run_id": "V7_TEACHER_FIT_10",
+      "application": "GRAY",
+      "rho": 0.2,
+      "seed": 8828547852928479,
+      "split": "training",
+      "parent_group": "fitting",
+      "pool_index_within_cell": 1
+    },
+    {
+      "run_id": "V7_TEACHER_FIT_11",
+      "application": "GRAY",
+      "rho": 0.6,
+      "seed": 4720625692908097,
+      "split": "training",
+      "parent_group": "fitting",
+      "pool_index_within_cell": 1
+    },
+    {
+      "run_id": "V7_TEACHER_FIT_12",
+      "application": "GRAY",
+      "rho": 0.9,
+      "seed": 8124555797027544,
+      "split": "training",
+      "parent_group": "fitting",
+      "pool_index_within_cell": 1
+    },
+    {
+      "run_id": "V7_TEACHER_SIGNAL_01",
+      "application": "MOBILENET",
+      "rho": 0.2,
+      "seed": 1457577045547390,
+      "split": "training",
+      "parent_group": "heldout_signal",
+      "pool_index_within_cell": 300
+    },
+    {
+      "run_id": "V7_TEACHER_SIGNAL_02",
+      "application": "MOBILENET",
+      "rho": 0.6,
+      "seed": 3416512571404829,
+      "split": "training",
+      "parent_group": "heldout_signal",
+      "pool_index_within_cell": 300
+    },
+    {
+      "run_id": "V7_TEACHER_SIGNAL_03",
+      "application": "MOBILENET",
+      "rho": 0.9,
+      "seed": 3153557406271816,
+      "split": "training",
+      "parent_group": "heldout_signal",
+      "pool_index_within_cell": 300
+    },
+    {
+      "run_id": "V7_TEACHER_SIGNAL_04",
+      "application": "GRAY",
+      "rho": 0.2,
+      "seed": 5453084939064769,
+      "split": "training",
+      "parent_group": "heldout_signal",
+      "pool_index_within_cell": 300
+    },
+    {
+      "run_id": "V7_TEACHER_SIGNAL_05",
+      "application": "GRAY",
+      "rho": 0.6,
+      "seed": 6418490089826017,
+      "split": "training",
+      "parent_group": "heldout_signal",
+      "pool_index_within_cell": 300
+    },
+    {
+      "run_id": "V7_TEACHER_SIGNAL_06",
+      "application": "GRAY",
+      "rho": 0.9,
+      "seed": 4708912052768908,
+      "split": "training",
+      "parent_group": "heldout_signal",
+      "pool_index_within_cell": 300
+    },
+    {
+      "run_id": "V7_TEACHER_SIGNAL_07",
+      "application": "MOBILENET",
+      "rho": 0.6,
+      "seed": 1751136379824817,
+      "split": "training",
+      "parent_group": "heldout_signal",
+      "pool_index_within_cell": 301
+    },
+    {
+      "run_id": "V7_TEACHER_SIGNAL_08",
+      "application": "MOBILENET",
+      "rho": 0.9,
+      "seed": 445909751197018,
+      "split": "training",
+      "parent_group": "heldout_signal",
+      "pool_index_within_cell": 301
+    }
+  ],
+  "source_pools": {
+    "research/v7/train_validation_seed_pools.json": "043a7080264ca6e42fe00a951a1dbfe47f4cb5eb53e05432006f09240249f963",
+    "research/v7/train_validation_gray_amendment.json": "0741a6517d2784c6dfb295b29de51030c95b9ee503e6aeafe5f5d901ad2c9901"
+  },
+  "training_excluded_seeds": [
+    1457577045547390,
+    3416512571404829,
+    3153557406271816,
+    5453084939064769,
+    6418490089826017,
+    4708912052768908,
+    1751136379824817,
+    445909751197018
+  ],
+  "exclusion": "All BC/PPO/residual/statistical fitting excludes heldout_signal. D current 2..161/cell schedule disjoint from300/301 by construction. Frozen before any data episodes/fits.",
+  "confirmation_open": false,
+  "ordinary_max": 20,
+  "counterfactual_branches": 0,
+  "metadata_only": true
+}

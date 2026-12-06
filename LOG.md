@@ -170,3 +170,10 @@ V7 application source A/B limited MODEL-READY and exactly2cost calls. Root corre
 Two application200jobcosts PASS(7.06153/.715921CPU s), then separately A/B released firsttwoof28 remote smoke. Bothcomplete200jobs, actualpositiveuploads2.064/2.038MB,70+remotejobs;207ordinarytotal. Sameworld matureM0/M1closed-loop policies J84.48/85.335, differing placements as well; not isolatedpureupload or novelmethodgain. MatchedALL_LOCAL for thisseed pending, do not compareagainstcostseed95.39. Twenty-sixmatrix calls awaitingrawreview; no formallearning. Peak/protocol bound arithmetic separatepartialadminCPU.025871s, notexperiment.
 
 Full28complete, scoped rho.6 BENCHMARK-READY fromfresh A/Brawreviews, notlearning. Predeclared fixed.2/.9extension56exactsource/config doubleapproved andrunningserialPID278138; no parameters/policies changed beyond legal load gate. IndependentDesigner sealed36freshunusedworlds BEFORE methods, only publicmanifest+train/val pools visible; Director didnotopenpayload. All4scientificroute design mayproceed within scoped gate, formaltrainingstillheld.
+
+Four actual native Scientists independently sealed A/B/C/D proposals in4app-createdworktrees from735654. Scoped draft-dir filesystem writes authorized; no payload in worktrees/no authorcrossreading. FreshmethodA/Breviewstarted, foundationengineersource-only. Initial56adminhelperfailedlen(set)==26 beforeANYtarget; preservedlog/source/nullCPU+3sconservativetimestampcapacity, noordinarycharge. IndependentBapprovedrecoveredhelper fa0412cf, PID278274 observedRUNNING; later13complete+1active atordinary247, no duplicatecall. No rootclaimformaltraining or confirmednovelmethod.
+
+
+V7: 完成84次全负载基线，保留两条开发流的有限性；共享平台14项队列首项因日志Fraction类型错误失败自动停止，290普通/162CF，无训练。失败和CPU原始记录已同步；最小修复须重新精确封签，不重复已完成科学实验。
+
+V7平台修复后14项检查全部PASS，含5实际CF；原失败保留，累计304ordinary/167CF，无训练。新旧7组baseline在相同公开流动作完全一致；实际时钟基线接口全200任务完成。只关闭接口范围，学习特征、roundtrip、梯度与训练计数仍待审查。

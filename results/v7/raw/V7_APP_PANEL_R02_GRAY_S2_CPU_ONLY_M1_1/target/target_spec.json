@@ -1,0 +1,10 @@
+{
+  "app": "GRAY",
+  "cost_only": false,
+  "family": "CPU_ONLY",
+  "jobs_per_user": 10,
+  "rho": 0.2,
+  "seed": 710202,
+  "upload_rule": "M1_REMAINING_AIRTIME",
+  "users": 20
+}

@@ -1,13 +1,11 @@
-# V3 first independent method batch
+# V7 四条路线：机制差异与执行边界
 
-Three native Scientists sealed designs independently before peer access. Native four-slot limit includes Director; this is file/context isolation, not operating-system isolation. Four unseen conditions were sealed beforehand (research/v3/confirmation_reservation.json); authors have not received their payloads.
+A：可见队列边际总完成代价，有限位置与上传顺序协调；成熟插入/队列机制适配，原创性有待证据。
 
-|Lane|Hypothesis / mechanism|Classification|Decision|
-|---|---|---|---|
-|A1|Exact same-object action classes plus joint weighted future-law/global packet-label quotient of Bellman value states|One representation/cost hypothesis; generic symmetry and belief abstraction already mature|CONDITIONAL-ADMIT only for separately charged three-way C2 cost triage after exact code gates|
-|B|Calendar/pipeline input bundles matched to downstream CPU windows|Mature calendar/list/policy-switching mechanism; Scientist submitted no original method|Baseline, not new candidate|
-|C|Receiver uncertainty / belief compression|Current exact posterior already contains proposed information; two-atom support offers no demonstrated new decision state|No new method submitted|
+B：物理名义模型加反事实动作价值残差，Ridge优先、MLP有条件。唯一科学修订已使用：取消条件未来重采样，改成原外生随机实现的配对标签，至多2000CF；单样本不等于条件期望。
 
-A1 is not another rollout depth, tail, reward or solver change: optimal physical value must equal the exact reference; only representation work may differ. It must challenge an action-only exact comparator. A shorter memo key is not automatically a contribution. No new method is validated. CAL/QECT are mature controls, not two additional original methods. No second batch is authorized.
+C：合法历史统计下的相位与预算区间推断，共同调度器隔离信息价值。先与同信息历史/滤波规则比较；目前无实现。
 
-See sealed individual reports and independent novelty/theory reviews in research/v3/. Scores are current/potential judgments, never measured originality.
+D：模仿初始化的标准自回归掩码联合PPO；同时选择位置和上传，BC-only与scratch须公平对照。标准工具本身不作为原创贡献。
+
+四者科学假设和决策结构有区别，不代表四种已证原创方法。A/B/D源码已封存在research/v7/method_sources，均未执行。A/C/D科学修订0/1，B1/1。各作者局部预算要求尚未整体批准；必须共同遵守600普通、5000CF、3m交互、6配置、18启动及150普通确认预留。共享接口失败修复前不放行训练。

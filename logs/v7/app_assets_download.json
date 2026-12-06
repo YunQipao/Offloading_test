@@ -1,0 +1,36 @@
+{
+  "status": "DOWNLOADED_NOT_EXECUTED",
+  "files": [
+    {
+      "name": "torchvision_cpu",
+      "url": "https://download-r2.pytorch.org/whl/cpu/torchvision-0.22.1%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl#sha256=b5fa7044bd82c6358e8229351c98070cf3a7bf4a6e89ea46352ae6c65745ef94",
+      "path": "data/v7/app_assets/torchvision-0.22.1+cpu-cp312-cp312-manylinux_2_28_x86_64.whl",
+      "bytes": 2016876,
+      "sha256": "b5fa7044bd82c6358e8229351c98070cf3a7bf4a6e89ea46352ae6c65745ef94",
+      "upstream_expected_sha": "b5fa7044bd82c6358e8229351c98070cf3a7bf4a6e89ea46352ae6c65745ef94"
+    },
+    {
+      "name": "pillow",
+      "url": "https://files.pythonhosted.org/packages/e6/99/fdf65cc539e266ab93546c261bdf98411fe165c6e4e13f9dbf597097192b/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "path": "data/v7/app_assets/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 7144542,
+      "sha256": "42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca",
+      "upstream_expected_sha": "42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca"
+    },
+    {
+      "name": "mobilenet_v2_v2",
+      "url": "https://download.pytorch.org/models/mobilenet_v2-7ebf99e0.pth",
+      "path": "data/v7/app_assets/mobilenet_v2-7ebf99e0.pth",
+      "bytes": 14258573,
+      "sha256": "7ebf99e03e254b273379b23edca7ec0da9f48273b23a332b93c1c99d49e86e8f",
+      "upstream_expected_sha": "7ebf99e0"
+    }
+  ],
+  "pillow_version": "13.0.0",
+  "cpu_seconds_partial_scope": 0.4714050000000001,
+  "wall_seconds": 11.591239042,
+  "peak_rss_bytes": 36995072,
+  "scope": "local download/hash only afterstdlibimports; no model import/load/inference/training; provider/startup/finalwrite unmetered",
+  "publication": false,
+  "weights_license": "official docs note dataset-derived terms; research-private usage only, no blanket BSD claim or redistribution"
+}

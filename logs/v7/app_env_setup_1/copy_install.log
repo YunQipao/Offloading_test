@@ -1,0 +1,4 @@
+Processing ./data/v7/app_assets/torchvision-0.22.1+cpu-cp312-cp312-manylinux_2_28_x86_64.whl
+Processing ./data/v7/app_assets/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: torchvision, pillow
+Successfully installed pillow-13.0.0 torchvision-0.22.1+cpu

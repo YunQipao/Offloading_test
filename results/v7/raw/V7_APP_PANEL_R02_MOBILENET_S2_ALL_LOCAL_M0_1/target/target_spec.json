@@ -1,0 +1,10 @@
+{
+  "app": "MOBILENET",
+  "cost_only": false,
+  "family": "ALL_LOCAL",
+  "jobs_per_user": 10,
+  "rho": 0.2,
+  "seed": 710202,
+  "upload_rule": "M0_COMMON",
+  "users": 20
+}

@@ -1,0 +1,25 @@
+{
+  "case_key": "clock_metadata",
+  "counterfactual_branches": 0,
+  "cpu_limit_seconds": 90,
+  "inputs_sha256": {
+    "configs/v7/platform_check_V7_PLATFORM_05_CLOCK_METADATA_1.json": "c9855828576a1efee2be25b68ed676e0aeb38db3eeb033fff219a5051d071939",
+    "requirements-v6-lock.txt": "515c10bcbefc2dbeb5093fdf7e33736109e171cf66a620a14e4127d10fa60ce7",
+    "results/v7/raw/V7_MOBILENET_CPU_MIXED_1/target/batch.json": "422ceb5046f12d6398e84b2961012bdd70217cdc4ff2da2aaa87c0c08a58a0db",
+    "results/v7/raw/V7_MOBILENET_CPU_MIXED_1/target/result.json": "f9e485088420102580eba287262547d1bd1134e1b208f3c6d771ea70ba1db543",
+    "results/v7/raw/V7_MOBILENET_CPU_NOISE_1/target/batch.json": "dddf44e3906e3d79e58ffdd68a356c117f4760f9fca99ef7f58a6dc13676d3a3",
+    "results/v7/raw/V7_MOBILENET_CPU_NOISE_1/target/result.json": "09a2d87f1452589bbf38041d6125bb3a8218ddefca7f5a5e053a7c4329a4b813",
+    "results/v7/raw/V7_MOBILENET_CPU_SMOOTH_1/target/batch.json": "b418dafa9c7082333c467840af59351033b81ca7e890b9ffcc0a24d6b42bb8d8",
+    "results/v7/raw/V7_MOBILENET_CPU_SMOOTH_1/target/result.json": "eb3608811c7e68cfb17d1020f3414d1a70649d6a5275247b4f0dadd26def1eb3",
+    "results/v7/raw/V7_RGB_GRAY_BATCH_1/target/result.json": "614957e455251825ca1b4ad6f5f0d90182d61bbce5fc087be9d33b8ca3693463"
+  },
+  "launch_authorized": true,
+  "memory_mib": 1024,
+  "operation": "platform_check",
+  "ordinary_units": 1,
+  "phase": "V7",
+  "run_id": "V7_PLATFORM_05_CLOCK_METADATA_1",
+  "seed": 710305,
+  "target_spec": "configs/v7/platform_check_V7_PLATFORM_05_CLOCK_METADATA_1.json",
+  "wall_limit_seconds": 120
+}

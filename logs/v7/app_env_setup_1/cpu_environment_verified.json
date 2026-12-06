@@ -1,0 +1,16 @@
+{
+  "status": "CPU_ENV_VERIFIED_NO_MODEL",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "prefix": "/luot/luotao/Offloading_TMC_Research/.venv_v7",
+  "torch": "2.7.1+cpu",
+  "torchvision": "0.22.1+cpu",
+  "pillow": "13.0.0",
+  "numpy": "2.2.6",
+  "cuda_compiled": null,
+  "cuda_available": false,
+  "threads": 1,
+  "model_constructed": false,
+  "forward_calls": 0,
+  "training_calls": 0,
+  "copied_dependencies_from": ".venv_v6/site-packages, read-only source; no read-through imports"
+}

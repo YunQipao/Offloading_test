@@ -1,0 +1,10 @@
+{
+  "app": "MOBILENET",
+  "cost_only": false,
+  "family": "SEPARATE",
+  "jobs_per_user": 10,
+  "rho": 0.2,
+  "seed": 710201,
+  "upload_rule": "M1_REMAINING_AIRTIME",
+  "users": 20
+}

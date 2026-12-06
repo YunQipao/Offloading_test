@@ -1,0 +1,27 @@
+# Load56行政dispatcher恢复独立静态审查
+
+2026-12-06，Reviewer B。只读logs/v7/dispatch_load56_recovered.py、load56_queue.json及已审application_load_extension_manifest.json；未运行helper/target、未操作服务器、未改源/raw/账本。旧dispatcher失败前预算/无START/旧PID不存在系Director已核server事实，本review没有重复远程查询。
+
+## 限定决定
+
+**GO-ADMIN-RECOVER：允许精确恢复helper一次，继续原56个已审批调用，不产生任何新增科研scope或额外重复ordinary。** source byte SHA核实fa0412cf2efd62bf2e1ffd8eea4fce64e95d2629a61c6293238cfcf43399d52f。local queue长度56、unique56，集合精确等冻结extension manifest全部run IDs；queue SHA62f90968f875537ec1020f576ed2f18cc941061576b09c2232110c6a2edba264，不能上传后换队列沿用本许可。
+
+helper不再把unique错误写26。它要求budget ordinary233、active空、approval集合精确等queue，随后单核affinity、串行固定V6python -m scripts.v7_run_single rid。每child继续原完整资源/hash/锁/先扣1ordinary/失败收费门；helper不自行改budget/source/config或绕hold，不重新执行已完成run，也不自改approval。任一child非零返回STOP并退出循环，无自动重试/skip或补seed。
+
+新recovered state exclusive先检查不存在，独立文件保留STARTING/PID/sourcehash/queuehash/current/completed/错误状态，原失败log/state不覆盖。共享atomic是已审file+directory fsync helper。Root启动前须最后确认旧dispatcher/target均不存在、预算仍233/active空、原56审批仍同哈希；此准备前提改变则helper拒绝而不恢复。其他科学/资源门、150reserve及无训练状态不变。
+
+## 行政CPU及失败解释
+
+新helper自身process_time测量不含child，child target+runnerCPU只按各receipt入账，不再把RUSAGE_CHILDREN累计一次，以免双计。自身partial own CPU必须由Director从recovered state一次归入administration（此helper仅记录，不自动写budget），startup/import/finalwrite/tool/provider范围继续unmetered/保守尾预留，不能称全部CPU都测到了。
+
+源码实际`t0/c0`之后的首个atomic(STARTING)在try之外；若该极早写入本身失败，不会进入finally，不能宣称这种失败也产生完整partial own CPU receipt。此低成本初始写入缺口不阻断唯一行政恢复，若发生则保存原stderr并标unmetered后人工核账，不无声再启动。运行主体的校验和56串行调度均在try/finally内。
+
+helper捕获异常后state.status=FAILED但末尾没有sys.exit(1)，因此shell exit0不等于恢复成功；Director必须读state.status/completed/current及各childreceipt，不以外层返回码自动宣布56全部完成。该行为不产生自动重试，范围可控，不要求为了本行政修复再新增目标faulttest。强制kill可能无法finally，active/pending/current证据须人工检查后才可讨论后续，不能见process不在就自动重放。
+
+旧dispatcher断言发生BEFORE targetSTART，所以在该已核前提下0新增ordinary正确，不表示旧dispatcherCPU为0。mtime/日志时间只可形成明确假设的一线程wall-capacity估计/保守预留，非实测CPU；单独mtime不是运行时长或CPU证明，须记录所用launch/failure边界与不确定startup。旧失败记录保留，未知CPU不伪装零，也不把容量保留加为实际消耗。新helper的实际parentCPU与旧未知费用分开，不重置阶段累计。
+
+本报告只修复已准56的dispatcher去重断言失误；不是新的56授权、benchmark扩张/训练许可或source科学revision。目标源码/参数/inner+outer精确封印不变；如果它们变动须相应重新审。
+
+## Director旧失败费用元数据补充
+
+Director另报告server已保存load56_initial_failure.json：同主机source安装mtime至assert stderr末次mtime差.212384s，加2s启动余量向上取整3s，标UNMEASURED_CAPACITY、measured_cpu_seconds=null，保留原source/log和realtime-clock假设。该文件此时未同步本地，本review未远程读取，因此记为Director报告，不冒充独立验证。此保守3秒容量处理与本报告要求相容，不可转写实际CPU或完全严格上界。上述最终恢复GO不变，仍仅精确helper/queue一次，启动前实况检查由Director负责。

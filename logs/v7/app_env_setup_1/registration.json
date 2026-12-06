@@ -1,0 +1,11 @@
+{
+  "id": "V7_APP_ENV_SETUP_1",
+  "status": "STARTED",
+  "purpose": "isolated CPU application dependency setup only; zero models/evals/training",
+  "reserved_cpu_seconds": 1200,
+  "measurement_status": "CAPACITY_RESERVATION_NOT_MEASURED",
+  "at_utc": "2026-12-06T08:24:45.275354+00:00",
+  "pid": 251452,
+  "receipt": "logs/v7/app_env_setup_1/receipt.json",
+  "assets_manifest_sha256": "5d25db12b1fafd2e90f46c0f851e4f781505836b3078b432eb92258e8c0b0ac4"
+}

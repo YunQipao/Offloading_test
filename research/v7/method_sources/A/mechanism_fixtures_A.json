@@ -1,0 +1,64 @@
+{
+  "status": "PROPOSED_HAND_CALCULATED_NOT_EXECUTED",
+  "design_sha256": "f6bc0e48d02dfdc2d3ef8256dbb8ae077a71ec11f8b21f766a2a734dd627f93f",
+  "scope": "Reduced arithmetic examples, not application worlds or certified reachable kernel traces",
+  "fixtures": [
+    {
+      "id": "downstream_slack_two_jobs",
+      "input": {"now": 0, "upload_A": 1, "upload_B": 2, "edge_A_background_finish": 100, "edge_B_background_finish": 0, "cpu_A": 100, "cpu_B": 1, "return_tails": 0},
+      "expected": {"AB": {"A_completion": 200, "B_completion": 4, "sum": 204}, "BA": {"A_completion": 200, "B_completion": 3, "sum": 203}},
+      "derivation": "AB: max(1,100)+100=200; max(3,0)+1=4. BA: max(2,0)+1=3; max(3,100)+100=200.",
+      "limitation": "M0 may also select B; this is not discriminative against strong common upload. Actual zero propagation/tails are arithmetic isolation, not changed application physics."
+    },
+    {
+      "id": "busy_suffix_displacement",
+      "input": {"arrivals": [0, 1, 20], "cpu": [5, 5, 1], "delayed_first_arrival": 3},
+      "expected": {"original_completions": [5, 10, 21], "changed_completions": [8, 13, 21], "delta_own": 3, "delta_others": 3, "delta_sum": 6},
+      "derivation": "Original max-plus chain 5,10,21. Delay first to3:8,13,21; third's slack absorbs propagated delay."
+    },
+    {
+      "id": "CPU_stage_dedup",
+      "input": {"D": 13, "app_full_CPU_background": 5, "app_full_CPU_future": 7, "effective_supply": 1, "now": 0, "future_arrival": 20},
+      "expected": {"report_only_initial_CPU": 1, "background_completion": 6, "future_completion": 27},
+      "derivation": "Initial report debt13-5-7=1. Background consumes5 once. Future startsmax(20,6), consumes7 once; it is not initially queued as another7."
+    },
+    {
+      "id": "ACK_global_grid",
+      "input": {"predicted_ACK_time": 19, "invocation_grid": 10, "control_delay": 5},
+      "expected": {"earliest_forecast_upload_choice_commit": 25, "new_job_in_current_mask": false},
+      "derivation": "10*ceil(19/10)+5=25; predicted ACK is not delivered permission."
+    },
+    {
+      "id": "positive_completion_dominates_stale_upload_mask",
+      "input": {"public_mask": [null, 7], "CPU_completed_IDs": [7], "delivered_input_progress_bytes": 0},
+      "expected": {"forecast_upload_entries_for_7": 0, "forecast_CPU_demand_for_7": 0, "actual_7_action_legal_until_late_validation": true},
+      "derivation": "Delivered CPU completion implies input stages already passed even when progress feedback is stale; retain only return stage, never a new upload/CPU copy."
+    },
+    {
+      "id": "return_stage_visibility",
+      "input": {"future_full_result_bytes": 4000, "visible_downlink_result_bytes_remaining": 1000, "reverse_already_delivered": true},
+      "expected": {"reverse_bytes_to_serialize": 0, "individual_downlink_bytes_to_serialize": 1000},
+      "derivation": "Downlink visibility replaces the whole future-result stage; reverse passed evidence prevents another reverse serialization. Aggregate gate remains the frozen approximate debt gate."
+    },
+    {
+      "id": "exact_ties_and_no_change",
+      "input": {"placement_incumbent": 2, "all_F_equal": true, "common_upload": 9, "other_eligible": [3, 9]},
+      "expected": {"placement": 2, "upload": 9, "mechanism_no_placement_change": true, "mechanism_no_upload_change": true},
+      "derivation": "Evaluate incumbent/common first and replace only for a strict F decrease; release/id breaks ties only among improving nonincumbent candidates."
+    },
+    {
+      "id": "nonpositive_capacity",
+      "input": {"surrogate_alpha": 0, "AVG_incumbent_action_is_legal": true},
+      "expected": {"action": "unchanged AVG incumbent", "fallback": "NONPOSITIVE_OR_NONFINITE_SURROGATE_CAPACITY"},
+      "derivation": "No favorable capacity clipping or unseen input; preserve explicit fallback and record uncertainty."
+    }
+  ],
+  "required_integration_obligations_not_results": [
+    "Both component flags false matches direct thin AVG actions on identical delivered histories",
+    "Duplicate unique public stage records are rejected; generic repeated report packets remain charged",
+    "Committed bindings immutable and new assignments satisfy sequential public reservation capacities",
+    "Pause adds one grid to payload start, while unrelated downstream service advances in absolute time",
+    "Stored public data replay cannot be called a new physical world or independent sample",
+    "No import, compile, test, replay, environment step or experiment is authorized by this file"
+  ]
+}

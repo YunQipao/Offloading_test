@@ -1,0 +1,8493 @@
+{
+  "accounting": {
+    "administration_only": true,
+    "data_generation_episodes": 0,
+    "ordinary_evaluations": 0,
+    "physical_episodes": 0,
+    "training_starts": 0
+  },
+  "application": "GRAY",
+  "budget": "No automatic increase in configurations, starts, steps, ordinary evaluations or CPU budget; each later use needs its existing exact gates.",
+  "counts": {
+    "training": 1200,
+    "validation": 6
+  },
+  "custody": "Sealed confirmation remains unopened; procedural discipline on a shared filesystem, not OS isolation.",
+  "disjointness_proof": "New range [2^52,2^53) is disjoint from the original confirmation and public-pool generation range [2^40,2^52); no original pool or sealed payload was read.",
+  "execution_authorized": false,
+  "generator_source_path": "simulator/v7_application_workload.py",
+  "generator_source_sha256": "db597b2ed35d1774672dbf5c8991ce00aaca9fbb388dbdf5a6589f32b9bb451b",
+  "jobs_per_user": 10,
+  "model_version": "v7-application-referencehost-pairedmarks-v1",
+  "partial_process_cpu_scope": "Python process CPU for random seed metadata construction and range/uniqueness checks, beginning after standard-library imports and prechecks; excludes serialization, writes, report appendix, tool/provider, shell startup and verification CPU.",
+  "partial_process_cpu_seconds": 0.0039030000000000037,
+  "preservation": "Existing 4000 MobileNet training seeds, 12 validation seeds, original public manifest bytes and sealed confirmation payload unchanged; no new confirmation worlds.",
+  "purpose": "Administrative enrollment repair for originally proposed two-application Route D teacher/training/validation and Route C GRAY diagnostics; source contract compatibility, not performance selection.",
+  "rho_support": [
+    0.2,
+    0.6,
+    0.9
+  ],
+  "schema_version": 1,
+  "seed_generation": "Fresh OS cryptographic randomness through Python secrets; unique integer environment seeds in [2^52,2^53).",
+  "seed_role": "Environment seeds only; model initialization seeds remain a separate preregistration.",
+  "status": "PUBLIC_GRAY_ENROLLMENT_AMENDMENT_BEFORE_ANY_FIT",
+  "timing": "After initial method proposals and independent Reviewer B compatibility finding, before any candidate training, fitting or results, as reported by Director.",
+  "training": [
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5054043101461742,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8828547852928479,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8220393443354504,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7326091517202019,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5183439357047492,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7814062926416165,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6933132812793035,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7855865327015742,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5912418878961725,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8466618823767597,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4562049954738637,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5658197974333257,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7134775701556660,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7576048520449234,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5935047374990115,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7918899729855510,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7300620551684456,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5506520027976677,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8048716525456424,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7401704176643721,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5667264685029369,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5584289092013961,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4782738698308123,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7016140364213729,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5658822255235322,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4734302205838718,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5902595754018622,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7737665635044790,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6964749232275219,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6905367684794935,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5429606144412683,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5545128481781999,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8102498311915164,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5799586894599047,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5378644181557158,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6663547206339749,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8557563420441578,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7821404066915261,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6286187312576223,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8626785520399238,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4768677840017539,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5612953510688408,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5270467433534998,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6561058514769131,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6958371140991502,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5658776873441525,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4627574769007024,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8750063439580844,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7538869375017782,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7164519234013669,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7416022937383112,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5353892578508834,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4788565484552573,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5129106690146510,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5286698486550662,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7442513695006771,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8799739860725242,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7009702801010244,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7381404166911763,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6133793251606786,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5822426145404677,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4976394509254389,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6332187034922803,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5412447023768073,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6290899224090986,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5442140003066015,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5938566728727857,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6898269192844629,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7938788029266232,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4798469279740882,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4901395813362795,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5047113641685916,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7158240920078185,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8600489959245062,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7175994447563815,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5548993396669894,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7127760853722738,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5706506162506741,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5320346863002835,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7625655668870393,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5925063841400484,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7841606535164667,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5647508860968862,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8059128403283306,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7492406014249038,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8733074709639940,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4690598882986321,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8037361275573135,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7252605878809117,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6842123504411111,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7303536652357437,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7205324780093630,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4810063382501534,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5106326060308403,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5875494373274322,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7021236891274464,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8126547263780259,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5365654422362386,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5426375852775982,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6921522224503167,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6352081253733101,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5955934356714003,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7319684488069555,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6690174010878258,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5032517870695809,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7389682242855046,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6661050361859337,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5751388337651472,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4849526681127589,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5277593096156516,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5146937805915851,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7665063431990669,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5830198332110301,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6639883042329080,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5985807643778858,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6702226483637771,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5502078514873940,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6271617063737054,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7918126539904679,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8196581242245394,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6910894018347726,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5156083279644431,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6889375612226359,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5488328506042388,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7771418215456046,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6304508684118689,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8416877584793893,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6494774135611785,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7315730717389485,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6738557884908954,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5014801012634669,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8504701554872510,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5379957314883002,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8629731932028930,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6631847381591435,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6673021967254537,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8100304847364165,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5924633831363014,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6973529140285199,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7696742459464571,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7236852510271139,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8691565945238650,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8094939301954127,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7791978384481453,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8618687061360560,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4528446279649802,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4681098831686427,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7559023743633046,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5129591245730730,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8524112847098543,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7575740845912319,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8353113700978277,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8953474925760058,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7792633695648562,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7013858406171775,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8450085362252853,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7425098622625267,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7665317151655873,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8512845915243813,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4548365047433016,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5156135865010978,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8000005840061524,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7270957202720266,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8082826260011625,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7463137687061926,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8583144356586502,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7429708283464893,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8147872281141798,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7277143772325069,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6799776674247581,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5488157185624553,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5592017903604893,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6444894196356499,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5543430788365141,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8524476362824981,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8103694963292352,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6670555529793495,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5760049798311396,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4659873538048320,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5085309973646907,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5189606578328482,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4754901799796686,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8479437125612124,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7786338905792937,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8157492595202736,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6699142450217870,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6993315054107316,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5187323266107100,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7299707887125483,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6255384442923755,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8944177387545768,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7096417142768408,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7717174631577598,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6605498069147489,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7145676954504862,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6628572584439314,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4814145710890121,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6542946303525049,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5524323447873869,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6194443659758046,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6976798977969852,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4888010962303248,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6402071231463550,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5321914758257222,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7817797422618294,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8943986029445838,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4520897928907695,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5528702424368877,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8452094682664663,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6634500868439098,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6516792927594852,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4614518845041148,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4758734241384410,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8458007468563620,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5937188039150781,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7683473937765669,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6129326329523316,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7007549920803040,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7048098418965086,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5578747890004644,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6616410457374105,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5012432720960443,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8142225396368388,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4760001328019792,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7595151507416817,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7430763659421279,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7117357540875492,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6302242206242460,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8296324786996052,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6112436366352949,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6852641631487498,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5431203274736851,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7335035557787730,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7069715336060964,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5507280540583835,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5461285411163868,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5561352551389037,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7726963496841643,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4975370516613709,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7500403223210649,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5189522668201672,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5984691949699885,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5763399260702012,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8664830674260264,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4566350852276176,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6499415689368853,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8399077060409430,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6841388655342756,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8549975189919799,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5489349963972346,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8297539283902386,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4862378779708520,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7021988758020234,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6230063515756045,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7609139503854312,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5294266408415252,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5776173855416554,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7592766682156859,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7898408835895599,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6647391040859386,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8312053058337640,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5837556566742479,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7539204180301195,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5480248828164230,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7418564209319053,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7504512581528961,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5311680948669218,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7770595695115394,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5125128815147612,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8864182533129903,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5590478816047751,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6196384813742731,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7715365157283282,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6155242632568122,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4887740006910067,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5216996065381746,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6424340373875345,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6840454710554228,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6733453441089370,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8939758018105626,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5649439488908342,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7828356195973002,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5542973290228907,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8574267242230690,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8099349639432979,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7734326613405748,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7025393849805594,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6707751213931587,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8046878893038080,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7785331343407128,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6960656061377132,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4898701690660568,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5100679025516334,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8092755292330411,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8901107079979407,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7900298949494101,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7893423437129655,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8749161724931891,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8321904216324723,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6767756459658470,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5453084939064769,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8163383218085049,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6277974565242537,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7460145428210668,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4598005356101750,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4512727325261116,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4828559368817127,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7784233906553927,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6630605055614444,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6975321282006410,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8153085695592426,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5475440456834787,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7492511934296330,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5180236096032225,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7212661505728019,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8039867457194916,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7388083447267224,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7405173149585940,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4605425633461333,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8863935322509709,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6445732058321886,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5385950351220527,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8364510083884937,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7227809339332080,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7239633395988409,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6034428701060103,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7853435607106794,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6345714945796199,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5044487463965523,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5622281508046328,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7556738416917984,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5515039021128518,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8678819568157202,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5103445186023371,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6342772209284190,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8921595235242484,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4835818766148229,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5461995443934601,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6255529321597209,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7803592798152949,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5989495492507711,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7151729922850877,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4954444762033082,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5087828300665291,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4607099292099283,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8110329703104400,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8345834264787052,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4613118678562580,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5146621422232687,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7855521869011728,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8170440840569315,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4968407483244409,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5535500664631256,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4933937159339757,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7894260629480413,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8578601919173071,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7939773020890033,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7693013973431662,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6814282941126141,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8924808543718158,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6777320127535764,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6322226067398591,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8695210891467166,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6946386859615486,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6377759676290368,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8300343609443024,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4506519335804310,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8204449357490702,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8690721674655198,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6592493732914677,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6608079927512017,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7601559697686616,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5639312849342849,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6737741224646463,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7966924238075506,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8157251230307981,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4624280156799148,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5538230284856422,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8721984212857593,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7381564875379081,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5892031080500340,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6880676200524685,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7412201371882123,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 9001508935532715,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8516221642448515,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7848029414810166,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5348906442801249,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6700477285340418,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6138252296000412,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5670779133223182,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8443761901846452,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7907045427684346,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5097679019359469,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5684748991504043,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8331842249792243,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4653072661005122,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8847123043034872,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 6729325062685108,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 4860324600377558,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 8970434481597078,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7976917068564678,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4720625692908097,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8549647072156017,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7897766818058392,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7383424860929256,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5538815669881204,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4700105668836877,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4993232304349903,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6042824944036693,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7024353902581631,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4904737942911725,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6926529258993461,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8737172391840090,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6176242307746510,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6566586060996005,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5546123377225063,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4518831891093794,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6410780472414409,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8429820562310667,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7509343218964793,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7702967970343840,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4720197874139979,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6177354428421415,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6798676611006798,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6605225734372317,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7174485220811752,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8295464827062221,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4944053109748044,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6301210556854256,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7040161659284721,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5382676875302580,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5235162946136414,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6555204290066675,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7340120807626585,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8160663352267516,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6715472097601537,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8992307575098904,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5568642691806493,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6403215268079252,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5160982322621624,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6797607503937593,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5124650829680147,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5520492091029252,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6477049247169074,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4519485788495698,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5861650984049844,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8303953103858155,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4563466109052228,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4658053732929106,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6543236898156517,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5071778861271412,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5583009444514359,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5983987844720367,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6732726046614054,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5626492136982427,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4778617658381068,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6544569153191221,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6738584446785405,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4611430104622722,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7440676549824250,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7692086645757306,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5493145123768590,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4978063648444236,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6070548586452137,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8618437002402086,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8975193292408658,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7652651360549499,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6642339979934781,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6918222474639130,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6469584346351743,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6898971703932122,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7236212552088551,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5923517968517551,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7516271107446508,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8712445792660419,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7297230925275270,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6976255939526268,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7030717001615111,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5480261181128957,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6921969367775211,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5141391302589265,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6637859736216961,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8758035247499923,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8574055682417970,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8684927916203003,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8223511547930212,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5218577347475976,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8029706756993097,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6038727905414069,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7604507305425596,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7303118613420507,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6233901956144249,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5276315646771657,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5892900114399485,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7347678978435940,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5117460112466683,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4704444254060399,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8655873581070571,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8389376313650014,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7383204316528068,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6726846960410743,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7888393382200002,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5075382138156899,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7111536583054662,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6924546363007208,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8623824435752088,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8195057972538805,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5629776297470746,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6903114145371788,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4930043564652687,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6201407067112712,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5566156230521065,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5129738660314049,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8356902363528784,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6868020539169315,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4526909689176540,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6531299381338072,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7561364708537413,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7967210677067093,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6692767797473387,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6988069336515706,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4752133455895355,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8642427219261854,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6406340530870708,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8765819877482521,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5484518818778845,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4593058797490660,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7848097130775281,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5764319466908499,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5130791403041423,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7380478301351750,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4593679946005750,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6174290106323630,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8139387763980047,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5013297746415832,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7985079277514195,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7054600722515486,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7590527803950274,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8610634557466572,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6273109524565708,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4969173553621193,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7296821382194291,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7883438087391491,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4735516188315855,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4847851017859016,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8372442814366276,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7568843547238871,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8169993672765354,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5564487993475659,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5576203123749293,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4781253165458520,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8587522846862737,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6872307767949263,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7584990524844076,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8308389262123469,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5239597032455860,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7444856641007769,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6305480465018034,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4859766358146483,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8022898509645846,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8434352279376884,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6005528225188302,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6350275676455321,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6649424094783186,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6317224999176968,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8899086923145868,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6578890391624194,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8316250970653273,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7517587590203401,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7398559166059581,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8847432206249817,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6613864607987831,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5073159580720777,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7955429861060395,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6475091051681218,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8995588953849365,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4809153198469299,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4850589629613358,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4581252789666490,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8895150238704651,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5430670740572068,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8539312016317757,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6941882893625490,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7498572940015328,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8423897730237139,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7711829837110853,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7850457646499975,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8403981632023028,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7094341544147373,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4637419212462950,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7964966513789432,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4864093780308369,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5931771840973553,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5581317255883117,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8958216508992927,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8763467329129042,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8704852414334461,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7650878107272757,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5110067441222761,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5597074816459794,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5816312117099927,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7275824441933671,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5348136626225766,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8027721019493578,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6074932111761280,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6804237902976159,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8444900849098321,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7611641549235635,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4513944552377775,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5545225552301681,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7227782931306576,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5706751961059566,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6337820383078809,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4615191199059149,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5073652260231580,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8780867998831415,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4784923380659524,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8064676838188175,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6685894969883413,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6264244337391443,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6770867834739383,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8668899159503711,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7145463754283595,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8251963143431049,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7566765951686724,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6623114226889247,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6181272220960024,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7831741540857330,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7170081260778000,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5612093949534798,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5926761494123388,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8361266334935781,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7897623028872486,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5984772023961634,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6876722761020801,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8170091856819583,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5287690167640131,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8793649705315027,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4830994698574779,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4619567912768531,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4692865879039968,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8169572727609240,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5548853147787918,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6211077565003024,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6291377585106721,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6600721738850786,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7389240583093250,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7152094065730078,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6180347595499268,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6642631962527406,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6809119949331515,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8778239665145372,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8283556789905680,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7143467784309036,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6623228343455077,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5326995881912432,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6815319603132917,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7756329320475857,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5653068746495312,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4614667487238170,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5226599509888003,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8667631930938338,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8276904495918896,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8056848651148934,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7990222828889255,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6696625125699107,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6271059114184155,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5690817101803414,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7619028802962164,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6816617010836314,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6357424864960398,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5948049497403337,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7233623990969307,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5903458131573623,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7352739427133216,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6761102329554303,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7525960421485020,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5157185452312168,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5424483388542823,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5335136760081899,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6982447680730488,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7800637654655074,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8123197770348110,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7611652386538249,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8186234168331110,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8926808777717532,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6342061834057137,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6548205641562818,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8605100845305722,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7095200834338288,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7354422918164470,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5317486036911096,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6716267083725487,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8220573356469033,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5789185431814958,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5660572055925958,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5969714832735766,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8969159313596744,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7567365813731709,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7593341891747689,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6418490089826017,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5938561123790954,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5086751232778230,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7033243983888759,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7991212645363529,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5978595191874426,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7066981242838979,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5357505779507559,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5269759013603973,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5725316460724702,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5683217628431773,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8631908559790463,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7486148579930752,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4570328820961330,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7904080039665606,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4825889522694833,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6209929403478177,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6643021609710379,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7479317409365679,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4884072795228186,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8766795730442448,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7479610512675040,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6836098274819911,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8459204734669247,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8674326928866469,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6501007502058344,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6658144109108902,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8856826869858620,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4570395715531667,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7493043540953155,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6070225369572825,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5891175551291778,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8351032415581637,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4595990248724861,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8655796829115583,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5216031188493937,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6704350090471876,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8052899408897565,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5797909327213289,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8857638277695201,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6999659990921466,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5695592658613534,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5754977591174182,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5194304042089799,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5719629290193670,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8490212512248009,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8603173781122427,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4750706742263363,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6965057591603901,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8112592769959922,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7983768711554563,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6375873504617767,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7467862539676946,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5027647092916656,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7240260610014021,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4579869790043533,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8358557945117990,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8778875020758865,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8240869278704340,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6880777187468110,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8648466922905063,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8861674278705822,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5289081820704205,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5921841540587209,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5736597339390487,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6519183505958791,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7876709300713967,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6222057707274673,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5248960170153521,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7317749207268962,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8023225080467549,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7505113181340410,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4637928782263207,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7803645719909836,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7015908751324882,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4860067194038306,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7147423692348735,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8581252742327653,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5613737565200351,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7145679721019890,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5666793002903093,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5223507465093457,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4515426773148429,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4742027081907231,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8573204752266010,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8313305406524301,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4906593623638830,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7434599675937534,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4652242650280557,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4600096224669033,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8865612192706626,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5634878285754928,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5303725300198307,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7035973752046458,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 4778592412272815,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5304281611878225,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7848712899878492,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5489669613746054,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 8466646242884056,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 7040077400373357,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6124803179887885,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8124555797027544,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7289342264968005,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5642411992733763,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8429941774136593,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7257145617053354,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8830122430324943,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8810542952106063,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6510572431549469,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7113730080141898,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5984015330533046,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6305544169102398,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7897161438357158,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7304251152534743,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8526952903473097,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4623866373154529,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7032389491549319,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7436575956864953,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6113860872089482,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6546067779894551,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6512482107771198,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8324123799131376,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5875340708795813,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4910894360509084,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6628265323016358,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5195072147501924,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8888103110293954,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8828257550521182,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8949202058424141,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5077232104594009,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6825671108692453,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5410176203685986,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7595531846024017,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7737146914328106,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5782044234810886,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7681313601932346,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7388584761954565,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5463892702972401,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7603502747011200,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8930894157376162,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7740058653955957,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4932716275143013,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5898165864605179,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8546219822224170,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5175166168946385,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6246157372930237,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8925805707648564,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5760709119908532,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7726542956101128,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5125234213870093,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7373088018679667,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6112238089675883,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6890682316354903,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5386142638615862,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6614229917081986,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5932238840128674,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8402778369553971,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5138168540496702,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7343322012192386,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7368447374886394,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6914778904576948,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8033769616751691,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5566834913608967,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7658060514796282,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7581171808694358,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6967305420681306,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4723519688931585,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8040430009933006,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6394511622686795,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5688933773541718,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4640052920356878,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5637279417822682,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7242783532591144,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7587534894576753,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7333286848299572,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8086161370210350,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8877431490854277,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5305964827699752,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4727741986210197,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6554887141868480,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6782266026929374,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5551762382640564,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7327387371142931,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7577488110795554,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5765614231056141,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7387503548188802,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5993863275730814,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6777735337560145,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5482337989418695,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8065611596239181,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6052764722990618,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5433340022996367,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5405008411920045,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8505326512915078,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7780699845232069,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5295180047598335,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7565514639585631,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7691174792080504,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8288532543032752,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5345086343171781,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4646514520564421,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7017968215239381,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7811096638015996,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5372116972264443,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5017537678521431,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 9002763663338196,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8238148595285798,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5480515126717112,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7305099232796267,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5742788088099417,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5422964478783605,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8523674329903217,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5635441348486930,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6050007530299866,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8919420772038788,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4695434081831027,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5126881885459690,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4881432663230709,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6038782361282143,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7104387406676252,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8004029104664789,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5174448554193771,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5774438746964159,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5976528044689075,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7258948251590509,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7563021987907559,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7148277040856095,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7129097717901681,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6612712059168082,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6101294519473235,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8766416103284890,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4886309207442831,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8855229455345309,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5469084411936494,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6220302334049107,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4519325119784814,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5923511111091756,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8278980608335516,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8952634521556300,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8092852490231287,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4778340440172016,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5775267380964304,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8458214874461338,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6286635451254177,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5939750481389514,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4709009692415709,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7443658971542409,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7457160689674870,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8028477934219652,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8317106876822952,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8861941901474402,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6721625492786394,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6984486633161253,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5796870668159780,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4762024739699326,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7996446182975724,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7694604145711601,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8957741260500002,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7414994895001342,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6513156121593566,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8494484438396756,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6342493311862743,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8004777140847863,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8641568502242317,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6156376289332533,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5551326489064430,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7823798686305581,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6870699988125099,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6530360570222359,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5675926257338529,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4847725007498797,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6281678519832446,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5383080564454281,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6892263847526781,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8531781115897635,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5206471393325177,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6890543994460562,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6545693234163776,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4995739026438337,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7353336641733266,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7380301606144946,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8862917434887656,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7377280300920741,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4564950230975237,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6226891210017853,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8348838671278865,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5047119381858462,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7642279940040181,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6125441082143430,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5957891621169677,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7390242416172493,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7073981603574299,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7570226902893461,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4932477289279198,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5688144409693632,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8542281109214604,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5976596832385674,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8334143125891233,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6576592764333047,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4935403789063466,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8851016644483083,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5568983626398871,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5440783510625660,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8756425966418989,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8984458162979307,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6212020043291177,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4840901691414490,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8045788609632866,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5788553604334422,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6668001897517807,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5705005829340072,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6841473260554839,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6029016893065778,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7388735346616433,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8949453588815285,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6989782935647533,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8052133500776689,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6184735732216988,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5216921471289746,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8431241464158487,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6542020561887205,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8119626708361965,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8129069600113412,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4670809396505238,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5261950851369192,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6466500503887422,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8110651148662798,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8179191081962302,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6471755486432548,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7551640645174477,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4602478946653510,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7467479152396536,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8280474427474384,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5504052232573049,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5951111879941451,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6723017632519604,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6390704821267144,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8062615443594006,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6009067556591081,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7004871555861589,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6850191030925412,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7893359803157241,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7669585881637621,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4533195888242555,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8574856875991720,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5034582786581737,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5796188656067221,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4824706465231265,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5046641620405547,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7123007803961686,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8302298448766741,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5423180709304468,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4736198581058146,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6034551072011247,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5567063547710503,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5602112189698758,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6772243014362342,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6460160139845791,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7116779217053129,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6620805429513202,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8742517721895824,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5633528734862578,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8872629785093859,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8083387261972103,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6715401277492130,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6211181481185060,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7959327736822775,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8820995577176007,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6577024372618378,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8105298298348967,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5360031333822826,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8594455264216377,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6429216984692126,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6548839782102924,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7032259356331251,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6404615678034240,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7513674606588746,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5464184059543035,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6337107482079111,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7077781999194683,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6907690594689971,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7992221721583347,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6866437971577622,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6962624530451121,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6754700911895374,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7437567002249114,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6458092973182265,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8879585426522200,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8875609030649033,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7609048947737719,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8877337934217155,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7894738361737698,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7689589433950161,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7777352920907004,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8974401791791656,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5454154296558091,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8720407871775480,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7476853634775149,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8602805667692262,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8563293122917732,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4708912052768908,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6070164734558077,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8381928513745031,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8468363735178520,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7698087624894011,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6986474318700729,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7282130567989465,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6090117122840220,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8177681679442439,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7787730299883480,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7811916630804989,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5846216939379958,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5766020298913091,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5389887667315067,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7611860808039903,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6392462202399831,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6547413517345413,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6984734639474691,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5779538001523311,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4808355407731545,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5467227726465676,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6826355376051154,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6451944449659303,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6476077014553272,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6088984766632001,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7712642004395663,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7833182745847822,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8568977377638588,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8774333185618392,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4881951651847239,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6031299653290055,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8296113722909365,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5681104234519649,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7411055336312657,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6248165668327381,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7523768911274245,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6772215583785943,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6154571692913308,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8208775756139383,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7024507063739787,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8606912713500709,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8202390453792098,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5465133185218258,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7668451687335828,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7687079743694785,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6662573713392627,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4773187531775571,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7653303463212718,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8745670877467741,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5431217247414572,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7514521206216637,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4994298810326811,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4732442027734997,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5992524708532992,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7942329239610487,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6031133506076171,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6073904944422510,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5728527013655775,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5159141443616481,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8299833369052096,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5700939711494677,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5541179276167275,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7578323484324649,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8125408159060035,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6477192976630321,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7949793007177509,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4932729302334442,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8144038563728666,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6564730707052363,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5583396759275201,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5703575259903047,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5830838453325577,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7243065840703425,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7362098453153699,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5661680164169507,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6432923988198066,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5827839667650941,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4940590792902193,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7617897917949330,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6207552492943846,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6841898585579359,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7820365935034195,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8193831617247303,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8477188183328931,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7440362430115916,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 6774150791529347,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8276252180861029,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5916702150954543,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4523462482243137,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5140406294562984,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5786149246231691,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7580325395746985,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5896635912207284,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7332752568540036,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 4661857947529747,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 7494399384952327,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8298422094392829,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8954054566461624,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5015615127809484,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8014273726087260,
+      "users": 20
+    }
+  ],
+  "training_rho_counts": {
+    "0.2": 400,
+    "0.6": 400,
+    "0.9": 400
+  },
+  "users": 20,
+  "validation": [
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 7328885929172941,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.2,
+      "seed": 5641564469624360,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 6551973039384476,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.6,
+      "seed": 5835310235929613,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 8714264879169262,
+      "users": 20
+    },
+    {
+      "application": "GRAY",
+      "jobs_per_user": 10,
+      "rho": 0.9,
+      "seed": 5188526948352538,
+      "users": 20
+    }
+  ],
+  "validation_rho_counts": {
+    "0.2": 2,
+    "0.6": 2,
+    "0.9": 2
+  }
+}

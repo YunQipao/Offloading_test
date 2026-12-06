@@ -1,0 +1,120 @@
+{
+  "source_scope": "new common public/clock/clone/thin interfaces only, not formal model training",
+  "ordinary_max": 14,
+  "counterfactual_max": 5,
+  "launch_authorized": false,
+  "rows": [
+    {
+      "run_id": "V7_PLATFORM_01_PUBLIC_BOUNDARY_1",
+      "case": "public_boundary",
+      "family": "AVG_EFT",
+      "upload_rule": "M0_COMMON",
+      "ordinary_units": 1,
+      "cf_max": 0
+    },
+    {
+      "run_id": "V7_PLATFORM_02_FIXED_STEP_1",
+      "case": "fixed_step",
+      "family": "AVG_EFT",
+      "upload_rule": "M0_COMMON",
+      "ordinary_units": 1,
+      "cf_max": 0
+    },
+    {
+      "run_id": "V7_PLATFORM_03_CLONE_REPLAY_1",
+      "case": "clone_replay",
+      "family": "AVG_EFT",
+      "upload_rule": "M0_COMMON",
+      "ordinary_units": 1,
+      "cf_max": 2
+    },
+    {
+      "run_id": "V7_PLATFORM_04_LAZY_CLONE_1",
+      "case": "lazy_clone",
+      "family": "AVG_EFT",
+      "upload_rule": "M0_COMMON",
+      "ordinary_units": 1,
+      "cf_max": 2
+    },
+    {
+      "run_id": "V7_PLATFORM_05_CLOCK_METADATA_1",
+      "case": "clock_metadata",
+      "family": "AVG_EFT",
+      "upload_rule": "M0_COMMON",
+      "ordinary_units": 1,
+      "cf_max": 0
+    },
+    {
+      "run_id": "V7_PLATFORM_06_DIRECT_DRIVER_1",
+      "case": "direct_driver",
+      "family": "AVG_EFT",
+      "upload_rule": "M0_COMMON",
+      "ordinary_units": 1,
+      "cf_max": 1
+    },
+    {
+      "run_id": "V7_PLATFORM_07_THIN_LEGACY_1",
+      "case": "thin_legacy",
+      "family": "ALL_LOCAL",
+      "upload_rule": "M0_COMMON",
+      "ordinary_units": 1,
+      "cf_max": 0
+    },
+    {
+      "run_id": "V7_PLATFORM_08_THIN_LEGACY_1",
+      "case": "thin_legacy",
+      "family": "AVG_EFT",
+      "upload_rule": "M0_COMMON",
+      "ordinary_units": 1,
+      "cf_max": 0
+    },
+    {
+      "run_id": "V7_PLATFORM_09_THIN_LEGACY_1",
+      "case": "thin_legacy",
+      "family": "AVG_EFT",
+      "upload_rule": "M1_REMAINING_AIRTIME",
+      "ordinary_units": 1,
+      "cf_max": 0
+    },
+    {
+      "run_id": "V7_PLATFORM_10_THIN_LEGACY_1",
+      "case": "thin_legacy",
+      "family": "CPU_ONLY",
+      "upload_rule": "M0_COMMON",
+      "ordinary_units": 1,
+      "cf_max": 0
+    },
+    {
+      "run_id": "V7_PLATFORM_11_THIN_LEGACY_1",
+      "case": "thin_legacy",
+      "family": "CPU_ONLY",
+      "upload_rule": "M1_REMAINING_AIRTIME",
+      "ordinary_units": 1,
+      "cf_max": 0
+    },
+    {
+      "run_id": "V7_PLATFORM_12_THIN_LEGACY_1",
+      "case": "thin_legacy",
+      "family": "SEPARATE",
+      "upload_rule": "M0_COMMON",
+      "ordinary_units": 1,
+      "cf_max": 0
+    },
+    {
+      "run_id": "V7_PLATFORM_13_THIN_LEGACY_1",
+      "case": "thin_legacy",
+      "family": "SEPARATE",
+      "upload_rule": "M1_REMAINING_AIRTIME",
+      "ordinary_units": 1,
+      "cf_max": 0
+    },
+    {
+      "run_id": "V7_PLATFORM_14_ACTUAL_CLOCK_RUN_1",
+      "case": "actual_clock_run",
+      "family": "ALL_LOCAL",
+      "upload_rule": "M0_COMMON",
+      "ordinary_units": 1,
+      "cf_max": 0
+    }
+  ]
+}
