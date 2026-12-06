@@ -1,0 +1,27 @@
+# V7 workload calibration — first-pass draft
+
+No calibrated workload has been frozen or benchmarked. Values below are arithmetic diagnostics and prospective design, not deployment data or simulator results.
+
+## Audit of inherited V6 scale
+
+Source inspected: `simulator/v5_workload.py:main_public_law`, `simulator/v6_workload.py:build_main`, `research/v6/model_contract.md`, V6_REPORT. Mean reference work is 50ms from the 20/50/80ms marks and 1/4,1/2,1/4 probabilities; independent multiplier expectation is one. Local speed 0.3 gives nominal mean local service 166.667ms. Twenty devices each have their own worker: they are not contending for one shared local CPU.
+
+V6 has two jobs/device over a nominal five-second arrival interval. The rough long-run offered-load proxy per device is `(2/5)*0.166667 = 0.0667`. Its initial event burst differs from stationary arrivals; this arithmetic is not its measured utilization, delay or exact finite-window load. Nevertheless it explains why increasing only device count cannot repair per-device underload.
+
+Mean input is 281250 bytes. At the stable 3400/5100 bytes/ms rates, serialization alone would be 82.72/55.15ms without airtime contention. Edge speed times mean cap fraction is 0.16/0.30/0.48 reference-work units/ms, so nominal mean CPU service is 312.5/166.667/104.167ms. Only edge3 clearly improves nominal CPU service over local; its nominal saving 62.5ms can be largely consumed by upload before control/return/queueing. These are idealized mean-rate calculations, not estimates of periodic first-passage completion times. They motivate representative calibration rather than making local slower by fiat.
+
+## Application contract and missing parameters
+
+Use one first application family: CPU image preprocessing or image detection, supported by the official OpenCV interfaces linked in SYSTEM_EVIDENCE. Freeze one concrete operation and output contract before any load tests. For an explicitly synthetic RGB uint8 640×480 image, uncompressed input is `640*480*3=921600` bytes (derived, not measured camera traffic). A same-size filtered-image output is also 921600 bytes; do not silently replace it with a tiny result. Detection output can be compact but depends on detector, actual detection count and serialization; it needs a separately documented contract. Do not mix full-image filter compute with detector result bytes.
+
+CPU cost, JPEG compression, device/edge speed ratios and actual arrival rates remain OPEN. Literature-driven values may be adopted only with exact source/model and access level. No number in V6 becomes a validated application measurement by reuse. Network Markov traces are synthetic, not measured 5G. An optional second family should be added only if it changes a meaningful compute/byte ratio and has an equally complete contract.
+
+## Minimal prospective workload ladder
+
+1. Exact cases: 3–6 tasks, 2 edges, deterministic known-law case followed by one finite-support partially observed case. Use explicit bytes/work and causal release times. These are correctness/headroom anchors, not workload calibration.
+2. First moderate cost probe: 20 users ×10 tasks, 3 edges. Only after measuring CPU/memory should 20–50 users ×10–30 tasks be frozen. No 100-user scaling yet.
+3. Per-device arrival rates derive from service, not arbitrary task count. Let measured or disclosed synthetic local CPU demand be `S_L`; choose `lambda=rho/E[S_L]` for rho in 0.2,0.6,0.9. With inherited nominal E[S_L]=0.166667s ONLY as an illustrative synthetic fallback, rates are 1.2/3.6/5.4 jobs/s/device. These are offered local loads before routing; realized local/edge load changes under policy. Keep first arrivals, warmup, finite horizon and complete drain rules explicit.
+4. Keep identical marks/service/bytes across load cells; vary arrival rate prospectively. Keep all-local legal. Change compute/byte ratio only as a separately sourced task class, not a post-hoc favorable setting. Baseline failure at heavy load is not by itself evidence of innovation.
+5. Edge aggregate capacity need not scale with users, but resulting saturation must be reported. A fixed three-edge system can naturally have a radio/edge bottleneck as demand increases; do not erase queue overflow, missing completions or overload by reporting only finished jobs.
+
+Before freeze: choose operation/output and parameter provenance, document controllable versus latent quantities, prospectively define light/mid/heavy and compute/byte cells, then register a complete comparison matrix with all baselines. No application load or simulator-cost measurement was executed by this agent.

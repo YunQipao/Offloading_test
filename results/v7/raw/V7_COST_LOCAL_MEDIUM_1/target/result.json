@@ -1,0 +1,10 @@
+{
+  "purpose": "cost feasibility only; not headroom/modelvalidation",
+  "wall_seconds": 12.57167763914913,
+  "mean_flow_model_ms": 180.5,
+  "completed": 200,
+  "environment_steps": 280,
+  "location_heads": 200,
+  "physical_ticks": 2800,
+  "reward_identity": true
+}

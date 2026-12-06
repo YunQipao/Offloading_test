@@ -1,0 +1,565 @@
+{
+  "purpose": "Pure data, not executed; reviewer or separately charged audit runner must instantiate and assert each case.",
+  "base_observation": {
+    "schema": "v5-observation-v1",
+    "time_ms": 100,
+    "public_model": {
+      "users": 1,
+      "edges": 2,
+      "buffers": {
+        "gateway_input_bytes": 1000,
+        "edge_input_bytes": 1000
+      }
+    },
+    "descriptors": [
+      {
+        "id": 0,
+        "user": 0,
+        "release_ms": 0,
+        "input_bytes": 100,
+        "result_bytes": 1,
+        "estimated_work_ms": 10,
+        "class": "fixture"
+      }
+    ],
+    "commands": [
+      {
+        "job_id": 0,
+        "destination": 1,
+        "issued_ms": 5,
+        "device_receipt_ms": 6,
+        "ack_received_ms": 8,
+        "result_ack_ms": null
+      }
+    ],
+    "gateway_job_status": [
+      {
+        "job_id": 0
+      }
+    ],
+    "progress": [
+      {
+        "job_id": 0,
+        "uploaded_bytes": 40,
+        "service_end_ms": 60,
+        "positive_sequence": 1,
+        "received_ms": 62
+      }
+    ],
+    "reports": [],
+    "reservations": [
+      {
+        "job_id": 0,
+        "destination": 1,
+        "gateway_input": 100,
+        "edge_input": 100
+      }
+    ],
+    "gateway_queues": {
+      "forward": [],
+      "downlink": []
+    },
+    "previous_decision_delay_ms": 5
+  },
+  "cases": [
+    {
+      "id": "pausedprogress",
+      "patch": {},
+      "action": {
+        "assignments": [],
+        "uplink_job_id": null
+      },
+      "expected": {
+        "upload_choices": [
+          null,
+          0
+        ],
+        "retained_public_uploaded_bytes": 40,
+        "accepted": true
+      }
+    },
+    {
+      "id": "resumeprogress",
+      "patch": {},
+      "action": {
+        "assignments": [],
+        "uplink_job_id": 0
+      },
+      "expected": {
+        "upload_choices": [
+          null,
+          0
+        ],
+        "accepted": true
+      }
+    },
+    {
+      "id": "delayedgrant",
+      "patch": {
+        "commands": [
+          {
+            "job_id": 0,
+            "destination": 1,
+            "issued_ms": 5,
+            "device_receipt_ms": null,
+            "ack_received_ms": null,
+            "result_ack_ms": null
+          }
+        ],
+        "progress": []
+      },
+      "action": {
+        "assignments": [],
+        "uplink_job_id": 0
+      },
+      "expected": {
+        "upload_choices": [
+          null
+        ],
+        "reason": "AWAIT_DELIVERED_COMMAND_ACK",
+        "action_error": true
+      }
+    },
+    {
+      "id": "staleprogress",
+      "patch": {
+        "progress": [
+          {
+            "job_id": 0,
+            "uploaded_bytes": 40,
+            "service_end_ms": 10,
+            "positive_sequence": 1,
+            "received_ms": 12
+          }
+        ]
+      },
+      "expected": {
+        "upload_choices": [
+          null,
+          0
+        ]
+      }
+    },
+    {
+      "id": "completedprogress",
+      "patch": {
+        "progress": [
+          {
+            "job_id": 0,
+            "uploaded_bytes": 100,
+            "service_end_ms": 60,
+            "positive_sequence": 2,
+            "received_ms": 62
+          }
+        ]
+      },
+      "expected": {
+        "upload_choices": [
+          null
+        ]
+      }
+    },
+    {
+      "id": "hiddenkeys_top",
+      "patch": {
+        "seed": 42
+      },
+      "expected": {
+        "view_error": true
+      }
+    },
+    {
+      "id": "hiddenkeys_nested",
+      "patch": {
+        "public_model": {
+          "users": 1,
+          "edges": 2,
+          "bucket_ms": 5
+        }
+      },
+      "expected": {
+        "view_error": true
+      }
+    },
+    {
+      "id": "futurefeedback",
+      "patch": {
+        "progress": [
+          {
+            "job_id": 0,
+            "uploaded_bytes": 40,
+            "service_end_ms": 105,
+            "positive_sequence": 1,
+            "received_ms": 106
+          }
+        ]
+      },
+      "expected": {
+        "view_error": true
+      }
+    },
+    {
+      "id": "unbound",
+      "patch": {
+        "commands": [],
+        "progress": [],
+        "reservations": []
+      },
+      "action": {
+        "assignments": [
+          {
+            "job_id": 0,
+            "destination": 1
+          }
+        ],
+        "uplink_job_id": null
+      },
+      "expected": {
+        "location_job_order": [
+          0
+        ],
+        "upload_choices": [
+          null
+        ],
+        "accepted": true
+      }
+    },
+    {
+      "id": "gatewayhistory",
+      "patch": {
+        "gateway_job_status": [
+          {
+            "job_id": 0,
+            "command_serialized_ms": 5,
+            "upload_received_ms": 65,
+            "forward_serialized_ms": 70
+          }
+        ]
+      },
+      "expected": {
+        "upload_choices": [
+          null
+        ],
+        "reason": "DELIVERED_POSITIVE_COMPLETION",
+        "reason_job_id": 0
+      }
+    },
+    {
+      "id": "futurecommandserialized",
+      "patch": {
+        "gateway_job_status": [
+          {
+            "job_id": 0,
+            "command_serialized_ms": 101
+          }
+        ]
+      },
+      "expected": {
+        "view_error": true
+      }
+    },
+    {
+      "id": "futureforwardserialized",
+      "patch": {
+        "gateway_job_status": [
+          {
+            "job_id": 0,
+            "forward_serialized_ms": 101
+          }
+        ]
+      },
+      "expected": {
+        "view_error": true
+      }
+    },
+    {
+      "id": "reservationnegative",
+      "patch": {
+        "reservations": [
+          {
+            "job_id": 0,
+            "destination": 1,
+            "gateway_input": -1,
+            "edge_input": 100
+          }
+        ]
+      },
+      "expected": {
+        "view_error": true
+      }
+    },
+    {
+      "id": "reservationduplicate",
+      "patch": {
+        "reservations": [
+          {
+            "job_id": 0,
+            "destination": 1,
+            "gateway_input": 100,
+            "edge_input": 100
+          },
+          {
+            "job_id": 0,
+            "destination": 1,
+            "gateway_input": 100,
+            "edge_input": 100
+          }
+        ]
+      },
+      "expected": {
+        "view_error": true
+      }
+    },
+    {
+      "id": "reservationdestzero",
+      "patch": {
+        "reservations": [
+          {
+            "job_id": 0,
+            "destination": 0,
+            "gateway_input": 100,
+            "edge_input": 100
+          }
+        ]
+      },
+      "expected": {
+        "view_error": true
+      }
+    },
+    {
+      "id": "reservationdestoutside",
+      "patch": {
+        "reservations": [
+          {
+            "job_id": 0,
+            "destination": 3,
+            "gateway_input": 100,
+            "edge_input": 100
+          }
+        ]
+      },
+      "expected": {
+        "view_error": true
+      }
+    },
+    {
+      "id": "reservationdestmismatch",
+      "patch": {
+        "reservations": [
+          {
+            "job_id": 0,
+            "destination": 2,
+            "gateway_input": 100,
+            "edge_input": 100
+          }
+        ]
+      },
+      "expected": {
+        "view_error": true
+      }
+    },
+    {
+      "id": "reservationbyteoverflow",
+      "patch": {
+        "reservations": [
+          {
+            "job_id": 0,
+            "destination": 1,
+            "gateway_input": 101,
+            "edge_input": 100
+          }
+        ]
+      },
+      "expected": {
+        "view_error": true
+      }
+    },
+    {
+      "id": "reservationunknownjob",
+      "patch": {
+        "reservations": [
+          {
+            "job_id": 1,
+            "destination": 1,
+            "gateway_input": 100,
+            "edge_input": 100
+          }
+        ]
+      },
+      "expected": {
+        "view_error": true
+      }
+    },
+    {
+      "id": "batchsameedgeoverflow",
+      "patch": {
+        "descriptors": [
+          {
+            "id": 0,
+            "user": 0,
+            "release_ms": 0,
+            "input_bytes": 600,
+            "result_bytes": 1,
+            "estimated_work_ms": 10,
+            "class": "fixture"
+          },
+          {
+            "id": 1,
+            "user": 0,
+            "release_ms": 0,
+            "input_bytes": 600,
+            "result_bytes": 1,
+            "estimated_work_ms": 10,
+            "class": "fixture"
+          }
+        ],
+        "commands": [],
+        "progress": [],
+        "reservations": [],
+        "gateway_job_status": [],
+        "public_model": {
+          "users": 1,
+          "edges": 2,
+          "buffers": {
+            "gateway_input_bytes": 2000,
+            "edge_input_bytes": 1000
+          }
+        }
+      },
+      "action": {
+        "assignments": [
+          {
+            "job_id": 0,
+            "destination": 1
+          },
+          {
+            "job_id": 1,
+            "destination": 1
+          }
+        ],
+        "uplink_job_id": null
+      },
+      "expected": {
+        "location_job_order": [
+          0,
+          1
+        ],
+        "action_error": true
+      }
+    },
+    {
+      "id": "batchsplitgatewayoverflow",
+      "patch": {
+        "descriptors": [
+          {
+            "id": 0,
+            "user": 0,
+            "release_ms": 0,
+            "input_bytes": 600,
+            "result_bytes": 1,
+            "estimated_work_ms": 10,
+            "class": "fixture"
+          },
+          {
+            "id": 1,
+            "user": 0,
+            "release_ms": 0,
+            "input_bytes": 600,
+            "result_bytes": 1,
+            "estimated_work_ms": 10,
+            "class": "fixture"
+          }
+        ],
+        "commands": [],
+        "progress": [],
+        "reservations": [],
+        "gateway_job_status": [],
+        "public_model": {
+          "users": 1,
+          "edges": 2,
+          "buffers": {
+            "gateway_input_bytes": 1000,
+            "edge_input_bytes": 1000
+          }
+        }
+      },
+      "action": {
+        "assignments": [
+          {
+            "job_id": 0,
+            "destination": 1
+          },
+          {
+            "job_id": 1,
+            "destination": 2
+          }
+        ],
+        "uplink_job_id": null
+      },
+      "expected": {
+        "location_job_order": [
+          0,
+          1
+        ],
+        "action_error": true
+      }
+    },
+    {
+      "id": "batchsplitvalid",
+      "patch": {
+        "descriptors": [
+          {
+            "id": 0,
+            "user": 0,
+            "release_ms": 0,
+            "input_bytes": 600,
+            "result_bytes": 1,
+            "estimated_work_ms": 10,
+            "class": "fixture"
+          },
+          {
+            "id": 1,
+            "user": 0,
+            "release_ms": 0,
+            "input_bytes": 600,
+            "result_bytes": 1,
+            "estimated_work_ms": 10,
+            "class": "fixture"
+          }
+        ],
+        "commands": [],
+        "progress": [],
+        "reservations": [],
+        "gateway_job_status": [],
+        "public_model": {
+          "users": 1,
+          "edges": 2,
+          "buffers": {
+            "gateway_input_bytes": 2000,
+            "edge_input_bytes": 1000
+          }
+        }
+      },
+      "action": {
+        "assignments": [
+          {
+            "job_id": 0,
+            "destination": 1
+          },
+          {
+            "job_id": 1,
+            "destination": 2
+          }
+        ],
+        "uplink_job_id": null
+      },
+      "expected": {
+        "location_job_order": [
+          0,
+          1
+        ],
+        "accepted": true
+      }
+    }
+  ]
+}

@@ -113,3 +113,11 @@ v6_phase:
   actual_cpu_MLP_and_PPO_training: completed_verified
   confirmation_payloads_opened: false
   next_experimental_launch: separate_scientific_and_exact_gates_required
+
+v7_phase:
+  budget: TRAINING_BUDGET_V7.json
+  inherited_checkpoint: 08efe553e4ebdb2b8ddc9913c8eb6e438f1cfbf0
+  started_at_utc: 2026-12-06T07:02:01+00:00
+  deadline_utc: 2026-12-09T07:02:01+00:00
+  publication: private
+  model: M1_location_and_upload_fixed_CPU

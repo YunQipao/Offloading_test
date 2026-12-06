@@ -214,3 +214,7 @@ V6资源核对补充：隔离安装未知CPU容量包络已由2400秒纠正至33
 
 
 V6最终：11新文件AST语法通过，仅静态解析CPU0.017269秒实测入新账；0目标仿真、0训练启动、0训练环境步。安装未知CPU容量预留3300秒与静态实测分列；不得合称实测训练成本。旧177注册表SHA、29继承Python源保持原样。
+
+
+## V7 first cost-only result — 2026-12-06
+V7_COST_LOCAL_MEDIUM_1 succeeded:20users×10tasks=200 COMPLETE; fixed4+1ms ALL_LOCAL; exactholding/reward identity passed. Measured targetCPU12.659606s, wall12.730264s, peakRSS35139584bytes. Meanflow 180.5 MODELms; not a baseline victory, calibrated application, Linux quota validation or headroom estimate. 1ordinary/0CF/0training; runnerCPU0.037709177s plus10s unknown-tail reservation NOT measured. Initial manifest refusal happened before target allocation due AppleDouble resource-fork metadata; zero model start then, preserved as admin issue. Legacy budgets/registries unchanged.

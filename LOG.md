@@ -151,3 +151,9 @@ MLP20epochs100updates、PPO3×80episodes122526steps3920updates实际完成；含
 ## Explicit completed V6 runtime publication authorization — 2026-12-05
 
 User now explicitly requests pushing the completed V6 runtime findings to GitHub. This supersedes default-private restrictions for private checkpoint 2ebe1bcb93540e9729028e8549e00437dec964fb and its publication annotations only. Publish on research/v6-runtime-publication; retain private originals and history. Large progress logs are losslessly represented as gzip, with hashes/restoration in publication/. No force push, visibility change, future-publication authorization or research execution/admission change. Actual remote head must be verified separately.
+
+
+## V7 started 2026-12-06 15:02:01 Asia/Shanghai
+Remote branch/checkpoint08efe553 verified with git ls-remote; private branch research/v7-framework created. New stage caps adopted, historical177 and V6 110/9/123550 untouched. Three native independent source/literature/model/reference agents active. Read-only server preflight: no active/blocking V6 runs, cgroup root not writable; no load measurement or cgroup modification authorized by inspection. Formal training held pending foundations.
+
+V7 one cost-only probe completed after independent source/resource reviews:200/200,12.659606targetCPU seconds,~33.51MiB RSS. Source manifest pre-target rejected AppleDouble; exclusion reviewed, no hidden replay. No headroom/READY/training claim.

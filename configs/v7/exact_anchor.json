@@ -1,0 +1,21 @@
+{
+  "schema": "v7-exact-anchor-v1",
+  "phase": "V7",
+  "fixture": "path",
+  "clock": "FIXED_5MS",
+  "policy_count": 162,
+  "location_vectors": 27,
+  "upload_priorities": 6,
+  "ordinary_per_branch": 1,
+  "counterfactual_per_branch": 1,
+  "maximum_total_ordinary": 162,
+  "maximum_total_counterfactual": 162,
+  "training_starts": 0,
+  "training_steps": 0,
+  "location_rule": "bind all3 in first control invocation with all descriptors delivered; immutable destination per job",
+  "upload_rule": "first publicly eligible unfinished input in fixed permutation; pause iff none eligible; preserve prefix",
+  "information": "deterministic publicly known fixture; no stochastic or delayed-feedback causal optimum claim",
+  "optimality": "restricted static policy-class enumeration only; incomplete enumeration yields feasible incumbent, not optimum",
+  "cost_limits_per_branch": {"logical_cpus": 1, "memory_mib": 1024, "cpu_seconds": 30, "wall_seconds": 60},
+  "launch_authorized": false
+}

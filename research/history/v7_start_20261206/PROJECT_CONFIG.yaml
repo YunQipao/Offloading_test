@@ -1,0 +1,115 @@
+project: Offloading_TMC_Research
+research: [Computation Offloading, Task Offloading, Mobile Edge Computing, Device-Edge-Cloud Collaboration]
+target_journal: IEEE Transactions on Mobile Computing
+started_at_utc: 2026-12-03T13:07:16Z
+deadline_utc: 2026-12-06T13:07:16Z
+timezone: Asia/Shanghai
+budget:
+  wall_hours: 72
+  cpu_core_hours: 96
+  gpu_hours: 0
+  experiment_runs: 200
+  idea_batches: 3
+  candidates_per_batch: [8, 12]
+  minimal_validation_per_batch: 3
+  substantive_revisions_per_idea: 2
+  concurrent_subagents: 4
+  effective_subagents_this_session: 3
+  concurrent_primary_experiments: 2
+  logical_cpu: 8
+  memory_gib: 16
+  resource_wait_hours: 24
+execution_defaults:
+  experiment_cpu: 1
+  experiment_memory_gib: 1
+  experiment_wall_seconds: 120
+  gpu: forbidden
+  paid_api: forbidden
+  overwrite_raw_data: forbidden
+  public_push: phase_specific_explicit_authorization_only_current_V6_runtime_PRIVATE
+  preferred_host: local
+  remote_fallback: dedicated_project_subdirectory_only
+accounting:
+  scope: experiment_process_and_descendants
+  unit: cumulative_user_plus_system_CPU_seconds
+  seeds_count_as_separate_runs: true
+  include_failures_timeouts_reproductions: true
+  agent_inference_CPU: provider_side_unobservable_not_experimental_budget
+
+recovery_policy:
+  gate1: GO-EXPLORE_E1_E2_incremental_novelty2_allowed
+  gate2: GO-RESEARCH_positive_evidence_and_substantive_difference
+  gate3: GO-SCALE_or_GO-SUBMISSION_sufficient_full_evidence
+  literature_only_two_batch_stop: superseded_by_user
+  reassess_existing_candidates: 19
+  exploration_shortlist: [2, 4]
+  reset_budgets: false
+
+v3_phase:
+  inherited_checkpoint: aa7d854c35b2901457b457f2f51410110cf706c4
+  research_topic: B2-B2_computation_unlocking_reliable_input_CPU_joint_scheduling
+  frozen_rollout_revision: 2/2
+  first_method_batch: {max_candidates: 8, max_tested: 3}
+  second_method_batch: {conditional: true, max_candidates: 4, max_tested: 2}
+  third_method_batch: forbidden
+  substantive_revisions_per_new_method: 1
+  final_max_methods: 2
+  confirmation_reserved_units: 16
+  inherited_charged_units: 140
+  no_budget_reset: true
+  publication: private_only_new_scope_requires_explicit_authorization
+
+v4_phase:
+  inherited_checkpoint: cc2e745c401fc5a8f3275d45c0334c081a21986e
+  inherited_charged_units: 151
+  discrimination_max_new_units: 12
+  confirmation_reserved_units: 16
+  max_hypotheses: 6
+  max_admitted_hypotheses: 2
+  mechanisms_per_hypothesis: 1
+  substantive_revisions_per_mechanism: 1
+  publication: private_only_requires_new_explicit_authorization
+  old_confirmation_conditions: do_not_open
+  no_budget_reset: true
+
+v5_phase:
+  inherited_checkpoint: fe81cd4cb45ee20020e82e5b4a991f7eb2de2679
+  scope: offloading_natural_joint_optimization_not_fixed_B2_B2
+  inherited_units: 151
+  max_topics: 6
+  max_selected_topics: 2
+  topic_selection_rounds: 1
+  max_method_proposals: 6
+  max_tested_methods: 3
+  revisions_per_method: 1
+  conditional_supplement: {max_proposed: 3, max_tested: 1}
+  confirmation_reserve: 16
+  cpu_light_learning: allowed_subject_to_reviewed_accounting
+  gpu: forbidden
+  publication: private_only_new_explicit_authorization_required
+  reset_budgets: false
+
+v6_phase:
+  inherited_checkpoint: 43e418a1fa7bf117035e90c54a3206cbaa5b4c6b
+  budget: TRAINING_BUDGET.json
+  started_at_utc: 2026-12-04T12:53:05Z
+  deadline_utc: 2026-12-07T12:53:05Z
+  cpu_core_hours: 24
+  gpu_hours: 0
+  ordinary_evaluations: 160
+  training_configurations: 6
+  training_starts: 18
+  aggregate_training_environment_steps: 1000000
+  confirmation_reserve_fraction: 0.25
+  training_start_confirmation_reserve: 5
+  original_177_unit_ledger: immutable
+  publication: PRIVATE_NEW_EXPLICIT_AUTH_REQUIRED
+  old_enhanced_calendar: frozen_no_rescue
+
+  runtime_branch: research/v6-runtime-learning
+  current_status: INACTIVE_DIAGNOSTIC_ARCHIVE
+  current_method_gain_claim: NO_GO_FOR_CONFIRM
+  broader_A_QN1_status: INCONCLUSIVE
+  actual_cpu_MLP_and_PPO_training: completed_verified
+  confirmation_payloads_opened: false
+  next_experimental_launch: separate_scientific_and_exact_gates_required

@@ -1,0 +1,13 @@
+# Public contract audit driver: static handoff
+
+Engineer code only; not executed/compiled/imported or self-approved. Driver scripts/v7_public_audit.py; stdlib plus simulator.v7_public_api only. One invocation chooses exactly one fixture ID, including negative cases. Root wraps each case as one ordinary executable correctness fixture. Source reviewed fixture/API must be frozen before gate release.
+
+CLI: `.venv_v6/bin/python -m scripts.v7_public_audit --case <id> --fixtures tests/v7_public_cases.json`, cwd project root. Stdout contains one JSON PASS/FAIL; failure exits1. Unknown fixture/duplicate IDs/empty expectation/unsupported expected fields fail closed. Literal expected masks, eligibility reasons, retained observed bytes, location order, and action rejection are tested by public methods, not reimplemented. Both positive and negative cases verify input immutability. Every supplied expected field must be exercised; view-error fixtures cannot hide unrelated unchecked expectations.
+
+`physical_truth_not_consulted` is deliberately UNSUPPORTED and fails. A single pure-data fixture cannot establish an implementation-wide noninterference claim without a specified hidden-state injection interface. Independent static source/import review can establish the narrower no-kernel-import boundary; retain staleprogress mask as a literal behavioral test and document that limitation separately. New fixture expectation types require a deliberate reviewed driver extension, not automatic skipping.
+
+## Minimal resource/accounting integration proposal (not implemented)
+
+Do not copy/paste cost runner wholesale. Extract or extend its approved target descriptor only after independent review: allowlisted target kinds `cost_probe` or `public_fixture`; one per-run seed/case ID, exact driver/API/fixture SHA seal, output root unique, expected stdout JSON receipt path, target command list without shell. Require public_fixture.case_id exists exactly once in sealed fixture file, explicit one-ordinary charge even failure, counterfactual/training counts zero. Invoke module and redirect stdout to unique target.log. Success requires exit0 and parsed stdout JSON statusPASS for matching case ID, not merely process exit. Existing resource fork/wait4/affinity/rlimit/deadline/reserve/STARTED+FINAL/fsync/no-retry mechanics remain shared. Do not let API tests authorize physical simulation or automatically grant MODEL/BENCHMARK/LEARNING status.
+
+Root currently owns resource wrapping/accounting; this driver alone does not lock budget, debit counts, grant permissions, or inspect hidden physical state. Driver must never be called outside an individually registered exact permission. No change to old cost runner or V6 code/budget.

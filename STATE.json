@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "STOPPED_V6_FINITE_LEARNING_NO_GO_CONFIRM",
-  "stage": "V6_INACTIVE_DIAGNOSTIC_ARCHIVE",
+  "status": "V7_FOUNDATION_IMPLEMENTATION_IN_PROGRESS",
+  "stage": "V7_FOUNDATION",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -152,7 +152,7 @@
   "remote_used_for_experiments": true,
   "github_visibility": "public",
   "github_push_permitted": false,
-  "resume_next": "Verify V6 ledger and all closed queue receipts; preserve final frozen checkpoints; new substantive work needs separate scientific and exact resource/config gates, and added configuration/evaluation authorization if needed.",
+  "resume_next": "Continue V7 public API fixes/audits and restricted exact anchor code/reviews. First cost-only probe complete: never replay its ID. No formal training until READY gates.",
   "continuation_guarantee": "All project experiment queues closed; no ongoing experiment or promised unattended Agent continuation.",
   "infrastructure_validation": "GO v3 for reviewed nonforking stdlib synthetic tasks only; four v3 regression probes verified",
   "candidate_count": 16,
@@ -164,12 +164,16 @@
   "worktree_tool_status": "created and registered; source commit1d76df7",
   "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research",
   "approved_config_hashes": [],
-  "agents_active": [],
+  "agents_active": [
+    "v7_literature",
+    "v7_model",
+    "v7_oracle"
+  ],
   "batch2_status": "Historicaloriginalscreening8/8 withoutGO; recovery B2-B2 revision2 nowconditionalGO-RESEARCH; no batch3",
   "approved_code_hashes": [],
   "last_run_id": "V6_LEARNED_PPO_INIT_2_V6_DEV_1_C",
   "last_run_status": "SUCCEEDED",
-  "stopped_at_utc": "2026-12-05T10:45:23.440140+00:00",
+  "stopped_at_utc": null,
   "elapsed_wall_seconds": 90142.766722,
   "stop_reason": "Finite V6 diagnostic+actual MLP/PPO training+43evaluation complete. No retained gain beyond mature controls; current methods NO-GO promotion, broad A-QN1 INCONCLUSIVE. Six logical configs used; no seventh config or confirmation/scale/newtopic automatic. CPU/time not exhausted.",
   "scientific_mainlines_approved": 0,
@@ -239,7 +243,7 @@
     }
   ],
   "pending_configs": [],
-  "current_stop_reason": "Finite V6 diagnostic+actual MLP/PPO training+43evaluation complete. No retained gain beyond mature controls; current methods NO-GO promotion, broad A-QN1 INCONCLUSIVE. Six logical configs used; no seventh config or confirmation/scale/newtopic automatic. CPU/time not exhausted.",
+  "current_stop_reason": null,
   "unmetered_analysis_scopes": [
     "Brev2 read-onlyaudit scripts; editor/tool/shell overheadnotfullyretained; providerinferenceunobservable",
     "V3 native inference, browsing/tools, director/admin and read-only reviews/analysis not comprehensively metered; two author utility portions recorded separately",
@@ -1107,5 +1111,37 @@
     "remote_status": "PREPARED_REMOTE_VERIFICATION_REQUIRED",
     "scientific_gates_changed": false,
     "archive_manifest": "publication/V6_RUNTIME_ARCHIVE.json"
+  },
+  "v7": {
+    "budget": "TRAINING_BUDGET_V7.json",
+    "inherited_commit": "08efe553e4ebdb2b8ddc9913c8eb6e438f1cfbf0",
+    "branch": "research/v7-framework",
+    "started_at_utc": "2026-12-06T07:02:01+00:00",
+    "deadline_utc": "2026-12-09T07:02:01+00:00",
+    "history": "research/history/v7_start_20261206",
+    "gates": {
+      "BENCHMARK-READY": "PENDING",
+      "LEARNING-READY": "PENDING",
+      "MODEL-READY": "PENDING"
+    },
+    "publication": "PRIVATE",
+    "legacy_hashes": {
+      "EXPERIMENT_REGISTRY.jsonl": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
+      "TRAINING_BUDGET.json": "359c71aeb59cef9fe3e0b21e261584f52b403299688226a045ec8de171686f61",
+      "experiments/v6/REGISTRY.jsonl": "33501b57365e937d3dcb5ec5787af4a98c99418186d99f2896c419f2d04386b0"
+    },
+    "usage": {
+      "active_run_ids": [],
+      "counterfactual_branches": 0,
+      "cpu_reserved_seconds": 10.0,
+      "gpu_seconds": 0,
+      "measured_experiment_cpu_seconds": 12.659606,
+      "measured_runner_cpu_seconds": 0.037709176999999997,
+      "ordinary_evaluations": 1,
+      "training_configurations": 0,
+      "training_environment_steps": 0,
+      "training_starts": 0
+    },
+    "first_probe": "V7_COST_LOCAL_MEDIUM_1 SUCCEEDED cost-only"
   }
 }

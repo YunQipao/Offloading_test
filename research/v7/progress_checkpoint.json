@@ -1,0 +1,14 @@
+{
+  "status": "FOUNDATIONS_IN_PROGRESS",
+  "cost_probe": "SUCCEEDED",
+  "model_ready": false,
+  "benchmark_ready": false,
+  "learning_ready": false,
+  "ordinary_evaluations": 1,
+  "counterfactual_branches": 0,
+  "training_starts": 0,
+  "public_api": "STATIC_REVISE_FIX_IN_PROGRESS",
+  "restricted_reference": "CODE_ONLY_UNEXECUTED_FRESH_REVIEW_PENDING",
+  "legacy_hashes_verified": true,
+  "publication": false
+}

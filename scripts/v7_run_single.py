@@ -1,0 +1,59 @@
+"""V7 explicit single-job audited runner; no automatic queue or replay."""
+import datetime as dt,fcntl,hashlib,json,os,resource,signal,sys,time
+from pathlib import Path
+from scripts.v7_run_cost_probe import atomic,append,sha,now
+R=Path(__file__).resolve().parents[1]
+
+def main():
+ start_cpu=time.process_time();os.chdir(R)
+ run_id=sys.argv[1]; specpath=R/'configs/v7'/f'{run_id}.json'
+ assert sys.platform=='linux'
+ lock=(R/'experiments/v7/COST_RUNNER.lock').open('a');fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+ bp=R/'TRAINING_BUDGET_V7.json';b=json.loads(bp.read_text());e=b['execution'];u=b['usage'];l=b['limits'];reserve=b['confirmation_reserve']
+ assert not e['hold'] and not u['active_run_ids'] and not u.get('blocking_records')
+ assert dt.datetime.now(dt.timezone.utc)<dt.datetime.fromisoformat(b['deadline_utc'])
+ a=e['run_approvals'][run_id];c=json.loads(specpath.read_text());assert c['run_id']==run_id and c['launch_authorized'] is True
+ assert sha(specpath)==a['config_sha256'] and a['config_sha256'] in e['approved_config_hashes']
+ m={str(p.relative_to(R)):sha(p) for d in ('simulator','baselines','methods','scripts') for p in sorted((R/d).rglob('*.py')) if not p.name.startswith('._')};m['requirements-v6-lock.txt']=sha(R/'requirements-v6-lock.txt');mh=hashlib.sha256(json.dumps(m,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+ assert m==a['source_manifest'] and mh==a['source_sha256'] and mh in e['approved_code_hashes']
+ for n,h in b['legacy_hashes'].items():assert sha(R/n)==h
+ assert c['operation'] in ('public_audit','exact_branch')
+ assert c['ordinary_units']==1 and c['counterfactual_branches']==(1 if c['operation']=='exact_branch' else 0)
+ cpu_cap,wall_cap=(30,60) if c['operation']=='exact_branch' else (10,30)
+ assert c['cpu_limit_seconds']==cpu_cap and c['wall_limit_seconds']==wall_cap and c['memory_mib']==1024
+ required='configs/v7/exact_anchor.json' if c['operation']=='exact_branch' else 'tests/v7_public_cases.json'
+ assert set(c['inputs_sha256'])=={required}
+ for n,h in c['inputs_sha256'].items():assert sha(R/n)==h
+ out=R/'results/v7/raw'/run_id;reg=R/'experiments/v7/REGISTRY.jsonl'
+ assert not out.exists() and all(json.loads(x)['run_id']!=run_id for x in reg.read_text().splitlines())
+ assert u['ordinary_evaluations']+1<=l['ordinary_evaluations']-reserve['ordinary_evaluations']
+ assert u['counterfactual_branches']+c['counterfactual_branches']<=l['counterfactual_branches']-1250
+ measured=u['measured_experiment_cpu_seconds']+u.get('measured_runner_cpu_seconds',0)
+ assert measured+u.get('cpu_reserved_seconds',0)+130<=l['cpu_seconds']-reserve['cpu_seconds']
+ cpu=sorted(os.sched_getaffinity(0))[0];mem=int(next(x for x in Path('/proc/meminfo').read_text().splitlines() if x.startswith('MemAvailable:')).split()[1])*1024;v=os.statvfs(R);assert mem>=2*1024**3 and v.f_bavail*v.f_frsize>=1024**3
+ out.mkdir(parents=True,exist_ok=False)
+ if c['operation']=='public_audit':argv=[sys.executable,'-m','scripts.v7_public_audit','--case',c['case_id'],'--fixtures','tests/v7_public_cases.json']
+ else:
+  assert type(c['index']) is int and 0<=c['index']<162
+  assert run_id==f"V7_EXACT_ANCHOR_B{c['index']:03d}"
+  argv=[sys.executable,'-m','simulator.v7_exact_reference','branch','--spec',required,'--out',str(out/'target'),'--index',str(c['index'])]
+ rec={'run_id':run_id,'status':'STARTED','at_utc':now(),'config':c,'config_sha256':sha(specpath),'source_sha256':mh,'source_manifest':m,'command':argv,'preflight':{'cpu':cpu,'mem_available_bytes':mem,'disk_available_bytes':v.f_bavail*v.f_frsize,'load':os.getloadavg()},'output':str(out.relative_to(R))}
+ atomic(out/'registration.json',rec);u['ordinary_evaluations']+=1;u['counterfactual_branches']+=c['counterfactual_branches'];u['active_run_ids']=[run_id];u['cpu_reserved_seconds']=u.get('cpu_reserved_seconds',0)+130;atomic(bp,b);append(reg,rec)
+ t=time.monotonic();pid=os.fork()
+ if pid==0:
+  try:
+   lock.close();os.sched_setaffinity(0,{cpu});resource.setrlimit(resource.RLIMIT_CPU,(cpu_cap,cpu_cap));resource.setrlimit(resource.RLIMIT_AS,(1024**3,1024**3));os.environ.update(OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1',NUMEXPR_NUM_THREADS='1',CUDA_VISIBLE_DEVICES='',PYTHONDONTWRITEBYTECODE='1');os.environ.pop('PYTHONPATH',None)
+   fd=os.open(str(out/'target.log'),os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600);os.dup2(fd,1);os.dup2(fd,2);os.close(fd);os.execv(sys.executable,argv)
+  except BaseException:os._exit(125)
+ atomic(out/'pid.json',{'pid':pid,'runner_pid':os.getpid()});timeout=False
+ while True:
+  done,status,ru=os.wait4(pid,os.WNOHANG)
+  if done:break
+  if time.monotonic()-t>=wall_cap:
+   timeout=True;os.kill(pid,signal.SIGKILL);_,status,ru=os.wait4(pid,0);break
+  time.sleep(.05)
+ code=os.waitstatus_to_exitcode(status);pc=time.process_time()-start_cpu;tc=ru.ru_utime+ru.ru_stime
+ final=dict(rec,status='SUCCEEDED' if code==0 and not timeout else 'FAILED',finished_at_utc=now(),exit_code=code,timed_out=timeout,wall_seconds=time.monotonic()-t,measured_target_cpu_seconds=tc,measured_runner_cpu_seconds=pc,peak_rss_bytes=ru.ru_maxrss*1024)
+ atomic(out/'receipt.json',final);append(reg,final);u['measured_experiment_cpu_seconds']+=tc;u['measured_runner_cpu_seconds']=u.get('measured_runner_cpu_seconds',0)+pc;u['cpu_reserved_seconds']-=120;u['active_run_ids']=[];e['run_approvals'].pop(run_id);e['hold']=not bool(e['run_approvals']);atomic(bp,b)
+ print(json.dumps({k:v for k,v in final.items() if k not in ('source_manifest','config','preflight')}));return 0 if final['status']=='SUCCEEDED' else 1
+if __name__=='__main__':sys.exit(main())

@@ -1,0 +1,19 @@
+{
+  "run_id": "V7_COST_LOCAL_MEDIUM_1",
+  "phase": "V7",
+  "seed": 710001,
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "training_starts": 0,
+  "training_steps": 0,
+  "users": 20,
+  "jobs_per_user": 10,
+  "purpose": "cost feasibility only before model certification; deterministic synthetic workload, no algorithm ranking",
+  "policy": "ALL_LOCAL",
+  "clock": "FIXED_5MS",
+  "wall_limit_seconds": 120,
+  "cpu_limit_seconds": 90,
+  "memory_mib": 1024,
+  "logical_cpus": 1,
+  "launch_authorized": true
+}
