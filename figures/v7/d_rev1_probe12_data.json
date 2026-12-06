@@ -1,0 +1,151 @@
+{
+  "evidence": "synthetic training under FIXED_5MS; no physical deployment timing",
+  "model_seed": 7308101,
+  "source": "results/v7/raw/V7_D_C3_PREFIX12_SEED1/target/progress.jsonl",
+  "source_sha256": "d19a717f0401321982e5fe2a93c35f9f635bb9365dcccdf2959c1c9a9b34ad44",
+  "points": [
+    {
+      "episode": 1,
+      "application": "MOBILENET",
+      "rho": 0.2,
+      "environment_seed": 3646198169202322,
+      "mean_flow_model_ms": 596.475,
+      "advances": 491,
+      "actor_updates": 16,
+      "critic_updates": 16,
+      "partial_training_cpu_s": 51.512517702
+    },
+    {
+      "episode": 2,
+      "application": "MOBILENET",
+      "rho": 0.6,
+      "environment_seed": 667435395527044,
+      "mean_flow_model_ms": 1742.78,
+      "advances": 1037,
+      "actor_updates": 36,
+      "critic_updates": 36,
+      "partial_training_cpu_s": 90.83312736
+    },
+    {
+      "episode": 3,
+      "application": "MOBILENET",
+      "rho": 0.9,
+      "environment_seed": 688302196339416,
+      "mean_flow_model_ms": 1666.175,
+      "advances": 1544,
+      "actor_updates": 52,
+      "critic_updates": 52,
+      "partial_training_cpu_s": 128.12326607999998
+    },
+    {
+      "episode": 4,
+      "application": "GRAY",
+      "rho": 0.2,
+      "environment_seed": 8220393443354504,
+      "mean_flow_model_ms": 16176.68,
+      "advances": 4538,
+      "actor_updates": 148,
+      "critic_updates": 148,
+      "partial_training_cpu_s": 367.37698136200004
+    },
+    {
+      "episode": 5,
+      "application": "GRAY",
+      "rho": 0.6,
+      "environment_seed": 8549647072156017,
+      "mean_flow_model_ms": 16720.7,
+      "advances": 7622,
+      "actor_updates": 248,
+      "critic_updates": 248,
+      "partial_training_cpu_s": 615.6823425590001
+    },
+    {
+      "episode": 6,
+      "application": "GRAY",
+      "rho": 0.9,
+      "environment_seed": 7289342264968005,
+      "mean_flow_model_ms": 16278.295,
+      "advances": 10676,
+      "actor_updates": 344,
+      "critic_updates": 344,
+      "partial_training_cpu_s": 861.8203135910001
+    },
+    {
+      "episode": 7,
+      "application": "MOBILENET",
+      "rho": 0.2,
+      "environment_seed": 2052271633609487,
+      "mean_flow_model_ms": 640.9,
+      "advances": 11240,
+      "actor_updates": 364,
+      "critic_updates": 364,
+      "partial_training_cpu_s": 895.2959007530001
+    },
+    {
+      "episode": 8,
+      "application": "MOBILENET",
+      "rho": 0.6,
+      "environment_seed": 2732830303832393,
+      "mean_flow_model_ms": 1621.385,
+      "advances": 11773,
+      "actor_updates": 384,
+      "critic_updates": 384,
+      "partial_training_cpu_s": 933.639219058
+    },
+    {
+      "episode": 9,
+      "application": "MOBILENET",
+      "rho": 0.9,
+      "environment_seed": 2350291818346312,
+      "mean_flow_model_ms": 1830.985,
+      "advances": 12341,
+      "actor_updates": 404,
+      "critic_updates": 404,
+      "partial_training_cpu_s": 975.556885853
+    },
+    {
+      "episode": 10,
+      "application": "GRAY",
+      "rho": 0.2,
+      "environment_seed": 7326091517202019,
+      "mean_flow_model_ms": 15939.205,
+      "advances": 15298,
+      "actor_updates": 500,
+      "critic_updates": 500,
+      "partial_training_cpu_s": 1211.225840003
+    },
+    {
+      "episode": 11,
+      "application": "GRAY",
+      "rho": 0.6,
+      "environment_seed": 7897766818058392,
+      "mean_flow_model_ms": 13527.8,
+      "advances": 18115,
+      "actor_updates": 592,
+      "critic_updates": 592,
+      "partial_training_cpu_s": 1434.951739312
+    },
+    {
+      "episode": 12,
+      "application": "GRAY",
+      "rho": 0.9,
+      "environment_seed": 5642411992733763,
+      "mean_flow_model_ms": 12127.01,
+      "advances": 20754,
+      "actor_updates": 676,
+      "critic_updates": 676,
+      "partial_training_cpu_s": 1643.284674953
+    }
+  ],
+  "figure": "figures/v7/d_rev1_probe12.png",
+  "figure_sha256": "22c5adac1f5236a5354c7e802d5c90ec6c768e63e37831e3c32113ce180244f8",
+  "matplotlib_version": "3.9.4",
+  "partial_analysis_cpu_seconds": 0.322215,
+  "wall_seconds": 0.3625425,
+  "peak_rss_raw": 67371008,
+  "peak_rss_unit": "bytes",
+  "measurement_scope": "afterstdlibimports through parse/render; finalJSONwrite/interpreter/tool/provider not fully measured",
+  "ordinary_evaluations": 0,
+  "physical_episodes": 0,
+  "training_starts": 0
+}

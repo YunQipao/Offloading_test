@@ -1,0 +1,7 @@
+{
+  "run_id": "V7_B_LABEL_FIT_01",
+  "pid": 280719,
+  "at_utc": "2026-12-06T14:27:55.157940+00:00",
+  "log": "logs/v7/b_label_fit01.log",
+  "command": ".venv_v7/bin/python -m scripts.v7_cf_runner --run V7_B_LABEL_FIT_01"
+}

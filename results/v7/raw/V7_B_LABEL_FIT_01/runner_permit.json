@@ -1,0 +1,12 @@
+{
+  "B_used_plus_reserved": 107,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "launch_gate": true,
+  "reserved_cf_for_this_run": 100,
+  "run_id": "V7_B_LABEL_FIT_01",
+  "source_review_A": "research/v7/cf_dependency_actual_value.md",
+  "source_review_B": "research/v7/cf_dependency_actual_reliability.md",
+  "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+  "spec_identity": "7d4f24355fb501a96386053d210414afced507e6156602a90df25950a0f039c8",
+  "steps_available": 50000
+}

@@ -1,0 +1,1 @@
+{"branch_ids": ["V7_B_LABEL_FIT_10/cf/44", "V7_B_LABEL_FIT_10/cf/45"], "pairs": [{"a": 1, "b": 0, "physical_advantage_ms": 1.5316355000484394, "realized_advantage_ms": {"denominator": 200, "numerator": 213}, "residual_target": -0.4666355000484394}], "scope": "paired one realized future; not posterior expectation/global optimum", "state_id": "V7_B_LABEL_FIT_10/state/20"}

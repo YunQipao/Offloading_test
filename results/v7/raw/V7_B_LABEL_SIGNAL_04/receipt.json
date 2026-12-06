@@ -1,0 +1,557 @@
+{
+  "at_utc": "2026-12-06T16:29:25.207085+00:00",
+  "config": {
+    "collection_stage": "labels",
+    "counterfactual_branches": 96,
+    "cpu_limit_seconds": 3600,
+    "inputs_sha256": {
+      "configs/v7/cf_target_V7_B_LABEL_SIGNAL_04.json": "46d51a61efe22db86b1b8f723b66c1343f25f8eaf74adf28003ca7bec768254a",
+      "requirements-v6-lock.txt": "515c10bcbefc2dbeb5093fdf7e33736109e171cf66a620a14e4127d10fa60ce7",
+      "research/v7/b_first_full_parent_reliability.md": "b3cd53ee694095e0602dde8099ec0dea0834dda031cca52c0f7f097a09fa16b2",
+      "research/v7/b_first_full_parent_value.md": "095c4197030bd422eabd881f5acab219da5e075cc738c4e519a884915a029f84",
+      "research/v7/cf_dependency_actual_reliability.md": "d5266060a790d69432483a287bef32394072cec5d51b9801278cbfd6441c5b57",
+      "research/v7/cf_dependency_actual_value.md": "e33f1245d947bb9459333c879a1df078ecdfe0e2446533bff236489ce4c70c4d",
+      "research/v7/cf_label_parameter_matrix.json": "bfd3ec996fc2a5ce465d2bbcef8041720427d9f0323b392bc9e0ff3cd1c3dd00",
+      "research/v7/next_stage_protocol.md": "dc220fcbc22d9a467ad268de9aaba4863ddbc42d9cae191788c4435a96c2bdae",
+      "research/v7/next_stage_value_admission.md": "f85613559dc5497742477ce82803b1d91dd001dc27681617343ef228576a7592",
+      "research/v7/shared_teacher_enrollment.json": "d2722fef0ea093553b0769264ba46645c083075041fd6396ee8c1d1dd2d209bc",
+      "research/v7/train_validation_gray_amendment.json": "0741a6517d2784c6dfb295b29de51030c95b9ee503e6aeafe5f5d901ad2c9901",
+      "research/v7/train_validation_seed_pools.json": "043a7080264ca6e42fe00a951a1dbfe47f4cb5eb53e05432006f09240249f963",
+      "results/v7/raw/V7_B_SAMPLING_PLAN_1/receipt.json": "96659074df2a289d8210f6a0e2536793a806b228f48d28be78ece425be1bbc69",
+      "results/v7/raw/V7_B_SAMPLING_PLAN_1/target/plans/V7_TEACHER_SIGNAL_04.plan.json": "30ee68cc68a615e5dd9e66f2ab3984b66e64aa06587b1bc028a186a2f4398472",
+      "results/v7/raw/V7_B_SAMPLING_PLAN_1/target/plans/manifest.json": "82112325ed7f021a964dcb1cd8c03a1cce15e191961ecb800de186a95a68d06e",
+      "results/v7/raw/V7_MOBILENET_CPU_MIXED_1/target/batch.json": "422ceb5046f12d6398e84b2961012bdd70217cdc4ff2da2aaa87c0c08a58a0db",
+      "results/v7/raw/V7_MOBILENET_CPU_MIXED_1/target/result.json": "f9e485088420102580eba287262547d1bd1134e1b208f3c6d771ea70ba1db543",
+      "results/v7/raw/V7_MOBILENET_CPU_NOISE_1/target/batch.json": "dddf44e3906e3d79e58ffdd68a356c117f4760f9fca99ef7f58a6dc13676d3a3",
+      "results/v7/raw/V7_MOBILENET_CPU_NOISE_1/target/result.json": "09a2d87f1452589bbf38041d6125bb3a8218ddefca7f5a5e053a7c4329a4b813",
+      "results/v7/raw/V7_MOBILENET_CPU_SMOOTH_1/target/batch.json": "b418dafa9c7082333c467840af59351033b81ca7e890b9ffcc0a24d6b42bb8d8",
+      "results/v7/raw/V7_MOBILENET_CPU_SMOOTH_1/target/result.json": "eb3608811c7e68cfb17d1020f3414d1a70649d6a5275247b4f0dadd26def1eb3",
+      "results/v7/raw/V7_RGB_GRAY_BATCH_1/target/result.json": "614957e455251825ca1b4ad6f5f0d90182d61bbce5fc087be9d33b8ca3693463",
+      "results/v7/raw/V7_TEACHER_SIGNAL_04/receipt.json": "8ac6cf039a9c004070a43b29798336d5ac0cb7b76174e00100b3d229e0f817b8",
+      "results/v7/raw/V7_TEACHER_SIGNAL_04/target/provenance.json": "6d2171af3be95c48edce03f1f0a89e58afc38e60db982ce0337cec5b4f109402",
+      "results/v7/raw/V7_TEACHER_SIGNAL_04/target/public_stream.jsonl": "3c04b9d07c2a48de440f7b23fe6c07eabcdcd1e8771a19e28860226735a04c35",
+      "results/v7/raw/V7_TEACHER_SIGNAL_04/target/result.json": "15ea5198368d31e5d8214df6be010cc6de3c816b29aab2708e8ee262f2af45a8"
+    },
+    "launch_authorized": true,
+    "logical_cpus": 1,
+    "max_learning_related_steps": 50000,
+    "memory_mib": 2048,
+    "operation": "b_counterfactual",
+    "ordinary_units": 1,
+    "phase": "V7",
+    "run_id": "V7_B_LABEL_SIGNAL_04",
+    "target_module": "scripts.v7_b_counterfactual",
+    "target_spec": "configs/v7/cf_target_V7_B_LABEL_SIGNAL_04.json",
+    "training_configurations": 0,
+    "training_starts": 0,
+    "wall_limit_seconds": 5400
+  },
+  "config_sha256": "3056e21b58c46d7ea301fd9f9e08b8c01a1359a4c7e50553ab67163e1999b83b",
+  "counterfactual_registered_attempts": 56,
+  "cpu_scope": "wait4 owned child including waited descendants once; partial own process CPU separate; tool/provider/startup/finalwrite unmeasured",
+  "disk_bytes": 4009548,
+  "exit_code": 0,
+  "finished_at_utc": "2026-12-06T16:30:58.172725+00:00",
+  "interaction_accounting": {
+    "attempts": 1419,
+    "by_type": {
+      "counterfactual": {
+        "attempts": 1393,
+        "completed": 1393
+      },
+      "parent": {
+        "attempts": 26,
+        "completed": 26
+      }
+    },
+    "by_world": {
+      "V7_B_LABEL_SIGNAL_04/cf/1": {
+        "attempts": 25,
+        "completed": 25
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/10": {
+        "attempts": 21,
+        "completed": 21
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/11": {
+        "attempts": 20,
+        "completed": 20
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/12": {
+        "attempts": 21,
+        "completed": 21
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/13": {
+        "attempts": 21,
+        "completed": 21
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/14": {
+        "attempts": 20,
+        "completed": 20
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/15": {
+        "attempts": 19,
+        "completed": 19
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/16": {
+        "attempts": 18,
+        "completed": 18
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/17": {
+        "attempts": 36,
+        "completed": 36
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/18": {
+        "attempts": 17,
+        "completed": 17
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/19": {
+        "attempts": 28,
+        "completed": 28
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/2": {
+        "attempts": 24,
+        "completed": 24
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/20": {
+        "attempts": 28,
+        "completed": 28
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/21": {
+        "attempts": 28,
+        "completed": 28
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/22": {
+        "attempts": 16,
+        "completed": 16
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/23": {
+        "attempts": 15,
+        "completed": 15
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/24": {
+        "attempts": 20,
+        "completed": 20
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/25": {
+        "attempts": 14,
+        "completed": 14
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/26": {
+        "attempts": 33,
+        "completed": 33
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/27": {
+        "attempts": 33,
+        "completed": 33
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/28": {
+        "attempts": 33,
+        "completed": 33
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/29": {
+        "attempts": 13,
+        "completed": 13
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/3": {
+        "attempts": 29,
+        "completed": 29
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/30": {
+        "attempts": 12,
+        "completed": 12
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/31": {
+        "attempts": 19,
+        "completed": 19
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/32": {
+        "attempts": 11,
+        "completed": 11
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/33": {
+        "attempts": 48,
+        "completed": 48
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/34": {
+        "attempts": 48,
+        "completed": 48
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/35": {
+        "attempts": 47,
+        "completed": 47
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/36": {
+        "attempts": 10,
+        "completed": 10
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/37": {
+        "attempts": 9,
+        "completed": 9
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/38": {
+        "attempts": 30,
+        "completed": 30
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/39": {
+        "attempts": 8,
+        "completed": 8
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/4": {
+        "attempts": 23,
+        "completed": 23
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/40": {
+        "attempts": 50,
+        "completed": 50
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/41": {
+        "attempts": 50,
+        "completed": 50
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/42": {
+        "attempts": 49,
+        "completed": 49
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/43": {
+        "attempts": 7,
+        "completed": 7
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/44": {
+        "attempts": 6,
+        "completed": 6
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/45": {
+        "attempts": 39,
+        "completed": 39
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/46": {
+        "attempts": 5,
+        "completed": 5
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/47": {
+        "attempts": 19,
+        "completed": 19
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/48": {
+        "attempts": 19,
+        "completed": 19
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/49": {
+        "attempts": 19,
+        "completed": 19
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/5": {
+        "attempts": 52,
+        "completed": 52
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/50": {
+        "attempts": 4,
+        "completed": 4
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/51": {
+        "attempts": 3,
+        "completed": 3
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/52": {
+        "attempts": 44,
+        "completed": 44
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/53": {
+        "attempts": 2,
+        "completed": 2
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/54": {
+        "attempts": 27,
+        "completed": 27
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/55": {
+        "attempts": 27,
+        "completed": 27
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/56": {
+        "attempts": 27,
+        "completed": 27
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/6": {
+        "attempts": 52,
+        "completed": 52
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/7": {
+        "attempts": 52,
+        "completed": 52
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/8": {
+        "attempts": 22,
+        "completed": 22
+      },
+      "V7_B_LABEL_SIGNAL_04/cf/9": {
+        "attempts": 21,
+        "completed": 21
+      },
+      "V7_B_LABEL_SIGNAL_04/parent": {
+        "attempts": 26,
+        "completed": 26
+      }
+    },
+    "completed": 1419,
+    "counts": {
+      "actualphysicalticks": 13829,
+      "environment_steps": 1419,
+      "location_actions": 5825,
+      "no_action_advances": 0,
+      "upload_heads": 1419,
+      "upload_proposals": 902
+    },
+    "error": null,
+    "final": {
+      "actualphysicalticks": 13829,
+      "counterfactual_registered_attempts": 56,
+      "environment_steps": 1419,
+      "error": null,
+      "event": "FINAL",
+      "incomplete_advance_accounting": false,
+      "labels_usable": true,
+      "learning_related_steps": 1419,
+      "location_actions": 5825,
+      "no_action_advances": 0,
+      "ordinary_units": 1,
+      "parent_complete": true,
+      "parent_group": "heldout_signal",
+      "parent_world_id": "V7_B_LABEL_SIGNAL_04/parent",
+      "required_jobs": 200,
+      "selected_states": 24,
+      "status": "COMPLETE",
+      "training_configurations": 0,
+      "training_starts": 0,
+      "upload_heads": 1419,
+      "upload_proposals": 902
+    },
+    "ordinary_registered": true,
+    "pending_world": null,
+    "registered_cf_attempts": 56,
+    "registered_cf_ids": [
+      "V7_B_LABEL_SIGNAL_04/cf/1",
+      "V7_B_LABEL_SIGNAL_04/cf/10",
+      "V7_B_LABEL_SIGNAL_04/cf/11",
+      "V7_B_LABEL_SIGNAL_04/cf/12",
+      "V7_B_LABEL_SIGNAL_04/cf/13",
+      "V7_B_LABEL_SIGNAL_04/cf/14",
+      "V7_B_LABEL_SIGNAL_04/cf/15",
+      "V7_B_LABEL_SIGNAL_04/cf/16",
+      "V7_B_LABEL_SIGNAL_04/cf/17",
+      "V7_B_LABEL_SIGNAL_04/cf/18",
+      "V7_B_LABEL_SIGNAL_04/cf/19",
+      "V7_B_LABEL_SIGNAL_04/cf/2",
+      "V7_B_LABEL_SIGNAL_04/cf/20",
+      "V7_B_LABEL_SIGNAL_04/cf/21",
+      "V7_B_LABEL_SIGNAL_04/cf/22",
+      "V7_B_LABEL_SIGNAL_04/cf/23",
+      "V7_B_LABEL_SIGNAL_04/cf/24",
+      "V7_B_LABEL_SIGNAL_04/cf/25",
+      "V7_B_LABEL_SIGNAL_04/cf/26",
+      "V7_B_LABEL_SIGNAL_04/cf/27",
+      "V7_B_LABEL_SIGNAL_04/cf/28",
+      "V7_B_LABEL_SIGNAL_04/cf/29",
+      "V7_B_LABEL_SIGNAL_04/cf/3",
+      "V7_B_LABEL_SIGNAL_04/cf/30",
+      "V7_B_LABEL_SIGNAL_04/cf/31",
+      "V7_B_LABEL_SIGNAL_04/cf/32",
+      "V7_B_LABEL_SIGNAL_04/cf/33",
+      "V7_B_LABEL_SIGNAL_04/cf/34",
+      "V7_B_LABEL_SIGNAL_04/cf/35",
+      "V7_B_LABEL_SIGNAL_04/cf/36",
+      "V7_B_LABEL_SIGNAL_04/cf/37",
+      "V7_B_LABEL_SIGNAL_04/cf/38",
+      "V7_B_LABEL_SIGNAL_04/cf/39",
+      "V7_B_LABEL_SIGNAL_04/cf/4",
+      "V7_B_LABEL_SIGNAL_04/cf/40",
+      "V7_B_LABEL_SIGNAL_04/cf/41",
+      "V7_B_LABEL_SIGNAL_04/cf/42",
+      "V7_B_LABEL_SIGNAL_04/cf/43",
+      "V7_B_LABEL_SIGNAL_04/cf/44",
+      "V7_B_LABEL_SIGNAL_04/cf/45",
+      "V7_B_LABEL_SIGNAL_04/cf/46",
+      "V7_B_LABEL_SIGNAL_04/cf/47",
+      "V7_B_LABEL_SIGNAL_04/cf/48",
+      "V7_B_LABEL_SIGNAL_04/cf/49",
+      "V7_B_LABEL_SIGNAL_04/cf/5",
+      "V7_B_LABEL_SIGNAL_04/cf/50",
+      "V7_B_LABEL_SIGNAL_04/cf/51",
+      "V7_B_LABEL_SIGNAL_04/cf/52",
+      "V7_B_LABEL_SIGNAL_04/cf/53",
+      "V7_B_LABEL_SIGNAL_04/cf/54",
+      "V7_B_LABEL_SIGNAL_04/cf/55",
+      "V7_B_LABEL_SIGNAL_04/cf/56",
+      "V7_B_LABEL_SIGNAL_04/cf/6",
+      "V7_B_LABEL_SIGNAL_04/cf/7",
+      "V7_B_LABEL_SIGNAL_04/cf/8",
+      "V7_B_LABEL_SIGNAL_04/cf/9"
+    ],
+    "settled_cf_ids": [
+      "V7_B_LABEL_SIGNAL_04/cf/1",
+      "V7_B_LABEL_SIGNAL_04/cf/10",
+      "V7_B_LABEL_SIGNAL_04/cf/11",
+      "V7_B_LABEL_SIGNAL_04/cf/12",
+      "V7_B_LABEL_SIGNAL_04/cf/13",
+      "V7_B_LABEL_SIGNAL_04/cf/14",
+      "V7_B_LABEL_SIGNAL_04/cf/15",
+      "V7_B_LABEL_SIGNAL_04/cf/16",
+      "V7_B_LABEL_SIGNAL_04/cf/17",
+      "V7_B_LABEL_SIGNAL_04/cf/18",
+      "V7_B_LABEL_SIGNAL_04/cf/19",
+      "V7_B_LABEL_SIGNAL_04/cf/2",
+      "V7_B_LABEL_SIGNAL_04/cf/20",
+      "V7_B_LABEL_SIGNAL_04/cf/21",
+      "V7_B_LABEL_SIGNAL_04/cf/22",
+      "V7_B_LABEL_SIGNAL_04/cf/23",
+      "V7_B_LABEL_SIGNAL_04/cf/24",
+      "V7_B_LABEL_SIGNAL_04/cf/25",
+      "V7_B_LABEL_SIGNAL_04/cf/26",
+      "V7_B_LABEL_SIGNAL_04/cf/27",
+      "V7_B_LABEL_SIGNAL_04/cf/28",
+      "V7_B_LABEL_SIGNAL_04/cf/29",
+      "V7_B_LABEL_SIGNAL_04/cf/3",
+      "V7_B_LABEL_SIGNAL_04/cf/30",
+      "V7_B_LABEL_SIGNAL_04/cf/31",
+      "V7_B_LABEL_SIGNAL_04/cf/32",
+      "V7_B_LABEL_SIGNAL_04/cf/33",
+      "V7_B_LABEL_SIGNAL_04/cf/34",
+      "V7_B_LABEL_SIGNAL_04/cf/35",
+      "V7_B_LABEL_SIGNAL_04/cf/36",
+      "V7_B_LABEL_SIGNAL_04/cf/37",
+      "V7_B_LABEL_SIGNAL_04/cf/38",
+      "V7_B_LABEL_SIGNAL_04/cf/39",
+      "V7_B_LABEL_SIGNAL_04/cf/4",
+      "V7_B_LABEL_SIGNAL_04/cf/40",
+      "V7_B_LABEL_SIGNAL_04/cf/41",
+      "V7_B_LABEL_SIGNAL_04/cf/42",
+      "V7_B_LABEL_SIGNAL_04/cf/43",
+      "V7_B_LABEL_SIGNAL_04/cf/44",
+      "V7_B_LABEL_SIGNAL_04/cf/45",
+      "V7_B_LABEL_SIGNAL_04/cf/46",
+      "V7_B_LABEL_SIGNAL_04/cf/47",
+      "V7_B_LABEL_SIGNAL_04/cf/48",
+      "V7_B_LABEL_SIGNAL_04/cf/49",
+      "V7_B_LABEL_SIGNAL_04/cf/5",
+      "V7_B_LABEL_SIGNAL_04/cf/50",
+      "V7_B_LABEL_SIGNAL_04/cf/51",
+      "V7_B_LABEL_SIGNAL_04/cf/52",
+      "V7_B_LABEL_SIGNAL_04/cf/53",
+      "V7_B_LABEL_SIGNAL_04/cf/54",
+      "V7_B_LABEL_SIGNAL_04/cf/55",
+      "V7_B_LABEL_SIGNAL_04/cf/56",
+      "V7_B_LABEL_SIGNAL_04/cf/6",
+      "V7_B_LABEL_SIGNAL_04/cf/7",
+      "V7_B_LABEL_SIGNAL_04/cf/8",
+      "V7_B_LABEL_SIGNAL_04/cf/9"
+    ]
+  },
+  "measured_runner_cpu_seconds": 0.14801885799999998,
+  "measured_target_cpu_seconds": 89.526344,
+  "output": "results/v7/raw/V7_B_LABEL_SIGNAL_04",
+  "parent_error": null,
+  "partial_counter_unknown": false,
+  "peak_rss_bytes": 68407296,
+  "pid": 281796,
+  "preflight": {
+    "cpu": 0,
+    "disk_available_bytes": 1147944483115008,
+    "loadavg": [
+      4.97314453125,
+      5.05517578125,
+      5.47509765625
+    ],
+    "mem_available_bytes": 478471479296
+  },
+  "result_error": null,
+  "run_id": "V7_B_LABEL_SIGNAL_04",
+  "runner_pid": 281795,
+  "schema": "v7-one-parent-B-CF-runner-v1",
+  "source_manifest": {
+    "baselines/__init__.py": "513327d75370bf281ec96525261a422502f514c5fda8684eca7716f83ce323f1",
+    "baselines/simple.py": "352ebd3ff9ccef2e28c1efb125411b842616b163fee26ad8ffd3395c36489e63",
+    "baselines/v5_controls.py": "7c5a8888a48368446b872ea68e0390dc1c52fdf0b352a27907b6434e0d0729a2",
+    "baselines/v5_controls_reference.py": "9bdd0923604b5ae60b284678ab2ae3aa8e27b8df09f94f5140ef599b4068c80f",
+    "baselines/v5_forecast.py": "c2a7265ae91fc0b9f566114e4582c1ac0a127244044cdbb3c9dd4f96a1df9ab1",
+    "baselines/v5_forecast_reference.py": "1f34ce85d335c40c258b90cd3236db82b7d322fc74fbe304ffb9c18d9ef1d4fd",
+    "baselines/v5_simple_controls.py": "6468e423eb84ac2dd6802841fa7816eab1a6cd78a96ab4eb9ce22a7143b5b84f",
+    "baselines/v6_policies.py": "963ceb9cbdbb8452dfcc714114bc683df0ec3a3a79fb582e60f5b6ae047b4903",
+    "baselines/v7_policies.py": "255331acae977a890fba52ba2bb26a3d182337fb17575e113e5cd6559901d08f",
+    "methods/v6_features.py": "826ac0dbdb675f7ffa6ee6e5af58e3a9e529e5af53983219de8b954db251867d",
+    "methods/v6_hybrid.py": "58e0b565f5ea1facecd0a0d3fb2fb73ab2850daca7e01a93f1fcd6c0d47d70ef",
+    "methods/v6_ppo.py": "2ea39a37828c3b886b9a098c7412d9fe25cccfc974b0d5a5a8dca7423474259f",
+    "methods/v6_supervised.py": "272686a76e0fdaf5eee0365d8b143c234ca3ee1377da32963c55f5cb93a808f7",
+    "methods/v7_route_a.py": "dd93360ba320f192913b3009a39fc1edb99d74890b7c162cff364c1eb3a2c54f",
+    "methods/v7_route_b.py": "b4b7df0485279a0d7d80eb7c9096fd94a6addba288fc243bd057de8fe5a36a14",
+    "methods/v7_route_c.py": "ec42ca109d69bd1dda0304900ff6e5b85736e6535bf3e83d84b30f67b31e8579",
+    "methods/v7_route_d_model.py": "e128e4e46421c4cc27414492d82954836f45081fb39eebe2781487e8f5d8fa67",
+    "methods/v7_route_d_training.py": "15a1e07700b01f79fb4c1513dfddc3e81d942823c17678f46282a2fd48c98af1",
+    "requirements-v6-lock.txt": "515c10bcbefc2dbeb5093fdf7e33736109e171cf66a620a14e4127d10fa60ce7",
+    "scripts/budget_accounting.py": "ffdfc784932a8069748396b4b014903485b221b63d4ec3b845030ec9b39f7b23",
+    "scripts/run_experiment.py": "80ce893c6dfe94eb7f497d1b4e1b334786e5416fc3026e232da4ed8453dcd17d",
+    "scripts/run_v6_experiment.py": "18a18ce3e38d98d7b8f26797beed9c4ad57c8e5a75d20c677e754cc47886ece7",
+    "scripts/v5_e2_entry.py": "335a0cae0d96c488dbc52aac7d0c028dd754883ad78aeca77a55b25cf48d3078",
+    "scripts/v5_entry.py": "0f73c03f180a7d8cfecfd3cde9ced445b5678dfe859108d2522b4144444d3664",
+    "scripts/v5_prefix_equivalence_entry.py": "e745783572e8bf47bc796b0038679922aa15eeb231513aae5d8618144504df25",
+    "scripts/v5_prefix_retry_entry.py": "742a7ad92b08b2b098402e52aa5a53568234a87e5bb8b6f795f963cd528b53e5",
+    "scripts/v5_study_entry.py": "9b11a67943df85ceccf4a8707bef96e22aa4c46c1612afe525d52b3edb8c3871",
+    "scripts/v6_budget_accounting.py": "5f9dc37bce936a60b0074ce2bb068d4390e8497addb81e27c9d2a27f44c37eef",
+    "scripts/v6_checks.py": "45e3591e1c5d7c1e8a0d37396e0a2281314f406890c0dea2180547a66333194b",
+    "scripts/v6_entry.py": "730fea49fb35ec65d961a51b38d7ab0ba1d195acb52363f15c30734f17333bfc",
+    "scripts/v7_application_benchmark.py": "cfb212e4144693bf00fb8374314714e37334e261900159756959d867e576ac4b",
+    "scripts/v7_application_measure.py": "0cb1d206e5e99944e7088dbf7aa84755eb44c26a429e06daa29e7bd402c1222a",
+    "scripts/v7_b_counterfactual.py": "f63f007a005cb4414199e2a274f039a22bfd6609ce06bcd4b17eb8fb92613aa4",
+    "scripts/v7_b_fit.py": "1825359eabadb8d1f5134aaf900bb400a1fdb5564d95f153746bde9065612ec3",
+    "scripts/v7_b_fit_entry.py": "564c98281f5e67d92f7406d3fb89c068599de151b2c93d5f6f463556f9356311",
+    "scripts/v7_b_sampling.py": "24b916dd41233f3d832646d5c5c0643a622292da2964418068b06cf1fedd471b",
+    "scripts/v7_candidate_entry.py": "c653df7f0d75ba84c7d3778938cc18f18c4ababd8ed907df26e4301d50e7b220",
+    "scripts/v7_cf_runner.py": "437d33174ad67436abb07fa9a523e32e1af68ea51c01262e238d7dbdd123ebfd",
+    "scripts/v7_cost_probe.py": "37b270c64c6657814f691e16bc486b6ef1ee2e48b976088188554d05d431bea2",
+    "scripts/v7_d_model_check.py": "bdaa81e4c345a7c62cf2ca47257867563e52fd263fff248b6a62f330e1ce0181",
+    "scripts/v7_fast_equivalence.py": "18e57f9e961f7ae71cad326083cb79933a2c90a9d81401b5d436065f765e62a6",
+    "scripts/v7_gray_batch.py": "fe4b30d4ae113fc48e6325d7b09f4a6bb4bda3e54c466b39ba2ff7769959a88e",
+    "scripts/v7_lazy_equivalence.py": "be3a4e958b4318611303cab6fd6fa23d4a2f1cd78123514841b5a0ede066e1ac",
+    "scripts/v7_learning_runner.py": "8d1bf288b4577baae432673c40852243c29e19ba4d281d1a64b74080edc2220e",
+    "scripts/v7_matched_anchor.py": "2107955ebac945838f824135bb0c9bac21ed027c11b395fbedd4045c2f776401",
+    "scripts/v7_mobilenet_measure.py": "5e6b062407a43af071f03c7084d36f1c600c551eb7e9cd89b02b07b2510ee7be",
+    "scripts/v7_physical_audit.py": "bf86571d1aff08260cbf718ecbbc9aca37e57259abafff812d5bc01860c50165",
+    "scripts/v7_platform_check.py": "8907ee38b3996d87936ab0c175205ca60411f6c9a6f4433b7686eb07a6ac41a7",
+    "scripts/v7_public_audit.py": "3702701a0ac5a1101e942d41fe223184961d7ae3feafc5a6f0dbfd0a31e92f83",
+    "scripts/v7_public_replay.py": "586eadf3152b9bf5021198b0da105ae570daee1d2c90f4d3d9c4cfc79f6546fc",
+    "scripts/v7_route_d_entry.py": "4af9b99ba25cb19c8e8fe494d64888e4c74bab09207f0a82dfa001544658519f",
+    "scripts/v7_run_cost_probe.py": "83128831b8be3f74072c0cf0b6481f21a06b8b375924ec4479ff58567ee11967",
+    "scripts/v7_run_single.py": "85d7609f72d5b9024b7945e89fdf152523735bc45b148a65414bcdbe518fa6d4",
+    "scripts/v7_teacher_data.py": "37f12f6c36ee3760408a666e309f2b5679b315fa2791712fa7c66724f09358cc",
+    "scripts/v7_workload_cost.py": "55f395945c4ba6431461bd0f3863045a13a12094a3782e2ba4d5d83cea7aaa73",
+    "simulator/__init__.py": "d4b555e0ec297c500d3946f9b7da35ed24c785cef761f636c79b89cea3bc0a82",
+    "simulator/run.py": "d6378af1ac35fbb5bc8ddecbd03bf22f14349c104047f652ab8fe070abeda81a",
+    "simulator/v5_failure_snapshot.py": "b7604a0f457469532e1c5140ef9f4dc4be4c041e7e188e512551305a81a6a5de",
+    "simulator/v5_kernel.py": "8fc640da04f988c8265e8e30d3b04684433784662d6057b2bda50cbd3fb4e394",
+    "simulator/v5_workload.py": "b2740a9bba830ff385273b1591883e95f3feae8838ba0d715f5783c69a196534",
+    "simulator/v6_env.py": "895f0ca4e06b59f1052eba5d3568afe8edfa1230863d895766f2aebaa7bd4d6c",
+    "simulator/v6_workload.py": "b20a15592f67ab9ffa6102394eca5b12196ea1b19c7ef2322f78f7c2026cf1cd",
+    "simulator/v7_application_workload.py": "db597b2ed35d1774672dbf5c8991ce00aaca9fbb388dbdf5a6589f32b9bb451b",
+    "simulator/v7_exact_reference.py": "813b486f44b5ad02025f2b0891867b22588c6a08e70203cf72feb5bb560bbb76",
+    "simulator/v7_fast.py": "a51bd784f7cffee1f952e72c341dd8aed0c95e3615ed188ff64a8b3cf3dfef01",
+    "simulator/v7_joint_env.py": "52ee845206e14eb9a9a35e085c3bfccde8a4f45293e96fb5c6aa931e29de3c57",
+    "simulator/v7_lazy_radio.py": "cf44d2bea66953dcd155b5867b7c2fc3d7c9ee4a5299826f94ea19568295ef41",
+    "simulator/v7_lazy_workload.py": "f37f97f8a624e7e0f66b8ead8265b61f14d86b2b19f937c45959c3a072cb713d",
+    "simulator/v7_platform/__init__.py": "293f9c22bbf94d8ad24e1ee81c13c6db29798f3ac49fa765315341e2b848fde7",
+    "simulator/v7_platform/actor_only_baseline.py": "15a485edc6c71ea85e8a5d7f9e7632d48f25012e53951c5436dcc4053a382b16",
+    "simulator/v7_platform/clock_config.py": "78f9e4a61208c437f2494bcbc3ef6c872dea835e381db253b5548a4778fd640c",
+    "simulator/v7_platform/features.py": "8903953036cc00e6be86a948bce95e11dccdcc9deb851085e176e1d3d035a3b1",
+    "simulator/v7_platform/fixtures.py": "eea431ecde92009f89833e90c6990fedf3f65f938474225bdefa9e8cc7fcddfd",
+    "simulator/v7_platform/private_clone.py": "b356d3e3d4b84ca26fbf67839b3befd1d334be6c7a21da8e8eac769e7f226412",
+    "simulator/v7_platform/public_bridge.py": "5b6a3f36436253e44d7e20b4502d24cd3938de125be341eb3432e44c04385f06",
+    "simulator/v7_platform/stepping.py": "4c6aa204446f8e271d14c485b3e248bcce2708c2d73edf352cd75f84fbdf9f02",
+    "simulator/v7_public_api.py": "575c98703135b5da8633fc24b89e34a8bce9d9a5cd011feab3ec4a61a694bf79",
+    "simulator/v7_workload.py": "2950f69a3fa670cb95e3075760cdaf39706b05481db4a31cc7d3eaa463156248"
+  },
+  "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+  "status": "SUCCEEDED",
+  "timed_out": false,
+  "unresolved_cf_capacity": 0,
+  "unresolved_step_capacity": 0,
+  "wall_seconds": 92.92791377939284
+}

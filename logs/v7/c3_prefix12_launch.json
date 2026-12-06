@@ -1,0 +1,7 @@
+{
+  "run_id": "V7_D_C3_PREFIX12_SEED1",
+  "pid": 281104,
+  "at_utc": "2026-12-06T14:45:17.347414+00:00",
+  "log": "logs/v7/c3_prefix12.log",
+  "command": ".venv_v7/bin/python -m scripts.v7_learning_runner --run V7_D_C3_PREFIX12_SEED1"
+}

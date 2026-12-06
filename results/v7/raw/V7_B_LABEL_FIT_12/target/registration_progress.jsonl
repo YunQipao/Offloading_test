@@ -1,0 +1,510 @@
+{"event": "REGISTER", "id": "V7_B_LABEL_FIT_12/parent", "kind": "ordinary", "new_charge": true, "source_parent": "V7_TEACHER_FIT_12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 1, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"actualphysicalticks": 10, "event": "ADVANCE_COMPLETE", "learning_related_steps": 1, "location_actions": 0, "no_action_advances": 0, "upload_heads": 1, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"action_index": 0, "action_sha256": "92cdcfd71ac538ab0030ed5cd54164064f67d7331af64625b5df3d7d8317c29f", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/1", "kind": "counterfactual", "state_ordinal": 1}
+{"event": "ADVANCE_REGISTER", "ordinal": 2, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"actualphysicalticks": 20, "event": "ADVANCE_COMPLETE", "learning_related_steps": 2, "location_actions": 37, "no_action_advances": 0, "upload_heads": 2, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"event": "ADVANCE_REGISTER", "ordinal": 3, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"actualphysicalticks": 30, "event": "ADVANCE_COMPLETE", "learning_related_steps": 3, "location_actions": 76, "no_action_advances": 0, "upload_heads": 3, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"event": "ADVANCE_REGISTER", "ordinal": 4, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"actualphysicalticks": 40, "event": "ADVANCE_COMPLETE", "learning_related_steps": 4, "location_actions": 114, "no_action_advances": 0, "upload_heads": 4, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"event": "ADVANCE_REGISTER", "ordinal": 5, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"actualphysicalticks": 50, "event": "ADVANCE_COMPLETE", "learning_related_steps": 5, "location_actions": 151, "no_action_advances": 0, "upload_heads": 5, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"event": "ADVANCE_REGISTER", "ordinal": 6, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"actualphysicalticks": 60, "event": "ADVANCE_COMPLETE", "learning_related_steps": 6, "location_actions": 189, "no_action_advances": 0, "upload_heads": 6, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"event": "ADVANCE_REGISTER", "ordinal": 7, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"actualphysicalticks": 70, "event": "ADVANCE_COMPLETE", "learning_related_steps": 7, "location_actions": 200, "no_action_advances": 0, "upload_heads": 7, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"event": "ADVANCE_REGISTER", "ordinal": 8, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"actualphysicalticks": 73, "event": "ADVANCE_COMPLETE", "learning_related_steps": 8, "location_actions": 200, "no_action_advances": 0, "upload_heads": 8, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/1"}
+{"action_index": 0, "action_sha256": "92cdcfd71ac538ab0030ed5cd54164064f67d7331af64625b5df3d7d8317c29f", "branch_cpu_seconds": 0.375004316, "branch_wall_seconds": 0.3903907286003232, "complete": true, "end_ms": 73, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/1", "physical_artifact": {"compressed_sha256": "8cb91d73a8a1653f78e1fe85846a963c48aedc576496ab89b4cf9faac0a68b63", "uncompressed_sha256": "523267e5d7b7b54e9573c1e07f5fea3a91d8c09141525e69ec1481efa0db0b34"}, "physical_projection_sha256": "523267e5d7b7b54e9573c1e07f5fea3a91d8c09141525e69ec1481efa0db0b34", "private_snapshot_sha256": "57005eb232c30c1be98ffded578ab9981de11879a7ac2f32f041f04a7f898be7", "public_snapshot_sha256": "9cd647df32dca321840a9b2dfe5c6d371211e1c5657d2ab58e0be418722692c5", "remaining_mean_flow": {"denominator": 200, "numerator": 3937}, "required_jobs": 200, "start_ms": 10, "state_id": "V7_B_LABEL_FIT_12/state/1", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"event": "ADVANCE_REGISTER", "ordinal": 9, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"actualphysicalticks": 83, "event": "ADVANCE_COMPLETE", "learning_related_steps": 9, "location_actions": 237, "no_action_advances": 0, "upload_heads": 9, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"action_index": 0, "action_sha256": "40fa8f56a4a0eace0044fd914c0418973d3dacc26acc18f578c7667042e1ccb1", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/2", "kind": "counterfactual", "state_ordinal": 2}
+{"event": "ADVANCE_REGISTER", "ordinal": 10, "world_id": "V7_B_LABEL_FIT_12/cf/2"}
+{"actualphysicalticks": 93, "event": "ADVANCE_COMPLETE", "learning_related_steps": 10, "location_actions": 276, "no_action_advances": 0, "upload_heads": 10, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/2"}
+{"event": "ADVANCE_REGISTER", "ordinal": 11, "world_id": "V7_B_LABEL_FIT_12/cf/2"}
+{"actualphysicalticks": 103, "event": "ADVANCE_COMPLETE", "learning_related_steps": 11, "location_actions": 314, "no_action_advances": 0, "upload_heads": 11, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/2"}
+{"event": "ADVANCE_REGISTER", "ordinal": 12, "world_id": "V7_B_LABEL_FIT_12/cf/2"}
+{"actualphysicalticks": 113, "event": "ADVANCE_COMPLETE", "learning_related_steps": 12, "location_actions": 351, "no_action_advances": 0, "upload_heads": 12, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/2"}
+{"event": "ADVANCE_REGISTER", "ordinal": 13, "world_id": "V7_B_LABEL_FIT_12/cf/2"}
+{"actualphysicalticks": 123, "event": "ADVANCE_COMPLETE", "learning_related_steps": 13, "location_actions": 389, "no_action_advances": 0, "upload_heads": 13, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/2"}
+{"event": "ADVANCE_REGISTER", "ordinal": 14, "world_id": "V7_B_LABEL_FIT_12/cf/2"}
+{"actualphysicalticks": 133, "event": "ADVANCE_COMPLETE", "learning_related_steps": 14, "location_actions": 400, "no_action_advances": 0, "upload_heads": 14, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/2"}
+{"event": "ADVANCE_REGISTER", "ordinal": 15, "world_id": "V7_B_LABEL_FIT_12/cf/2"}
+{"actualphysicalticks": 136, "event": "ADVANCE_COMPLETE", "learning_related_steps": 15, "location_actions": 400, "no_action_advances": 0, "upload_heads": 15, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/2"}
+{"action_index": 0, "action_sha256": "40fa8f56a4a0eace0044fd914c0418973d3dacc26acc18f578c7667042e1ccb1", "branch_cpu_seconds": 0.36023425499999995, "branch_wall_seconds": 0.37556934729218483, "complete": true, "end_ms": 73, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/2", "physical_artifact": {"compressed_sha256": "8cb91d73a8a1653f78e1fe85846a963c48aedc576496ab89b4cf9faac0a68b63", "uncompressed_sha256": "523267e5d7b7b54e9573c1e07f5fea3a91d8c09141525e69ec1481efa0db0b34"}, "physical_projection_sha256": "523267e5d7b7b54e9573c1e07f5fea3a91d8c09141525e69ec1481efa0db0b34", "private_snapshot_sha256": "fc09f66b89d25a044c13650c3c3d8a11543c7b46a8c6b345e3bfc2c0d428eaf0", "public_snapshot_sha256": "1e0f0b15fb1d6108798fe347ac16179ec488fe1b759c9d1e00b16a1c004cacaf", "remaining_mean_flow": {"denominator": 200, "numerator": 3323}, "required_jobs": 200, "start_ms": 20, "state_id": "V7_B_LABEL_FIT_12/state/2", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 1, "action_sha256": "3c1f9cc898f329118247319ebe788a7c1f5002977827e0bb35ed2094d4b6e552", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/3", "kind": "counterfactual", "state_ordinal": 2}
+{"event": "ADVANCE_REGISTER", "ordinal": 16, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 146, "event": "ADVANCE_COMPLETE", "learning_related_steps": 16, "location_actions": 439, "no_action_advances": 0, "upload_heads": 16, "upload_proposals": 0, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 17, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 156, "event": "ADVANCE_COMPLETE", "learning_related_steps": 17, "location_actions": 477, "no_action_advances": 0, "upload_heads": 17, "upload_proposals": 1, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 18, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 166, "event": "ADVANCE_COMPLETE", "learning_related_steps": 18, "location_actions": 514, "no_action_advances": 0, "upload_heads": 18, "upload_proposals": 2, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 19, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 176, "event": "ADVANCE_COMPLETE", "learning_related_steps": 19, "location_actions": 552, "no_action_advances": 0, "upload_heads": 19, "upload_proposals": 3, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 20, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 186, "event": "ADVANCE_COMPLETE", "learning_related_steps": 20, "location_actions": 563, "no_action_advances": 0, "upload_heads": 20, "upload_proposals": 4, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 21, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 196, "event": "ADVANCE_COMPLETE", "learning_related_steps": 21, "location_actions": 563, "no_action_advances": 0, "upload_heads": 21, "upload_proposals": 5, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 22, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 206, "event": "ADVANCE_COMPLETE", "learning_related_steps": 22, "location_actions": 563, "no_action_advances": 0, "upload_heads": 22, "upload_proposals": 6, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 23, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 216, "event": "ADVANCE_COMPLETE", "learning_related_steps": 23, "location_actions": 563, "no_action_advances": 0, "upload_heads": 23, "upload_proposals": 7, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 24, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 226, "event": "ADVANCE_COMPLETE", "learning_related_steps": 24, "location_actions": 563, "no_action_advances": 0, "upload_heads": 24, "upload_proposals": 8, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 25, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 236, "event": "ADVANCE_COMPLETE", "learning_related_steps": 25, "location_actions": 563, "no_action_advances": 0, "upload_heads": 25, "upload_proposals": 9, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 26, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 246, "event": "ADVANCE_COMPLETE", "learning_related_steps": 26, "location_actions": 563, "no_action_advances": 0, "upload_heads": 26, "upload_proposals": 10, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 27, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 256, "event": "ADVANCE_COMPLETE", "learning_related_steps": 27, "location_actions": 563, "no_action_advances": 0, "upload_heads": 27, "upload_proposals": 11, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 28, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 266, "event": "ADVANCE_COMPLETE", "learning_related_steps": 28, "location_actions": 563, "no_action_advances": 0, "upload_heads": 28, "upload_proposals": 12, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 29, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 276, "event": "ADVANCE_COMPLETE", "learning_related_steps": 29, "location_actions": 563, "no_action_advances": 0, "upload_heads": 29, "upload_proposals": 13, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 30, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 286, "event": "ADVANCE_COMPLETE", "learning_related_steps": 30, "location_actions": 563, "no_action_advances": 0, "upload_heads": 30, "upload_proposals": 14, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 31, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 296, "event": "ADVANCE_COMPLETE", "learning_related_steps": 31, "location_actions": 563, "no_action_advances": 0, "upload_heads": 31, "upload_proposals": 15, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 32, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 306, "event": "ADVANCE_COMPLETE", "learning_related_steps": 32, "location_actions": 563, "no_action_advances": 0, "upload_heads": 32, "upload_proposals": 16, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 33, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 316, "event": "ADVANCE_COMPLETE", "learning_related_steps": 33, "location_actions": 563, "no_action_advances": 0, "upload_heads": 33, "upload_proposals": 17, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 34, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 326, "event": "ADVANCE_COMPLETE", "learning_related_steps": 34, "location_actions": 563, "no_action_advances": 0, "upload_heads": 34, "upload_proposals": 18, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 35, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 336, "event": "ADVANCE_COMPLETE", "learning_related_steps": 35, "location_actions": 563, "no_action_advances": 0, "upload_heads": 35, "upload_proposals": 19, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 36, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 346, "event": "ADVANCE_COMPLETE", "learning_related_steps": 36, "location_actions": 563, "no_action_advances": 0, "upload_heads": 36, "upload_proposals": 20, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 37, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 356, "event": "ADVANCE_COMPLETE", "learning_related_steps": 37, "location_actions": 563, "no_action_advances": 0, "upload_heads": 37, "upload_proposals": 21, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 38, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 366, "event": "ADVANCE_COMPLETE", "learning_related_steps": 38, "location_actions": 563, "no_action_advances": 0, "upload_heads": 38, "upload_proposals": 22, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 39, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 376, "event": "ADVANCE_COMPLETE", "learning_related_steps": 39, "location_actions": 563, "no_action_advances": 0, "upload_heads": 39, "upload_proposals": 22, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 40, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 386, "event": "ADVANCE_COMPLETE", "learning_related_steps": 40, "location_actions": 563, "no_action_advances": 0, "upload_heads": 40, "upload_proposals": 22, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 41, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 396, "event": "ADVANCE_COMPLETE", "learning_related_steps": 41, "location_actions": 563, "no_action_advances": 0, "upload_heads": 41, "upload_proposals": 22, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 42, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 406, "event": "ADVANCE_COMPLETE", "learning_related_steps": 42, "location_actions": 563, "no_action_advances": 0, "upload_heads": 42, "upload_proposals": 22, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 43, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"actualphysicalticks": 407, "event": "ADVANCE_COMPLETE", "learning_related_steps": 43, "location_actions": 563, "no_action_advances": 0, "upload_heads": 43, "upload_proposals": 22, "world_id": "V7_B_LABEL_FIT_12/cf/3"}
+{"action_index": 1, "action_sha256": "3c1f9cc898f329118247319ebe788a7c1f5002977827e0bb35ed2094d4b6e552", "branch_cpu_seconds": 1.6413083009999998, "branch_wall_seconds": 1.6967655010521412, "complete": true, "end_ms": 291, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/3", "physical_artifact": {"compressed_sha256": "5ed44125af82f8c12e1ba8fc0b572e3ec16b64737ad0b22bb93b01eafb26e355", "uncompressed_sha256": "74209ce8265db0ca77b37eb5f1a74fa5ed3f676cbde3a17af3092e7814ee90b5"}, "physical_projection_sha256": "74209ce8265db0ca77b37eb5f1a74fa5ed3f676cbde3a17af3092e7814ee90b5", "private_snapshot_sha256": "fc09f66b89d25a044c13650c3c3d8a11543c7b46a8c6b345e3bfc2c0d428eaf0", "public_snapshot_sha256": "1e0f0b15fb1d6108798fe347ac16179ec488fe1b759c9d1e00b16a1c004cacaf", "remaining_mean_flow": {"denominator": 200, "numerator": 3577}, "required_jobs": 200, "start_ms": 20, "state_id": "V7_B_LABEL_FIT_12/state/2", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"event": "ADVANCE_REGISTER", "ordinal": 44, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"actualphysicalticks": 417, "event": "ADVANCE_COMPLETE", "learning_related_steps": 44, "location_actions": 602, "no_action_advances": 0, "upload_heads": 44, "upload_proposals": 22, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"action_index": 0, "action_sha256": "766ebfa5c65e2e16b6ea0770af718c6f0cac65f431502f20d1c0918c1db52949", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/4", "kind": "counterfactual", "state_ordinal": 3}
+{"event": "ADVANCE_REGISTER", "ordinal": 45, "world_id": "V7_B_LABEL_FIT_12/cf/4"}
+{"actualphysicalticks": 427, "event": "ADVANCE_COMPLETE", "learning_related_steps": 45, "location_actions": 640, "no_action_advances": 0, "upload_heads": 45, "upload_proposals": 22, "world_id": "V7_B_LABEL_FIT_12/cf/4"}
+{"event": "ADVANCE_REGISTER", "ordinal": 46, "world_id": "V7_B_LABEL_FIT_12/cf/4"}
+{"actualphysicalticks": 437, "event": "ADVANCE_COMPLETE", "learning_related_steps": 46, "location_actions": 677, "no_action_advances": 0, "upload_heads": 46, "upload_proposals": 22, "world_id": "V7_B_LABEL_FIT_12/cf/4"}
+{"event": "ADVANCE_REGISTER", "ordinal": 47, "world_id": "V7_B_LABEL_FIT_12/cf/4"}
+{"actualphysicalticks": 447, "event": "ADVANCE_COMPLETE", "learning_related_steps": 47, "location_actions": 715, "no_action_advances": 0, "upload_heads": 47, "upload_proposals": 22, "world_id": "V7_B_LABEL_FIT_12/cf/4"}
+{"event": "ADVANCE_REGISTER", "ordinal": 48, "world_id": "V7_B_LABEL_FIT_12/cf/4"}
+{"actualphysicalticks": 457, "event": "ADVANCE_COMPLETE", "learning_related_steps": 48, "location_actions": 726, "no_action_advances": 0, "upload_heads": 48, "upload_proposals": 22, "world_id": "V7_B_LABEL_FIT_12/cf/4"}
+{"event": "ADVANCE_REGISTER", "ordinal": 49, "world_id": "V7_B_LABEL_FIT_12/cf/4"}
+{"actualphysicalticks": 460, "event": "ADVANCE_COMPLETE", "learning_related_steps": 49, "location_actions": 726, "no_action_advances": 0, "upload_heads": 49, "upload_proposals": 22, "world_id": "V7_B_LABEL_FIT_12/cf/4"}
+{"action_index": 0, "action_sha256": "766ebfa5c65e2e16b6ea0770af718c6f0cac65f431502f20d1c0918c1db52949", "branch_cpu_seconds": 0.346407347, "branch_wall_seconds": 0.3584371265023947, "complete": true, "end_ms": 73, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/4", "physical_artifact": {"compressed_sha256": "8cb91d73a8a1653f78e1fe85846a963c48aedc576496ab89b4cf9faac0a68b63", "uncompressed_sha256": "523267e5d7b7b54e9573c1e07f5fea3a91d8c09141525e69ec1481efa0db0b34"}, "physical_projection_sha256": "523267e5d7b7b54e9573c1e07f5fea3a91d8c09141525e69ec1481efa0db0b34", "private_snapshot_sha256": "21cb1c93396b1876ddc062658a96f64640985d62474edaab6f68d66c197512c7", "public_snapshot_sha256": "bae53bbd1670aa5665da2dd36c5ff5daddfbedbb79d614986303f86f2f9df0c6", "remaining_mean_flow": {"denominator": 200, "numerator": 2547}, "required_jobs": 200, "start_ms": 30, "state_id": "V7_B_LABEL_FIT_12/state/3", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 1, "action_sha256": "3e4d572031b80c0edc141cdf19d76fb2c25866583696500205b069b911febba6", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/5", "kind": "counterfactual", "state_ordinal": 3}
+{"event": "ADVANCE_REGISTER", "ordinal": 50, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 470, "event": "ADVANCE_COMPLETE", "learning_related_steps": 50, "location_actions": 764, "no_action_advances": 0, "upload_heads": 50, "upload_proposals": 22, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 51, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 480, "event": "ADVANCE_COMPLETE", "learning_related_steps": 51, "location_actions": 801, "no_action_advances": 0, "upload_heads": 51, "upload_proposals": 23, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 52, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 490, "event": "ADVANCE_COMPLETE", "learning_related_steps": 52, "location_actions": 839, "no_action_advances": 0, "upload_heads": 52, "upload_proposals": 24, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 53, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 500, "event": "ADVANCE_COMPLETE", "learning_related_steps": 53, "location_actions": 850, "no_action_advances": 0, "upload_heads": 53, "upload_proposals": 25, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 54, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 510, "event": "ADVANCE_COMPLETE", "learning_related_steps": 54, "location_actions": 850, "no_action_advances": 0, "upload_heads": 54, "upload_proposals": 26, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 55, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 520, "event": "ADVANCE_COMPLETE", "learning_related_steps": 55, "location_actions": 850, "no_action_advances": 0, "upload_heads": 55, "upload_proposals": 27, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 56, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 530, "event": "ADVANCE_COMPLETE", "learning_related_steps": 56, "location_actions": 850, "no_action_advances": 0, "upload_heads": 56, "upload_proposals": 28, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 57, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 540, "event": "ADVANCE_COMPLETE", "learning_related_steps": 57, "location_actions": 850, "no_action_advances": 0, "upload_heads": 57, "upload_proposals": 29, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 58, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 550, "event": "ADVANCE_COMPLETE", "learning_related_steps": 58, "location_actions": 850, "no_action_advances": 0, "upload_heads": 58, "upload_proposals": 30, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 59, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 560, "event": "ADVANCE_COMPLETE", "learning_related_steps": 59, "location_actions": 850, "no_action_advances": 0, "upload_heads": 59, "upload_proposals": 31, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 60, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 570, "event": "ADVANCE_COMPLETE", "learning_related_steps": 60, "location_actions": 850, "no_action_advances": 0, "upload_heads": 60, "upload_proposals": 32, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 61, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 580, "event": "ADVANCE_COMPLETE", "learning_related_steps": 61, "location_actions": 850, "no_action_advances": 0, "upload_heads": 61, "upload_proposals": 33, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 62, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 590, "event": "ADVANCE_COMPLETE", "learning_related_steps": 62, "location_actions": 850, "no_action_advances": 0, "upload_heads": 62, "upload_proposals": 34, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 63, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 600, "event": "ADVANCE_COMPLETE", "learning_related_steps": 63, "location_actions": 850, "no_action_advances": 0, "upload_heads": 63, "upload_proposals": 35, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 64, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 610, "event": "ADVANCE_COMPLETE", "learning_related_steps": 64, "location_actions": 850, "no_action_advances": 0, "upload_heads": 64, "upload_proposals": 36, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 65, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 620, "event": "ADVANCE_COMPLETE", "learning_related_steps": 65, "location_actions": 850, "no_action_advances": 0, "upload_heads": 65, "upload_proposals": 37, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 66, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 630, "event": "ADVANCE_COMPLETE", "learning_related_steps": 66, "location_actions": 850, "no_action_advances": 0, "upload_heads": 66, "upload_proposals": 38, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 67, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 640, "event": "ADVANCE_COMPLETE", "learning_related_steps": 67, "location_actions": 850, "no_action_advances": 0, "upload_heads": 67, "upload_proposals": 39, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 68, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 650, "event": "ADVANCE_COMPLETE", "learning_related_steps": 68, "location_actions": 850, "no_action_advances": 0, "upload_heads": 68, "upload_proposals": 40, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 69, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 660, "event": "ADVANCE_COMPLETE", "learning_related_steps": 69, "location_actions": 850, "no_action_advances": 0, "upload_heads": 69, "upload_proposals": 41, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 70, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 670, "event": "ADVANCE_COMPLETE", "learning_related_steps": 70, "location_actions": 850, "no_action_advances": 0, "upload_heads": 70, "upload_proposals": 42, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 71, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 680, "event": "ADVANCE_COMPLETE", "learning_related_steps": 71, "location_actions": 850, "no_action_advances": 0, "upload_heads": 71, "upload_proposals": 43, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 72, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 690, "event": "ADVANCE_COMPLETE", "learning_related_steps": 72, "location_actions": 850, "no_action_advances": 0, "upload_heads": 72, "upload_proposals": 44, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 73, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 700, "event": "ADVANCE_COMPLETE", "learning_related_steps": 73, "location_actions": 850, "no_action_advances": 0, "upload_heads": 73, "upload_proposals": 44, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 74, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 710, "event": "ADVANCE_COMPLETE", "learning_related_steps": 74, "location_actions": 850, "no_action_advances": 0, "upload_heads": 74, "upload_proposals": 44, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 75, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 720, "event": "ADVANCE_COMPLETE", "learning_related_steps": 75, "location_actions": 850, "no_action_advances": 0, "upload_heads": 75, "upload_proposals": 44, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 76, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 730, "event": "ADVANCE_COMPLETE", "learning_related_steps": 76, "location_actions": 850, "no_action_advances": 0, "upload_heads": 76, "upload_proposals": 44, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 77, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"actualphysicalticks": 731, "event": "ADVANCE_COMPLETE", "learning_related_steps": 77, "location_actions": 850, "no_action_advances": 0, "upload_heads": 77, "upload_proposals": 44, "world_id": "V7_B_LABEL_FIT_12/cf/5"}
+{"action_index": 1, "action_sha256": "3e4d572031b80c0edc141cdf19d76fb2c25866583696500205b069b911febba6", "branch_cpu_seconds": 1.7010020959999999, "branch_wall_seconds": 1.7640955783426762, "complete": true, "end_ms": 301, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/5", "physical_artifact": {"compressed_sha256": "33d37b84d19346451223918028d9af45c948695027a6296396b170d8b34291fa", "uncompressed_sha256": "66efbc3823cf51d2cfc3ad71e0f4a60e1b0e4d2d9c89ed964e4c54e965023843"}, "physical_projection_sha256": "66efbc3823cf51d2cfc3ad71e0f4a60e1b0e4d2d9c89ed964e4c54e965023843", "private_snapshot_sha256": "21cb1c93396b1876ddc062658a96f64640985d62474edaab6f68d66c197512c7", "public_snapshot_sha256": "bae53bbd1670aa5665da2dd36c5ff5daddfbedbb79d614986303f86f2f9df0c6", "remaining_mean_flow": {"denominator": 200, "numerator": 2801}, "required_jobs": 200, "start_ms": 30, "state_id": "V7_B_LABEL_FIT_12/state/3", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 2, "action_sha256": "bd8cb180678039b5a92de2c4e1b44c37aee68a155ee5a6faeca5dc1d8665208c", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/6", "kind": "counterfactual", "state_ordinal": 3}
+{"event": "ADVANCE_REGISTER", "ordinal": 78, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 741, "event": "ADVANCE_COMPLETE", "learning_related_steps": 78, "location_actions": 888, "no_action_advances": 0, "upload_heads": 78, "upload_proposals": 44, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 79, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 751, "event": "ADVANCE_COMPLETE", "learning_related_steps": 79, "location_actions": 925, "no_action_advances": 0, "upload_heads": 79, "upload_proposals": 45, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 80, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 761, "event": "ADVANCE_COMPLETE", "learning_related_steps": 80, "location_actions": 963, "no_action_advances": 0, "upload_heads": 80, "upload_proposals": 46, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 81, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 771, "event": "ADVANCE_COMPLETE", "learning_related_steps": 81, "location_actions": 974, "no_action_advances": 0, "upload_heads": 81, "upload_proposals": 47, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 82, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 781, "event": "ADVANCE_COMPLETE", "learning_related_steps": 82, "location_actions": 974, "no_action_advances": 0, "upload_heads": 82, "upload_proposals": 48, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 83, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 791, "event": "ADVANCE_COMPLETE", "learning_related_steps": 83, "location_actions": 974, "no_action_advances": 0, "upload_heads": 83, "upload_proposals": 49, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 84, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 801, "event": "ADVANCE_COMPLETE", "learning_related_steps": 84, "location_actions": 974, "no_action_advances": 0, "upload_heads": 84, "upload_proposals": 50, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 85, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 811, "event": "ADVANCE_COMPLETE", "learning_related_steps": 85, "location_actions": 974, "no_action_advances": 0, "upload_heads": 85, "upload_proposals": 51, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 86, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 821, "event": "ADVANCE_COMPLETE", "learning_related_steps": 86, "location_actions": 974, "no_action_advances": 0, "upload_heads": 86, "upload_proposals": 52, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 87, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 831, "event": "ADVANCE_COMPLETE", "learning_related_steps": 87, "location_actions": 974, "no_action_advances": 0, "upload_heads": 87, "upload_proposals": 53, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 88, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 841, "event": "ADVANCE_COMPLETE", "learning_related_steps": 88, "location_actions": 974, "no_action_advances": 0, "upload_heads": 88, "upload_proposals": 54, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 89, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 851, "event": "ADVANCE_COMPLETE", "learning_related_steps": 89, "location_actions": 974, "no_action_advances": 0, "upload_heads": 89, "upload_proposals": 55, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 90, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 861, "event": "ADVANCE_COMPLETE", "learning_related_steps": 90, "location_actions": 974, "no_action_advances": 0, "upload_heads": 90, "upload_proposals": 56, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 91, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 871, "event": "ADVANCE_COMPLETE", "learning_related_steps": 91, "location_actions": 974, "no_action_advances": 0, "upload_heads": 91, "upload_proposals": 57, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 92, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 881, "event": "ADVANCE_COMPLETE", "learning_related_steps": 92, "location_actions": 974, "no_action_advances": 0, "upload_heads": 92, "upload_proposals": 58, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 93, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 891, "event": "ADVANCE_COMPLETE", "learning_related_steps": 93, "location_actions": 974, "no_action_advances": 0, "upload_heads": 93, "upload_proposals": 59, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 94, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 901, "event": "ADVANCE_COMPLETE", "learning_related_steps": 94, "location_actions": 974, "no_action_advances": 0, "upload_heads": 94, "upload_proposals": 60, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 95, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 911, "event": "ADVANCE_COMPLETE", "learning_related_steps": 95, "location_actions": 974, "no_action_advances": 0, "upload_heads": 95, "upload_proposals": 61, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 96, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 921, "event": "ADVANCE_COMPLETE", "learning_related_steps": 96, "location_actions": 974, "no_action_advances": 0, "upload_heads": 96, "upload_proposals": 62, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 97, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 931, "event": "ADVANCE_COMPLETE", "learning_related_steps": 97, "location_actions": 974, "no_action_advances": 0, "upload_heads": 97, "upload_proposals": 63, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 98, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 941, "event": "ADVANCE_COMPLETE", "learning_related_steps": 98, "location_actions": 974, "no_action_advances": 0, "upload_heads": 98, "upload_proposals": 64, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 99, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 951, "event": "ADVANCE_COMPLETE", "learning_related_steps": 99, "location_actions": 974, "no_action_advances": 0, "upload_heads": 99, "upload_proposals": 65, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 100, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 961, "event": "ADVANCE_COMPLETE", "learning_related_steps": 100, "location_actions": 974, "no_action_advances": 0, "upload_heads": 100, "upload_proposals": 66, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 101, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 971, "event": "ADVANCE_COMPLETE", "learning_related_steps": 101, "location_actions": 974, "no_action_advances": 0, "upload_heads": 101, "upload_proposals": 66, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 102, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 981, "event": "ADVANCE_COMPLETE", "learning_related_steps": 102, "location_actions": 974, "no_action_advances": 0, "upload_heads": 102, "upload_proposals": 66, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 103, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 991, "event": "ADVANCE_COMPLETE", "learning_related_steps": 103, "location_actions": 974, "no_action_advances": 0, "upload_heads": 103, "upload_proposals": 66, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 104, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 1001, "event": "ADVANCE_COMPLETE", "learning_related_steps": 104, "location_actions": 974, "no_action_advances": 0, "upload_heads": 104, "upload_proposals": 66, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 105, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"actualphysicalticks": 1002, "event": "ADVANCE_COMPLETE", "learning_related_steps": 105, "location_actions": 974, "no_action_advances": 0, "upload_heads": 105, "upload_proposals": 66, "world_id": "V7_B_LABEL_FIT_12/cf/6"}
+{"action_index": 2, "action_sha256": "bd8cb180678039b5a92de2c4e1b44c37aee68a155ee5a6faeca5dc1d8665208c", "branch_cpu_seconds": 1.7061899469999995, "branch_wall_seconds": 1.7771824281662703, "complete": true, "end_ms": 301, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/6", "physical_artifact": {"compressed_sha256": "43306c4d7ba8f22c9eec4b0e9dde158b585733bb7ecaadbd6cf91c0d7d7004d5", "uncompressed_sha256": "d9fedf1b68d0b11244f2dcab4e38708a254e4a5e1fa201795c1f59ae94d2d3f8"}, "physical_projection_sha256": "d9fedf1b68d0b11244f2dcab4e38708a254e4a5e1fa201795c1f59ae94d2d3f8", "private_snapshot_sha256": "21cb1c93396b1876ddc062658a96f64640985d62474edaab6f68d66c197512c7", "public_snapshot_sha256": "bae53bbd1670aa5665da2dd36c5ff5daddfbedbb79d614986303f86f2f9df0c6", "remaining_mean_flow": {"denominator": 200, "numerator": 2801}, "required_jobs": 200, "start_ms": 30, "state_id": "V7_B_LABEL_FIT_12/state/3", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 3, "action_sha256": "6e908f642b2a2508233e0f2e5234811cf87589d73ee164f73687f5fcef1b730b", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/7", "kind": "counterfactual", "state_ordinal": 3}
+{"event": "ADVANCE_REGISTER", "ordinal": 106, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1012, "event": "ADVANCE_COMPLETE", "learning_related_steps": 106, "location_actions": 1012, "no_action_advances": 0, "upload_heads": 106, "upload_proposals": 66, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 107, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1022, "event": "ADVANCE_COMPLETE", "learning_related_steps": 107, "location_actions": 1049, "no_action_advances": 0, "upload_heads": 107, "upload_proposals": 67, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 108, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1032, "event": "ADVANCE_COMPLETE", "learning_related_steps": 108, "location_actions": 1087, "no_action_advances": 0, "upload_heads": 108, "upload_proposals": 68, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 109, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1042, "event": "ADVANCE_COMPLETE", "learning_related_steps": 109, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 109, "upload_proposals": 69, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 110, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1052, "event": "ADVANCE_COMPLETE", "learning_related_steps": 110, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 110, "upload_proposals": 70, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 111, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1062, "event": "ADVANCE_COMPLETE", "learning_related_steps": 111, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 111, "upload_proposals": 71, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 112, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1072, "event": "ADVANCE_COMPLETE", "learning_related_steps": 112, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 112, "upload_proposals": 72, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 113, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1082, "event": "ADVANCE_COMPLETE", "learning_related_steps": 113, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 113, "upload_proposals": 73, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 114, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1092, "event": "ADVANCE_COMPLETE", "learning_related_steps": 114, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 114, "upload_proposals": 74, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 115, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1102, "event": "ADVANCE_COMPLETE", "learning_related_steps": 115, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 115, "upload_proposals": 75, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 116, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1112, "event": "ADVANCE_COMPLETE", "learning_related_steps": 116, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 116, "upload_proposals": 76, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 117, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1122, "event": "ADVANCE_COMPLETE", "learning_related_steps": 117, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 117, "upload_proposals": 77, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 118, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1132, "event": "ADVANCE_COMPLETE", "learning_related_steps": 118, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 118, "upload_proposals": 78, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 119, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1142, "event": "ADVANCE_COMPLETE", "learning_related_steps": 119, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 119, "upload_proposals": 79, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 120, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1152, "event": "ADVANCE_COMPLETE", "learning_related_steps": 120, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 120, "upload_proposals": 80, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 121, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1162, "event": "ADVANCE_COMPLETE", "learning_related_steps": 121, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 121, "upload_proposals": 81, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 122, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1172, "event": "ADVANCE_COMPLETE", "learning_related_steps": 122, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 122, "upload_proposals": 82, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 123, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1182, "event": "ADVANCE_COMPLETE", "learning_related_steps": 123, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 123, "upload_proposals": 83, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 124, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1192, "event": "ADVANCE_COMPLETE", "learning_related_steps": 124, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 124, "upload_proposals": 84, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 125, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1202, "event": "ADVANCE_COMPLETE", "learning_related_steps": 125, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 125, "upload_proposals": 85, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 126, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1212, "event": "ADVANCE_COMPLETE", "learning_related_steps": 126, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 126, "upload_proposals": 86, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 127, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1222, "event": "ADVANCE_COMPLETE", "learning_related_steps": 127, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 127, "upload_proposals": 87, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 128, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1232, "event": "ADVANCE_COMPLETE", "learning_related_steps": 128, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 128, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 129, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1242, "event": "ADVANCE_COMPLETE", "learning_related_steps": 129, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 129, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 130, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1252, "event": "ADVANCE_COMPLETE", "learning_related_steps": 130, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 130, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 131, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1262, "event": "ADVANCE_COMPLETE", "learning_related_steps": 131, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 131, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 132, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"actualphysicalticks": 1272, "event": "ADVANCE_COMPLETE", "learning_related_steps": 132, "location_actions": 1098, "no_action_advances": 0, "upload_heads": 132, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/cf/7"}
+{"action_index": 3, "action_sha256": "6e908f642b2a2508233e0f2e5234811cf87589d73ee164f73687f5fcef1b730b", "branch_cpu_seconds": 1.6673112779999997, "branch_wall_seconds": 1.7307712389156222, "complete": true, "end_ms": 300, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/7", "physical_artifact": {"compressed_sha256": "ed71599ce646534fcaccf73b6e7894c58d03b4204e1ccb09de72a945318265a6", "uncompressed_sha256": "d5857e0d5cd6b6f52f0460c91fd30d6cbfc7f2ccc2ea58f47fb899868e769bf6"}, "physical_projection_sha256": "d5857e0d5cd6b6f52f0460c91fd30d6cbfc7f2ccc2ea58f47fb899868e769bf6", "private_snapshot_sha256": "21cb1c93396b1876ddc062658a96f64640985d62474edaab6f68d66c197512c7", "public_snapshot_sha256": "bae53bbd1670aa5665da2dd36c5ff5daddfbedbb79d614986303f86f2f9df0c6", "remaining_mean_flow": {"denominator": 1, "numerator": 14}, "required_jobs": 200, "start_ms": 30, "state_id": "V7_B_LABEL_FIT_12/state/3", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"event": "ADVANCE_REGISTER", "ordinal": 133, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"actualphysicalticks": 1282, "event": "ADVANCE_COMPLETE", "learning_related_steps": 133, "location_actions": 1136, "no_action_advances": 0, "upload_heads": 133, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"action_index": 0, "action_sha256": "4c9ae8c9874c6f2d820dd8da3bb4fbcc432ccc019d40e79928e3cc2f14782da9", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/8", "kind": "counterfactual", "state_ordinal": 4}
+{"event": "ADVANCE_REGISTER", "ordinal": 134, "world_id": "V7_B_LABEL_FIT_12/cf/8"}
+{"actualphysicalticks": 1292, "event": "ADVANCE_COMPLETE", "learning_related_steps": 134, "location_actions": 1173, "no_action_advances": 0, "upload_heads": 134, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/cf/8"}
+{"event": "ADVANCE_REGISTER", "ordinal": 135, "world_id": "V7_B_LABEL_FIT_12/cf/8"}
+{"actualphysicalticks": 1302, "event": "ADVANCE_COMPLETE", "learning_related_steps": 135, "location_actions": 1211, "no_action_advances": 0, "upload_heads": 135, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/cf/8"}
+{"event": "ADVANCE_REGISTER", "ordinal": 136, "world_id": "V7_B_LABEL_FIT_12/cf/8"}
+{"actualphysicalticks": 1312, "event": "ADVANCE_COMPLETE", "learning_related_steps": 136, "location_actions": 1222, "no_action_advances": 0, "upload_heads": 136, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/cf/8"}
+{"event": "ADVANCE_REGISTER", "ordinal": 137, "world_id": "V7_B_LABEL_FIT_12/cf/8"}
+{"actualphysicalticks": 1315, "event": "ADVANCE_COMPLETE", "learning_related_steps": 137, "location_actions": 1222, "no_action_advances": 0, "upload_heads": 137, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/cf/8"}
+{"action_index": 0, "action_sha256": "4c9ae8c9874c6f2d820dd8da3bb4fbcc432ccc019d40e79928e3cc2f14782da9", "branch_cpu_seconds": 0.3189185529999996, "branch_wall_seconds": 0.329762970097363, "complete": true, "end_ms": 73, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/8", "physical_artifact": {"compressed_sha256": "8cb91d73a8a1653f78e1fe85846a963c48aedc576496ab89b4cf9faac0a68b63", "uncompressed_sha256": "523267e5d7b7b54e9573c1e07f5fea3a91d8c09141525e69ec1481efa0db0b34"}, "physical_projection_sha256": "523267e5d7b7b54e9573c1e07f5fea3a91d8c09141525e69ec1481efa0db0b34", "private_snapshot_sha256": "1ab2ba2d6f17e8ec649128d8683fca9f0aef23d8059a52b327a8ab810dc84a6d", "public_snapshot_sha256": "219c3f4f086cd8930b3dae1835e971d42813af8b08d138f7bf1eb0adbd06f7ec", "remaining_mean_flow": {"denominator": 200, "numerator": 1761}, "required_jobs": 200, "start_ms": 40, "state_id": "V7_B_LABEL_FIT_12/state/4", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"event": "ADVANCE_REGISTER", "ordinal": 138, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"actualphysicalticks": 1325, "event": "ADVANCE_COMPLETE", "learning_related_steps": 138, "location_actions": 1259, "no_action_advances": 0, "upload_heads": 138, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"action_index": 0, "action_sha256": "42d9713fac4df3f0cc4fb3d7e09a4e1b94de38f0c8b57ad574228825093928a3", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/9", "kind": "counterfactual", "state_ordinal": 5}
+{"event": "ADVANCE_REGISTER", "ordinal": 139, "world_id": "V7_B_LABEL_FIT_12/cf/9"}
+{"actualphysicalticks": 1335, "event": "ADVANCE_COMPLETE", "learning_related_steps": 139, "location_actions": 1297, "no_action_advances": 0, "upload_heads": 139, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/cf/9"}
+{"event": "ADVANCE_REGISTER", "ordinal": 140, "world_id": "V7_B_LABEL_FIT_12/cf/9"}
+{"actualphysicalticks": 1345, "event": "ADVANCE_COMPLETE", "learning_related_steps": 140, "location_actions": 1308, "no_action_advances": 0, "upload_heads": 140, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/cf/9"}
+{"event": "ADVANCE_REGISTER", "ordinal": 141, "world_id": "V7_B_LABEL_FIT_12/cf/9"}
+{"actualphysicalticks": 1348, "event": "ADVANCE_COMPLETE", "learning_related_steps": 141, "location_actions": 1308, "no_action_advances": 0, "upload_heads": 141, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/cf/9"}
+{"action_index": 0, "action_sha256": "42d9713fac4df3f0cc4fb3d7e09a4e1b94de38f0c8b57ad574228825093928a3", "branch_cpu_seconds": 0.2854191430000004, "branch_wall_seconds": 0.29405274149030447, "complete": true, "end_ms": 73, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/9", "physical_artifact": {"compressed_sha256": "8cb91d73a8a1653f78e1fe85846a963c48aedc576496ab89b4cf9faac0a68b63", "uncompressed_sha256": "523267e5d7b7b54e9573c1e07f5fea3a91d8c09141525e69ec1481efa0db0b34"}, "physical_projection_sha256": "523267e5d7b7b54e9573c1e07f5fea3a91d8c09141525e69ec1481efa0db0b34", "private_snapshot_sha256": "abd1773fa2df4d1e40033956965c1116060307665cf98076cc32bb12a070131d", "public_snapshot_sha256": "422670bb2051dd59636b9e34a8ba54f5b26938a1a8a8a7d505374a9fc79f990e", "remaining_mean_flow": {"denominator": 10, "numerator": 49}, "required_jobs": 200, "start_ms": 50, "state_id": "V7_B_LABEL_FIT_12/state/5", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 1, "action_sha256": "a591ec7a24a37875c8ec64484ad00ce0e75e6d038413fd1b8198c3c2bc8faa61", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/10", "kind": "counterfactual", "state_ordinal": 5}
+{"event": "ADVANCE_REGISTER", "ordinal": 142, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1358, "event": "ADVANCE_COMPLETE", "learning_related_steps": 142, "location_actions": 1346, "no_action_advances": 0, "upload_heads": 142, "upload_proposals": 88, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 143, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1368, "event": "ADVANCE_COMPLETE", "learning_related_steps": 143, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 143, "upload_proposals": 89, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 144, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1378, "event": "ADVANCE_COMPLETE", "learning_related_steps": 144, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 144, "upload_proposals": 90, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 145, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1388, "event": "ADVANCE_COMPLETE", "learning_related_steps": 145, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 145, "upload_proposals": 91, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 146, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1398, "event": "ADVANCE_COMPLETE", "learning_related_steps": 146, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 146, "upload_proposals": 92, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 147, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1408, "event": "ADVANCE_COMPLETE", "learning_related_steps": 147, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 147, "upload_proposals": 93, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 148, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1418, "event": "ADVANCE_COMPLETE", "learning_related_steps": 148, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 148, "upload_proposals": 94, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 149, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1428, "event": "ADVANCE_COMPLETE", "learning_related_steps": 149, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 149, "upload_proposals": 95, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 150, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1438, "event": "ADVANCE_COMPLETE", "learning_related_steps": 150, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 150, "upload_proposals": 96, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 151, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1448, "event": "ADVANCE_COMPLETE", "learning_related_steps": 151, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 151, "upload_proposals": 97, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 152, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1458, "event": "ADVANCE_COMPLETE", "learning_related_steps": 152, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 152, "upload_proposals": 98, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 153, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1468, "event": "ADVANCE_COMPLETE", "learning_related_steps": 153, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 153, "upload_proposals": 99, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 154, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1478, "event": "ADVANCE_COMPLETE", "learning_related_steps": 154, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 154, "upload_proposals": 100, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 155, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1488, "event": "ADVANCE_COMPLETE", "learning_related_steps": 155, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 155, "upload_proposals": 101, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 156, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1498, "event": "ADVANCE_COMPLETE", "learning_related_steps": 156, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 156, "upload_proposals": 102, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 157, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1508, "event": "ADVANCE_COMPLETE", "learning_related_steps": 157, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 157, "upload_proposals": 103, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 158, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1518, "event": "ADVANCE_COMPLETE", "learning_related_steps": 158, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 158, "upload_proposals": 104, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 159, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1528, "event": "ADVANCE_COMPLETE", "learning_related_steps": 159, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 159, "upload_proposals": 105, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 160, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1538, "event": "ADVANCE_COMPLETE", "learning_related_steps": 160, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 160, "upload_proposals": 106, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 161, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1548, "event": "ADVANCE_COMPLETE", "learning_related_steps": 161, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 161, "upload_proposals": 107, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 162, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1558, "event": "ADVANCE_COMPLETE", "learning_related_steps": 162, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 162, "upload_proposals": 108, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 163, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1568, "event": "ADVANCE_COMPLETE", "learning_related_steps": 163, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 163, "upload_proposals": 109, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 164, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1578, "event": "ADVANCE_COMPLETE", "learning_related_steps": 164, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 164, "upload_proposals": 110, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 165, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1588, "event": "ADVANCE_COMPLETE", "learning_related_steps": 165, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 165, "upload_proposals": 111, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 166, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1598, "event": "ADVANCE_COMPLETE", "learning_related_steps": 166, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 166, "upload_proposals": 112, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 167, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1608, "event": "ADVANCE_COMPLETE", "learning_related_steps": 167, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 167, "upload_proposals": 113, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 168, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1618, "event": "ADVANCE_COMPLETE", "learning_related_steps": 168, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 168, "upload_proposals": 114, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 169, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1628, "event": "ADVANCE_COMPLETE", "learning_related_steps": 169, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 169, "upload_proposals": 115, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 170, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1638, "event": "ADVANCE_COMPLETE", "learning_related_steps": 170, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 170, "upload_proposals": 115, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 171, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1648, "event": "ADVANCE_COMPLETE", "learning_related_steps": 171, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 171, "upload_proposals": 115, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 172, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1658, "event": "ADVANCE_COMPLETE", "learning_related_steps": 172, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 172, "upload_proposals": 115, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 173, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"actualphysicalticks": 1665, "event": "ADVANCE_COMPLETE", "learning_related_steps": 173, "location_actions": 1357, "no_action_advances": 0, "upload_heads": 173, "upload_proposals": 115, "world_id": "V7_B_LABEL_FIT_12/cf/10"}
+{"action_index": 1, "action_sha256": "a591ec7a24a37875c8ec64484ad00ce0e75e6d038413fd1b8198c3c2bc8faa61", "branch_cpu_seconds": 2.0184365689999986, "branch_wall_seconds": 2.087211159989238, "complete": true, "end_ms": 367, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/10", "physical_artifact": {"compressed_sha256": "a964fd28ff13f49f625695acb6e7e9d9de0a0c76542980b954e929bdf2277e6c", "uncompressed_sha256": "3495ce36fb51f578337393ac59fa4e293a2df6ae50bd32d4d30cddd042c00db8"}, "physical_projection_sha256": "3495ce36fb51f578337393ac59fa4e293a2df6ae50bd32d4d30cddd042c00db8", "private_snapshot_sha256": "abd1773fa2df4d1e40033956965c1116060307665cf98076cc32bb12a070131d", "public_snapshot_sha256": "422670bb2051dd59636b9e34a8ba54f5b26938a1a8a8a7d505374a9fc79f990e", "remaining_mean_flow": {"denominator": 100, "numerator": 639}, "required_jobs": 200, "start_ms": 50, "state_id": "V7_B_LABEL_FIT_12/state/5", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"event": "ADVANCE_REGISTER", "ordinal": 174, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"actualphysicalticks": 1675, "event": "ADVANCE_COMPLETE", "learning_related_steps": 174, "location_actions": 1395, "no_action_advances": 0, "upload_heads": 174, "upload_proposals": 115, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"action_index": 0, "action_sha256": "ca5790a9fa07018f28bef758634ba5464ce9a987bc23f3b3624e7414410583fb", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/11", "kind": "counterfactual", "state_ordinal": 6}
+{"event": "ADVANCE_REGISTER", "ordinal": 175, "world_id": "V7_B_LABEL_FIT_12/cf/11"}
+{"actualphysicalticks": 1685, "event": "ADVANCE_COMPLETE", "learning_related_steps": 175, "location_actions": 1406, "no_action_advances": 0, "upload_heads": 175, "upload_proposals": 115, "world_id": "V7_B_LABEL_FIT_12/cf/11"}
+{"event": "ADVANCE_REGISTER", "ordinal": 176, "world_id": "V7_B_LABEL_FIT_12/cf/11"}
+{"actualphysicalticks": 1688, "event": "ADVANCE_COMPLETE", "learning_related_steps": 176, "location_actions": 1406, "no_action_advances": 0, "upload_heads": 176, "upload_proposals": 115, "world_id": "V7_B_LABEL_FIT_12/cf/11"}
+{"action_index": 0, "action_sha256": "ca5790a9fa07018f28bef758634ba5464ce9a987bc23f3b3624e7414410583fb", "branch_cpu_seconds": 0.24253761399999973, "branch_wall_seconds": 0.25056613609194756, "complete": true, "end_ms": 73, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/11", "physical_artifact": {"compressed_sha256": "8cb91d73a8a1653f78e1fe85846a963c48aedc576496ab89b4cf9faac0a68b63", "uncompressed_sha256": "523267e5d7b7b54e9573c1e07f5fea3a91d8c09141525e69ec1481efa0db0b34"}, "physical_projection_sha256": "523267e5d7b7b54e9573c1e07f5fea3a91d8c09141525e69ec1481efa0db0b34", "private_snapshot_sha256": "c34262e889a787cbf99281a28e59ad60832646ecb83e6a206eb08f6ddf6243c5", "public_snapshot_sha256": "e81c77335d7a6dc3e0ea60e59694f69b4f2bf2ebb1e1310c22f154c923fd9e57", "remaining_mean_flow": {"denominator": 25, "numerator": 42}, "required_jobs": 200, "start_ms": 60, "state_id": "V7_B_LABEL_FIT_12/state/6", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 1, "action_sha256": "8378150a257ac06e9f7e924246502c9898fc9e639f77ceff9f63f9b2d5b83322", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/12", "kind": "counterfactual", "state_ordinal": 6}
+{"event": "ADVANCE_REGISTER", "ordinal": 177, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1698, "event": "ADVANCE_COMPLETE", "learning_related_steps": 177, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 177, "upload_proposals": 115, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 178, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1708, "event": "ADVANCE_COMPLETE", "learning_related_steps": 178, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 178, "upload_proposals": 116, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 179, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1718, "event": "ADVANCE_COMPLETE", "learning_related_steps": 179, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 179, "upload_proposals": 117, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 180, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1728, "event": "ADVANCE_COMPLETE", "learning_related_steps": 180, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 180, "upload_proposals": 118, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 181, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1738, "event": "ADVANCE_COMPLETE", "learning_related_steps": 181, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 181, "upload_proposals": 119, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 182, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1748, "event": "ADVANCE_COMPLETE", "learning_related_steps": 182, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 182, "upload_proposals": 120, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 183, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1758, "event": "ADVANCE_COMPLETE", "learning_related_steps": 183, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 183, "upload_proposals": 121, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 184, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1768, "event": "ADVANCE_COMPLETE", "learning_related_steps": 184, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 184, "upload_proposals": 122, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 185, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1778, "event": "ADVANCE_COMPLETE", "learning_related_steps": 185, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 185, "upload_proposals": 123, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 186, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1788, "event": "ADVANCE_COMPLETE", "learning_related_steps": 186, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 186, "upload_proposals": 124, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 187, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1798, "event": "ADVANCE_COMPLETE", "learning_related_steps": 187, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 187, "upload_proposals": 125, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 188, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1808, "event": "ADVANCE_COMPLETE", "learning_related_steps": 188, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 188, "upload_proposals": 126, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 189, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1818, "event": "ADVANCE_COMPLETE", "learning_related_steps": 189, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 189, "upload_proposals": 127, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 190, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1828, "event": "ADVANCE_COMPLETE", "learning_related_steps": 190, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 190, "upload_proposals": 128, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 191, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1838, "event": "ADVANCE_COMPLETE", "learning_related_steps": 191, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 191, "upload_proposals": 129, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 192, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1848, "event": "ADVANCE_COMPLETE", "learning_related_steps": 192, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 192, "upload_proposals": 130, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 193, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1858, "event": "ADVANCE_COMPLETE", "learning_related_steps": 193, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 193, "upload_proposals": 130, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 194, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1868, "event": "ADVANCE_COMPLETE", "learning_related_steps": 194, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 194, "upload_proposals": 130, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 195, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1878, "event": "ADVANCE_COMPLETE", "learning_related_steps": 195, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 195, "upload_proposals": 130, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 196, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1888, "event": "ADVANCE_COMPLETE", "learning_related_steps": 196, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 196, "upload_proposals": 130, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 197, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"actualphysicalticks": 1889, "event": "ADVANCE_COMPLETE", "learning_related_steps": 197, "location_actions": 1417, "no_action_advances": 0, "upload_heads": 197, "upload_proposals": 130, "world_id": "V7_B_LABEL_FIT_12/cf/12"}
+{"action_index": 1, "action_sha256": "8378150a257ac06e9f7e924246502c9898fc9e639f77ceff9f63f9b2d5b83322", "branch_cpu_seconds": 1.3926474980000005, "branch_wall_seconds": 1.4393170811235905, "complete": true, "end_ms": 261, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/12", "physical_artifact": {"compressed_sha256": "ccac020951b1e4b468d291bdb2e3e34e58afdad4adfdf81645422161e220729f", "uncompressed_sha256": "0b554ff37cec113c0c05912356c5b6f11047ca2e5abb1452b35512a74659a294"}, "physical_projection_sha256": "0b554ff37cec113c0c05912356c5b6f11047ca2e5abb1452b35512a74659a294", "private_snapshot_sha256": "c34262e889a787cbf99281a28e59ad60832646ecb83e6a206eb08f6ddf6243c5", "public_snapshot_sha256": "e81c77335d7a6dc3e0ea60e59694f69b4f2bf2ebb1e1310c22f154c923fd9e57", "remaining_mean_flow": {"denominator": 8, "numerator": 21}, "required_jobs": 200, "start_ms": 60, "state_id": "V7_B_LABEL_FIT_12/state/6", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 2, "action_sha256": "05310ac74fc09094c2aa060c3ee1cbd01a6a0a73e077c833376515247e3b58a8", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/13", "kind": "counterfactual", "state_ordinal": 6}
+{"event": "ADVANCE_REGISTER", "ordinal": 198, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 1899, "event": "ADVANCE_COMPLETE", "learning_related_steps": 198, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 198, "upload_proposals": 130, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 199, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 1909, "event": "ADVANCE_COMPLETE", "learning_related_steps": 199, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 199, "upload_proposals": 131, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 200, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 1919, "event": "ADVANCE_COMPLETE", "learning_related_steps": 200, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 200, "upload_proposals": 132, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 201, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 1929, "event": "ADVANCE_COMPLETE", "learning_related_steps": 201, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 201, "upload_proposals": 133, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 202, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 1939, "event": "ADVANCE_COMPLETE", "learning_related_steps": 202, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 202, "upload_proposals": 134, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 203, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 1949, "event": "ADVANCE_COMPLETE", "learning_related_steps": 203, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 203, "upload_proposals": 135, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 204, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 1959, "event": "ADVANCE_COMPLETE", "learning_related_steps": 204, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 204, "upload_proposals": 136, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 205, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 1969, "event": "ADVANCE_COMPLETE", "learning_related_steps": 205, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 205, "upload_proposals": 137, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 206, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 1979, "event": "ADVANCE_COMPLETE", "learning_related_steps": 206, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 206, "upload_proposals": 138, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 207, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 1989, "event": "ADVANCE_COMPLETE", "learning_related_steps": 207, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 207, "upload_proposals": 139, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 208, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 1999, "event": "ADVANCE_COMPLETE", "learning_related_steps": 208, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 208, "upload_proposals": 140, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 209, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 2009, "event": "ADVANCE_COMPLETE", "learning_related_steps": 209, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 209, "upload_proposals": 141, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 210, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 2019, "event": "ADVANCE_COMPLETE", "learning_related_steps": 210, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 210, "upload_proposals": 142, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 211, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 2029, "event": "ADVANCE_COMPLETE", "learning_related_steps": 211, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 211, "upload_proposals": 143, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 212, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 2039, "event": "ADVANCE_COMPLETE", "learning_related_steps": 212, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 212, "upload_proposals": 144, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 213, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 2049, "event": "ADVANCE_COMPLETE", "learning_related_steps": 213, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 213, "upload_proposals": 145, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 214, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 2059, "event": "ADVANCE_COMPLETE", "learning_related_steps": 214, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 214, "upload_proposals": 145, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 215, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 2069, "event": "ADVANCE_COMPLETE", "learning_related_steps": 215, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 215, "upload_proposals": 145, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 216, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 2079, "event": "ADVANCE_COMPLETE", "learning_related_steps": 216, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 216, "upload_proposals": 145, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 217, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 2089, "event": "ADVANCE_COMPLETE", "learning_related_steps": 217, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 217, "upload_proposals": 145, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 218, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"actualphysicalticks": 2090, "event": "ADVANCE_COMPLETE", "learning_related_steps": 218, "location_actions": 1428, "no_action_advances": 0, "upload_heads": 218, "upload_proposals": 145, "world_id": "V7_B_LABEL_FIT_12/cf/13"}
+{"action_index": 2, "action_sha256": "05310ac74fc09094c2aa060c3ee1cbd01a6a0a73e077c833376515247e3b58a8", "branch_cpu_seconds": 1.359159215, "branch_wall_seconds": 1.402595809660852, "complete": true, "end_ms": 261, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/13", "physical_artifact": {"compressed_sha256": "9eb3c42eca0016dfe1c8eef95147bb21e852d8a3c9570e22241e0ce0114ab47b", "uncompressed_sha256": "f751bf2e9794dfa29540f3a6a5980c98212e6a9d679a01c0963e66c7925b02a3"}, "physical_projection_sha256": "f751bf2e9794dfa29540f3a6a5980c98212e6a9d679a01c0963e66c7925b02a3", "private_snapshot_sha256": "c34262e889a787cbf99281a28e59ad60832646ecb83e6a206eb08f6ddf6243c5", "public_snapshot_sha256": "e81c77335d7a6dc3e0ea60e59694f69b4f2bf2ebb1e1310c22f154c923fd9e57", "remaining_mean_flow": {"denominator": 8, "numerator": 21}, "required_jobs": 200, "start_ms": 60, "state_id": "V7_B_LABEL_FIT_12/state/6", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 3, "action_sha256": "b5393c2cfcf8eff92ef9dead9501f8c18880b1a0363f1700548d7a38437c0bd6", "event": "REGISTER", "id": "V7_B_LABEL_FIT_12/cf/14", "kind": "counterfactual", "state_ordinal": 6}
+{"event": "ADVANCE_REGISTER", "ordinal": 219, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2100, "event": "ADVANCE_COMPLETE", "learning_related_steps": 219, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 219, "upload_proposals": 145, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 220, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2110, "event": "ADVANCE_COMPLETE", "learning_related_steps": 220, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 220, "upload_proposals": 146, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 221, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2120, "event": "ADVANCE_COMPLETE", "learning_related_steps": 221, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 221, "upload_proposals": 147, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 222, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2130, "event": "ADVANCE_COMPLETE", "learning_related_steps": 222, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 222, "upload_proposals": 148, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 223, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2140, "event": "ADVANCE_COMPLETE", "learning_related_steps": 223, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 223, "upload_proposals": 149, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 224, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2150, "event": "ADVANCE_COMPLETE", "learning_related_steps": 224, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 224, "upload_proposals": 150, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 225, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2160, "event": "ADVANCE_COMPLETE", "learning_related_steps": 225, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 225, "upload_proposals": 151, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 226, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2170, "event": "ADVANCE_COMPLETE", "learning_related_steps": 226, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 226, "upload_proposals": 152, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 227, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2180, "event": "ADVANCE_COMPLETE", "learning_related_steps": 227, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 227, "upload_proposals": 153, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 228, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2190, "event": "ADVANCE_COMPLETE", "learning_related_steps": 228, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 228, "upload_proposals": 154, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 229, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2200, "event": "ADVANCE_COMPLETE", "learning_related_steps": 229, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 229, "upload_proposals": 155, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 230, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2210, "event": "ADVANCE_COMPLETE", "learning_related_steps": 230, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 230, "upload_proposals": 156, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 231, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2220, "event": "ADVANCE_COMPLETE", "learning_related_steps": 231, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 231, "upload_proposals": 157, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 232, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2230, "event": "ADVANCE_COMPLETE", "learning_related_steps": 232, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 232, "upload_proposals": 158, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 233, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2240, "event": "ADVANCE_COMPLETE", "learning_related_steps": 233, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 233, "upload_proposals": 159, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 234, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2250, "event": "ADVANCE_COMPLETE", "learning_related_steps": 234, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 234, "upload_proposals": 160, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 235, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2260, "event": "ADVANCE_COMPLETE", "learning_related_steps": 235, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 235, "upload_proposals": 160, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 236, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2270, "event": "ADVANCE_COMPLETE", "learning_related_steps": 236, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 236, "upload_proposals": 160, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 237, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2280, "event": "ADVANCE_COMPLETE", "learning_related_steps": 237, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 237, "upload_proposals": 160, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 238, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"actualphysicalticks": 2290, "event": "ADVANCE_COMPLETE", "learning_related_steps": 238, "location_actions": 1439, "no_action_advances": 0, "upload_heads": 238, "upload_proposals": 160, "world_id": "V7_B_LABEL_FIT_12/cf/14"}
+{"action_index": 3, "action_sha256": "b5393c2cfcf8eff92ef9dead9501f8c18880b1a0363f1700548d7a38437c0bd6", "branch_cpu_seconds": 1.357698685999999, "branch_wall_seconds": 1.4041958237066865, "complete": true, "end_ms": 260, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_FIT_12/cf/14", "physical_artifact": {"compressed_sha256": "29fbd5d84c2fe6d4cdd6034c87a7659537e0eef82a1db4caff969dc6de87c414", "uncompressed_sha256": "425118f8b73ea90f8b4e14af3ad23af6935f189d2631b906903eab8e92793b6a"}, "physical_projection_sha256": "425118f8b73ea90f8b4e14af3ad23af6935f189d2631b906903eab8e92793b6a", "private_snapshot_sha256": "c34262e889a787cbf99281a28e59ad60832646ecb83e6a206eb08f6ddf6243c5", "public_snapshot_sha256": "e81c77335d7a6dc3e0ea60e59694f69b4f2bf2ebb1e1310c22f154c923fd9e57", "remaining_mean_flow": {"denominator": 50, "numerator": 131}, "required_jobs": 200, "start_ms": 60, "state_id": "V7_B_LABEL_FIT_12/state/6", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"event": "ADVANCE_REGISTER", "ordinal": 239, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"actualphysicalticks": 2300, "event": "ADVANCE_COMPLETE", "learning_related_steps": 239, "location_actions": 1450, "no_action_advances": 0, "upload_heads": 239, "upload_proposals": 160, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"event": "ADVANCE_REGISTER", "ordinal": 240, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"actualphysicalticks": 2303, "event": "ADVANCE_COMPLETE", "learning_related_steps": 240, "location_actions": 1450, "no_action_advances": 0, "upload_heads": 240, "upload_proposals": 160, "world_id": "V7_B_LABEL_FIT_12/parent"}
+{"actualphysicalticks": 2303, "counterfactual_registered_attempts": 14, "environment_steps": 240, "error": null, "event": "FINAL", "incomplete_advance_accounting": false, "labels_usable": true, "learning_related_steps": 240, "location_actions": 1450, "no_action_advances": 0, "ordinary_units": 1, "parent_complete": true, "parent_group": "fitting", "parent_world_id": "V7_B_LABEL_FIT_12/parent", "required_jobs": 200, "selected_states": 6, "status": "COMPLETE", "training_configurations": 0, "training_starts": 0, "upload_heads": 240, "upload_proposals": 160}

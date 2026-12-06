@@ -1,0 +1,626 @@
+{"event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/parent", "kind": "ordinary", "new_charge": true, "source_parent": "V7_TEACHER_SIGNAL_06"}
+{"event": "ADVANCE_REGISTER", "ordinal": 1, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"actualphysicalticks": 10, "event": "ADVANCE_COMPLETE", "learning_related_steps": 1, "location_actions": 0, "no_action_advances": 0, "upload_heads": 1, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"action_index": 0, "action_sha256": "f2deaee51d91db1efb855727bb95bb0b0cc9fc7d13a55d12888d628b3ef45366", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/1", "kind": "counterfactual", "state_ordinal": 1}
+{"event": "ADVANCE_REGISTER", "ordinal": 2, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"actualphysicalticks": 20, "event": "ADVANCE_COMPLETE", "learning_related_steps": 2, "location_actions": 35, "no_action_advances": 0, "upload_heads": 2, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"event": "ADVANCE_REGISTER", "ordinal": 3, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"actualphysicalticks": 30, "event": "ADVANCE_COMPLETE", "learning_related_steps": 3, "location_actions": 74, "no_action_advances": 0, "upload_heads": 3, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"event": "ADVANCE_REGISTER", "ordinal": 4, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"actualphysicalticks": 40, "event": "ADVANCE_COMPLETE", "learning_related_steps": 4, "location_actions": 112, "no_action_advances": 0, "upload_heads": 4, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"event": "ADVANCE_REGISTER", "ordinal": 5, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"actualphysicalticks": 50, "event": "ADVANCE_COMPLETE", "learning_related_steps": 5, "location_actions": 150, "no_action_advances": 0, "upload_heads": 5, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"event": "ADVANCE_REGISTER", "ordinal": 6, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"actualphysicalticks": 60, "event": "ADVANCE_COMPLETE", "learning_related_steps": 6, "location_actions": 188, "no_action_advances": 0, "upload_heads": 6, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"event": "ADVANCE_REGISTER", "ordinal": 7, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"actualphysicalticks": 70, "event": "ADVANCE_COMPLETE", "learning_related_steps": 7, "location_actions": 200, "no_action_advances": 0, "upload_heads": 7, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"event": "ADVANCE_REGISTER", "ordinal": 8, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"actualphysicalticks": 73, "event": "ADVANCE_COMPLETE", "learning_related_steps": 8, "location_actions": 200, "no_action_advances": 0, "upload_heads": 8, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/1"}
+{"action_index": 0, "action_sha256": "f2deaee51d91db1efb855727bb95bb0b0cc9fc7d13a55d12888d628b3ef45366", "branch_cpu_seconds": 0.36643170099999994, "branch_wall_seconds": 0.3841036884114146, "complete": true, "end_ms": 73, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/1", "physical_artifact": {"compressed_sha256": "0455669e79b06b6e3617cdd84af43ec2963338e79ce5a74ba78f9101aca4e36a", "uncompressed_sha256": "065d1ea36765a931fb0f9de6f65448805adc5b380258f8e80477264a3d7ed6a6"}, "physical_projection_sha256": "065d1ea36765a931fb0f9de6f65448805adc5b380258f8e80477264a3d7ed6a6", "private_snapshot_sha256": "78355f8ce62f85ecdafae661c52ce5c271f0c3fd562664c5176911b82d91ce00", "public_snapshot_sha256": "709cf7f40a4fbef47d940fec343ff2cea26f5a5bd8ada5e7971e5146d6276d5f", "remaining_mean_flow": {"denominator": 100, "numerator": 1989}, "required_jobs": 200, "start_ms": 10, "state_id": "V7_B_LABEL_SIGNAL_06/state/1", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"event": "ADVANCE_REGISTER", "ordinal": 9, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"actualphysicalticks": 83, "event": "ADVANCE_COMPLETE", "learning_related_steps": 9, "location_actions": 235, "no_action_advances": 0, "upload_heads": 9, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"action_index": 0, "action_sha256": "609567d98d2e8b53f7643a7aba8102d006021581fbad9195b74c455db530f956", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/2", "kind": "counterfactual", "state_ordinal": 2}
+{"event": "ADVANCE_REGISTER", "ordinal": 10, "world_id": "V7_B_LABEL_SIGNAL_06/cf/2"}
+{"actualphysicalticks": 93, "event": "ADVANCE_COMPLETE", "learning_related_steps": 10, "location_actions": 274, "no_action_advances": 0, "upload_heads": 10, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/2"}
+{"event": "ADVANCE_REGISTER", "ordinal": 11, "world_id": "V7_B_LABEL_SIGNAL_06/cf/2"}
+{"actualphysicalticks": 103, "event": "ADVANCE_COMPLETE", "learning_related_steps": 11, "location_actions": 312, "no_action_advances": 0, "upload_heads": 11, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/2"}
+{"event": "ADVANCE_REGISTER", "ordinal": 12, "world_id": "V7_B_LABEL_SIGNAL_06/cf/2"}
+{"actualphysicalticks": 113, "event": "ADVANCE_COMPLETE", "learning_related_steps": 12, "location_actions": 350, "no_action_advances": 0, "upload_heads": 12, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/2"}
+{"event": "ADVANCE_REGISTER", "ordinal": 13, "world_id": "V7_B_LABEL_SIGNAL_06/cf/2"}
+{"actualphysicalticks": 123, "event": "ADVANCE_COMPLETE", "learning_related_steps": 13, "location_actions": 388, "no_action_advances": 0, "upload_heads": 13, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/2"}
+{"event": "ADVANCE_REGISTER", "ordinal": 14, "world_id": "V7_B_LABEL_SIGNAL_06/cf/2"}
+{"actualphysicalticks": 133, "event": "ADVANCE_COMPLETE", "learning_related_steps": 14, "location_actions": 400, "no_action_advances": 0, "upload_heads": 14, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/2"}
+{"event": "ADVANCE_REGISTER", "ordinal": 15, "world_id": "V7_B_LABEL_SIGNAL_06/cf/2"}
+{"actualphysicalticks": 136, "event": "ADVANCE_COMPLETE", "learning_related_steps": 15, "location_actions": 400, "no_action_advances": 0, "upload_heads": 15, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/2"}
+{"action_index": 0, "action_sha256": "609567d98d2e8b53f7643a7aba8102d006021581fbad9195b74c455db530f956", "branch_cpu_seconds": 0.35883799800000005, "branch_wall_seconds": 0.374343678355217, "complete": true, "end_ms": 73, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/2", "physical_artifact": {"compressed_sha256": "0455669e79b06b6e3617cdd84af43ec2963338e79ce5a74ba78f9101aca4e36a", "uncompressed_sha256": "065d1ea36765a931fb0f9de6f65448805adc5b380258f8e80477264a3d7ed6a6"}, "physical_projection_sha256": "065d1ea36765a931fb0f9de6f65448805adc5b380258f8e80477264a3d7ed6a6", "private_snapshot_sha256": "162fd2be803218165d03380360d2216e651e41a355f613db1690e182169a98d4", "public_snapshot_sha256": "e7b6cdf19edc5464e4a47a24156e8a2f3761db181b375839b8d740e465954b31", "remaining_mean_flow": {"denominator": 50, "numerator": 843}, "required_jobs": 200, "start_ms": 20, "state_id": "V7_B_LABEL_SIGNAL_06/state/2", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 1, "action_sha256": "614c55f484bd8f6b0ae4d3f9c696700a2ca6654cdd1bc93501596ea6c13bc30f", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/3", "kind": "counterfactual", "state_ordinal": 2}
+{"event": "ADVANCE_REGISTER", "ordinal": 16, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 146, "event": "ADVANCE_COMPLETE", "learning_related_steps": 16, "location_actions": 439, "no_action_advances": 0, "upload_heads": 16, "upload_proposals": 0, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 17, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 156, "event": "ADVANCE_COMPLETE", "learning_related_steps": 17, "location_actions": 477, "no_action_advances": 0, "upload_heads": 17, "upload_proposals": 1, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 18, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 166, "event": "ADVANCE_COMPLETE", "learning_related_steps": 18, "location_actions": 515, "no_action_advances": 0, "upload_heads": 18, "upload_proposals": 2, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 19, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 176, "event": "ADVANCE_COMPLETE", "learning_related_steps": 19, "location_actions": 553, "no_action_advances": 0, "upload_heads": 19, "upload_proposals": 3, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 20, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 186, "event": "ADVANCE_COMPLETE", "learning_related_steps": 20, "location_actions": 565, "no_action_advances": 0, "upload_heads": 20, "upload_proposals": 4, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 21, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 196, "event": "ADVANCE_COMPLETE", "learning_related_steps": 21, "location_actions": 565, "no_action_advances": 0, "upload_heads": 21, "upload_proposals": 5, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 22, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 206, "event": "ADVANCE_COMPLETE", "learning_related_steps": 22, "location_actions": 565, "no_action_advances": 0, "upload_heads": 22, "upload_proposals": 6, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 23, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 216, "event": "ADVANCE_COMPLETE", "learning_related_steps": 23, "location_actions": 565, "no_action_advances": 0, "upload_heads": 23, "upload_proposals": 7, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 24, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 226, "event": "ADVANCE_COMPLETE", "learning_related_steps": 24, "location_actions": 565, "no_action_advances": 0, "upload_heads": 24, "upload_proposals": 8, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 25, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 236, "event": "ADVANCE_COMPLETE", "learning_related_steps": 25, "location_actions": 565, "no_action_advances": 0, "upload_heads": 25, "upload_proposals": 9, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 26, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 246, "event": "ADVANCE_COMPLETE", "learning_related_steps": 26, "location_actions": 565, "no_action_advances": 0, "upload_heads": 26, "upload_proposals": 10, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 27, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 256, "event": "ADVANCE_COMPLETE", "learning_related_steps": 27, "location_actions": 565, "no_action_advances": 0, "upload_heads": 27, "upload_proposals": 11, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 28, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 266, "event": "ADVANCE_COMPLETE", "learning_related_steps": 28, "location_actions": 565, "no_action_advances": 0, "upload_heads": 28, "upload_proposals": 12, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 29, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 276, "event": "ADVANCE_COMPLETE", "learning_related_steps": 29, "location_actions": 565, "no_action_advances": 0, "upload_heads": 29, "upload_proposals": 13, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 30, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 286, "event": "ADVANCE_COMPLETE", "learning_related_steps": 30, "location_actions": 565, "no_action_advances": 0, "upload_heads": 30, "upload_proposals": 14, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 31, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 296, "event": "ADVANCE_COMPLETE", "learning_related_steps": 31, "location_actions": 565, "no_action_advances": 0, "upload_heads": 31, "upload_proposals": 15, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 32, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 306, "event": "ADVANCE_COMPLETE", "learning_related_steps": 32, "location_actions": 565, "no_action_advances": 0, "upload_heads": 32, "upload_proposals": 16, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 33, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 316, "event": "ADVANCE_COMPLETE", "learning_related_steps": 33, "location_actions": 565, "no_action_advances": 0, "upload_heads": 33, "upload_proposals": 17, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 34, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 326, "event": "ADVANCE_COMPLETE", "learning_related_steps": 34, "location_actions": 565, "no_action_advances": 0, "upload_heads": 34, "upload_proposals": 18, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 35, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 336, "event": "ADVANCE_COMPLETE", "learning_related_steps": 35, "location_actions": 565, "no_action_advances": 0, "upload_heads": 35, "upload_proposals": 19, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 36, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 346, "event": "ADVANCE_COMPLETE", "learning_related_steps": 36, "location_actions": 565, "no_action_advances": 0, "upload_heads": 36, "upload_proposals": 20, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 37, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 356, "event": "ADVANCE_COMPLETE", "learning_related_steps": 37, "location_actions": 565, "no_action_advances": 0, "upload_heads": 37, "upload_proposals": 21, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 38, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 366, "event": "ADVANCE_COMPLETE", "learning_related_steps": 38, "location_actions": 565, "no_action_advances": 0, "upload_heads": 38, "upload_proposals": 22, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 39, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 376, "event": "ADVANCE_COMPLETE", "learning_related_steps": 39, "location_actions": 565, "no_action_advances": 0, "upload_heads": 39, "upload_proposals": 23, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 40, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 386, "event": "ADVANCE_COMPLETE", "learning_related_steps": 40, "location_actions": 565, "no_action_advances": 0, "upload_heads": 40, "upload_proposals": 24, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 41, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 396, "event": "ADVANCE_COMPLETE", "learning_related_steps": 41, "location_actions": 565, "no_action_advances": 0, "upload_heads": 41, "upload_proposals": 25, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 42, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 406, "event": "ADVANCE_COMPLETE", "learning_related_steps": 42, "location_actions": 565, "no_action_advances": 0, "upload_heads": 42, "upload_proposals": 26, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 43, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 416, "event": "ADVANCE_COMPLETE", "learning_related_steps": 43, "location_actions": 565, "no_action_advances": 0, "upload_heads": 43, "upload_proposals": 27, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 44, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 426, "event": "ADVANCE_COMPLETE", "learning_related_steps": 44, "location_actions": 565, "no_action_advances": 0, "upload_heads": 44, "upload_proposals": 28, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 45, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 436, "event": "ADVANCE_COMPLETE", "learning_related_steps": 45, "location_actions": 565, "no_action_advances": 0, "upload_heads": 45, "upload_proposals": 29, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 46, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 446, "event": "ADVANCE_COMPLETE", "learning_related_steps": 46, "location_actions": 565, "no_action_advances": 0, "upload_heads": 46, "upload_proposals": 30, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 47, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 456, "event": "ADVANCE_COMPLETE", "learning_related_steps": 47, "location_actions": 565, "no_action_advances": 0, "upload_heads": 47, "upload_proposals": 31, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 48, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 466, "event": "ADVANCE_COMPLETE", "learning_related_steps": 48, "location_actions": 565, "no_action_advances": 0, "upload_heads": 48, "upload_proposals": 32, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 49, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 476, "event": "ADVANCE_COMPLETE", "learning_related_steps": 49, "location_actions": 565, "no_action_advances": 0, "upload_heads": 49, "upload_proposals": 33, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 50, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 486, "event": "ADVANCE_COMPLETE", "learning_related_steps": 50, "location_actions": 565, "no_action_advances": 0, "upload_heads": 50, "upload_proposals": 34, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 51, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 496, "event": "ADVANCE_COMPLETE", "learning_related_steps": 51, "location_actions": 565, "no_action_advances": 0, "upload_heads": 51, "upload_proposals": 35, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 52, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 506, "event": "ADVANCE_COMPLETE", "learning_related_steps": 52, "location_actions": 565, "no_action_advances": 0, "upload_heads": 52, "upload_proposals": 36, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 53, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 516, "event": "ADVANCE_COMPLETE", "learning_related_steps": 53, "location_actions": 565, "no_action_advances": 0, "upload_heads": 53, "upload_proposals": 37, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 54, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 526, "event": "ADVANCE_COMPLETE", "learning_related_steps": 54, "location_actions": 565, "no_action_advances": 0, "upload_heads": 54, "upload_proposals": 38, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 55, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 536, "event": "ADVANCE_COMPLETE", "learning_related_steps": 55, "location_actions": 565, "no_action_advances": 0, "upload_heads": 55, "upload_proposals": 39, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 56, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 546, "event": "ADVANCE_COMPLETE", "learning_related_steps": 56, "location_actions": 565, "no_action_advances": 0, "upload_heads": 56, "upload_proposals": 40, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 57, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 556, "event": "ADVANCE_COMPLETE", "learning_related_steps": 57, "location_actions": 565, "no_action_advances": 0, "upload_heads": 57, "upload_proposals": 41, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 58, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 566, "event": "ADVANCE_COMPLETE", "learning_related_steps": 58, "location_actions": 565, "no_action_advances": 0, "upload_heads": 58, "upload_proposals": 42, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 59, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 576, "event": "ADVANCE_COMPLETE", "learning_related_steps": 59, "location_actions": 565, "no_action_advances": 0, "upload_heads": 59, "upload_proposals": 43, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 60, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 586, "event": "ADVANCE_COMPLETE", "learning_related_steps": 60, "location_actions": 565, "no_action_advances": 0, "upload_heads": 60, "upload_proposals": 44, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 61, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 596, "event": "ADVANCE_COMPLETE", "learning_related_steps": 61, "location_actions": 565, "no_action_advances": 0, "upload_heads": 61, "upload_proposals": 44, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 62, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 606, "event": "ADVANCE_COMPLETE", "learning_related_steps": 62, "location_actions": 565, "no_action_advances": 0, "upload_heads": 62, "upload_proposals": 44, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 63, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 616, "event": "ADVANCE_COMPLETE", "learning_related_steps": 63, "location_actions": 565, "no_action_advances": 0, "upload_heads": 63, "upload_proposals": 44, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"event": "ADVANCE_REGISTER", "ordinal": 64, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"actualphysicalticks": 618, "event": "ADVANCE_COMPLETE", "learning_related_steps": 64, "location_actions": 565, "no_action_advances": 0, "upload_heads": 64, "upload_proposals": 44, "world_id": "V7_B_LABEL_SIGNAL_06/cf/3"}
+{"action_index": 1, "action_sha256": "614c55f484bd8f6b0ae4d3f9c696700a2ca6654cdd1bc93501596ea6c13bc30f", "branch_cpu_seconds": 2.903815102, "branch_wall_seconds": 3.0118415504693985, "complete": true, "end_ms": 502, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/3", "physical_artifact": {"compressed_sha256": "e6d138b50008ce0d35858827873b64bd8cbeca5c84a8fcd0452959f9b7657276", "uncompressed_sha256": "a8695429d78e5d5dd095f0fbad65775728551203d1961fdcc6333debbaba48ab"}, "physical_projection_sha256": "a8695429d78e5d5dd095f0fbad65775728551203d1961fdcc6333debbaba48ab", "private_snapshot_sha256": "162fd2be803218165d03380360d2216e651e41a355f613db1690e182169a98d4", "public_snapshot_sha256": "e7b6cdf19edc5464e4a47a24156e8a2f3761db181b375839b8d740e465954b31", "remaining_mean_flow": {"denominator": 200, "numerator": 3837}, "required_jobs": 200, "start_ms": 20, "state_id": "V7_B_LABEL_SIGNAL_06/state/2", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"event": "ADVANCE_REGISTER", "ordinal": 65, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"actualphysicalticks": 628, "event": "ADVANCE_COMPLETE", "learning_related_steps": 65, "location_actions": 604, "no_action_advances": 0, "upload_heads": 65, "upload_proposals": 44, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"action_index": 0, "action_sha256": "e5cfab6653a01dcb16ddfbeafdce21d3d9a7333534b3f96b8081542b0f0f6d9a", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/4", "kind": "counterfactual", "state_ordinal": 3}
+{"event": "ADVANCE_REGISTER", "ordinal": 66, "world_id": "V7_B_LABEL_SIGNAL_06/cf/4"}
+{"actualphysicalticks": 638, "event": "ADVANCE_COMPLETE", "learning_related_steps": 66, "location_actions": 642, "no_action_advances": 0, "upload_heads": 66, "upload_proposals": 44, "world_id": "V7_B_LABEL_SIGNAL_06/cf/4"}
+{"event": "ADVANCE_REGISTER", "ordinal": 67, "world_id": "V7_B_LABEL_SIGNAL_06/cf/4"}
+{"actualphysicalticks": 648, "event": "ADVANCE_COMPLETE", "learning_related_steps": 67, "location_actions": 680, "no_action_advances": 0, "upload_heads": 67, "upload_proposals": 44, "world_id": "V7_B_LABEL_SIGNAL_06/cf/4"}
+{"event": "ADVANCE_REGISTER", "ordinal": 68, "world_id": "V7_B_LABEL_SIGNAL_06/cf/4"}
+{"actualphysicalticks": 658, "event": "ADVANCE_COMPLETE", "learning_related_steps": 68, "location_actions": 718, "no_action_advances": 0, "upload_heads": 68, "upload_proposals": 44, "world_id": "V7_B_LABEL_SIGNAL_06/cf/4"}
+{"event": "ADVANCE_REGISTER", "ordinal": 69, "world_id": "V7_B_LABEL_SIGNAL_06/cf/4"}
+{"actualphysicalticks": 668, "event": "ADVANCE_COMPLETE", "learning_related_steps": 69, "location_actions": 730, "no_action_advances": 0, "upload_heads": 69, "upload_proposals": 44, "world_id": "V7_B_LABEL_SIGNAL_06/cf/4"}
+{"event": "ADVANCE_REGISTER", "ordinal": 70, "world_id": "V7_B_LABEL_SIGNAL_06/cf/4"}
+{"actualphysicalticks": 671, "event": "ADVANCE_COMPLETE", "learning_related_steps": 70, "location_actions": 730, "no_action_advances": 0, "upload_heads": 70, "upload_proposals": 44, "world_id": "V7_B_LABEL_SIGNAL_06/cf/4"}
+{"action_index": 0, "action_sha256": "e5cfab6653a01dcb16ddfbeafdce21d3d9a7333534b3f96b8081542b0f0f6d9a", "branch_cpu_seconds": 0.34327986300000024, "branch_wall_seconds": 0.3568449756130576, "complete": true, "end_ms": 73, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/4", "physical_artifact": {"compressed_sha256": "0455669e79b06b6e3617cdd84af43ec2963338e79ce5a74ba78f9101aca4e36a", "uncompressed_sha256": "065d1ea36765a931fb0f9de6f65448805adc5b380258f8e80477264a3d7ed6a6"}, "physical_projection_sha256": "065d1ea36765a931fb0f9de6f65448805adc5b380258f8e80477264a3d7ed6a6", "private_snapshot_sha256": "61bfa7c0696cafe5305532a7f1f451a2eb1bd9a2d375b2c2ee02a935c4c282dd", "public_snapshot_sha256": "5401bb2046add204bc6d4c2e5ce56b3880f1f1f0c789361940cd55129d2f24f6", "remaining_mean_flow": {"denominator": 200, "numerator": 2599}, "required_jobs": 200, "start_ms": 30, "state_id": "V7_B_LABEL_SIGNAL_06/state/3", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 1, "action_sha256": "693f9c5c36ddd7427ab1ef085a4314e0cd0f0060539e2df1f9de89531ef8b167", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/5", "kind": "counterfactual", "state_ordinal": 3}
+{"event": "ADVANCE_REGISTER", "ordinal": 71, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 681, "event": "ADVANCE_COMPLETE", "learning_related_steps": 71, "location_actions": 768, "no_action_advances": 0, "upload_heads": 71, "upload_proposals": 44, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 72, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 691, "event": "ADVANCE_COMPLETE", "learning_related_steps": 72, "location_actions": 806, "no_action_advances": 0, "upload_heads": 72, "upload_proposals": 45, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 73, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 701, "event": "ADVANCE_COMPLETE", "learning_related_steps": 73, "location_actions": 844, "no_action_advances": 0, "upload_heads": 73, "upload_proposals": 46, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 74, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 711, "event": "ADVANCE_COMPLETE", "learning_related_steps": 74, "location_actions": 856, "no_action_advances": 0, "upload_heads": 74, "upload_proposals": 47, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 75, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 721, "event": "ADVANCE_COMPLETE", "learning_related_steps": 75, "location_actions": 856, "no_action_advances": 0, "upload_heads": 75, "upload_proposals": 48, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 76, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 731, "event": "ADVANCE_COMPLETE", "learning_related_steps": 76, "location_actions": 856, "no_action_advances": 0, "upload_heads": 76, "upload_proposals": 49, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 77, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 741, "event": "ADVANCE_COMPLETE", "learning_related_steps": 77, "location_actions": 856, "no_action_advances": 0, "upload_heads": 77, "upload_proposals": 50, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 78, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 751, "event": "ADVANCE_COMPLETE", "learning_related_steps": 78, "location_actions": 856, "no_action_advances": 0, "upload_heads": 78, "upload_proposals": 51, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 79, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 761, "event": "ADVANCE_COMPLETE", "learning_related_steps": 79, "location_actions": 856, "no_action_advances": 0, "upload_heads": 79, "upload_proposals": 52, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 80, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 771, "event": "ADVANCE_COMPLETE", "learning_related_steps": 80, "location_actions": 856, "no_action_advances": 0, "upload_heads": 80, "upload_proposals": 53, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 81, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 781, "event": "ADVANCE_COMPLETE", "learning_related_steps": 81, "location_actions": 856, "no_action_advances": 0, "upload_heads": 81, "upload_proposals": 54, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 82, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 791, "event": "ADVANCE_COMPLETE", "learning_related_steps": 82, "location_actions": 856, "no_action_advances": 0, "upload_heads": 82, "upload_proposals": 55, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 83, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 801, "event": "ADVANCE_COMPLETE", "learning_related_steps": 83, "location_actions": 856, "no_action_advances": 0, "upload_heads": 83, "upload_proposals": 56, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 84, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 811, "event": "ADVANCE_COMPLETE", "learning_related_steps": 84, "location_actions": 856, "no_action_advances": 0, "upload_heads": 84, "upload_proposals": 57, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 85, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 821, "event": "ADVANCE_COMPLETE", "learning_related_steps": 85, "location_actions": 856, "no_action_advances": 0, "upload_heads": 85, "upload_proposals": 58, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 86, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 831, "event": "ADVANCE_COMPLETE", "learning_related_steps": 86, "location_actions": 856, "no_action_advances": 0, "upload_heads": 86, "upload_proposals": 59, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 87, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 841, "event": "ADVANCE_COMPLETE", "learning_related_steps": 87, "location_actions": 856, "no_action_advances": 0, "upload_heads": 87, "upload_proposals": 60, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 88, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 851, "event": "ADVANCE_COMPLETE", "learning_related_steps": 88, "location_actions": 856, "no_action_advances": 0, "upload_heads": 88, "upload_proposals": 61, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 89, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 861, "event": "ADVANCE_COMPLETE", "learning_related_steps": 89, "location_actions": 856, "no_action_advances": 0, "upload_heads": 89, "upload_proposals": 62, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 90, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 871, "event": "ADVANCE_COMPLETE", "learning_related_steps": 90, "location_actions": 856, "no_action_advances": 0, "upload_heads": 90, "upload_proposals": 63, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 91, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 881, "event": "ADVANCE_COMPLETE", "learning_related_steps": 91, "location_actions": 856, "no_action_advances": 0, "upload_heads": 91, "upload_proposals": 64, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 92, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 891, "event": "ADVANCE_COMPLETE", "learning_related_steps": 92, "location_actions": 856, "no_action_advances": 0, "upload_heads": 92, "upload_proposals": 65, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 93, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 901, "event": "ADVANCE_COMPLETE", "learning_related_steps": 93, "location_actions": 856, "no_action_advances": 0, "upload_heads": 93, "upload_proposals": 66, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 94, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 911, "event": "ADVANCE_COMPLETE", "learning_related_steps": 94, "location_actions": 856, "no_action_advances": 0, "upload_heads": 94, "upload_proposals": 67, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 95, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 921, "event": "ADVANCE_COMPLETE", "learning_related_steps": 95, "location_actions": 856, "no_action_advances": 0, "upload_heads": 95, "upload_proposals": 68, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 96, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 931, "event": "ADVANCE_COMPLETE", "learning_related_steps": 96, "location_actions": 856, "no_action_advances": 0, "upload_heads": 96, "upload_proposals": 69, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 97, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 941, "event": "ADVANCE_COMPLETE", "learning_related_steps": 97, "location_actions": 856, "no_action_advances": 0, "upload_heads": 97, "upload_proposals": 69, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 98, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 951, "event": "ADVANCE_COMPLETE", "learning_related_steps": 98, "location_actions": 856, "no_action_advances": 0, "upload_heads": 98, "upload_proposals": 69, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 99, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 961, "event": "ADVANCE_COMPLETE", "learning_related_steps": 99, "location_actions": 856, "no_action_advances": 0, "upload_heads": 99, "upload_proposals": 69, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"event": "ADVANCE_REGISTER", "ordinal": 100, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"actualphysicalticks": 968, "event": "ADVANCE_COMPLETE", "learning_related_steps": 100, "location_actions": 856, "no_action_advances": 0, "upload_heads": 100, "upload_proposals": 69, "world_id": "V7_B_LABEL_SIGNAL_06/cf/5"}
+{"action_index": 1, "action_sha256": "693f9c5c36ddd7427ab1ef085a4314e0cd0f0060539e2df1f9de89531ef8b167", "branch_cpu_seconds": 1.8282245860000002, "branch_wall_seconds": 1.8922132784500718, "complete": true, "end_ms": 327, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/5", "physical_artifact": {"compressed_sha256": "72bfe8201879dcc0a468ec68a1d0c4c7a93edc07d713aaa057e9d55a18ed74d5", "uncompressed_sha256": "7671de07935dda8ada4af493b91580eaa0a3f115e40058b0afb0d32b954cd1bc"}, "physical_projection_sha256": "7671de07935dda8ada4af493b91580eaa0a3f115e40058b0afb0d32b954cd1bc", "private_snapshot_sha256": "61bfa7c0696cafe5305532a7f1f451a2eb1bd9a2d375b2c2ee02a935c4c282dd", "public_snapshot_sha256": "5401bb2046add204bc6d4c2e5ce56b3880f1f1f0c789361940cd55129d2f24f6", "remaining_mean_flow": {"denominator": 200, "numerator": 2879}, "required_jobs": 200, "start_ms": 30, "state_id": "V7_B_LABEL_SIGNAL_06/state/3", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 2, "action_sha256": "b9708e90be05c7cd33b17aa55d70f7b0bc15cc7389423cd5fe0969d2ea2fa264", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/6", "kind": "counterfactual", "state_ordinal": 3}
+{"event": "ADVANCE_REGISTER", "ordinal": 101, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 978, "event": "ADVANCE_COMPLETE", "learning_related_steps": 101, "location_actions": 894, "no_action_advances": 0, "upload_heads": 101, "upload_proposals": 69, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 102, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 988, "event": "ADVANCE_COMPLETE", "learning_related_steps": 102, "location_actions": 932, "no_action_advances": 0, "upload_heads": 102, "upload_proposals": 70, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 103, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 998, "event": "ADVANCE_COMPLETE", "learning_related_steps": 103, "location_actions": 970, "no_action_advances": 0, "upload_heads": 103, "upload_proposals": 71, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 104, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1008, "event": "ADVANCE_COMPLETE", "learning_related_steps": 104, "location_actions": 982, "no_action_advances": 0, "upload_heads": 104, "upload_proposals": 72, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 105, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1018, "event": "ADVANCE_COMPLETE", "learning_related_steps": 105, "location_actions": 982, "no_action_advances": 0, "upload_heads": 105, "upload_proposals": 73, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 106, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1028, "event": "ADVANCE_COMPLETE", "learning_related_steps": 106, "location_actions": 982, "no_action_advances": 0, "upload_heads": 106, "upload_proposals": 74, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 107, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1038, "event": "ADVANCE_COMPLETE", "learning_related_steps": 107, "location_actions": 982, "no_action_advances": 0, "upload_heads": 107, "upload_proposals": 75, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 108, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1048, "event": "ADVANCE_COMPLETE", "learning_related_steps": 108, "location_actions": 982, "no_action_advances": 0, "upload_heads": 108, "upload_proposals": 76, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 109, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1058, "event": "ADVANCE_COMPLETE", "learning_related_steps": 109, "location_actions": 982, "no_action_advances": 0, "upload_heads": 109, "upload_proposals": 77, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 110, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1068, "event": "ADVANCE_COMPLETE", "learning_related_steps": 110, "location_actions": 982, "no_action_advances": 0, "upload_heads": 110, "upload_proposals": 78, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 111, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1078, "event": "ADVANCE_COMPLETE", "learning_related_steps": 111, "location_actions": 982, "no_action_advances": 0, "upload_heads": 111, "upload_proposals": 79, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 112, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1088, "event": "ADVANCE_COMPLETE", "learning_related_steps": 112, "location_actions": 982, "no_action_advances": 0, "upload_heads": 112, "upload_proposals": 80, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 113, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1098, "event": "ADVANCE_COMPLETE", "learning_related_steps": 113, "location_actions": 982, "no_action_advances": 0, "upload_heads": 113, "upload_proposals": 81, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 114, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1108, "event": "ADVANCE_COMPLETE", "learning_related_steps": 114, "location_actions": 982, "no_action_advances": 0, "upload_heads": 114, "upload_proposals": 82, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 115, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1118, "event": "ADVANCE_COMPLETE", "learning_related_steps": 115, "location_actions": 982, "no_action_advances": 0, "upload_heads": 115, "upload_proposals": 83, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 116, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1128, "event": "ADVANCE_COMPLETE", "learning_related_steps": 116, "location_actions": 982, "no_action_advances": 0, "upload_heads": 116, "upload_proposals": 84, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 117, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1138, "event": "ADVANCE_COMPLETE", "learning_related_steps": 117, "location_actions": 982, "no_action_advances": 0, "upload_heads": 117, "upload_proposals": 85, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 118, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1148, "event": "ADVANCE_COMPLETE", "learning_related_steps": 118, "location_actions": 982, "no_action_advances": 0, "upload_heads": 118, "upload_proposals": 86, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1158, "event": "ADVANCE_COMPLETE", "learning_related_steps": 119, "location_actions": 982, "no_action_advances": 0, "upload_heads": 119, "upload_proposals": 87, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 120, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1168, "event": "ADVANCE_COMPLETE", "learning_related_steps": 120, "location_actions": 982, "no_action_advances": 0, "upload_heads": 120, "upload_proposals": 88, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 121, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1178, "event": "ADVANCE_COMPLETE", "learning_related_steps": 121, "location_actions": 982, "no_action_advances": 0, "upload_heads": 121, "upload_proposals": 89, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 122, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1188, "event": "ADVANCE_COMPLETE", "learning_related_steps": 122, "location_actions": 982, "no_action_advances": 0, "upload_heads": 122, "upload_proposals": 90, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 123, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1198, "event": "ADVANCE_COMPLETE", "learning_related_steps": 123, "location_actions": 982, "no_action_advances": 0, "upload_heads": 123, "upload_proposals": 91, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 124, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1208, "event": "ADVANCE_COMPLETE", "learning_related_steps": 124, "location_actions": 982, "no_action_advances": 0, "upload_heads": 124, "upload_proposals": 92, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 125, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1218, "event": "ADVANCE_COMPLETE", "learning_related_steps": 125, "location_actions": 982, "no_action_advances": 0, "upload_heads": 125, "upload_proposals": 93, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 126, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1228, "event": "ADVANCE_COMPLETE", "learning_related_steps": 126, "location_actions": 982, "no_action_advances": 0, "upload_heads": 126, "upload_proposals": 94, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 127, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1238, "event": "ADVANCE_COMPLETE", "learning_related_steps": 127, "location_actions": 982, "no_action_advances": 0, "upload_heads": 127, "upload_proposals": 94, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 128, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1248, "event": "ADVANCE_COMPLETE", "learning_related_steps": 128, "location_actions": 982, "no_action_advances": 0, "upload_heads": 128, "upload_proposals": 94, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 129, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1258, "event": "ADVANCE_COMPLETE", "learning_related_steps": 129, "location_actions": 982, "no_action_advances": 0, "upload_heads": 129, "upload_proposals": 94, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"event": "ADVANCE_REGISTER", "ordinal": 130, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"actualphysicalticks": 1265, "event": "ADVANCE_COMPLETE", "learning_related_steps": 130, "location_actions": 982, "no_action_advances": 0, "upload_heads": 130, "upload_proposals": 94, "world_id": "V7_B_LABEL_SIGNAL_06/cf/6"}
+{"action_index": 2, "action_sha256": "b9708e90be05c7cd33b17aa55d70f7b0bc15cc7389423cd5fe0969d2ea2fa264", "branch_cpu_seconds": 1.8484453279999995, "branch_wall_seconds": 1.9090062640607357, "complete": true, "end_ms": 327, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/6", "physical_artifact": {"compressed_sha256": "a78f7079edc70c2f0b25df4cbcbb47d8b3284aa40cf29b85262565e085283f99", "uncompressed_sha256": "569f5a08aae65cbb807266bde2042c8c8261e7bf80ee3622aaf9dfdc3af58569"}, "physical_projection_sha256": "569f5a08aae65cbb807266bde2042c8c8261e7bf80ee3622aaf9dfdc3af58569", "private_snapshot_sha256": "61bfa7c0696cafe5305532a7f1f451a2eb1bd9a2d375b2c2ee02a935c4c282dd", "public_snapshot_sha256": "5401bb2046add204bc6d4c2e5ce56b3880f1f1f0c789361940cd55129d2f24f6", "remaining_mean_flow": {"denominator": 200, "numerator": 2879}, "required_jobs": 200, "start_ms": 30, "state_id": "V7_B_LABEL_SIGNAL_06/state/3", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 3, "action_sha256": "b8db9ac18d95946fc0b31cc9ae8b5b67909c4a263676d474330f43d2cc197edd", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/7", "kind": "counterfactual", "state_ordinal": 3}
+{"event": "ADVANCE_REGISTER", "ordinal": 131, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1275, "event": "ADVANCE_COMPLETE", "learning_related_steps": 131, "location_actions": 1020, "no_action_advances": 0, "upload_heads": 131, "upload_proposals": 94, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 132, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1285, "event": "ADVANCE_COMPLETE", "learning_related_steps": 132, "location_actions": 1058, "no_action_advances": 0, "upload_heads": 132, "upload_proposals": 95, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 133, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1295, "event": "ADVANCE_COMPLETE", "learning_related_steps": 133, "location_actions": 1096, "no_action_advances": 0, "upload_heads": 133, "upload_proposals": 96, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 134, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1305, "event": "ADVANCE_COMPLETE", "learning_related_steps": 134, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 134, "upload_proposals": 97, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 135, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1315, "event": "ADVANCE_COMPLETE", "learning_related_steps": 135, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 135, "upload_proposals": 98, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 136, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1325, "event": "ADVANCE_COMPLETE", "learning_related_steps": 136, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 136, "upload_proposals": 99, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 137, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1335, "event": "ADVANCE_COMPLETE", "learning_related_steps": 137, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 137, "upload_proposals": 100, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 138, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1345, "event": "ADVANCE_COMPLETE", "learning_related_steps": 138, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 138, "upload_proposals": 101, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 139, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1355, "event": "ADVANCE_COMPLETE", "learning_related_steps": 139, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 139, "upload_proposals": 102, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 140, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1365, "event": "ADVANCE_COMPLETE", "learning_related_steps": 140, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 140, "upload_proposals": 103, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 141, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1375, "event": "ADVANCE_COMPLETE", "learning_related_steps": 141, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 141, "upload_proposals": 104, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 142, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1385, "event": "ADVANCE_COMPLETE", "learning_related_steps": 142, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 142, "upload_proposals": 105, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 143, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1395, "event": "ADVANCE_COMPLETE", "learning_related_steps": 143, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 143, "upload_proposals": 106, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 144, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1405, "event": "ADVANCE_COMPLETE", "learning_related_steps": 144, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 144, "upload_proposals": 107, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 145, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1415, "event": "ADVANCE_COMPLETE", "learning_related_steps": 145, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 145, "upload_proposals": 108, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 146, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1425, "event": "ADVANCE_COMPLETE", "learning_related_steps": 146, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 146, "upload_proposals": 109, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 147, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1435, "event": "ADVANCE_COMPLETE", "learning_related_steps": 147, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 147, "upload_proposals": 110, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 148, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1445, "event": "ADVANCE_COMPLETE", "learning_related_steps": 148, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 148, "upload_proposals": 111, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 149, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1455, "event": "ADVANCE_COMPLETE", "learning_related_steps": 149, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 149, "upload_proposals": 112, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 150, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1465, "event": "ADVANCE_COMPLETE", "learning_related_steps": 150, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 150, "upload_proposals": 113, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 151, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1475, "event": "ADVANCE_COMPLETE", "learning_related_steps": 151, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 151, "upload_proposals": 114, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 152, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1485, "event": "ADVANCE_COMPLETE", "learning_related_steps": 152, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 152, "upload_proposals": 115, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 153, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1495, "event": "ADVANCE_COMPLETE", "learning_related_steps": 153, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 153, "upload_proposals": 116, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 154, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1505, "event": "ADVANCE_COMPLETE", "learning_related_steps": 154, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 154, "upload_proposals": 117, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 155, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1515, "event": "ADVANCE_COMPLETE", "learning_related_steps": 155, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 155, "upload_proposals": 118, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 156, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1525, "event": "ADVANCE_COMPLETE", "learning_related_steps": 156, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 156, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 157, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1535, "event": "ADVANCE_COMPLETE", "learning_related_steps": 157, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 157, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 158, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1545, "event": "ADVANCE_COMPLETE", "learning_related_steps": 158, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 158, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 159, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1555, "event": "ADVANCE_COMPLETE", "learning_related_steps": 159, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 159, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"event": "ADVANCE_REGISTER", "ordinal": 160, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"actualphysicalticks": 1561, "event": "ADVANCE_COMPLETE", "learning_related_steps": 160, "location_actions": 1108, "no_action_advances": 0, "upload_heads": 160, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/7"}
+{"action_index": 3, "action_sha256": "b8db9ac18d95946fc0b31cc9ae8b5b67909c4a263676d474330f43d2cc197edd", "branch_cpu_seconds": 1.8431081959999993, "branch_wall_seconds": 1.9059024946764112, "complete": true, "end_ms": 326, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/7", "physical_artifact": {"compressed_sha256": "7f6786a899be54f248066330324976b1e983900275990e3a152bb6bf5a6d41df", "uncompressed_sha256": "60b369790ee7109bf7d8e3bd7a2f91acb1bc7de2786c4658bcce2773f441e561"}, "physical_projection_sha256": "60b369790ee7109bf7d8e3bd7a2f91acb1bc7de2786c4658bcce2773f441e561", "private_snapshot_sha256": "61bfa7c0696cafe5305532a7f1f451a2eb1bd9a2d375b2c2ee02a935c4c282dd", "public_snapshot_sha256": "5401bb2046add204bc6d4c2e5ce56b3880f1f1f0c789361940cd55129d2f24f6", "remaining_mean_flow": {"denominator": 100, "numerator": 1439}, "required_jobs": 200, "start_ms": 30, "state_id": "V7_B_LABEL_SIGNAL_06/state/3", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"event": "ADVANCE_REGISTER", "ordinal": 161, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"actualphysicalticks": 1571, "event": "ADVANCE_COMPLETE", "learning_related_steps": 161, "location_actions": 1146, "no_action_advances": 0, "upload_heads": 161, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"action_index": 0, "action_sha256": "c5f496a8c24ca65ad69adbe6f1055e48be8307a502125c409ad8426c05745c6d", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/8", "kind": "counterfactual", "state_ordinal": 4}
+{"event": "ADVANCE_REGISTER", "ordinal": 162, "world_id": "V7_B_LABEL_SIGNAL_06/cf/8"}
+{"actualphysicalticks": 1581, "event": "ADVANCE_COMPLETE", "learning_related_steps": 162, "location_actions": 1184, "no_action_advances": 0, "upload_heads": 162, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/8"}
+{"event": "ADVANCE_REGISTER", "ordinal": 163, "world_id": "V7_B_LABEL_SIGNAL_06/cf/8"}
+{"actualphysicalticks": 1591, "event": "ADVANCE_COMPLETE", "learning_related_steps": 163, "location_actions": 1222, "no_action_advances": 0, "upload_heads": 163, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/8"}
+{"event": "ADVANCE_REGISTER", "ordinal": 164, "world_id": "V7_B_LABEL_SIGNAL_06/cf/8"}
+{"actualphysicalticks": 1601, "event": "ADVANCE_COMPLETE", "learning_related_steps": 164, "location_actions": 1234, "no_action_advances": 0, "upload_heads": 164, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/8"}
+{"event": "ADVANCE_REGISTER", "ordinal": 165, "world_id": "V7_B_LABEL_SIGNAL_06/cf/8"}
+{"actualphysicalticks": 1604, "event": "ADVANCE_COMPLETE", "learning_related_steps": 165, "location_actions": 1234, "no_action_advances": 0, "upload_heads": 165, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/8"}
+{"action_index": 0, "action_sha256": "c5f496a8c24ca65ad69adbe6f1055e48be8307a502125c409ad8426c05745c6d", "branch_cpu_seconds": 0.3182136979999992, "branch_wall_seconds": 0.3283417960628867, "complete": true, "end_ms": 73, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/8", "physical_artifact": {"compressed_sha256": "0455669e79b06b6e3617cdd84af43ec2963338e79ce5a74ba78f9101aca4e36a", "uncompressed_sha256": "065d1ea36765a931fb0f9de6f65448805adc5b380258f8e80477264a3d7ed6a6"}, "physical_projection_sha256": "065d1ea36765a931fb0f9de6f65448805adc5b380258f8e80477264a3d7ed6a6", "private_snapshot_sha256": "5a889f66d474e402e21a56478056539e5473e938805e02c77b18bf7034f84bae", "public_snapshot_sha256": "eee4f7cf5a99515ff4d4ca9582b8465c0d841e028e387260e836b5f097cf5fdc", "remaining_mean_flow": {"denominator": 200, "numerator": 1801}, "required_jobs": 200, "start_ms": 40, "state_id": "V7_B_LABEL_SIGNAL_06/state/4", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"event": "ADVANCE_REGISTER", "ordinal": 166, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"actualphysicalticks": 1614, "event": "ADVANCE_COMPLETE", "learning_related_steps": 166, "location_actions": 1272, "no_action_advances": 0, "upload_heads": 166, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"action_index": 0, "action_sha256": "64e37b98e38db132081c6fa5167ddd04365120bdda55c1c0529f9f3a6052795c", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/9", "kind": "counterfactual", "state_ordinal": 5}
+{"event": "ADVANCE_REGISTER", "ordinal": 167, "world_id": "V7_B_LABEL_SIGNAL_06/cf/9"}
+{"actualphysicalticks": 1624, "event": "ADVANCE_COMPLETE", "learning_related_steps": 167, "location_actions": 1310, "no_action_advances": 0, "upload_heads": 167, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/9"}
+{"event": "ADVANCE_REGISTER", "ordinal": 168, "world_id": "V7_B_LABEL_SIGNAL_06/cf/9"}
+{"actualphysicalticks": 1634, "event": "ADVANCE_COMPLETE", "learning_related_steps": 168, "location_actions": 1322, "no_action_advances": 0, "upload_heads": 168, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/9"}
+{"event": "ADVANCE_REGISTER", "ordinal": 169, "world_id": "V7_B_LABEL_SIGNAL_06/cf/9"}
+{"actualphysicalticks": 1637, "event": "ADVANCE_COMPLETE", "learning_related_steps": 169, "location_actions": 1322, "no_action_advances": 0, "upload_heads": 169, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/9"}
+{"action_index": 0, "action_sha256": "64e37b98e38db132081c6fa5167ddd04365120bdda55c1c0529f9f3a6052795c", "branch_cpu_seconds": 0.2831044019999993, "branch_wall_seconds": 0.2914112638682127, "complete": true, "end_ms": 73, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/9", "physical_artifact": {"compressed_sha256": "0455669e79b06b6e3617cdd84af43ec2963338e79ce5a74ba78f9101aca4e36a", "uncompressed_sha256": "065d1ea36765a931fb0f9de6f65448805adc5b380258f8e80477264a3d7ed6a6"}, "physical_projection_sha256": "065d1ea36765a931fb0f9de6f65448805adc5b380258f8e80477264a3d7ed6a6", "private_snapshot_sha256": "a658c368835a3a5e4e3655c3c003b93c5b0469a0ebab21847d184d0d50a3e46f", "public_snapshot_sha256": "6192795f2ef9d935b51f290f276bcb4713b4d335158f424ff8cdf7c980d256ff", "remaining_mean_flow": {"denominator": 50, "numerator": 253}, "required_jobs": 200, "start_ms": 50, "state_id": "V7_B_LABEL_SIGNAL_06/state/5", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 1, "action_sha256": "0f2fae148d5083c8c1ebf30b68099f028b6cf4db95cf5fe63f20b8a754c0adb3", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/10", "kind": "counterfactual", "state_ordinal": 5}
+{"event": "ADVANCE_REGISTER", "ordinal": 170, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1647, "event": "ADVANCE_COMPLETE", "learning_related_steps": 170, "location_actions": 1360, "no_action_advances": 0, "upload_heads": 170, "upload_proposals": 119, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 171, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1657, "event": "ADVANCE_COMPLETE", "learning_related_steps": 171, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 171, "upload_proposals": 120, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 172, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1667, "event": "ADVANCE_COMPLETE", "learning_related_steps": 172, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 172, "upload_proposals": 121, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 173, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1677, "event": "ADVANCE_COMPLETE", "learning_related_steps": 173, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 173, "upload_proposals": 122, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 174, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1687, "event": "ADVANCE_COMPLETE", "learning_related_steps": 174, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 174, "upload_proposals": 123, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 175, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1697, "event": "ADVANCE_COMPLETE", "learning_related_steps": 175, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 175, "upload_proposals": 124, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 176, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1707, "event": "ADVANCE_COMPLETE", "learning_related_steps": 176, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 176, "upload_proposals": 125, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 177, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1717, "event": "ADVANCE_COMPLETE", "learning_related_steps": 177, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 177, "upload_proposals": 126, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 178, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1727, "event": "ADVANCE_COMPLETE", "learning_related_steps": 178, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 178, "upload_proposals": 127, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 179, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1737, "event": "ADVANCE_COMPLETE", "learning_related_steps": 179, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 179, "upload_proposals": 128, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 180, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1747, "event": "ADVANCE_COMPLETE", "learning_related_steps": 180, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 180, "upload_proposals": 129, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 181, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1757, "event": "ADVANCE_COMPLETE", "learning_related_steps": 181, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 181, "upload_proposals": 130, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 182, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1767, "event": "ADVANCE_COMPLETE", "learning_related_steps": 182, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 182, "upload_proposals": 131, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 183, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1777, "event": "ADVANCE_COMPLETE", "learning_related_steps": 183, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 183, "upload_proposals": 132, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 184, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1787, "event": "ADVANCE_COMPLETE", "learning_related_steps": 184, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 184, "upload_proposals": 133, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 185, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1797, "event": "ADVANCE_COMPLETE", "learning_related_steps": 185, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 185, "upload_proposals": 134, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 186, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1807, "event": "ADVANCE_COMPLETE", "learning_related_steps": 186, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 186, "upload_proposals": 135, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 187, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1817, "event": "ADVANCE_COMPLETE", "learning_related_steps": 187, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 187, "upload_proposals": 136, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 188, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1827, "event": "ADVANCE_COMPLETE", "learning_related_steps": 188, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 188, "upload_proposals": 137, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 189, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1837, "event": "ADVANCE_COMPLETE", "learning_related_steps": 189, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 189, "upload_proposals": 138, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 190, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1847, "event": "ADVANCE_COMPLETE", "learning_related_steps": 190, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 190, "upload_proposals": 139, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 191, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1857, "event": "ADVANCE_COMPLETE", "learning_related_steps": 191, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 191, "upload_proposals": 139, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 192, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1867, "event": "ADVANCE_COMPLETE", "learning_related_steps": 192, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 192, "upload_proposals": 139, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 193, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1877, "event": "ADVANCE_COMPLETE", "learning_related_steps": 193, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 193, "upload_proposals": 139, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 194, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1887, "event": "ADVANCE_COMPLETE", "learning_related_steps": 194, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 194, "upload_proposals": 139, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"event": "ADVANCE_REGISTER", "ordinal": 195, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"actualphysicalticks": 1888, "event": "ADVANCE_COMPLETE", "learning_related_steps": 195, "location_actions": 1372, "no_action_advances": 0, "upload_heads": 195, "upload_proposals": 139, "world_id": "V7_B_LABEL_SIGNAL_06/cf/10"}
+{"action_index": 1, "action_sha256": "0f2fae148d5083c8c1ebf30b68099f028b6cf4db95cf5fe63f20b8a754c0adb3", "branch_cpu_seconds": 1.6318830169999998, "branch_wall_seconds": 1.6883635688573122, "complete": true, "end_ms": 301, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/10", "physical_artifact": {"compressed_sha256": "52fa3381ba38e62f21f76f43b06c9d51c237f12ef4a06e127561211f556ea73c", "uncompressed_sha256": "791cb0197858d51e69b0b919a2341f1d0949b7dfb9b9ad5570624a62c15e3278"}, "physical_projection_sha256": "791cb0197858d51e69b0b919a2341f1d0949b7dfb9b9ad5570624a62c15e3278", "private_snapshot_sha256": "a658c368835a3a5e4e3655c3c003b93c5b0469a0ebab21847d184d0d50a3e46f", "public_snapshot_sha256": "6192795f2ef9d935b51f290f276bcb4713b4d335158f424ff8cdf7c980d256ff", "remaining_mean_flow": {"denominator": 50, "numerator": 311}, "required_jobs": 200, "start_ms": 50, "state_id": "V7_B_LABEL_SIGNAL_06/state/5", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"event": "ADVANCE_REGISTER", "ordinal": 196, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"actualphysicalticks": 1898, "event": "ADVANCE_COMPLETE", "learning_related_steps": 196, "location_actions": 1410, "no_action_advances": 0, "upload_heads": 196, "upload_proposals": 139, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"action_index": 0, "action_sha256": "91b5b08f89e49d6762ddb4e36f8b8eabc20a42a5785f589ac793e19aedc2dd3a", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/11", "kind": "counterfactual", "state_ordinal": 6}
+{"event": "ADVANCE_REGISTER", "ordinal": 197, "world_id": "V7_B_LABEL_SIGNAL_06/cf/11"}
+{"actualphysicalticks": 1908, "event": "ADVANCE_COMPLETE", "learning_related_steps": 197, "location_actions": 1422, "no_action_advances": 0, "upload_heads": 197, "upload_proposals": 139, "world_id": "V7_B_LABEL_SIGNAL_06/cf/11"}
+{"event": "ADVANCE_REGISTER", "ordinal": 198, "world_id": "V7_B_LABEL_SIGNAL_06/cf/11"}
+{"actualphysicalticks": 1911, "event": "ADVANCE_COMPLETE", "learning_related_steps": 198, "location_actions": 1422, "no_action_advances": 0, "upload_heads": 198, "upload_proposals": 139, "world_id": "V7_B_LABEL_SIGNAL_06/cf/11"}
+{"action_index": 0, "action_sha256": "91b5b08f89e49d6762ddb4e36f8b8eabc20a42a5785f589ac793e19aedc2dd3a", "branch_cpu_seconds": 0.24637095799999997, "branch_wall_seconds": 0.2539270929992199, "complete": true, "end_ms": 73, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/11", "physical_artifact": {"compressed_sha256": "0455669e79b06b6e3617cdd84af43ec2963338e79ce5a74ba78f9101aca4e36a", "uncompressed_sha256": "065d1ea36765a931fb0f9de6f65448805adc5b380258f8e80477264a3d7ed6a6"}, "physical_projection_sha256": "065d1ea36765a931fb0f9de6f65448805adc5b380258f8e80477264a3d7ed6a6", "private_snapshot_sha256": "324419c42a31a6b006f1752230ccfe2c2e71f68f4211e68c29f33c3b66c7b80a", "public_snapshot_sha256": "35a72b426bad8da734d0a43fbe27475f25e4bdd32d3fad61087e052ed53efaea", "remaining_mean_flow": {"denominator": 25, "numerator": 44}, "required_jobs": 200, "start_ms": 60, "state_id": "V7_B_LABEL_SIGNAL_06/state/6", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 1, "action_sha256": "a2992542991b219284a60d0bf08b321bd8c7c405d5b29066456e590ddb622cdd", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/12", "kind": "counterfactual", "state_ordinal": 6}
+{"event": "ADVANCE_REGISTER", "ordinal": 199, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 1921, "event": "ADVANCE_COMPLETE", "learning_related_steps": 199, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 199, "upload_proposals": 139, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 200, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 1931, "event": "ADVANCE_COMPLETE", "learning_related_steps": 200, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 200, "upload_proposals": 140, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 201, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 1941, "event": "ADVANCE_COMPLETE", "learning_related_steps": 201, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 201, "upload_proposals": 141, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 202, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 1951, "event": "ADVANCE_COMPLETE", "learning_related_steps": 202, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 202, "upload_proposals": 142, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 203, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 1961, "event": "ADVANCE_COMPLETE", "learning_related_steps": 203, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 203, "upload_proposals": 143, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 204, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 1971, "event": "ADVANCE_COMPLETE", "learning_related_steps": 204, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 204, "upload_proposals": 144, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 205, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 1981, "event": "ADVANCE_COMPLETE", "learning_related_steps": 205, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 205, "upload_proposals": 145, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 206, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 1991, "event": "ADVANCE_COMPLETE", "learning_related_steps": 206, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 206, "upload_proposals": 146, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 207, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2001, "event": "ADVANCE_COMPLETE", "learning_related_steps": 207, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 207, "upload_proposals": 147, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 208, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2011, "event": "ADVANCE_COMPLETE", "learning_related_steps": 208, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 208, "upload_proposals": 148, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 209, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2021, "event": "ADVANCE_COMPLETE", "learning_related_steps": 209, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 209, "upload_proposals": 149, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 210, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2031, "event": "ADVANCE_COMPLETE", "learning_related_steps": 210, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 210, "upload_proposals": 150, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 211, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2041, "event": "ADVANCE_COMPLETE", "learning_related_steps": 211, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 211, "upload_proposals": 151, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 212, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2051, "event": "ADVANCE_COMPLETE", "learning_related_steps": 212, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 212, "upload_proposals": 152, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 213, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2061, "event": "ADVANCE_COMPLETE", "learning_related_steps": 213, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 213, "upload_proposals": 153, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 214, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2071, "event": "ADVANCE_COMPLETE", "learning_related_steps": 214, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 214, "upload_proposals": 154, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 215, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2081, "event": "ADVANCE_COMPLETE", "learning_related_steps": 215, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 215, "upload_proposals": 155, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 216, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2091, "event": "ADVANCE_COMPLETE", "learning_related_steps": 216, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 216, "upload_proposals": 156, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 217, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2101, "event": "ADVANCE_COMPLETE", "learning_related_steps": 217, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 217, "upload_proposals": 157, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 218, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2111, "event": "ADVANCE_COMPLETE", "learning_related_steps": 218, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 218, "upload_proposals": 158, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 219, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2121, "event": "ADVANCE_COMPLETE", "learning_related_steps": 219, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 219, "upload_proposals": 159, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 220, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2131, "event": "ADVANCE_COMPLETE", "learning_related_steps": 220, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 220, "upload_proposals": 160, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 221, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2141, "event": "ADVANCE_COMPLETE", "learning_related_steps": 221, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 221, "upload_proposals": 161, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 222, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2151, "event": "ADVANCE_COMPLETE", "learning_related_steps": 222, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 222, "upload_proposals": 162, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 223, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2161, "event": "ADVANCE_COMPLETE", "learning_related_steps": 223, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 223, "upload_proposals": 163, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 224, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2171, "event": "ADVANCE_COMPLETE", "learning_related_steps": 224, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 224, "upload_proposals": 164, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 225, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2181, "event": "ADVANCE_COMPLETE", "learning_related_steps": 225, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 225, "upload_proposals": 165, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 226, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2191, "event": "ADVANCE_COMPLETE", "learning_related_steps": 226, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 226, "upload_proposals": 166, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 227, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2201, "event": "ADVANCE_COMPLETE", "learning_related_steps": 227, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 227, "upload_proposals": 166, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 228, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2211, "event": "ADVANCE_COMPLETE", "learning_related_steps": 228, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 228, "upload_proposals": 166, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 229, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2221, "event": "ADVANCE_COMPLETE", "learning_related_steps": 229, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 229, "upload_proposals": 166, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 230, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2231, "event": "ADVANCE_COMPLETE", "learning_related_steps": 230, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 230, "upload_proposals": 166, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"event": "ADVANCE_REGISTER", "ordinal": 231, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"actualphysicalticks": 2232, "event": "ADVANCE_COMPLETE", "learning_related_steps": 231, "location_actions": 1434, "no_action_advances": 0, "upload_heads": 231, "upload_proposals": 166, "world_id": "V7_B_LABEL_SIGNAL_06/cf/12"}
+{"action_index": 1, "action_sha256": "a2992542991b219284a60d0bf08b321bd8c7c405d5b29066456e590ddb622cdd", "branch_cpu_seconds": 2.0571378519999985, "branch_wall_seconds": 2.1180562181398273, "complete": true, "end_ms": 381, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/12", "physical_artifact": {"compressed_sha256": "5290e404de165b11a16b9bda53eddc72753726fe1b7559bcc4b1c6d218f2e8f3", "uncompressed_sha256": "e3be405a7051d73329c8a113376f25d0236794225162c2a71e9438d1378a0da0"}, "physical_projection_sha256": "e3be405a7051d73329c8a113376f25d0236794225162c2a71e9438d1378a0da0", "private_snapshot_sha256": "324419c42a31a6b006f1752230ccfe2c2e71f68f4211e68c29f33c3b66c7b80a", "public_snapshot_sha256": "35a72b426bad8da734d0a43fbe27475f25e4bdd32d3fad61087e052ed53efaea", "remaining_mean_flow": {"denominator": 200, "numerator": 661}, "required_jobs": 200, "start_ms": 60, "state_id": "V7_B_LABEL_SIGNAL_06/state/6", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 2, "action_sha256": "caf9cb17636a04d35068e6b2c14659d906efa2ad7185718f125c1fd4ac9d9038", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/13", "kind": "counterfactual", "state_ordinal": 6}
+{"event": "ADVANCE_REGISTER", "ordinal": 232, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2242, "event": "ADVANCE_COMPLETE", "learning_related_steps": 232, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 232, "upload_proposals": 166, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 233, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2252, "event": "ADVANCE_COMPLETE", "learning_related_steps": 233, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 233, "upload_proposals": 167, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 234, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2262, "event": "ADVANCE_COMPLETE", "learning_related_steps": 234, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 234, "upload_proposals": 168, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 235, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2272, "event": "ADVANCE_COMPLETE", "learning_related_steps": 235, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 235, "upload_proposals": 169, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 236, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2282, "event": "ADVANCE_COMPLETE", "learning_related_steps": 236, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 236, "upload_proposals": 170, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 237, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2292, "event": "ADVANCE_COMPLETE", "learning_related_steps": 237, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 237, "upload_proposals": 171, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 238, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2302, "event": "ADVANCE_COMPLETE", "learning_related_steps": 238, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 238, "upload_proposals": 172, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 239, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2312, "event": "ADVANCE_COMPLETE", "learning_related_steps": 239, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 239, "upload_proposals": 173, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 240, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2322, "event": "ADVANCE_COMPLETE", "learning_related_steps": 240, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 240, "upload_proposals": 174, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 241, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2332, "event": "ADVANCE_COMPLETE", "learning_related_steps": 241, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 241, "upload_proposals": 175, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 242, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2342, "event": "ADVANCE_COMPLETE", "learning_related_steps": 242, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 242, "upload_proposals": 176, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 243, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2352, "event": "ADVANCE_COMPLETE", "learning_related_steps": 243, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 243, "upload_proposals": 177, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 244, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2362, "event": "ADVANCE_COMPLETE", "learning_related_steps": 244, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 244, "upload_proposals": 178, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 245, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2372, "event": "ADVANCE_COMPLETE", "learning_related_steps": 245, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 245, "upload_proposals": 179, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 246, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2382, "event": "ADVANCE_COMPLETE", "learning_related_steps": 246, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 246, "upload_proposals": 180, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 247, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2392, "event": "ADVANCE_COMPLETE", "learning_related_steps": 247, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 247, "upload_proposals": 181, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 248, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2402, "event": "ADVANCE_COMPLETE", "learning_related_steps": 248, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 248, "upload_proposals": 182, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 249, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2412, "event": "ADVANCE_COMPLETE", "learning_related_steps": 249, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 249, "upload_proposals": 183, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 250, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2422, "event": "ADVANCE_COMPLETE", "learning_related_steps": 250, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 250, "upload_proposals": 184, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 251, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2432, "event": "ADVANCE_COMPLETE", "learning_related_steps": 251, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 251, "upload_proposals": 185, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 252, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2442, "event": "ADVANCE_COMPLETE", "learning_related_steps": 252, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 252, "upload_proposals": 186, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 253, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2452, "event": "ADVANCE_COMPLETE", "learning_related_steps": 253, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 253, "upload_proposals": 187, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 254, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2462, "event": "ADVANCE_COMPLETE", "learning_related_steps": 254, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 254, "upload_proposals": 188, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 255, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2472, "event": "ADVANCE_COMPLETE", "learning_related_steps": 255, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 255, "upload_proposals": 189, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 256, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2482, "event": "ADVANCE_COMPLETE", "learning_related_steps": 256, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 256, "upload_proposals": 190, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 257, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2492, "event": "ADVANCE_COMPLETE", "learning_related_steps": 257, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 257, "upload_proposals": 191, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 258, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2502, "event": "ADVANCE_COMPLETE", "learning_related_steps": 258, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 258, "upload_proposals": 192, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 259, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2512, "event": "ADVANCE_COMPLETE", "learning_related_steps": 259, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 259, "upload_proposals": 193, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 260, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2522, "event": "ADVANCE_COMPLETE", "learning_related_steps": 260, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 260, "upload_proposals": 193, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 261, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2532, "event": "ADVANCE_COMPLETE", "learning_related_steps": 261, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 261, "upload_proposals": 193, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 262, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2542, "event": "ADVANCE_COMPLETE", "learning_related_steps": 262, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 262, "upload_proposals": 193, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 263, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2552, "event": "ADVANCE_COMPLETE", "learning_related_steps": 263, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 263, "upload_proposals": 193, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"event": "ADVANCE_REGISTER", "ordinal": 264, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"actualphysicalticks": 2553, "event": "ADVANCE_COMPLETE", "learning_related_steps": 264, "location_actions": 1446, "no_action_advances": 0, "upload_heads": 264, "upload_proposals": 193, "world_id": "V7_B_LABEL_SIGNAL_06/cf/13"}
+{"action_index": 2, "action_sha256": "caf9cb17636a04d35068e6b2c14659d906efa2ad7185718f125c1fd4ac9d9038", "branch_cpu_seconds": 2.065539143999999, "branch_wall_seconds": 2.130740695632994, "complete": true, "end_ms": 381, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/13", "physical_artifact": {"compressed_sha256": "6e3726db08f1741b97f7d74403cfcf9a9a03e17703ed3e969d1985ad0670dca6", "uncompressed_sha256": "a1f80284af06c6832d75080339db2190c8ef4eea98a29be1c6b0cffb1a5bfd5f"}, "physical_projection_sha256": "a1f80284af06c6832d75080339db2190c8ef4eea98a29be1c6b0cffb1a5bfd5f", "private_snapshot_sha256": "324419c42a31a6b006f1752230ccfe2c2e71f68f4211e68c29f33c3b66c7b80a", "public_snapshot_sha256": "35a72b426bad8da734d0a43fbe27475f25e4bdd32d3fad61087e052ed53efaea", "remaining_mean_flow": {"denominator": 200, "numerator": 661}, "required_jobs": 200, "start_ms": 60, "state_id": "V7_B_LABEL_SIGNAL_06/state/6", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"action_index": 3, "action_sha256": "863a03e2fbaa3d64e84ca5a9c6aeea0e942aaf4f1181bd3e88d851129e1dab70", "event": "REGISTER", "id": "V7_B_LABEL_SIGNAL_06/cf/14", "kind": "counterfactual", "state_ordinal": 6}
+{"event": "ADVANCE_REGISTER", "ordinal": 265, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2563, "event": "ADVANCE_COMPLETE", "learning_related_steps": 265, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 265, "upload_proposals": 193, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 266, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2573, "event": "ADVANCE_COMPLETE", "learning_related_steps": 266, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 266, "upload_proposals": 194, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 267, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2583, "event": "ADVANCE_COMPLETE", "learning_related_steps": 267, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 267, "upload_proposals": 195, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 268, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2593, "event": "ADVANCE_COMPLETE", "learning_related_steps": 268, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 268, "upload_proposals": 196, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 269, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2603, "event": "ADVANCE_COMPLETE", "learning_related_steps": 269, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 269, "upload_proposals": 197, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 270, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2613, "event": "ADVANCE_COMPLETE", "learning_related_steps": 270, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 270, "upload_proposals": 198, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 271, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2623, "event": "ADVANCE_COMPLETE", "learning_related_steps": 271, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 271, "upload_proposals": 199, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 272, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2633, "event": "ADVANCE_COMPLETE", "learning_related_steps": 272, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 272, "upload_proposals": 200, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 273, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2643, "event": "ADVANCE_COMPLETE", "learning_related_steps": 273, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 273, "upload_proposals": 201, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 274, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2653, "event": "ADVANCE_COMPLETE", "learning_related_steps": 274, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 274, "upload_proposals": 202, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 275, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2663, "event": "ADVANCE_COMPLETE", "learning_related_steps": 275, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 275, "upload_proposals": 203, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 276, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2673, "event": "ADVANCE_COMPLETE", "learning_related_steps": 276, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 276, "upload_proposals": 204, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 277, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2683, "event": "ADVANCE_COMPLETE", "learning_related_steps": 277, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 277, "upload_proposals": 205, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 278, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2693, "event": "ADVANCE_COMPLETE", "learning_related_steps": 278, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 278, "upload_proposals": 206, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 279, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2703, "event": "ADVANCE_COMPLETE", "learning_related_steps": 279, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 279, "upload_proposals": 207, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 280, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2713, "event": "ADVANCE_COMPLETE", "learning_related_steps": 280, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 280, "upload_proposals": 208, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 281, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2723, "event": "ADVANCE_COMPLETE", "learning_related_steps": 281, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 281, "upload_proposals": 209, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 282, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2733, "event": "ADVANCE_COMPLETE", "learning_related_steps": 282, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 282, "upload_proposals": 210, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 283, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2743, "event": "ADVANCE_COMPLETE", "learning_related_steps": 283, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 283, "upload_proposals": 211, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 284, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2753, "event": "ADVANCE_COMPLETE", "learning_related_steps": 284, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 284, "upload_proposals": 212, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 285, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2763, "event": "ADVANCE_COMPLETE", "learning_related_steps": 285, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 285, "upload_proposals": 213, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 286, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2773, "event": "ADVANCE_COMPLETE", "learning_related_steps": 286, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 286, "upload_proposals": 214, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 287, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2783, "event": "ADVANCE_COMPLETE", "learning_related_steps": 287, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 287, "upload_proposals": 215, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 288, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2793, "event": "ADVANCE_COMPLETE", "learning_related_steps": 288, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 288, "upload_proposals": 216, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 289, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2803, "event": "ADVANCE_COMPLETE", "learning_related_steps": 289, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 289, "upload_proposals": 217, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 290, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2813, "event": "ADVANCE_COMPLETE", "learning_related_steps": 290, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 290, "upload_proposals": 218, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 291, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2823, "event": "ADVANCE_COMPLETE", "learning_related_steps": 291, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 291, "upload_proposals": 219, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 292, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2833, "event": "ADVANCE_COMPLETE", "learning_related_steps": 292, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 292, "upload_proposals": 220, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 293, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2843, "event": "ADVANCE_COMPLETE", "learning_related_steps": 293, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 293, "upload_proposals": 220, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 294, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2853, "event": "ADVANCE_COMPLETE", "learning_related_steps": 294, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 294, "upload_proposals": 220, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 295, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2863, "event": "ADVANCE_COMPLETE", "learning_related_steps": 295, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 295, "upload_proposals": 220, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"event": "ADVANCE_REGISTER", "ordinal": 296, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"actualphysicalticks": 2873, "event": "ADVANCE_COMPLETE", "learning_related_steps": 296, "location_actions": 1458, "no_action_advances": 0, "upload_heads": 296, "upload_proposals": 220, "world_id": "V7_B_LABEL_SIGNAL_06/cf/14"}
+{"action_index": 3, "action_sha256": "863a03e2fbaa3d64e84ca5a9c6aeea0e942aaf4f1181bd3e88d851129e1dab70", "branch_cpu_seconds": 2.0500076810000003, "branch_wall_seconds": 2.114735769107938, "complete": true, "end_ms": 380, "event": "COUNTERFACTUAL_COMPLETE", "future_kind": "same original keyed realization, no resampling", "id": "V7_B_LABEL_SIGNAL_06/cf/14", "physical_artifact": {"compressed_sha256": "b205540d16d2697f7658e3772e6ba50a6bea563d41b0dbc1e8b4612733bba79c", "uncompressed_sha256": "a893eac6360b3cbcf085c73ead9c7f6a25a27d3ebc91f445f4701ac26158ce17"}, "physical_projection_sha256": "a893eac6360b3cbcf085c73ead9c7f6a25a27d3ebc91f445f4701ac26158ce17", "private_snapshot_sha256": "324419c42a31a6b006f1752230ccfe2c2e71f68f4211e68c29f33c3b66c7b80a", "public_snapshot_sha256": "35a72b426bad8da734d0a43fbe27475f25e4bdd32d3fad61087e052ed53efaea", "remaining_mean_flow": {"denominator": 10, "numerator": 33}, "required_jobs": 200, "start_ms": 60, "state_id": "V7_B_LABEL_SIGNAL_06/state/6", "teacher": "AVG_EFT/M0_COMMON; first callback ingest once then intervention", "unfinished_job_ids": []}
+{"event": "ADVANCE_REGISTER", "ordinal": 297, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"actualphysicalticks": 2883, "event": "ADVANCE_COMPLETE", "learning_related_steps": 297, "location_actions": 1470, "no_action_advances": 0, "upload_heads": 297, "upload_proposals": 220, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"event": "ADVANCE_REGISTER", "ordinal": 298, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"actualphysicalticks": 2886, "event": "ADVANCE_COMPLETE", "learning_related_steps": 298, "location_actions": 1470, "no_action_advances": 0, "upload_heads": 298, "upload_proposals": 220, "world_id": "V7_B_LABEL_SIGNAL_06/parent"}
+{"actualphysicalticks": 2886, "counterfactual_registered_attempts": 14, "environment_steps": 298, "error": null, "event": "FINAL", "incomplete_advance_accounting": false, "labels_usable": true, "learning_related_steps": 298, "location_actions": 1470, "no_action_advances": 0, "ordinary_units": 1, "parent_complete": true, "parent_group": "heldout_signal", "parent_world_id": "V7_B_LABEL_SIGNAL_06/parent", "required_jobs": 200, "selected_states": 6, "status": "COMPLETE", "training_configurations": 0, "training_starts": 0, "upload_heads": 298, "upload_proposals": 220}

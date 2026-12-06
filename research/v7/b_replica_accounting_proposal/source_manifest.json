@@ -1,0 +1,26 @@
+{
+  "status": "SOURCE_PROPOSAL_HELD_NOT_EXECUTED",
+  "files": {
+    "scripts/v7_b_fit.py": {
+      "base_sha256": "1825359eabadb8d1f5134aaf900bb400a1fdb5564d95f153746bde9065612ec3",
+      "proposed_sha256": "e5f86386be6289a0a454deb6c85481749bbfe2d9e4f51bbc7aa7845073cc2d62"
+    },
+    "scripts/v7_learning_runner.py": {
+      "base_sha256": "8d1bf288b4577baae432673c40852243c29e19ba4d281d1a64b74080edc2220e",
+      "proposed_sha256": "9dbbccd9e59bb3851f4c500a1cce8aee67059090ec4e55eaf5a8ee508ccc71f2"
+    },
+    "scripts/v7_b_fit_entry.py": {
+      "base_sha256": "564c98281f5e67d92f7406d3fb89c068599de151b2c93d5f6f463556f9356311",
+      "proposed_sha256": "0b1f192a1e4d53a0d290d316e2c8c7cdd6b87376a512b6dc499511b1205b4ff7"
+    },
+    "scripts/v7_candidate_entry.py": {
+      "base_sha256": "c653df7f0d75ba84c7d3778938cc18f18c4ababd8ed907df26e4301d50e7b220",
+      "proposed_sha256": "c992b0f43f6404c86888b69ccf82ff47cb86115460018df083d3ca848aa9dba1"
+    }
+  },
+  "B_artifact_schema": "v7-B-frozen-inference-v2",
+  "B_feature_schema_unchanged": true,
+  "D_actor_artifacts_unchanged": true,
+  "live_source_changed": false,
+  "budget_changed": false
+}

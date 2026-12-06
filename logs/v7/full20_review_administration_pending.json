@@ -1,0 +1,32 @@
+{
+  "status": "PENDING_RECONCILIATION_AFTER_ACTIVE_RUN",
+  "measurement": "PARTIAL_MEASURED_ADMINISTRATION_NOT_TARGET_CPU",
+  "no_target_or_physical_steps": true,
+  "entries": [
+    {
+      "id": "V7_B_FULL20_METADATA_BUILD_PARTIAL",
+      "cpu_seconds": 52.601185,
+      "scope": "author standalone stdlib afterimports enumeration/hash/metadatawrite; excludes later verification/report/tool",
+      "evidence": "research/v7/b_full20_manifest_build.md"
+    },
+    {
+      "id": "V7_B_FULL20_METADATA_VERIFY_PARTIAL",
+      "cpu_seconds": 0.152349,
+      "scope": "author separate stdlib afterimports all3047seals readverify; excludesreport/tool",
+      "evidence": "research/v7/b_full20_manifest_build.md"
+    },
+    {
+      "id": "V7_B_FULL20_RELIABILITY_REVIEW_PARTIAL",
+      "cpu_seconds": 63.776829,
+      "scope": "reviewer readonly stdlib successful timed segments only; targets/runners notrecounted",
+      "evidence": "research/v7/b_full20_reliability.md"
+    },
+    {
+      "id": "V7_B_FULL20_VALUE_REVIEW_PARTIAL",
+      "cpu_seconds": 0.156733,
+      "scope": "three reviewer stdlib partial timings .087504+.064468+.004761; other work unmetered",
+      "evidence": "research/v7/b_full20_value.md"
+    }
+  ],
+  "note": "Do not merge into live server budget while learning runner owns an in-memory budget snapshot; reconcile each unique ID once after terminal receipt. Reviewer measured portions added only from finalized reports."
+}

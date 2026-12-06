@@ -1,0 +1,130 @@
+--- frozen methods/v7_route_c.py::CreditHistory
++++ isolated proposal.py::PhaseSupportHistory
+@@ -1,28 +1,30 @@
+-class CreditHistory:
+-    """One edge's pre-reset snapshot intervals under the frozen ideal model."""
++class PhaseSupportHistory:
++    """C0 sufficient state, omitting replay-only diagnostic computations.
++
++    Projection/quantizer/chronology rules are the C0 rules; no new constraints.
++    ``seen`` deliberately retains all distinct sequence IDs for the episode.
++    No latest-only relaxation, forecasts, anchors, debt reconstruction or widths
++    are computed here. Independent source conformance review remains required.
++    """
+     def __init__(self, quota, period, phases, quantum):
+         self.quota, self.period, self.quantum = number(quota), period, number(quantum)
+-        self.initial = {phi:(self.quota,self.quota) for phi in phases}
+-        self.intervals = dict(self.initial)
++        self.intervals = {phi: (self.quota, self.quota) for phi in phases}
+         self.last_snapshot = 0
+-        self.last_usage = F(0)
++        self.last_usage = number(0)
+         self.last_sequence = 0
+-        self.last_throttle = F(0)
++        self.last_throttle = number(0)
+         self.last_throttle_count = 0
+-        self.anchors = deque(maxlen=16)
++        self.seen = set()
+         self.older_unseen = 0
+-        self.seen = set()
+-        self.light = [FixedEWMA(.2), FixedEWMA(.6)]
+-        self.latest_only = dict(self.initial)
+ 
+     def ingest(self, report):
+         sequence, at = report['sequence'], report['snapshot_ms']
+         if type(sequence) is not int or sequence <= 0 or type(at) is not int:
+             raise Contradiction('invalid public report identity/time')
+-        if sequence in self.seen: return 'DUPLICATE'
++        if sequence in self.seen:
++            return 'DUPLICATE'
+         self.seen.add(sequence)
+         if at <= self.last_snapshot or sequence <= self.last_sequence:
+-            # Preserve audit, but do not rewind/replace newer causal constraints.
+             self.older_unseen += 1
+             return 'OLDER_NOT_REWOUND'
+         usage = number(report['usage_cpu_ms'])
+@@ -30,55 +32,41 @@
+         tc = report['own_throttle_count']
+         if type(tc) is not int or tc < self.last_throttle_count:
+             raise Contradiction('decreasing/invalid throttle count')
+-        dt, du, dth = at-self.last_snapshot, usage-self.last_usage, throttle-self.last_throttle
++        dt = at - self.last_snapshot
++        du = usage - self.last_usage
++        dth = throttle - self.last_throttle
+         if du < 0 or dth < 0 or dth > dt:
+             raise Contradiction('decreasing or impossible public counters')
+-        # Synthetic origin usage is exactly0; subsequent snapshots are floored.
+-        low = max(F(0), du-(self.quantum if self.last_sequence else F(0)))
+-        high = du+self.quantum
+-        if low+dth > dt+self.quantum: raise Contradiction('usage+throttle exceeds elapsed time')
++        low = max(number(0), du - (self.quantum if self.last_sequence else number(0)))
++        high = du + self.quantum
++        if low + dth > dt + self.quantum:
++            raise Contradiction('usage+throttle exceeds elapsed time')
+         next_intervals = {}
+         for phase, interval in self.intervals.items():
+-            candidate = project_credit(interval, self.last_snapshot, at, phase,
+-                self.quota, self.period, low, high)
+-            if candidate is not None: next_intervals[phase] = candidate
+-        if not next_intervals: raise Contradiction('all public-law phase hypotheses infeasible')
+-        newest = {}
+-        for phase, interval in self.initial.items():
+-            candidate = project_credit(interval, 0, at, phase, self.quota,
+-                self.period, usage, usage+self.quantum)
+-            if candidate is not None: newest[phase] = candidate
+-        if not newest: raise Contradiction('latest-only phase set infeasible')
+-        for forecast in self.light:
+-            forecast.update(self.last_snapshot,self.last_usage,at,usage)
+-        self.intervals, self.latest_only = next_intervals, newest
+-        self.anchors.append(dict(report))
++            candidate = project_credit(
++                interval, self.last_snapshot, at, phase,
++                self.quota, self.period, low, high,
++            )
++            if candidate is not None:
++                next_intervals[phase] = candidate
++        if not next_intervals:
++            raise Contradiction('all public-law phase hypotheses infeasible')
++        self.intervals = next_intervals
+         self.last_snapshot, self.last_usage, self.last_sequence = at, usage, sequence
+         self.last_throttle, self.last_throttle_count = throttle, tc
+         return 'INGESTED'
+ 
+-    def projection(self, now, latest_only=False):
+-        source = self.latest_only if latest_only else self.intervals
+-        result = {p:current_projection(i,self.last_snapshot,now,p,self.quota,self.period)
+-                  for p,i in source.items()}
+-        return {p:i for p,i in result.items() if i is not None}
++    def support(self, now, public_order):
++        if now < self.last_snapshot:
++            raise ValueError('future report')
++        surviving = tuple(
++            phase for phase in public_order
++            if phase in self.intervals and current_projection(
++                self.intervals[phase], self.last_snapshot, now, phase,
++                self.quota, self.period,
++            ) is not None
++        )
++        if not surviving:
++            raise Contradiction('current projected support empty')
++        return surviving
+ 
+-    def evidence(self, now):
+-        if now < self.last_snapshot: raise ValueError('future report')
+-        history, latest = self.projection(now), self.projection(now,True)
+-        if not history or not latest: raise Contradiction('current projected support empty')
+-        def summary(values):
+-            widths = [hi-lo for lo,hi in values.values()]
+-            return dict(phase_count=len(values),mean_credit_width_ms=float(sum(widths)/len(widths)),
+-                min_credit_ms=float(min(lo for lo,hi in values.values())),
+-                max_credit_ms=float(max(hi for lo,hi in values.values())))
+-        contracted = len(history) < len(latest) or any(
+-            p in latest and hi-lo < latest[p][1]-latest[p][0] for p,(lo,hi) in history.items())
+-        return dict(history=summary(history), latest_only=summary(latest),
+-            chronology_contracts=contracted, report_age_ms=now-self.last_snapshot,
+-            latest_sequence=self.last_sequence, retained_anchors=len(self.anchors),
+-            older_unseen_not_rewound=self.older_unseen,
+-            lightweight_forecasts=[f.evidence() for f in self.light],
+-            coverage=None, coverage_reason='no evaluator hidden credit/phase labels admitted',
+-            decision_witness=None, decision_reason='same-G/PBQ arrival and service contract remains open')
+-

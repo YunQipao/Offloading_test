@@ -225,3 +225,9 @@ V7 targeted interface audit:22 independently charged literal cases PASS; these a
 ## V7 latest actual measurements, independently checked
 V7_MATCHED_ANCHOR_1 complete: flow25/27/29, J27modelms under API-at-invocation FIXED_CLOCK, attaining per-task bound. Old restricted waiting optimum37 retained; startup-binding gap is not algorithm originality.
 Gray batch1000fullcalls CPU1.181673758s, selfrusage1.182743s; onehost onebatch. MobileNet50fullpipeline batch mean CPU18.885787/20.296813/21.448670ms for three synthetic JPEG inputs13439/123121/232962B, each returns4000B. Cold/import/encoding overhead scope separate; external trained task model is not offloading training. No phone/quota speed measurement or actual network data. All source and raw preserved.
+
+
+## V7 反事实矩阵完成及续训状态
+固定20个父世界（12拟合、8开发信号）全部完成：389个选定状态、1040个独立计费反事实分支、94604次新推进，标签目标进程累计CPU6063.344872秒。不是1040独立环境，也不是最优因果动作价值。完整raw已读回，本轮全矩阵审查正在进行，尚未拟合B模型。修正critic数值单位后的D实际12episode探针完成20754次推进、676次eligible Actor/676 Critic优化步骤、2400位置动作，目标CPU1657.410871秒；仅证明训练与计费正确，不证明有效。V7_D_C3_TO100_SEED1正从已验证clean12继续到绝对100，BC不重复，逻辑目标240不变。没有GO-CONFIRM/SCALE。
+
+全20矩阵独立审查PASS：1040个分支全部200任务完成、389个anchor与父原始物理轨迹字节相同、1134对精确标签一致。TRAIN支持79键/41键达到至少3父世界；SIGNAL278个非anchor动作中208个满足support-only（125/163状态），CELL更严格保留202个（122状态）。覆盖不是全域保证。两位独立审查仅CONDITIONAL-ADMIT有限拟合数据，不代表模型已训练或获得GO-CONFIRM。

@@ -1,3 +1,10 @@
 
 ## Actual D0C1 probe — 12 full episodes
 Raw curve: results/v7/raw/V7_D_C1_PREFIX12_SEED1/target/progress.jsonl. CPU1458.762458s,18792trueadvances and620Actorupdates. Full240episodes were not run. Actor parameters changed after BC; this establishes optimization occurred, not generalization or superiority. Initial-state MCreturn magnitude10331–13898modelms contrasted with critic's current global bound9.58315modelms motivates exactly one predeclared numerical revision. Old12episodes are not pooled with new-unit configurations as a single uninterrupted learning curve. No confirmation outcomes have been seen.
+
+## Corrected-unit joint PPO: actual12episode costprobe
+20754actualadvances,2400positionheads,20754uploadheads,676eligibleActoroptimizersteps and676Criticsteps. Eligibility means a batch of nonforced legal actions, not a per-step nonzero-gradient guarantee; independent checkpoint comparison establishes aggregate movement in all32actor tensors. No per-step gradient norms were measured. TargetCPU1657.410871s,wall1717.455561s,RSS685858816B.
+
+![Exploratory training probe; not policy evaluation](figures/v7/d_rev1_probe12.png)
+
+Figure data/sourcehash/cost: figures/v7/d_rev1_probe12_data.json; first12mixed-condition returns do not establish convergence, causal repair benefit, greedy performance or generalization. Different modelseed fromD0prevents a paired numerical-repair effect claim. Every required task completed in each trainingepisode. Absolute100is the next approved resource boundary; the principal effectiveness target remains240if actually affordable.

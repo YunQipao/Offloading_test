@@ -1,0 +1,12 @@
+{
+  "B_used_plus_reserved": 467,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "launch_gate": true,
+  "reserved_cf_for_this_run": 100,
+  "run_id": "V7_B_LABEL_FIT_08",
+  "source_review_A": "research/v7/b_first_full_parent_value.md",
+  "source_review_B": "research/v7/b_first_full_parent_reliability.md",
+  "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+  "spec_identity": "ecd44b4d8381bf8bab7baaf34c25d67eac199959eacb5f15ff9e537fd0f5e9f0",
+  "steps_available": 50000
+}

@@ -7,7 +7,7 @@
   "collector_source_path": "scripts/v7_b_counterfactual.py",
   "counterfactual_branches": 100,
   "generator_source_sha256": "dcd9f9f312627738b878b6ceaaec173741d38ce96358e37b9cc03848cf9906a8",
-  "launch_authorized": false,
+  "launch_authorized": true,
   "max_counterfactual_branches": 100,
   "max_learning_related_steps": 50000,
   "max_states": 25,

@@ -1,0 +1,94 @@
+{
+  "confirmation_accessed": false,
+  "fit_authorized": false,
+  "generator_source_sha256": "dcd9f9f312627738b878b6ceaaec173741d38ce96358e37b9cc03848cf9906a8",
+  "parent_groups": {
+    "fitting": 12,
+    "heldout_signal": 8
+  },
+  "parents": [
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_FIT_01",
+      "source_parent_run_id": "V7_TEACHER_FIT_01"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_FIT_02",
+      "source_parent_run_id": "V7_TEACHER_FIT_02"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_FIT_03",
+      "source_parent_run_id": "V7_TEACHER_FIT_03"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_FIT_04",
+      "source_parent_run_id": "V7_TEACHER_FIT_04"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_FIT_05",
+      "source_parent_run_id": "V7_TEACHER_FIT_05"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_FIT_06",
+      "source_parent_run_id": "V7_TEACHER_FIT_06"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_FIT_07",
+      "source_parent_run_id": "V7_TEACHER_FIT_07"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_FIT_08",
+      "source_parent_run_id": "V7_TEACHER_FIT_08"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_FIT_09",
+      "source_parent_run_id": "V7_TEACHER_FIT_09"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_FIT_10",
+      "source_parent_run_id": "V7_TEACHER_FIT_10"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_FIT_11",
+      "source_parent_run_id": "V7_TEACHER_FIT_11"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_FIT_12",
+      "source_parent_run_id": "V7_TEACHER_FIT_12"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_SIGNAL_01",
+      "source_parent_run_id": "V7_TEACHER_SIGNAL_01"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_SIGNAL_02",
+      "source_parent_run_id": "V7_TEACHER_SIGNAL_02"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_SIGNAL_03",
+      "source_parent_run_id": "V7_TEACHER_SIGNAL_03"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_SIGNAL_04",
+      "source_parent_run_id": "V7_TEACHER_SIGNAL_04"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_SIGNAL_05",
+      "source_parent_run_id": "V7_TEACHER_SIGNAL_05"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_SIGNAL_06",
+      "source_parent_run_id": "V7_TEACHER_SIGNAL_06"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_SIGNAL_07",
+      "source_parent_run_id": "V7_TEACHER_SIGNAL_07"
+    },
+    {
+      "directory": "results/v7/raw/V7_B_LABEL_SIGNAL_08",
+      "source_parent_run_id": "V7_TEACHER_SIGNAL_08"
+    }
+  ],
+  "schema": "v7-B-full20-dataset-manifest-v1",
+  "selection": "all 20 enrolled whole parents, all stored selected states and their complete labeled action classes; no metadata-build exclusions",
+  "status": "METADATA_ONLY_NOT_FIT_PERMISSION"
+}

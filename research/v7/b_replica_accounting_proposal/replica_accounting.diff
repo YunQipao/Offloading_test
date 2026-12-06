@@ -1,0 +1,185 @@
+--- old/scripts/v7_b_fit.py
++++ proposed/scripts/v7_b_fit.py
+@@ -14,7 +14,7 @@
+ import random
+ 
+ SCHEMA='v7-B-joint-residual-85-rev1'
+-ARTIFACT_SCHEMA='v7-B-frozen-inference-v1'
++ARTIFACT_SCHEMA='v7-B-frozen-inference-v2'
+ BITS=frozenset([9,10,18,20]+list(range(26,33))+[33,44,45,56,57,65,73])
+ 
+ def digest(x):
+@@ -37,7 +37,7 @@
+     if method=='CELL':base.update(normalization='none; six-field public support-key fixed effects',l2=0.,intercept=False,cell_key='public_support_key_6',solver='weighted minimum-norm least squares',identification='same TRAIN pairgraph component and both keys support>=3',selection='none; TRAIN-only pair-incidence solve')
+     elif method=='RIDGE':base.update(l2=1.,intercept=False)
+     elif method=='MLP':base.update(widths=[85,32,16,1],activation='ReLU',optimizer='Adam',lr=.001,
+-        weight_decay=.0001,batch_states=32,max_epochs=100,seed=31001,selection='earliest tied epoch by grouped heldout paired-realization regret')
++        weight_decay=.0001,batch_states=32,max_epochs=100,initialization_seeds=[31001,31002,31003],selection='earliest tied epoch by grouped heldout paired-realization regret')
+     else:raise ValueError('one declared Ridge, MLP or mature CELL only')
+     return base
+ 
+@@ -246,10 +246,10 @@
+         mean_parent_anchor_gain_ms=sum(p['anchor_gain_ms'] for p in reports)/len(reports),
+         evidence_scope='paired original-future samples, clustered by parent; no causal-optimum or deployment netgain claim')
+ 
+-def artifact_payload(method,mean,std,support,parameters,*,config,source_manifest,dataset_hash):
++def artifact_payload(method,mean,std,support,parameters,*,config,source_manifest,dataset_hash,model_seed):
+     return dict(artifact_schema=ARTIFACT_SCHEMA,feature_schema=SCHEMA,method=method,mean=mean,std=std,
+         support=[dict(key=list(k),distinct_fitting_parents=v) for k,v in sorted(support.items(),key=lambda kv:repr(kv[0]))],
+-        parameters=parameters,logical_configuration=config,logical_configuration_sha256=digest(config),
++        parameters=parameters,model_seed=model_seed,logical_configuration=config,logical_configuration_sha256=digest(config),
+         training_source_manifest=source_manifest,dataset_manifest_sha256=dataset_hash,
+         training_parent_count=12,heldout_signal_count=8,signal_role=('diagnostic only; no fitted coefficient/normalization/support/selection uses signal' if method=='CELL' else 'early epoch selection only, never fit normalization/support/gradients'))
+ 
+@@ -267,6 +267,12 @@
+     if not permit.get('launch_gate') or not permit.get('learning_ready') or not spec.get('launch_authorized'):raise PermissionError('HELD')
+     if permit.get('spec_identity')!=digest(spec) or permit.get('run_id')!=spec['run_id']:raise PermissionError('exact fit identity')
+     config=logical_config(spec['method'])
++    model_seed=spec.get('model_seed')
++    if spec['method']=='MLP':
++        if config['seed'] is not None or config['initialization_seeds']!=[31001,31002,31003] or type(model_seed) is not int or model_seed not in config['initialization_seeds']:
++            raise ValueError('one independently metered MLP replica from fixed initialization allowlist')
++    elif model_seed is not None or config['seed'] is not None:
++        raise ValueError('deterministic Ridge/CELL has no initialization seed')
+     if spec['logical_configuration']!=config or spec['logical_configuration_sha256']!=digest(config) or permit.get('logical_configuration_sha256')!=digest(config):raise ValueError('one fixed declared config')
+     identity=permit.get('source_manifest_sha256','')
+     if type(identity) is not str or len(identity)!=64 or any(c not in '0123456789abcdef' for c in identity):raise ValueError('actual exact training source identity')
+@@ -281,7 +287,7 @@
+         zero_predictor=SupportCellArtifact(cell_keys,[0.]*len(cell_keys),cell_components)
+     else:zero_predictor=Zero()
+     zero=grouped_metrics(groups['heldout_signal'],zero_predictor,support)
+-    append(output/'training_curve.jsonl',dict(stage='before_fit',support_matched_zero=zero))
++    append(output/'training_curve.jsonl',dict(stage='before_fit',model_seed=model_seed,logical_configuration_sha256=digest(config),support_matched_zero=zero))
+     if spec['method']=='CELL':
+         import numpy as np
+         keys,components=cell_keys,cell_components;positions={k:i for i,k in enumerate(keys)}
+@@ -309,7 +315,7 @@
+             indices=[i for i,c in enumerate(components) if c==component]
+             offset=float(coefficients[indices].mean());coefficients[indices]-=offset
+         parameters=dict(keys=[list(k) for k in keys],values=coefficients.tolist(),components=components)
+-        payload=artifact_payload('CELL',mean,std,support,parameters,config=config,source_manifest=permit['source_manifest_sha256'],dataset_hash=reader.hashes[manifest_path])
++        payload=artifact_payload('CELL',mean,std,support,parameters,config=config,source_manifest=permit['source_manifest_sha256'],dataset_hash=reader.hashes[manifest_path],model_seed=model_seed)
+         fitted=predictor_from_payload(payload);metrics=grouped_metrics(groups['heldout_signal'],fitted,support)
+         append(output/'training_curve.jsonl',dict(stage='cell_minimum_norm_weighted_ls',linear_solves=1,optimizer_updates=0,
+             cells=len(keys),components=len(set(components)),rank=int(rank),expected_rank=expected_rank,pairs=fitted_pairs,
+@@ -328,7 +334,7 @@
+                     dx=values[pair['a']]-values[pair['b']];y=pair['residual_target']
+                     matrix+=weight*np.outer(dx,dx);rhs+=weight*dx*y
+         weights=np.linalg.solve(matrix,rhs).tolist();parameters=dict(weights=weights)
+-        payload=artifact_payload('RIDGE',mean,std,support,parameters,config=config,source_manifest=permit['source_manifest_sha256'],dataset_hash=reader.hashes[manifest_path])
++        payload=artifact_payload('RIDGE',mean,std,support,parameters,config=config,source_manifest=permit['source_manifest_sha256'],dataset_hash=reader.hashes[manifest_path],model_seed=model_seed)
+         fitted=predictor_from_payload(payload);metrics=grouped_metrics(groups['heldout_signal'],fitted,support)
+         append(output/'training_curve.jsonl',dict(stage='ridge_solved',linear_solves=1,optimizer_updates=0,signal=metrics))
+         selected_epoch=None;updates=0
+@@ -337,8 +343,8 @@
+         from torch import nn
+         torch.set_num_threads(1);torch.set_num_interop_threads(1)
+         with torch.random.fork_rng(devices=[]):
+-            torch.manual_seed(31001);model=nn.Sequential(nn.Linear(85,32),nn.ReLU(),nn.Linear(32,16),nn.ReLU(),nn.Linear(16,1)).double()
+-        optimizer=torch.optim.Adam(model.parameters(),lr=.001,weight_decay=.0001);rng=random.Random(31001)
++            torch.manual_seed(model_seed);model=nn.Sequential(nn.Linear(85,32),nn.ReLU(),nn.Linear(32,16),nn.ReLU(),nn.Linear(16,1)).double()
++        optimizer=torch.optim.Adam(model.parameters(),lr=.001,weight_decay=.0001);rng=random.Random(model_seed)
+         states=[]
+         for parent in groups['fitting']:
+             for state in parent['states']:
+@@ -358,7 +364,7 @@
+                 if not torch.isfinite(loss) or any(p.grad is not None and not torch.isfinite(p.grad).all() for p in model.parameters()):raise FloatingPointError('MLP gradient/loss')
+                 optimizer.step();updates+=1;losses.append(float(loss.detach()))
+             parameters=dict(mats=[model[i].weight.detach().tolist() for i in (0,2,4)],biases=[model[i].bias.detach().tolist() for i in (0,2,4)])
+-            current=artifact_payload('MLP',mean,std,support,parameters,config=config,source_manifest=permit['source_manifest_sha256'],dataset_hash=reader.hashes[manifest_path])
++            current=artifact_payload('MLP',mean,std,support,parameters,config=config,source_manifest=permit['source_manifest_sha256'],dataset_hash=reader.hashes[manifest_path],model_seed=model_seed)
+             fitted=predictor_from_payload(current);metrics=grouped_metrics(groups['heldout_signal'],fitted,support)
+             score=metrics['mean_parent_regret_ms']
+             if score<best:best=score;selected_epoch=epoch;payload=current
+@@ -383,7 +389,7 @@
+     if spec['method']=='CELL':
+         if any(fitted.predict_key(k)!=loaded.predict_key(k) for k in support):raise AssertionError('JSON cell lookup roundtrip')
+     elif any(fitted.predict(x)!=loaded.predict(x) for x in samples):raise AssertionError('JSON predictor roundtrip')
+-    exclusive(output/'result.json',dict(status='COMPLETE',method=spec['method'],training_starts=1,training_configurations=1,
++    exclusive(output/'result.json',dict(status='COMPLETE',method=spec['method'],model_seed=model_seed,training_starts=1,training_configurations=1,
+         environment_steps=0,counterfactual_branches_created=0,cf_label_branches=cf_total,optimizer_updates=updates,
+         selected_epoch=selected_epoch,coverage=coverage,signal=metrics,support_matched_zero=zero,
+         artifact_sha256=hashlib.sha256((output/'artifact.json').read_bytes()).hexdigest(),
+@@ -391,12 +397,20 @@
+         performance_scope='offline labeled-action diagnostic only; no closed-loop/independent confirmation claim'))
+     return payload
+ 
+-def load_policy(path,*,expected_artifact_sha256,expected_config_sha256,expected_training_source_sha256,support_matched_zero=False):
++def load_policy(path,*,expected_artifact_sha256,expected_config_sha256,expected_training_source_sha256,expected_model_seed,support_matched_zero=False):
+     """Pure-Python deployment; no torch/numpy/labels/trainer optimizer needed."""
+     raw=Path(path).read_bytes()
+     if hashlib.sha256(raw).hexdigest()!=expected_artifact_sha256:raise ValueError('artifact identity')
+     payload=json.loads(raw)
+     if payload['logical_configuration_sha256']!=expected_config_sha256 or digest(payload['logical_configuration'])!=expected_config_sha256 or payload['training_source_manifest']!=expected_training_source_sha256:raise ValueError('training lineage')
++    if payload['artifact_schema']!=ARTIFACT_SCHEMA or payload['feature_schema']!=SCHEMA:raise ValueError('B v2 artifact/feature schema')
++    method=payload['method'];actual_seed=payload['model_seed'];configuration=payload['logical_configuration']
++    if method not in ('RIDGE','MLP','CELL') or configuration!=logical_config(method):raise ValueError('B fixed logical family')
++    if method=='MLP':
++        if configuration['seed'] is not None or configuration['initialization_seeds']!=[31001,31002,31003] or type(actual_seed) is not int or type(expected_model_seed) is not int or actual_seed not in configuration['initialization_seeds'] or actual_seed!=expected_model_seed:
++            raise ValueError('B MLP replica seed mismatch or outside fixed allowlist')
++    elif actual_seed is not None or expected_model_seed is not None or configuration['seed'] is not None:
++        raise ValueError('B deterministic Ridge/CELL seed must be None')
+     from methods.v7_route_b import Actor
+     if any(type(r['distinct_fitting_parents']) is not int or not 1<=r['distinct_fitting_parents']<=12 for r in payload['support']):raise ValueError('support parent counts')
+     support={support_tuple(r['key']):r['distinct_fitting_parents'] for r in payload['support']}
+--- old/scripts/v7_learning_runner.py
++++ proposed/scripts/v7_learning_runner.py
+@@ -196,7 +196,12 @@
+         require(config_hash == spec['logical_configuration_sha256'] == approval['logical_configuration_sha256'], 'logical config identity')
+         require(usage['training_configurations']+int(config_hash not in identities) <= limits['training_configurations'], 'config cap')
+         if operation == 'b_fit':
+-            require(target_spec.get('model_seed') == target_spec['logical_configuration']['seed'] == spec.get('model_seed'), 'B fixed deterministic/MLP seed')
++            method=target_spec['method'];configuration=target_spec['logical_configuration']
++            require(method==configuration['method'] and method in ('RIDGE','CELL','MLP'),'B method/config identity')
++            if method=='MLP':
++                require(configuration['seed'] is None and configuration.get('initialization_seeds')==[31001,31002,31003], 'B one fixed MLP logical family')
++                require(type(target_spec.get('model_seed')) is int and target_spec['model_seed'] in configuration['initialization_seeds'] and spec.get('model_seed')==target_spec['model_seed'], 'single separately metered B MLP initialization')
++            else: require(target_spec.get('model_seed') is None and configuration['seed'] is None and spec.get('model_seed') is None, 'B deterministic Ridge/CELL seedNone')
+         else: require(type(target_spec['model_seed']) is int and spec['model_seed'] == target_spec['model_seed'], 'single model seed')
+     cpu_cap, wall_cap = spec['cpu_limit_seconds'], spec['wall_limit_seconds']
+     require(type(cpu_cap) is int and 1 <= cpu_cap <= 14400 and type(wall_cap) is int and cpu_cap <= wall_cap <= 21600, 'finite resource ceilings')
+--- old/scripts/v7_b_fit_entry.py
++++ proposed/scripts/v7_b_fit_entry.py
+@@ -51,7 +51,10 @@
+         fit=importlib.import_module('scripts.v7_b_fit')
+         configuration=fit.logical_config(spec['method'])
+         require(spec['logical_configuration']==configuration and digest(configuration)==permit['logical_configuration_sha256'],'fixedlogicalconfiguration')
+-        require(spec.get('model_seed')==configuration['seed'],'declaredseed')
++        if spec['method']=='MLP':
++            require(configuration['seed'] is None and configuration.get('initialization_seeds')==[31001,31002,31003], 'fixed MLP replica family')
++            require(type(spec.get('model_seed')) is int and spec['model_seed'] in configuration['initialization_seeds'], 'declared one MLP initialization')
++        else: require(spec.get('model_seed') is None and configuration['seed'] is None,'deterministic Ridge/CELL seedNone')
+         # Exact, documented alias for the author's sealed Reader interface.
+         # No new variables, training settings, datasets or seed are selected.
+         author_spec=dict(spec,inputs_sha256=spec['source_inputs'])
+@@ -74,8 +77,10 @@
+             author_result=json.loads((output/'fit/result.json').read_text())
+             require(author_result['status']=='COMPLETE' and author_result['method']==spec['method'],'authorfitnotcomplete')
+             require(author_result['logical_configuration_sha256']==digest(configuration),'fitconfigurationchanged')
++            require(author_result['model_seed']==spec.get('model_seed'),'fit replica provenance changed')
+             artifact=output/'fit/artifact.json'
+             require(artifact.is_file() and hashlib.sha256(artifact.read_bytes()).hexdigest()==author_result['artifact_sha256'],'missingorinvalidartifact')
++            require(json.loads(artifact.read_text())['model_seed']==spec.get('model_seed'),'artifact replica provenance changed')
+             coverage=author_result['coverage'];model_available=True
+             scientific='OFFLINE_FIT_ONLY_CLOSED_LOOP_INCONCLUSIVE'
+         status='COMPLETE'
+@@ -83,7 +88,7 @@
+     finally:
+         append(journal,dict(event='FINAL',status=status,learning_related_steps=0))
+         exclusive(output/'runner_summary.json',dict(status=status,error=error,scientific_status=scientific,
+-            scientific_INCONCLUSIVE=True,model_available=model_available,deployment_allowed=False,
++            scientific_INCONCLUSIVE=True,model_available=model_available,deployment_allowed=False,model_seed=spec.get('model_seed'),
+             author_result_path='fit/result.json' if author_result is not None else None,
+             artifact_path='fit/artifact.json' if model_available else None,coverage=coverage,
+             optimizer_updates=author_result['optimizer_updates'] if author_result is not None else 0,
+--- old/scripts/v7_candidate_entry.py
++++ proposed/scripts/v7_candidate_entry.py
+@@ -73,7 +73,7 @@
+             if spec.get('b_zero_scope')!=expected_scope:raise ValueError('explicit zero comparator mask scope required')
+         return load_policy(artifact,expected_artifact_sha256=spec['artifact_sha256'],
+             expected_config_sha256=spec['training_config_hash'],expected_training_source_sha256=spec['training_source_hash'],
+-            support_matched_zero=variant=='SUPPORT_ZERO')
++            expected_model_seed=spec['training_model_seed'],support_matched_zero=variant=='SUPPORT_ZERO')
+     if policy=='ROUTE_D':
+         from methods.v7_route_d_training import load_actor_only
+         artifact=root/spec['artifact_path']

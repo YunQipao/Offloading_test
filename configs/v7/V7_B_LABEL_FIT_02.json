@@ -3,8 +3,10 @@
   "counterfactual_branches": 100,
   "cpu_limit_seconds": 3600,
   "inputs_sha256": {
-    "configs/v7/cf_target_V7_B_LABEL_FIT_02.json": "cdd61dcbc950c01806dc6e00dd058a360f79b6228c375bf94dc26027a83e0080",
+    "configs/v7/cf_target_V7_B_LABEL_FIT_02.json": "fc31d030fdaf72aaf9bc18b371415a3f7fed44e644f36abc6a3b4508ce25c1f8",
     "requirements-v6-lock.txt": "515c10bcbefc2dbeb5093fdf7e33736109e171cf66a620a14e4127d10fa60ce7",
+    "research/v7/b_first_full_parent_reliability.md": "b3cd53ee694095e0602dde8099ec0dea0834dda031cca52c0f7f097a09fa16b2",
+    "research/v7/b_first_full_parent_value.md": "095c4197030bd422eabd881f5acab219da5e075cc738c4e519a884915a029f84",
     "research/v7/cf_dependency_actual_reliability.md": "d5266060a790d69432483a287bef32394072cec5d51b9801278cbfd6441c5b57",
     "research/v7/cf_dependency_actual_value.md": "e33f1245d947bb9459333c879a1df078ecdfe0e2446533bff236489ce4c70c4d",
     "research/v7/cf_label_parameter_matrix.json": "bfd3ec996fc2a5ce465d2bbcef8041720427d9f0323b392bc9e0ff3cd1c3dd00",
@@ -28,7 +30,7 @@
     "results/v7/raw/V7_TEACHER_FIT_02/target/public_stream.jsonl": "a161832e7dcf88d0bbc14d34ab7cb20a42436d851d80df151392fca1d37db41e",
     "results/v7/raw/V7_TEACHER_FIT_02/target/result.json": "4f06196a9d9b788b74776d595da15fee0f91e2d644513632407b9e1e4047dbc7"
   },
-  "launch_authorized": false,
+  "launch_authorized": true,
   "logical_cpus": 1,
   "max_learning_related_steps": 50000,
   "memory_mib": 2048,

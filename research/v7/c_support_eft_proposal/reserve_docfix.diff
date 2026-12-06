@@ -1,0 +1,11 @@
+--- work/v7_learning_proposals/c_support_eft/CONTRACT.reserve_docfix.before.txt
++++ work/v7_learning_proposals/c_support_eft/CONTRACT.md
+@@ -69,7 +69,7 @@
+ 
+ 配套`probe_preregistration.json`固定世界为PUBLIC validation列表中**第一个MOBILENET/rho=.6**：seed783974200425960，200 required jobs。此world在旧A等诊断中已曝光，明确是seen development；不是确认/独立新test，也不能因C未见closed-loop标签便改称未见。选择规则来自public顺序，不看C收缩/flow；不能失败换seed。
+ 
+-最多2 attempts：顺序1 untouched thin SEPARATE/M0 Calendar，顺序2本提案C-support-EFT；相同冻结application recipe/exogenous world、ACTUAL_WALL、原sharedcontrol+latevalidation。先baseline顺序避免事后选择顺序；单pair存在OS时序/顺序混淆，不能作效应精估。无其他AVG/EWMA物理arm、CF、training、重复seed或自动retry；受影响审计独立计量但不偷偷增加physical worlds。未填预算release/runID等activation字段；Director只有D当前同源段完成、队列状态安全及剩余额度/150confirmation保留/资源核对后，才可申请独立exact source/config/runner gate。现在不能运行此JSON。
++最多2 attempts：顺序1 untouched thin SEPARATE/M0 Calendar，顺序2本提案C-support-EFT；相同冻结application recipe/exogenous world、ACTUAL_WALL、原sharedcontrol+latevalidation。先baseline顺序避免事后选择顺序；单pair存在OS时序/顺序混淆，不能作效应精估。无其他AVG/EWMA物理arm、CF、training、重复seed或自动retry；受影响审计独立计量但不偷偷增加physical worlds。未填预算release/runID等activation字段；Director只有D当前同源段完成、队列状态安全及剩余额度/当前确认保留 **180 ordinary /43200 CPU seconds /750k steps**/资源核对后，才可申请独立exact source/config/runner gate。用户hard floor为150 ordinary；它只是不可低于的底线，**不是将当前180 ordinary保留额自动释放到150的授权**，也不自动释放43200 CPU seconds或750k steps保留。当前fixed source及D同源段约束继续有效，不能active切树。现在不能运行此JSON。
+ 
+ 既有producer/API/clock、application marks/speeds/net/cap/reward、fixed baselines全部不动。需要隔离immutable source bundle与dependencies hash核对后才可promote，不能趁训练空档替换共享tree。Cold import/startup和actor回调成本分开报告，原始失败计账，不把两个物理runs并作一个unit。
+ 

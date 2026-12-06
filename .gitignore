@@ -15,3 +15,6 @@ work/
 # External CPU app dependencies/weights: private local+server assets, hash manifests tracked.
 /data/v7/app_assets/
 /.venv_v7/
+
+# Analysis-only local font cache
+logs/v7/matplotlib/

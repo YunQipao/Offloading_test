@@ -1,0 +1,46 @@
+{
+  "status": "SOURCE_PROPOSAL_NOT_ACTIVATED",
+  "revision_consumed": false,
+  "selection": "first PUBLIC validation MOBILENET rho=.6 in stored order; seen development",
+  "public_pool_path": "research/v7/train_validation_seed_pools.json",
+  "public_pool_sha256": "043a7080264ca6e42fe00a951a1dbfe47f4cb5eb53e05432006f09240249f963",
+  "world": {
+    "application": "MOBILENET",
+    "rho": 0.6,
+    "seed": 783974200425960,
+    "required_jobs": 200
+  },
+  "clock": "ACTUAL_WALL",
+  "upload_rule": "M0_COMMON",
+  "max_physical_ordinary_attempts": 2,
+  "max_CF": 0,
+  "max_training_starts": 0,
+  "arms": [
+    {
+      "order": 1,
+      "factory": "make_full_calendar",
+      "implementation": "untouched ActorOnlyBaseline(SEPARATE,M0_COMMON)"
+    },
+    {
+      "order": 2,
+      "factory": "CSupportEFT",
+      "implementation": "proposal.py; static support scoring facade only"
+    }
+  ],
+  "automatic_retry": false,
+  "replace_seed": false,
+  "shadow_controller_in_actor": false,
+  "affected_audits": "separately metered and gated, source/data fixtures only; no extra physical world",
+  "activation": {
+    "source_review": null,
+    "affected_audit_release": null,
+    "affected_audit_results": null,
+    "D_same_source_segment_completion": null,
+    "budget_release": null,
+    "resource_and_queue_gate": null,
+    "immutable_source_bundle": null,
+    "exact_runner_and_config_approval": null,
+    "run_ids": null
+  },
+  "limits": "not a launcher; no confirmation access; no physical source/clock/info change; no causal same-state claim from different trajectories"
+}

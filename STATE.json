@@ -899,7 +899,7 @@
     "future_unpublished_results_private_only": true
   },
   "active_agents": [],
-  "updated_at_utc": "2026-12-06T14:09:00.158513+00:00",
+  "updated_at_utc": "2026-12-06T16:51:21.480562+00:00",
   "phase": "V6 independent diagnosis, learning environment and new-budget gate",
   "next_action": "Read V6_REPORT and final A/B. Read-only model/information/application contract triage only; no automatic training, confirmation, scale, topic switch or public push.",
   "github_v5_publication": {
@@ -1121,7 +1121,7 @@
     "history": "research/history/v7_start_20261206",
     "gates": {
       "BENCHMARK-READY": "SCOPED_84_COMPLETE_PAIR_EVALS_VALID_BOUNDS_AND_TINY_M1_CERTIFICATE; no200task causaloptimum",
-      "LEARNING-READY": "SCOPED_D_C1_PREFIX12_ONLY, actual20data+8audit, freshA/B",
+      "LEARNING-READY": "SCOPED_C3_ABSOLUTE100_ONLY; same-source resume12->100 active; B full20 raw review pending, no Bfit/Cactor execution",
       "MODEL-READY": "SCOPED_E2_APP20x10_EDGES3_RHO.2/.6/.9; referencehost CPU calibrated; synthetic network/ideal cap, not Linux service guarantee"
     },
     "publication": "PRIVATE",
@@ -1131,7 +1131,9 @@
       "experiments/v6/REGISTRY.jsonl": "33501b57365e937d3dcb5ec5787af4a98c99418186d99f2896c419f2d04386b0"
     },
     "usage": {
-      "active_run_ids": [],
+      "active_run_ids": [
+        "V7_D_C3_TO100_SEED1"
+      ],
       "administration_failure_reservations": [
         {
           "id": "V7_LOAD56_ADMIN_PRETARGET_FAILURE_1",
@@ -1151,36 +1153,36 @@
           "seconds": 10
         }
       ],
-      "counterfactual_branch_environment_steps": 1606,
-      "counterfactual_branches": 174,
-      "counterfactual_parent_environment_steps": 595,
+      "counterfactual_branch_environment_steps": 93836,
+      "counterfactual_branches": 1214,
+      "counterfactual_parent_environment_steps": 2969,
       "counterfactual_reserved_branches": 0,
-      "cpu_reserved_seconds": 3446.0,
+      "cpu_reserved_seconds": 18116.0,
       "data_generation_environment_steps": 2374,
       "evaluation_environment_steps": 30083,
       "evaluation_location_actions": 21513,
       "evaluation_no_action_advances": 43,
       "evaluation_upload_proposals": 14368,
       "gpu_seconds": 0,
-      "learning_completed_actualphysicalticks": 21954,
-      "learning_completed_environment_steps": 24560,
-      "learning_completed_location_actions": 9723,
+      "learning_completed_actualphysicalticks": 961708,
+      "learning_completed_environment_steps": 139918,
+      "learning_completed_location_actions": 125522,
       "learning_completed_no_action_advances": 309,
-      "learning_completed_upload_heads": 24251,
-      "learning_completed_upload_proposals": 22231,
+      "learning_completed_upload_heads": 139609,
+      "learning_completed_upload_proposals": 107356,
       "learning_evaluation_environment_steps": 1193,
-      "learning_related_environment_steps": 24560,
-      "learning_steps_reserved": 0,
+      "learning_related_environment_steps": 139918,
+      "learning_steps_reserved": 180000,
       "logical_training_config_hashes": [
         "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a",
         "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc"
       ],
-      "measured_administration_cpu_seconds": 58.93132795,
-      "measured_experiment_cpu_seconds": 3266.519713,
-      "measured_runner_cpu_seconds": 17.079818852,
-      "ordinary_evaluations": 342,
+      "measured_administration_cpu_seconds": 71.35421779,
+      "measured_experiment_cpu_seconds": 10987.275456000001,
+      "measured_runner_cpu_seconds": 23.201482161999998,
+      "ordinary_evaluations": 362,
       "route_B_cf_reserved_branches": 0,
-      "route_B_counterfactual_branches": 7,
+      "route_B_counterfactual_branches": 1047,
       "route_B_dependency_cf_attempts": 7,
       "route_B_dependency_cf_reserved": 0,
       "route_B_dependency_parent_attempts": 3,
@@ -2894,11 +2896,116 @@
           "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
           "run_id": "V7_D_C3_MODEL_AUDIT_1",
           "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_FIT_01",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_D_C3_PREFIX12_SEED1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_FIT_02",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_FIT_03",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_FIT_04",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_FIT_05",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_FIT_06",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_FIT_07",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_FIT_08",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_FIT_09",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_FIT_10",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_FIT_11",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_FIT_12",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_SIGNAL_01",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_SIGNAL_02",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_SIGNAL_03",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_SIGNAL_04",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_SIGNAL_05",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_SIGNAL_06",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_SIGNAL_07",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_LABEL_SIGNAL_08",
+          "seconds": 10
         }
       ],
       "training_configurations": 2,
-      "training_environment_steps": 18792,
-      "training_starts": 3
+      "training_environment_steps": 39546,
+      "training_starts": 5
     },
     "first_probe": "V7_COST_LOCAL_MEDIUM_1 SUCCEEDED cost-only",
     "interface_audits": {
@@ -2922,22 +3029,383 @@
   "active_deadline_utc": "2026-12-09T07:02:01+00:00",
   "historical_top_level_budget_scope": "V1-V5 preserved; active V7 ledger supersedes for new work",
   "v7_runtime_snapshot": {
-    "at_utc": "2026-12-06T14:09:00.158513+00:00",
-    "ordinary_evaluations": 341,
-    "counterfactual_branches": 174,
-    "training_starts": 2,
-    "training_configurations": 1,
-    "training_environment_steps": 18792,
-    "learning_related_environment_steps": 24560,
-    "measured_cpu_seconds": 3337.0077053920004,
-    "capacity_reserved_not_measured_cpu_seconds": 3436.0,
-    "active_run_ids": []
+    "at_utc": "2026-12-06T17:15:01.352259+00:00",
+    "server_ledger_authoritative": true,
+    "active": [
+      "V7_D_C3_TO100_SEED1"
+    ],
+    "queue_state": {
+      "children": [
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_FIT_02"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T15:23:43.046880+00:00",
+          "pid": 281474,
+          "run_id": "V7_B_LABEL_FIT_02",
+          "started_at_utc": "2026-12-06T15:17:01.147871+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_FIT_02.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_FIT_03"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T15:27:43.915016+00:00",
+          "pid": 281574,
+          "run_id": "V7_B_LABEL_FIT_03",
+          "started_at_utc": "2026-12-06T15:23:43.772940+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_FIT_03.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_FIT_04"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T15:29:04.857419+00:00",
+          "pid": 281576,
+          "run_id": "V7_B_LABEL_FIT_04",
+          "started_at_utc": "2026-12-06T15:27:44.137243+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_FIT_04.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_FIT_05"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T15:29:30.293462+00:00",
+          "pid": 281578,
+          "run_id": "V7_B_LABEL_FIT_05",
+          "started_at_utc": "2026-12-06T15:29:05.073667+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_FIT_05.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_FIT_06"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T15:29:50.265387+00:00",
+          "pid": 281607,
+          "run_id": "V7_B_LABEL_FIT_06",
+          "started_at_utc": "2026-12-06T15:29:30.502916+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_FIT_06.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_FIT_07"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T15:48:15.914426+00:00",
+          "pid": 281637,
+          "run_id": "V7_B_LABEL_FIT_07",
+          "started_at_utc": "2026-12-06T15:29:50.514581+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_FIT_07.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_FIT_08"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T15:54:53.856834+00:00",
+          "pid": 281667,
+          "run_id": "V7_B_LABEL_FIT_08",
+          "started_at_utc": "2026-12-06T15:48:16.655099+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_FIT_08.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_FIT_09"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T16:00:19.199005+00:00",
+          "pid": 281697,
+          "run_id": "V7_B_LABEL_FIT_09",
+          "started_at_utc": "2026-12-06T15:54:54.135539+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_FIT_09.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_FIT_10"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T16:01:51.826531+00:00",
+          "pid": 281699,
+          "run_id": "V7_B_LABEL_FIT_10",
+          "started_at_utc": "2026-12-06T16:00:19.475874+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_FIT_10.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_FIT_11"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T16:02:15.530398+00:00",
+          "pid": 281729,
+          "run_id": "V7_B_LABEL_FIT_11",
+          "started_at_utc": "2026-12-06T16:01:52.070809+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_FIT_11.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_FIT_12"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T16:02:32.626384+00:00",
+          "pid": 281731,
+          "run_id": "V7_B_LABEL_FIT_12",
+          "started_at_utc": "2026-12-06T16:02:15.721430+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_FIT_12.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_SIGNAL_01"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T16:18:17.183804+00:00",
+          "pid": 281733,
+          "run_id": "V7_B_LABEL_SIGNAL_01",
+          "started_at_utc": "2026-12-06T16:02:32.892858+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_SIGNAL_01.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_SIGNAL_02"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T16:25:11.127584+00:00",
+          "pid": 281791,
+          "run_id": "V7_B_LABEL_SIGNAL_02",
+          "started_at_utc": "2026-12-06T16:18:17.705553+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_SIGNAL_02.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_SIGNAL_03"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T16:29:24.595646+00:00",
+          "pid": 281793,
+          "run_id": "V7_B_LABEL_SIGNAL_03",
+          "started_at_utc": "2026-12-06T16:25:11.582058+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_SIGNAL_03.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_SIGNAL_04"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T16:30:58.282184+00:00",
+          "pid": 281795,
+          "run_id": "V7_B_LABEL_SIGNAL_04",
+          "started_at_utc": "2026-12-06T16:29:25.008799+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_SIGNAL_04.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_SIGNAL_05"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T16:31:21.397572+00:00",
+          "pid": 281797,
+          "run_id": "V7_B_LABEL_SIGNAL_05",
+          "started_at_utc": "2026-12-06T16:30:58.570611+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_SIGNAL_05.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_SIGNAL_06"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T16:31:41.884692+00:00",
+          "pid": 281799,
+          "run_id": "V7_B_LABEL_SIGNAL_06",
+          "started_at_utc": "2026-12-06T16:31:21.617512+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_SIGNAL_06.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_SIGNAL_07"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T16:38:48.999079+00:00",
+          "pid": 281801,
+          "run_id": "V7_B_LABEL_SIGNAL_07",
+          "started_at_utc": "2026-12-06T16:31:42.139751+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_SIGNAL_07.runner_stdout.log"
+        },
+        {
+          "command": [
+            "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+            "-m",
+            "scripts.v7_cf_runner",
+            "--run",
+            "V7_B_LABEL_SIGNAL_08"
+          ],
+          "exit_code": 0,
+          "finished_at_utc": "2026-12-06T16:45:22.284966+00:00",
+          "pid": 281803,
+          "run_id": "V7_B_LABEL_SIGNAL_08",
+          "started_at_utc": "2026-12-06T16:38:49.343843+00:00",
+          "stdout": "logs/v7/remaining19_labels_dispatch/V7_B_LABEL_SIGNAL_08.runner_stdout.log"
+        }
+      ],
+      "completed": [
+        "V7_B_LABEL_FIT_02",
+        "V7_B_LABEL_FIT_03",
+        "V7_B_LABEL_FIT_04",
+        "V7_B_LABEL_FIT_05",
+        "V7_B_LABEL_FIT_06",
+        "V7_B_LABEL_FIT_07",
+        "V7_B_LABEL_FIT_08",
+        "V7_B_LABEL_FIT_09",
+        "V7_B_LABEL_FIT_10",
+        "V7_B_LABEL_FIT_11",
+        "V7_B_LABEL_FIT_12",
+        "V7_B_LABEL_SIGNAL_01",
+        "V7_B_LABEL_SIGNAL_02",
+        "V7_B_LABEL_SIGNAL_03",
+        "V7_B_LABEL_SIGNAL_04",
+        "V7_B_LABEL_SIGNAL_05",
+        "V7_B_LABEL_SIGNAL_06",
+        "V7_B_LABEL_SIGNAL_07",
+        "V7_B_LABEL_SIGNAL_08"
+      ],
+      "cpu_scope": "own process_time afterimports only; child runner/target CPU already charged by receipts, never summed again",
+      "current": null,
+      "deduplicated": [],
+      "dispatcher_source_sha256": "3ac8d86a7ca695be8c5212b894f4f5d1640ba665d1fca6471d10aea6e7a433b0",
+      "finished_at_utc": "2026-12-06T16:45:22.876863+00:00",
+      "heartbeat_at_utc": "2026-12-06T16:45:19.461021+00:00",
+      "label_target_CPU_lifetime_seconds": 6063.344872000001,
+      "measured_partial_own_cpu_seconds": 5.884473765999999,
+      "next_command": [
+        "/luot/luotao/Offloading_TMC_Research/.venv_v7/bin/python",
+        "-m",
+        "scripts.v7_cf_runner",
+        "--run",
+        "V7_B_LABEL_SIGNAL_08"
+      ],
+      "pid": 281473,
+      "run_order": [
+        "V7_B_LABEL_FIT_02",
+        "V7_B_LABEL_FIT_03",
+        "V7_B_LABEL_FIT_04",
+        "V7_B_LABEL_FIT_05",
+        "V7_B_LABEL_FIT_06",
+        "V7_B_LABEL_FIT_07",
+        "V7_B_LABEL_FIT_08",
+        "V7_B_LABEL_FIT_09",
+        "V7_B_LABEL_FIT_10",
+        "V7_B_LABEL_FIT_11",
+        "V7_B_LABEL_FIT_12",
+        "V7_B_LABEL_SIGNAL_01",
+        "V7_B_LABEL_SIGNAL_02",
+        "V7_B_LABEL_SIGNAL_03",
+        "V7_B_LABEL_SIGNAL_04",
+        "V7_B_LABEL_SIGNAL_05",
+        "V7_B_LABEL_SIGNAL_06",
+        "V7_B_LABEL_SIGNAL_07",
+        "V7_B_LABEL_SIGNAL_08"
+      ],
+      "source_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+      "staged_sha256": "799c710518df089ce3fd74b7645921ee998cf9594b6984901201a861e66519c2",
+      "started_at_utc": "2026-12-06T15:17:00.755469+00:00",
+      "status": "SUCCEEDED",
+      "updated_at_utc": "2026-12-06T16:45:22.876889+00:00",
+      "wall_seconds": 5302.12980774045
+    },
+    "snapshot_note": "in-flight branch/CPU/step reservations are capacity, not measured use",
+    "source": "server TRAINING_BUDGET_V7.json readback; in-flight CPU not settled",
+    "d_train": {
+      "run_id": "V7_D_C3_TO100_SEED1",
+      "pid": 281903,
+      "status": "RUNNING",
+      "start_utc": "2026-12-06T16:52:34.025410+00:00",
+      "last_observed_episode_started_ordinal": 22,
+      "absolute_episode_target": 100,
+      "logical_horizon": 240,
+      "BC_repeated": false,
+      "source_manifest_sha256": "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081"
+    }
   },
   "v7_next_action": "Independent raw CF gate review; integrate reviewed CELL baseline and sole D critic-unit revision; affected C3 model audit before actual revised training",
   "v7_current_queue": [
-    "Exact first full CF parent / C3 actual prefix approvals",
-    "First full CF parent measured cost",
-    "Actual revised C3 12episode training probe"
+    "Remaining19 CF parents: SUCCEEDED None",
+    "V7_D_C3_TO100_SEED1 exact reviewed but not activated; await queue terminal/reconciliation",
+    "Bseedmetadata and Ctemporal proposals HELD until frozen D source phase ends"
   ],
   "v7_confirmation_metadata": {
     "manifest": "research/v7/confirmation_manifest.json",

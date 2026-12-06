@@ -1,0 +1,84 @@
+"""SOURCE-ONLY, NOT RUN HERE. Stdlib administrative proposal generator; no imports
+from the project, checkpoint deserialization, target invocation, or live writes.
+Call only AFTER a successful settled owned parent exists and independent checkpoint
+metadata inspection is available. Output stays under this assigned proposal folder.
+It emits HELD drafts, never execution approval or promoted configs.
+"""
+import argparse
+import copy
+import hashlib
+import json
+from pathlib import Path
+
+MF = '538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081'
+LOGICAL = '346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc'
+CHUNKS = {
+    (100,200): ('V7_D_C3_TO100_SEED1','V7_D_C3_TO200_SEED1',200000,14400,21600),
+    (200,240): ('V7_D_C3_TO200_SEED1','V7_D_C3_TO240_SEED1',90000,7200,10800),
+    (100,120): ('V7_D_C3_TO100_SEED1','V7_D_C3_TO120_SEED1',45000,4200,6300),
+    (120,200): ('V7_D_C3_TO120_SEED1','V7_D_C3_TO200_SEED1',170000,14400,21600),
+}
+def digest(v):
+    return hashlib.sha256(json.dumps(v,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+def sha(p):
+    h=hashlib.sha256()
+    with p.open('rb') as f:
+        for block in iter(lambda:f.read(1024*1024),b''): h.update(block)
+    return h.hexdigest()
+def require(v,s):
+    if not v: raise ValueError(s)
+def read(p): return json.loads(p.read_text())
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--from-episode',type=int,required=True)
+    parser.add_argument('--to-episode',type=int,required=True)
+    args=parser.parse_args()
+    home=Path(__file__).resolve().parent
+    root=home.parents[2]
+    start,stop=args.from_episode,args.to_episode
+    parent,run,steps,cpu,wall=CHUNKS[(start,stop)]
+    budget=read(root/'TRAINING_BUDGET_V7.json');usage=budget['usage']
+    require(not usage['active_run_ids'] and not usage.get('blocking_records'),'parent/other work must be terminal and reconciled')
+    parentdir=root/'results/v7/raw'/parent
+    receipt=read(parentdir/'receipt.json');result=read(parentdir/'target/result.json')
+    outcome=result['outcome']
+    require(receipt['run_id']==parent and receipt['status']=='SUCCEEDED' and receipt['exit_code']==0,'successful owned parent required')
+    require(not receipt['timed_out'] and receipt['parent_error'] is None and receipt['result_error'] is None,'parent errors')
+    require(not receipt['partial_counter_unknown'] and receipt['unresolved_step_capacity']==0,'parent unresolved counters')
+    accounting=receipt['interaction_accounting']
+    require(accounting['final'] and accounting['error'] is None and accounting['attempts']==accounting['completed'],'parent journal unsettled')
+    require(receipt['source_sha256']==MF and receipt['config']['logical_configuration_sha256']==LOGICAL,'parent identity')
+    require(result['status']=='PREFIX_COMPLETE' and result['incomplete_advance_accounting'] is False,'clean prefix result')
+    require(outcome['trained_episodes_total']==start and outcome['resource_stop_target']==start,'exact absolute parent boundary')
+    require(outcome['model_seed']==7308101 and outcome['replica']==0 and outcome['value_unit_ms']==1000 and outcome['logical_horizon']==240,'frozen parent metadata')
+    require(outcome['logical_configuration_sha256']==LOGICAL,'logical identity')
+    require(result['learning_related_steps']==accounting['attempts'] and result['environment_steps']==accounting['completed'],'parent result counters')
+    manifest={str(p.relative_to(root)):sha(p) for d in ('simulator','baselines','methods','scripts') for p in sorted((root/d).rglob('*.py')) if not p.name.startswith('._')}
+    manifest['requirements-v6-lock.txt']=sha(root/'requirements-v6-lock.txt')
+    require(digest(manifest)==MF,'source changed: no migration or auto source patch')
+    require(not (root/'results/v7/raw'/run).exists(),'proposed output already exists')
+    registry=root/'experiments/v7/REGISTRY.jsonl'
+    require(all(json.loads(line).get('run_id')!=run for line in registry.read_text().splitlines()),'run already registered')
+    inner=read(root/'configs/v7/learning_target_V7_D_C3_TO100_SEED1.json')
+    outer=read(root/'configs/v7/V7_D_C3_TO100_SEED1.json')
+    require(digest(inner['logical_configuration'])==LOGICAL,'template logical config')
+    # Opaque byte hashing only. Independent checkpoint contents/RNG/optimizer review
+    # remains mandatory; this generator does not pretend to certify a torch payload.
+    bindings={str((parentdir/name).relative_to(root)):sha(parentdir/name) for name in ('receipt.json','target/checkpoint.pt','target/result.json','target/progress.jsonl','target/registration_progress.jsonl','target/runtime_source_lineage.json','target/rollouts/manifest.jsonl')}
+    for p,h in inner['source_inputs'].items(): require(sha(root/p)==h,'template dependency changed: '+p)
+    inner.update(run_id=run,launch_authorized=False,stop_after_episode=stop,prefix_episodes=None,max_learning_related_steps=steps,resume_checkpoint=f'results/v7/raw/{parent}/target/checkpoint.pt',resume_receipt=f'results/v7/raw/{parent}/receipt.json')
+    inner['source_inputs'].update(bindings);inner['source_sha256']=digest(inner['source_inputs'])
+    target=f'configs/v7/learning_target_{run}.json'
+    outer['inputs_sha256'].pop(outer['target_spec'])
+    outer.update(run_id=run,launch_authorized=False,target_spec=target,max_learning_related_steps=steps,cpu_limit_seconds=cpu,wall_limit_seconds=wall,source_review_A=None,source_review_B=None)
+    outer['inputs_sha256'].update({p:h for p,h in inner['source_inputs'].items() if not p.endswith('.py')})
+    # The held inner byte hash is computed from exactly the bytes written below.
+    encoded=(json.dumps(inner,sort_keys=True,indent=2,allow_nan=False)+'\n').encode()
+    outer['inputs_sha256'][target]=hashlib.sha256(encoded).hexdigest()
+    packet=home/f'{start}_to_{stop}'
+    packet.mkdir(exist_ok=False)
+    (packet/'inner.HELD.json').write_bytes(encoded)
+    (packet/'outer.HELD.json').write_text(json.dumps(outer,sort_keys=True,indent=2)+'\n')
+    (packet/'evidence_bindings.json').write_text(json.dumps(dict(status='HELD_NOT_APPROVAL',parent_files=bindings,full_source_manifest=manifest,full_source_sha256=MF,logical_sha256=LOGICAL,additional_training_starts=1,new_configurations=0,additional_episodes=stop-start,checkpoint_contents_independent_review_required=True,promotion_requires='fresh exact independent reviews, current resources/reserves/deadline, final launch flags and recalculated inner/outer/approval hashes; Root only'),sort_keys=True,indent=2)+'\n')
+    print(packet)
+if __name__=='__main__': main()

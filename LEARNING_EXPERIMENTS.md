@@ -40,3 +40,8 @@ V6源码收尾：A/B已验证报告的接口/源码安全缺口修复；实际�
 
 ## V7 actual foundation (not formal training)
 20teacher parents COMPLETE,12fit/8heldoutsignal,2374paid public advances. D composite audit V7_D_MODEL_AUDIT_1 PASS8assertions, actualBC10/PPO4/critic4syntheticupdates, CPU5.750428s/RSS312049664B. Auditartifact AUDIT_ONLY_NOT_A_RESEARCH_MODEL.pt is forbidden deployment. C1literalconfig8c74d305 and new48dimownassociation schema frozen. FreshA/B readiness scopes only one real12ep costprefix, full240/triple-seed/scratch stillheld pending actualcost. V6weights/runs immutable, no oldPPO/MLPrescue.
+
+
+## V7实际更新：完整有限反事实数据与同源续训
+B：20个预登记父世界全部成功，389状态/1040独立分支；12拟合与8开发验证整世界隔离。所有分支数据仍是原配对未来下固定AVG后续策略的实现代价，不是期望最优Q，8开发世界不是最终确认集。正在独立原始数据/支持覆盖审查，未开始拟合。
+D：C3_PREFIX12真实完成12完整200任务episode；20754环境推进，676 eligible Actor步骤，676 Critic步骤，BC60。数值修正仅改变Critic单位和损失尺度；环境物理奖励仍以模型ms定义。独立raw审查后批准的C3_TO100已在授权服务器运行，resume12到100且不重复BC。100为资源结算边界而非完整效能训练或选优点；当前无性能优越、收敛或可扩展性结论。

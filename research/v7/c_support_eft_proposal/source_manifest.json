@@ -1,0 +1,28 @@
+{
+  "status": "SOURCE_ONLY_NOT_TESTED_NOT_PROMOTED",
+  "verification": "SHA256 of bytes only; no source imports, compile, AST, filter/model/test execution",
+  "files": {
+    "methods/v7_route_c.py": "ec42ca109d69bd1dda0304900ff6e5b85736e6535bf3e83d84b30f67b31e8579",
+    "baselines/v6_policies.py": "963ceb9cbdbb8452dfcc714114bc683df0ec3a3a79fb582e60f5b6ae047b4903",
+    "methods/v6_features.py": "826ac0dbdb675f7ffa6ee6e5af58e3a9e529e5af53983219de8b954db251867d",
+    "baselines/v5_simple_controls.py": "6468e423eb84ac2dd6802841fa7816eab1a6cd78a96ab4eb9ce22a7143b5b84f",
+    "simulator/v7_platform/actor_only_baseline.py": "15a485edc6c71ea85e8a5d7f9e7632d48f25012e53951c5436dcc4053a382b16",
+    "simulator/v7_platform/public_bridge.py": "5b6a3f36436253e44d7e20b4502d24cd3938de125be341eb3432e44c04385f06",
+    "simulator/v7_public_api.py": "575c98703135b5da8633fc24b89e34a8bce9d9a5cd011feab3ec4a61a694bf79",
+    "simulator/v5_kernel.py": "8fc640da04f988c8265e8e30d3b04684433784662d6057b2bda50cbd3fb4e394",
+    "simulator/v7_application_workload.py": "db597b2ed35d1774672dbf5c8991ce00aaca9fbb388dbdf5a6589f32b9bb451b",
+    "research/v7/temporal_outerset_theory_review.md": "52a182afc778117751a1616269c93b2708fcd60c0c9f88f4c64db9ec901c8e1e",
+    "research/v7/c_temporal_revision_admission_value.md": "3b88e403dc2e469fa26c91fa92f586748ce8c777bcb56bf1a89ac738b62ca5fb",
+    "research/v7/c_temporal_revision_admission_reliability.md": "2e6cc48178ca98e1fe610fe0154311fcfff8f3fb80846d4c192b6988388477fe",
+    "research/v7/train_validation_seed_pools.json": "043a7080264ca6e42fe00a951a1dbfe47f4cb5eb53e05432006f09240249f963",
+    "work/v7_learning_proposals/c_support_eft/proposal.py": "f02de38dda2f2aa003a427798953c0b7165f6049804914ddfaca49dbf8fb3c75",
+    "work/v7_learning_proposals/c_support_eft/CONTRACT.md": "2f4364aab4105b4ea9224e2ffb10931b7c0cce9698b1eabbab4f41571a7b5e2a",
+    "work/v7_learning_proposals/c_support_eft/probe_preregistration.json": "8fa996e63e533775c179727b6272cde84856c0d574ab2fc3d21ffcb9b8c59024",
+    "work/v7_learning_proposals/c_support_eft/c0_state_extraction.diff": "32f1d475908d68a529f7da3edd7ba2f12ae17d9934aa1781b3d16b8d5b29c4db",
+    "work/v7_learning_proposals/c_support_eft/proposal.patch": "6e2c8f6c046555912c124d9095d54934e433e23a1476a0b3ba4eb3e3be3c8080",
+    "work/v7_learning_proposals/c_support_eft/CONTRACT.reserve_docfix.before.txt": "719efa0169628ea1ea924b6caa5756c188c52111614617c4d847f0321e08e258",
+    "work/v7_learning_proposals/c_support_eft/source_manifest.reserve_docfix.before.txt": "f237d6fda67be4075c637914bb5e07719809fb4806278fad40b9e97cc39f3d84",
+    "work/v7_learning_proposals/c_support_eft/reserve_docfix.diff": "7e4381236b458671fc626f821d487a44b0a561d4d9fee9f0b663ee8d1a5b4abd"
+  },
+  "documentation_change": "Reserve-only docfix: current 180 ordinary /43200 CPU seconds /750k steps; user hard floor150 is not automatic release. Actor and preregistration unchanged."
+}

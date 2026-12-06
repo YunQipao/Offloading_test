@@ -1,0 +1,47 @@
+{
+  "status": "PREDECLARED_PUBLIC_DEVELOPMENT_ONLY_NO_EXECUTION_PERMISSION",
+  "worlds": [
+    {
+      "application": "MOBILENET",
+      "rho": 0.2,
+      "seed": 13608159878765,
+      "source_public_pool": "train_validation_seed_pools.json"
+    },
+    {
+      "application": "MOBILENET",
+      "rho": 0.6,
+      "seed": 783974200425960,
+      "source_public_pool": "train_validation_seed_pools.json"
+    },
+    {
+      "application": "MOBILENET",
+      "rho": 0.9,
+      "seed": 960675681931159,
+      "source_public_pool": "train_validation_seed_pools.json"
+    },
+    {
+      "application": "GRAY",
+      "rho": 0.2,
+      "seed": 7328885929172941,
+      "source_public_pool": "train_validation_gray_amendment.json"
+    },
+    {
+      "application": "GRAY",
+      "rho": 0.6,
+      "seed": 6551973039384476,
+      "source_public_pool": "train_validation_gray_amendment.json"
+    },
+    {
+      "application": "GRAY",
+      "rho": 0.9,
+      "seed": 8714264879169262,
+      "source_public_pool": "train_validation_gray_amendment.json"
+    }
+  ],
+  "primary": "all required 200 task mean end-to-end flow; unfinished not discarded",
+  "clocks": [
+    "FIXED_5MS",
+    "ACTUAL"
+  ],
+  "note": "First public validation world per application/rho, all six cells; MN/.6 already exposed in A development. None is independent confirmation. No method-dependent seed substitution."
+}

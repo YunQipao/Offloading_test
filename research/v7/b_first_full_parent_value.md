@@ -1,0 +1,48 @@
+# B first full-parent value and cost review
+
+**Decision: limited GO to continue the remaining 19 fixed canonical parents as data preparation**, subject to the existing exact technical launch gates, lifetime caps and confirmation reserves. The first full-parent checkpoint provides useful mechanical coverage and credible affordability evidence. It does not admit fitting, establish a useful learned residual, or grant GO-CONFIRM.
+
+## Raw-first scope and completeness
+
+I first inspected `results/v7/raw/V7_B_LABEL_FIT_01/receipt.json`, its target result/spec, every one of the 25 state and label JSON files, all 64 branch JSON files and all 65 compressed physical results, before using the frozen matrix for cost estimates. Only standard-library JSON/gzip/hash/Fraction arithmetic was used. No simulator/model import or execution, fitting, sealed reads, source/raw/ledger changes, or interference with C3 occurred. The full-projection numerical audit measured 9.738286 CPU seconds for that analysis pass only; this is partial reviewer CPU, not a complete resource ledger entry.
+
+The receipt is SUCCEEDED, exit 0, no timeout or parent/result error, no unknown partial counter and zero unresolved CF/step capacity. Target COMPLETE reports 25 selected states, labels usable, parent complete, 200 required jobs, 64 registered CF attempts, 14591 advances and no training starts/configurations. Journal attempts equal completed: 409 parent advances plus 14182 branch advances. Measured target CPU is 949.791913 seconds, runner CPU 0.637717 seconds separately, wall 979.513525 seconds, peak RSS 456687616 bytes. Target CPU accounting excludes unmeasured provider/startup/final-write scope; it is not an end-to-end cost claim.
+
+I checked the frozen plan's state ordinals/public hashes against all 25 actual states. For every branch I verified compressed and uncompressed hashes, COMPLETE/200-job/no-unfinished status, summed job flow equal to holding, common state public/private snapshot hashes, and the actual first proposed intervention. All 25 anchor full physical projections are byte-identical to the uninterrupted parent's full projection, including full traces. All 66 pair labels equal exact physical holding differences divided by 200; nominal differences and residual subtraction also agree within floating tolerance. There were no mismatches in these checks. These are dependent contrasts within one world, not 66 independent experiments.
+
+Receipt SHA256: `90f8809e2443d4750077fb70152873c34142ab82dacc66ae078fdc71755677f1`. Target result SHA256: `432cf350acd6763cef001fbe4428d798f35274b43ef46fb6f8477a40c3f764c0`. The receipt source seal is `538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081`; no claim about unexecuted configurations follows from it.
+
+## Actual intervention and label scope
+
+There are seven nominal JOINT, nine ROUTE and nine UPLOAD states. Twenty-one states have more than one distinct proposed action and more than one distinct validated action. Four states collapse to one unique action; retaining their prescribed data is appropriate rather than replacing them after observing outcomes.
+
+Unlike the earlier routing-only gates, this full parent contains genuine upload differences: 11 states have different proposed uplink values and 10 retain different uplink values after late validation. There are 13 within-state pairs differing only in proposed uplink, of which 11 retain a distinct validated uplink. These include M0-versus-PAUSE, rather than evidence covering every possible upload candidate or a learned upload policy.
+
+For example, at time 610 ms, state 4 holds placement of job 171 to edge 2 fixed while either nominating job 41 or pausing. Both proposals survive validation at 615 ms. The pause-minus-nomination realized difference is 0.200 ms in mean full-world flow. This is a direct mechanical upload intervention under the frozen continuation, not a population treatment-effect estimate. At time 2200 ms, state 18 proposes job 95 in two joint alternatives, but both are validated with uplink null at 2205 ms; their upload-only contrasts are zero and must not be counted as successful different-upload execution. State 19 does retain both placement and upload alternatives. Nominal mode names alone therefore overstate coverage.
+
+All labels use the same original keyed future, shared hidden prefix and frozen AVG_EFT/M0 continuation after the one intervention. They are realized continuation costs and differences for the prescribed macro action, including the environment's late validation. They are not optimal Q, a conditional expectation over hidden futures, or optimal suffix control. Some route alternatives also alter other assignments in the macro action; these labels cannot automatically be interpreted as the isolated effect of only one location head. This parent provides useful mechanical route/upload/joint coverage, but only one fitting parent and one application/load world. Cross-parent support, identifiability, signal evaluation and generalization remain open.
+
+## Cost evidence for the fixed remaining matrix
+
+The actual 64 branches consumed 894.307386 measured branch CPU seconds: mean 13.973553, range 6.953184–17.369755 seconds, all below the unchanged 30-second branch cap. The target-minus-branch difference is about 55.485 seconds, covering parent and collector work rather than another label sample. The first parent uses 29.18% of its 50000-advance allocation and 26.38% of its 3600-second parent CPU cap. Its completion is materially more informative than the prior one-state cost probes.
+
+I read only the already paid teacher receipts/results and frozen state counts for the other 19 canonical parents to estimate cost; no label signs or residual magnitudes entered this calculation or parent selection. The two other MobileNet light-load teacher costs, 17.193568 and 17.204231 seconds, are close to FIT01's 17.066248 seconds. Other MobileNet teacher costs range approximately 4.530–6.307 seconds; Gray costs range approximately 0.467–1.132 seconds. All prescribed parents remain in the matrix.
+
+Two transparent estimates support continuing, with explicit limitations:
+
+| Estimate for all 20 parents | CPU seconds | Interpretation |
+| --- | ---: | --- |
+| Scale the first complete-parent cost by each teacher's CPU ratio and frozen state-count ratio | 5566.83 | Heuristic: `949.791913 × sum[(teacher_CPU / 17.066248) × (states / 25)]`; assumes comparable relative suffix/collection work. |
+| Charge every maximum branch as an entire already measured teacher episode, plus each parent | 10105.06 | Gross reference: `sum[teacher_CPU × (1 + maximum_branches)]`; omits new clone/artifact overhead and is not a proved upper bound. |
+
+The analogous full-episode advance reference is 235598 advances for the original complete matrix. Actual interventions can change suffix duration, and artifact/clone costs need not scale with original teacher CPU. Neither reference certifies completion. Nevertheless, the first complete parent plus these outcome-independent metadata estimates gives substantial practical room under 24000 seconds; retaining the preregistered caps and stop rules is justified rather than abandoning the matrix because 1556 individual 30-second caps sum to more than 24000 seconds.
+
+After this target, 23050.208087 seconds remain under the label-stage target-CPU ceiling. The remaining 19 parents have at most 1456 branches and 950000 allocated advances. Including 64 actual new branches and all seven old gate attempts, B's maximum becomes 1527 branches if the remaining matrix reaches every bound, below 2000. Unused first-parent branch capacity and reliably settled step allocation are not permission to add states, replace parents, or search after labels. Parent failures, registered branches and incomplete work still consume their respective budgets.
+
+## Continued data gate and scientific limits
+
+Continue the original 19 without outcome-driven replacement, keeping 12 fitting/8 development-signal separation, exact 200-job completion and anchor identity checks. The proposed release remains subject to live aggregate reservations: at least 180 ordinary, 43200 CPU seconds and 750000 advances must remain protected for confirmation, within the global 600 ordinary/48 CPU-hour/5000 CF/three-million-advance limits. The 19 fresh parents cost 19 ordinary units independently of branch counts. I have not reconstructed the complete live ledger in this review and therefore do not certify the current available ordinary or CPU balance; root must enforce those reservations together with the independently approved D probe. No D budget is displaced by an implicit B overspend authorization.
+
+Stop collection on a mechanical failure, unknown accounting, exceeded cap, or a revised affordability forecast that cannot complete the fixed fair matrix with reserves intact. Preserve failures and report incomplete coverage as INCONCLUSIVE; do not select cheap or favorable parents after seeing labels. Repeated states shared with old gates remain fully billed deterministic overlap, not independent evidence. Actual collection must stay under both the 24000-second lifetime label ceiling and the per-parent/branch caps; there is no renewed cost-cap expansion here.
+
+Completion of all parents would justify a separate data/support/method review, not automatic CELL/Ridge/MLP fitting. At present the first full parent demonstrates that the original-future paired-data mechanism can include real upload interventions at feasible cost. It does not establish novelty, useful residual prediction, policy improvement, optimality, confirmation readiness, or matched cost-inclusive superiority to mature baselines.
