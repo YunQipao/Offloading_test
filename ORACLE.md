@@ -38,3 +38,7 @@ Reference obeys same fixed control latency as other policies. Offline policy-tab
 - Hidden-world nonanticipativity counterexample.
 - Bound <= every enumerated fully drained feasible cost; oracle <= baseline, causal expectation >= matching full-information expectation.
 - Snapshot/restore equals uninterrupted trace under SAME policy/exogenous draws; action change cannot advance random counters. No model execution occurred during this design review.
+
+
+## Application reference refinement
+Independent design/derivation: research/v7/application_reference_design.md and processed/application_physical_bounds.json. Physical optimistic bound uses PEAK service/radio, actual measured input/output pairs and both fabric legs/downlink; protocol/grid refinement includes earliest descriptor, binding, ACK, eligible payload command and serial/propagation timing. IndependentB verified algebra. Cost seed bounds are not bounds for different panel seeds; recompute each paired configuration. Per-world best of seven policies is an ex-post portfolio envelope, not one causal deployable strategy or a same-info optimum. Keep fixed feasible policies individually. No144from-start enumeration: would count144ordinary as well asCF under inherited conservative policy; whole-env clone not certified. No medium exact optimum claimed.

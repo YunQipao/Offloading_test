@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "V7_BENCHMARK_PREPARATION",
-  "stage": "V7_SCOPED_E2_MODEL_READY",
+  "status": "V7_BENCHMARK_READY_SCOPED",
+  "stage": "V7_PRE_METHOD_FOUNDATIONS",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -2104,20 +2104,36 @@
   "active_deadline_utc": "2026-12-09T07:02:01+00:00",
   "historical_top_level_budget_scope": "V1-V5 preserved; active V7 ledger supersedes for new work",
   "v7_runtime_snapshot": {
-    "ordinary_evaluations": 203,
+    "ordinary_evaluations": 233,
     "counterfactual_branches": 162,
     "training_starts": 0,
     "training_steps": 0,
     "active_run_ids": [],
-    "measured_experiment_cpu_seconds": 541.254801,
-    "measured_runner_cpu_seconds": 7.307542561,
-    "measured_administration_cpu_seconds": 44.770543866,
-    "unmeasured_tail_capacity_seconds": 2040.0,
+    "measured_experiment_cpu_seconds": 772.8441799999998,
+    "measured_runner_cpu_seconds": 8.689737594999995,
+    "measured_administration_cpu_seconds": 44.832336172,
+    "unmeasured_tail_capacity_seconds": 2340.0,
     "confirmation_ordinary_reserved": 150,
-    "model_ready": "SCOPED_E2_S20_L3",
-    "benchmark_ready": false,
+    "model_ready": "SCOPED_E2_APPLICATION_PLUS_S20_L3",
+    "benchmark_ready": "SCOPED_E2_APPS_RHO_0_6_ONLY",
     "learning_ready": false,
-    "publication": "PRIVATE_NO_V7_AUTHORIZATION"
+    "publication": "PRIVATE_NO_V7_AUTHORIZATION",
+    "snapshot_pending_remote_reconciliation": true
   },
-  "v7_next_action": "Independent lazy raw review; application-grounded workload/baseline exact source and cost gates before paired headroom"
+  "v7_next_action": "Independent lazy raw review; application-grounded workload/baseline exact source and cost gates before paired headroom",
+  "v7_current_queue": {
+    "mode": "APPROVED_56_LIGHT_HEAVY_RUNNING",
+    "dispatcher_pid": 278138,
+    "state_path": "logs/v7/load56_dispatcher_state.json",
+    "source_manifest": "2f46e23f1e4684f2de00bec9216303dc93e627de298f20f4304fc9eec6e37c6c",
+    "last_reconciled_ordinary": 233,
+    "projected_if_all_succeed": 289,
+    "training_allowed": false
+  },
+  "v7_confirmation_metadata": {
+    "manifest": "research/v7/confirmation_manifest.json",
+    "status": "UNUSED_SEALED_BEFORE_METHOD_DESIGN",
+    "payload_sha256": "9866f29eb90087051b84a9a21762ecdd263da1c35bfb2e13e296c28fc355c259",
+    "root_read_payload": false
+  }
 }

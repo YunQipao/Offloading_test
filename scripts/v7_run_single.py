@@ -26,7 +26,10 @@ def main():
  assert c['cpu_limit_seconds']==cpu_cap and c['wall_limit_seconds']==wall_cap and c['memory_mib']==mem_cap
  if c['operation']=='application_benchmark':
   assert c['app'] in ('MOBILENET','GRAY')
-  required='configs/v7/app_cost_'+c['app']+'.json'
+  if c.get('panel') is True:
+   required='configs/v7/app_panel_'+run_id+'.json'
+   assert c.get('target_spec')==required
+  else:required='configs/v7/app_cost_'+c['app']+'.json'
  elif c['operation']=='lazy_equivalence':
   assert c['case_key'] in ('VARIABLE','CONSTANT','S20','L3')
   required='configs/v7/lazy_equiv_'+c['case_key']+'.json'

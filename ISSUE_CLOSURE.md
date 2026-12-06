@@ -35,3 +35,25 @@ Public APIs, artifact roundtrip, data/RNG clone, reward-integral and termination
 - CONTROLLED_LIMITATION: short individual CPU segment readings sometimes zero; batch positive crosschecks available. Raw statement naming resolution artifacts is not independently proven root cause.
 - FIXED_VERIFIED: _buffers single-pass implementation agrees in PATH/STALL/CENSORED canonical physical projections and S20 complete normative result, four recorded paid cases. No ACTUAL_CLOCK/clone/training or meaningful speedup claim.
 - CONTROLLED_LIMITATION: L20cost375.884875CPU s is now known; training at this implementation cost is not yet demonstrated affordable. Proposed lazy exogenous generation requires targeted equivalence tests.
+
+
+## Current permanent-check scope after28 application evaluations
+All current FIXED_VERIFIED entries have exact scope; future failures may reopen only their affected scope. No blanket training platform closure.
+
+|Check|Current evidence/scope|Status|
+|---|---|---|
+|Task/data/resource conservation|Kernel invariants plus28complete200-job raw traces/bytes; no model mutation|FIXED_VERIFIED|
+|Event causality|22public fixtures, invocation legality guard, matchedtiny proof, actual28paid lifecycle|FIXED_VERIFIED|
+|Complete flow and censored handling|28allrequired reward-integral equality; old censored fixture retained|FIXED_VERIFIED|
+|Public/hidden information boundary|Positive allowlist/recipe rejection and public-only baseline source; new learning features not yet implemented|OPEN_BLOCKER|
+|Action legality|Invocation guard and raw proposed/latevalidated/committed actions, oldpause/resume scope|FIXED_VERIFIED|
+|Decision clocks|Common FIXED4+1 verified; ACTUAL actor-only evaluation not yet established|CONTROLLED_LIMITATION|
+|Train/eval environment identity|No V7formal learner/interface yet; requires affected equality test before training|OPEN_BLOCKER|
+|Data/seed isolation|Dev710201/2explicit, no sealed opened; new independent confirmation design required before methods|OPEN_BLOCKER|
+|Small exact reference|Deterministic API3task J*=27; appphysical/protocol bounds independently checked, no appglobaloptimum|FIXED_VERIFIED|
+|Same policy across execution interfaces|Fast/lazy fullnormS20/L3 andoldfixtures; future learning wrapper not tested|OPEN_BLOCKER|
+|Model save/load/inference|No newcontroller model trained, not applicable until trainingcode exists|OPEN_BLOCKER|
+|Counterfactual full-state clone|Lazy cache deepcopy verified only; whole-env/action/RNG clone unimplemented|OPEN_BLOCKER|
+|Interaction/resource accounting|233uniqueordinary/162CF; actual wait4 receipts; future training/CF action accounting notyetverified|OPEN_BLOCKER|
+
+Two independent raw-first reviews grant scoped BENCHMARK-READY for application rho.6, not LEARNING-READY or GO-CONFIRM. API/clock/dataset/model-roundtrip/clone/interaction checks must pass for actual new learning paths before formal training. Their absence now does not retroactively invalidate existing deterministic baseline evidence.

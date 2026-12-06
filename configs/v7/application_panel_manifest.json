@@ -1,0 +1,212 @@
+{
+  "total_ordinary": 28,
+  "counterfactual": 0,
+  "training": 0,
+  "seeds": [
+    710201,
+    710202
+  ],
+  "confirmation": false,
+  "first_remote_smoke": [
+    "V7_APP_PANEL_MOBILENET_S1_AVG_EFT_M0_1",
+    "V7_APP_PANEL_MOBILENET_S1_AVG_EFT_M1_1"
+  ],
+  "rows": [
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_ALL_LOCAL_M0_1",
+      "app": "MOBILENET",
+      "seed": 710201,
+      "family": "ALL_LOCAL",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_AVG_EFT_M0_1",
+      "app": "MOBILENET",
+      "seed": 710201,
+      "family": "AVG_EFT",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_AVG_EFT_M1_1",
+      "app": "MOBILENET",
+      "seed": 710201,
+      "family": "AVG_EFT",
+      "upload_rule": "M1_REMAINING_AIRTIME"
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_CPU_ONLY_M0_1",
+      "app": "MOBILENET",
+      "seed": 710201,
+      "family": "CPU_ONLY",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_CPU_ONLY_M1_1",
+      "app": "MOBILENET",
+      "seed": 710201,
+      "family": "CPU_ONLY",
+      "upload_rule": "M1_REMAINING_AIRTIME"
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_SEPARATE_M0_1",
+      "app": "MOBILENET",
+      "seed": 710201,
+      "family": "SEPARATE",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S1_SEPARATE_M1_1",
+      "app": "MOBILENET",
+      "seed": 710201,
+      "family": "SEPARATE",
+      "upload_rule": "M1_REMAINING_AIRTIME"
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_ALL_LOCAL_M0_1",
+      "app": "MOBILENET",
+      "seed": 710202,
+      "family": "ALL_LOCAL",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_AVG_EFT_M0_1",
+      "app": "MOBILENET",
+      "seed": 710202,
+      "family": "AVG_EFT",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_AVG_EFT_M1_1",
+      "app": "MOBILENET",
+      "seed": 710202,
+      "family": "AVG_EFT",
+      "upload_rule": "M1_REMAINING_AIRTIME"
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_CPU_ONLY_M0_1",
+      "app": "MOBILENET",
+      "seed": 710202,
+      "family": "CPU_ONLY",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_CPU_ONLY_M1_1",
+      "app": "MOBILENET",
+      "seed": 710202,
+      "family": "CPU_ONLY",
+      "upload_rule": "M1_REMAINING_AIRTIME"
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_SEPARATE_M0_1",
+      "app": "MOBILENET",
+      "seed": 710202,
+      "family": "SEPARATE",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_MOBILENET_S2_SEPARATE_M1_1",
+      "app": "MOBILENET",
+      "seed": 710202,
+      "family": "SEPARATE",
+      "upload_rule": "M1_REMAINING_AIRTIME"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_ALL_LOCAL_M0_1",
+      "app": "GRAY",
+      "seed": 710201,
+      "family": "ALL_LOCAL",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_AVG_EFT_M0_1",
+      "app": "GRAY",
+      "seed": 710201,
+      "family": "AVG_EFT",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_AVG_EFT_M1_1",
+      "app": "GRAY",
+      "seed": 710201,
+      "family": "AVG_EFT",
+      "upload_rule": "M1_REMAINING_AIRTIME"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_CPU_ONLY_M0_1",
+      "app": "GRAY",
+      "seed": 710201,
+      "family": "CPU_ONLY",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_CPU_ONLY_M1_1",
+      "app": "GRAY",
+      "seed": 710201,
+      "family": "CPU_ONLY",
+      "upload_rule": "M1_REMAINING_AIRTIME"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_SEPARATE_M0_1",
+      "app": "GRAY",
+      "seed": 710201,
+      "family": "SEPARATE",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S1_SEPARATE_M1_1",
+      "app": "GRAY",
+      "seed": 710201,
+      "family": "SEPARATE",
+      "upload_rule": "M1_REMAINING_AIRTIME"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_ALL_LOCAL_M0_1",
+      "app": "GRAY",
+      "seed": 710202,
+      "family": "ALL_LOCAL",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_AVG_EFT_M0_1",
+      "app": "GRAY",
+      "seed": 710202,
+      "family": "AVG_EFT",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_AVG_EFT_M1_1",
+      "app": "GRAY",
+      "seed": 710202,
+      "family": "AVG_EFT",
+      "upload_rule": "M1_REMAINING_AIRTIME"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_CPU_ONLY_M0_1",
+      "app": "GRAY",
+      "seed": 710202,
+      "family": "CPU_ONLY",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_CPU_ONLY_M1_1",
+      "app": "GRAY",
+      "seed": 710202,
+      "family": "CPU_ONLY",
+      "upload_rule": "M1_REMAINING_AIRTIME"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_SEPARATE_M0_1",
+      "app": "GRAY",
+      "seed": 710202,
+      "family": "SEPARATE",
+      "upload_rule": "M0_COMMON"
+    },
+    {
+      "run_id": "V7_APP_PANEL_GRAY_S2_SEPARATE_M1_1",
+      "app": "GRAY",
+      "seed": 710202,
+      "family": "SEPARATE",
+      "upload_rule": "M1_REMAINING_AIRTIME"
+    }
+  ]
+}

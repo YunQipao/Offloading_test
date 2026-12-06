@@ -43,3 +43,7 @@ Only S20×10/L3×2,rho.6 variableFIXED5 ALL_LOCAL have cost evidence:200/6comple
 ## Verified scope correction after latest raw reviews
 Reviewers A/B independently certify deterministic matched anchor J*=27 only in invocation-time PublicPolicyGuard M1 rights, fixed4+1ms/10ms grid, given fixture. Local per-job bounds25/27/29 achieved; remote optimistic bounds37/38/39. This is not a general stochastic causal optimality theorem. Ordered subset binding and deferral are legal; mature full-batch binding is a policy choice, not an API requirement. The older37 result remains a valid restricted-class optimum.
 CPU app raw measurements are verified, but application workload scaling/arrival/benchmark contracts remain prospective and separately reviewable; no automatic rewrite of S/L parameters.
+
+
+## Prospective application extension admitted for cost validation
+Independent A/B application_cost_value/reliability support scoped application-grounded E2 MODEL-READY and exactly two ALL_LOCAL20×10rho.6 cost calls. Versionv7-application-referencehost-pairedmarks-v1, source simulator/v7_application_workload.py; actual warmreferenceCPU and input/output pairs retained. Peak syntheticedge/local2.5/4/6, nominalcap-average1.25/2/3beforetelemetry. No measuredphone/quota/networkclaim; oldS/Lfrozen. Shared invocation-time guard, exact calibration source hashes, wholeflowreward and counters. Source-only alias/settlement bug fixed before target; no result selected or omitted. 28panel/learning remain closed pending actualcost and independentrawreview.

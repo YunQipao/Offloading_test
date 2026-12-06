@@ -1,0 +1,13 @@
+--- frozen_28_raw_98995
++++ prospective_load_extension_cfb212
+@@ -144,8 +144,8 @@
+     expected = {'app','rho','users','jobs_per_user','seed','family','upload_rule','cost_only'}
+     if set(spec) != expected or type(spec['cost_only']) is not bool:
+         raise ValueError('explicit one-target spec required')
+-    if spec['rho'] != .6:
+-        raise ValueError('first-stage target is rho .6 only; no automatic expansion')
++    if spec['rho'] not in (.2, .6, .9):
++        raise ValueError('outside prospectively frozen light/medium/heavy load set')
+     if spec['cost_only'] and (spec['family'],spec['upload_rule']) != ('ALL_LOCAL','M0_COMMON'):
+         raise ValueError('cost-only uses deduplicated ALL_LOCAL')
+     cfg = build_application(spec['seed'], spec['app'], spec['rho'], spec['users'],

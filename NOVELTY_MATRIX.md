@@ -174,3 +174,17 @@ Current supported novelty2/5 and prospective3/5 are separate. CONDITIONAL-ADMIT 
 Final primary-body mapping: research/v5/final_value_review_a.md. PRAISE/SDTS/Kim/PUMA cover temporal allocation, calendars, joint association and uncertain queues. Fixed external caps/FCFS/paid full-request control remains a plausible specific model distinction, without positive validated incremental support. Body-access gaps for DGMA/DODQ/PODPA remain explicit. No first-quota/first-joint or originality-clearance claim.
 
 Earlier entries above are preserved history; old launch plans do not authorize new calls.
+
+
+## V7 targeted primary-source application/model update
+Source: research/v7/application_novelty_update.md; independent fresh literature search/read, access tiers retained. No original method certified.
+
+|Near work|Actually accessed|Already covered|Current scoped distinction to test|
+|---|---|---|---|
+|Li et al., TMC2024 SMDRL,10.1109/TMC.2024.3383041|PARTIAL pp1–5,8–9|Multidevice assignment, communication allocation, partial observation|Finite all-required flow, resumable shared upload and consumption-dependent budget state; no blanketabsenceclaim|
+|Hybrid Online–Offline,arXiv2402.11743v2|PARTIAL II–III and selectedIV|FCFS dynamic service/history prediction/learnedplacement|Revisable ordering of unfinished inputs, resource-consuming telemetry; calendar substitution alone is notnew|
+|Liu et al.,ISIT2016,arXiv1604.07525|PARTIAL pp1–3|Packet progress/local+transmission stochastic scheduling|Multiuser sharedairtime+finitebudgetFCFS; progress itselfnotnew|
+|CoSMO,arXiv2609.01082v1,preprint|PARTIAL III and selectedIV|Costly decision-oriented status updates+offloading+asynchronousevents|V7 fixedreports do NOT optimize sensing; only narrow resource/action/objective distinction remains|
+|Hamid et al.,Network2026,10.3390/network6030069|PARTIAL III–IV|Stale broadcasts, EWM/AR/Kalman adaptation|Finite upload/CPU queues with irreversible binding, notgenericprediction novelty|
+
+Known period is not automatically a fixed exogenous service calendar: residual budget depends on earlier job/report consumption; under continuous saturation it may collapse to ordinary periodic availability. Delayed counters are not exact current credit. Further evidence must isolate placement/upload interaction or state-estimation value against phase-aware budget/queue predictors. No information-query action is currently legal. Future scientist designs must challenge these mature mechanisms rather than rename them.

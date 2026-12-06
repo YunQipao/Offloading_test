@@ -1,0 +1,98 @@
+{
+  "run_id": "V7_APP_PANEL_R09_MOBILENET_S1_AVG_EFT_M0_1",
+  "phase": "V7",
+  "operation": "application_benchmark",
+  "physical_episodes": 1,
+  "ordinary_units": 1,
+  "counterfactual_branches": 0,
+  "training_starts": 0,
+  "training_steps": 0,
+  "cpu_limit_seconds": 180,
+  "wall_limit_seconds": 240,
+  "memory_mib": 1024,
+  "logical_cpus": 1,
+  "limits_scope": "protection ceilings, not measured consumption; outer runner enforces all resource gates",
+  "generator_dependencies": {
+    "simulator/v7_application_workload.py": "db597b2ed35d1774672dbf5c8991ce00aaca9fbb388dbdf5a6589f32b9bb451b",
+    "simulator/v7_lazy_radio.py": "cf44d2bea66953dcd155b5867b7c2fc3d7c9ee4a5299826f94ea19568295ef41",
+    "simulator/v5_kernel.py": "8fc640da04f988c8265e8e30d3b04684433784662d6057b2bda50cbd3fb4e394",
+    "simulator/v5_workload.py": "b2740a9bba830ff385273b1591883e95f3feae8838ba0d715f5783c69a196534",
+    "simulator/v6_workload.py": "b20a15592f67ab9ffa6102394eca5b12196ea1b19c7ef2322f78f7c2026cf1cd"
+  },
+  "generator_source_sha256": "dcd9f9f312627738b878b6ceaaec173741d38ce96358e37b9cc03848cf9906a8",
+  "source_inputs": {
+    "simulator/v7_application_workload.py": "db597b2ed35d1774672dbf5c8991ce00aaca9fbb388dbdf5a6589f32b9bb451b",
+    "simulator/v7_lazy_radio.py": "cf44d2bea66953dcd155b5867b7c2fc3d7c9ee4a5299826f94ea19568295ef41",
+    "simulator/v5_kernel.py": "8fc640da04f988c8265e8e30d3b04684433784662d6057b2bda50cbd3fb4e394",
+    "simulator/v5_workload.py": "b2740a9bba830ff385273b1591883e95f3feae8838ba0d715f5783c69a196534",
+    "simulator/v6_workload.py": "b20a15592f67ab9ffa6102394eca5b12196ea1b19c7ef2322f78f7c2026cf1cd",
+    "scripts/v7_application_benchmark.py": "cfb212e4144693bf00fb8374314714e37334e261900159756959d867e576ac4b",
+    "baselines/v7_policies.py": "255331acae977a890fba52ba2bb26a3d182337fb17575e113e5cd6559901d08f",
+    "baselines/v6_policies.py": "963ceb9cbdbb8452dfcc714114bc683df0ec3a3a79fb582e60f5b6ae047b4903",
+    "baselines/v5_simple_controls.py": "6468e423eb84ac2dd6802841fa7816eab1a6cd78a96ab4eb9ce22a7143b5b84f",
+    "methods/v6_features.py": "826ac0dbdb675f7ffa6ee6e5af58e3a9e529e5af53983219de8b954db251867d",
+    "simulator/v6_env.py": "895f0ca4e06b59f1052eba5d3568afe8edfa1230863d895766f2aebaa7bd4d6c",
+    "simulator/v7_joint_env.py": "52ee845206e14eb9a9a35e085c3bfccde8a4f45293e96fb5c6aa931e29de3c57",
+    "simulator/v7_public_api.py": "575c98703135b5da8633fc24b89e34a8bce9d9a5cd011feab3ec4a61a694bf79",
+    "simulator/v7_fast.py": "a51bd784f7cffee1f952e72c341dd8aed0c95e3615ed188ff64a8b3cf3dfef01",
+    "results/v7/raw/V7_MOBILENET_CPU_SMOOTH_1/target/result.json": "eb3608811c7e68cfb17d1020f3414d1a70649d6a5275247b4f0dadd26def1eb3",
+    "results/v7/raw/V7_MOBILENET_CPU_SMOOTH_1/target/batch.json": "b418dafa9c7082333c467840af59351033b81ca7e890b9ffcc0a24d6b42bb8d8",
+    "results/v7/raw/V7_MOBILENET_CPU_MIXED_1/target/result.json": "f9e485088420102580eba287262547d1bd1134e1b208f3c6d771ea70ba1db543",
+    "results/v7/raw/V7_MOBILENET_CPU_MIXED_1/target/batch.json": "422ceb5046f12d6398e84b2961012bdd70217cdc4ff2da2aaa87c0c08a58a0db",
+    "results/v7/raw/V7_MOBILENET_CPU_NOISE_1/target/result.json": "09a2d87f1452589bbf38041d6125bb3a8218ddefca7f5a5e053a7c4329a4b813",
+    "results/v7/raw/V7_MOBILENET_CPU_NOISE_1/target/batch.json": "dddf44e3906e3d79e58ffdd68a356c117f4760f9fca99ef7f58a6dc13676d3a3",
+    "results/v7/raw/V7_RGB_GRAY_BATCH_1/target/result.json": "614957e455251825ca1b4ad6f5f0d90182d61bbce5fc087be9d33b8ca3693463"
+  },
+  "measurement_inputs": {
+    "MobileNet_SMOOTH": {
+      "result": {
+        "path": "results/v7/raw/V7_MOBILENET_CPU_SMOOTH_1/target/result.json",
+        "sha256": "eb3608811c7e68cfb17d1020f3414d1a70649d6a5275247b4f0dadd26def1eb3"
+      },
+      "batch": {
+        "path": "results/v7/raw/V7_MOBILENET_CPU_SMOOTH_1/target/batch.json",
+        "sha256": "b418dafa9c7082333c467840af59351033b81ca7e890b9ffcc0a24d6b42bb8d8"
+      }
+    },
+    "MobileNet_MIXED": {
+      "result": {
+        "path": "results/v7/raw/V7_MOBILENET_CPU_MIXED_1/target/result.json",
+        "sha256": "f9e485088420102580eba287262547d1bd1134e1b208f3c6d771ea70ba1db543"
+      },
+      "batch": {
+        "path": "results/v7/raw/V7_MOBILENET_CPU_MIXED_1/target/batch.json",
+        "sha256": "422ceb5046f12d6398e84b2961012bdd70217cdc4ff2da2aaa87c0c08a58a0db"
+      }
+    },
+    "MobileNet_NOISE": {
+      "result": {
+        "path": "results/v7/raw/V7_MOBILENET_CPU_NOISE_1/target/result.json",
+        "sha256": "09a2d87f1452589bbf38041d6125bb3a8218ddefca7f5a5e053a7c4329a4b813"
+      },
+      "batch": {
+        "path": "results/v7/raw/V7_MOBILENET_CPU_NOISE_1/target/batch.json",
+        "sha256": "dddf44e3906e3d79e58ffdd68a356c117f4760f9fca99ef7f58a6dc13676d3a3"
+      }
+    },
+    "Gray": {
+      "result": {
+        "path": "results/v7/raw/V7_RGB_GRAY_BATCH_1/target/result.json",
+        "sha256": "614957e455251825ca1b4ad6f5f0d90182d61bbce5fc087be9d33b8ca3693463"
+      }
+    }
+  },
+  "launch_authorized": true,
+  "training_authorized": false,
+  "panel_authorized": true,
+  "review_status": "A_B_EXACT_FIXED_LIGHT_HEAVY_56_GO_NO_TRAINING",
+  "target": {
+    "app": "MOBILENET",
+    "rho": 0.9,
+    "users": 20,
+    "jobs_per_user": 10,
+    "seed": 710201,
+    "family": "AVG_EFT",
+    "upload_rule": "M0_COMMON",
+    "cost_only": false
+  }
+}

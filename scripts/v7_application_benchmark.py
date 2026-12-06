@@ -144,8 +144,8 @@ def run_target(spec, *, generator_source_sha256, persist_private_evidence):
     expected = {'app','rho','users','jobs_per_user','seed','family','upload_rule','cost_only'}
     if set(spec) != expected or type(spec['cost_only']) is not bool:
         raise ValueError('explicit one-target spec required')
-    if spec['rho'] != .6:
-        raise ValueError('first-stage target is rho .6 only; no automatic expansion')
+    if spec['rho'] not in (.2, .6, .9):
+        raise ValueError('outside prospectively frozen light/medium/heavy load set')
     if spec['cost_only'] and (spec['family'],spec['upload_rule']) != ('ALL_LOCAL','M0_COMMON'):
         raise ValueError('cost-only uses deduplicated ALL_LOCAL')
     cfg = build_application(spec['seed'], spec['app'], spec['rho'], spec['users'],
@@ -327,6 +327,8 @@ def main():
             raise ValueError('one physical episode accounting required: '+key)
     if (spec.get('cpu_limit_seconds'),spec.get('wall_limit_seconds'),spec.get('memory_mib'),spec.get('logical_cpus')) != (180,240,1024,1):
         raise ValueError('unreviewed resource protection limits')
+    if spec['target']['cost_only'] is not True and spec.get('panel_authorized') is not True:
+        raise RuntimeError('paired panel requires separate explicit approval')
     root = Path(__file__).resolve().parents[1]
     verify_source_manifest(spec,root)
     # Outer runner owns lock, fresh admission, affinity/rlimits/timeout and

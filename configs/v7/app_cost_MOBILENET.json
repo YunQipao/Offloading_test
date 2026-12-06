@@ -81,10 +81,10 @@
       }
     }
   },
-  "launch_authorized": false,
+  "launch_authorized": true,
   "training_authorized": false,
   "panel_authorized": false,
-  "review_status": "PENDING_FRESH_A_B_SOURCE_AND_CONFIG_REVIEW",
+  "review_status": "A_B_SCOPED_TWO_COST_GO_NO_PANEL_NO_TRAINING",
   "target": {
     "app": "MOBILENET",
     "rho": 0.6,
