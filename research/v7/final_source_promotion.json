@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "source": "work/v7_learning_proposals/v7_learning_runner_final.py",
+      "promoted": "scripts/v7_learning_runner.py",
+      "sha256": "8d1bf288b4577baae432673c40852243c29e19ba4d281d1a64b74080edc2220e"
+    },
+    {
+      "source": "work/v7_learning_proposals/v7_public_replay.py",
+      "promoted": "scripts/v7_public_replay.py",
+      "sha256": "586eadf3152b9bf5021198b0da105ae570daee1d2c90f4d3d9c4cfc79f6546fc"
+    },
+    {
+      "source": "work/v7_learning_proposals/v7_b_fit_entry.py",
+      "promoted": "scripts/v7_b_fit_entry.py",
+      "sha256": "36c7603dc8ba9633c4af3e22ce258fa7246cd0ccb2cbfc3bfcb07cbccf03935b"
+    },
+    {
+      "source": "work/v7_learning_proposals/v7_b_counterfactual.py",
+      "promoted": "scripts/v7_b_counterfactual.py",
+      "sha256": "14850d63a7eb75a440b413171cbebc13d68d95f6f483e4b0cbced2d79487eb8e"
+    },
+    {
+      "source": "work/v7_learning_proposals/v7_cf_runner.py",
+      "promoted": "scripts/v7_cf_runner.py",
+      "sha256": "309789703c963f2b70d458b4559823917bc4b643efbf25e3aaa3d2b0a451df63"
+    },
+    {
+      "source": "work/v7_learning_proposals/v7_b_sampling.py",
+      "promoted": "scripts/v7_b_sampling.py",
+      "sha256": "24b916dd41233f3d832646d5c5c0643a622292da2964418068b06cf1fedd471b"
+    },
+    {
+      "source": "work/v7_learning_proposals/v7_b_fit.py",
+      "promoted": "scripts/v7_b_fit.py",
+      "sha256": "0a8462e00f2d88571a445abbe0a1398ffe629f8f57e7dd6ab8c0fadf6a0175b3"
+    },
+    {
+      "source": "work/v7_learning_proposals/route_c.py",
+      "promoted": "methods/v7_route_c.py",
+      "sha256": "ec42ca109d69bd1dda0304900ff6e5b85736e6535bf3e83d84b30f67b31e8579"
+    },
+    {
+      "source": "research/v7/method_sources/B/proposal_B.py",
+      "promoted": "methods/v7_route_b.py",
+      "sha256": "b4b7df0485279a0d7d80eb7c9096fd94a6addba288fc243bd057de8fe5a36a14"
+    }
+  ],
+  "execution": false,
+  "partial_cpu_seconds": 0.016026000000000006,
+  "scope": "partial own afterimports sourcecopy+AST only; no imports/fixture/physics/fit, excludes startup/write/provider"
+}

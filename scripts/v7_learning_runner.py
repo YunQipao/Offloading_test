@@ -17,7 +17,7 @@ import sys
 import time
 
 SCHEMA = 'v7-learning-runner-v1'
-TARGETS = {'teacher_data': 'scripts.v7_teacher_data', 'train': 'scripts.v7_route_d_entry', 'candidate_eval': 'scripts.v7_candidate_entry', 'model_check': 'scripts.v7_d_model_check'}
+TARGETS = {'teacher_data': 'scripts.v7_teacher_data', 'train': 'scripts.v7_route_d_entry', 'candidate_eval': 'scripts.v7_candidate_entry', 'model_check': 'scripts.v7_d_model_check', 'public_replay': 'scripts.v7_public_replay', 'b_fit': 'scripts.v7_b_fit_entry'}
 FIELDS = ('environment_steps', 'location_actions', 'upload_heads', 'upload_proposals', 'no_action_advances')
 
 
@@ -175,10 +175,10 @@ def validate(root, run_id, budget):
         if relative.endswith('.py'): require(manifest.get(relative) == expected, 'inner code outside full source seal')
         else: require(spec['inputs_sha256'].get(relative) == expected, 'inner data outside outer input seal')
     require(spec['counterfactual_branches'] == target_spec['counterfactual_branches'] == 0, 'CF not supported')
-    ordinary = 0 if operation == 'train' else 1; starts = int(operation in ('train','model_check'))
+    ordinary = 0 if operation in ('train','b_fit') else 1; starts = int(operation in ('train','model_check','b_fit'))
     require(spec['ordinary_units'] == ordinary and spec['training_starts'] == starts, 'charging schema')
     require(target_spec['ordinary_units'] == ordinary and target_spec['training_starts'] == starts, 'inner charging schema')
-    steps = spec['max_learning_related_steps']; require(type(steps) is int and ((steps == 0) if operation == 'model_check' else (steps > 0)), 'step allocation')
+    steps = spec['max_learning_related_steps']; require(type(steps) is int and ((steps == 0) if operation in ('model_check','public_replay','b_fit') else (steps > 0)), 'step allocation')
     require(steps == target_spec['max_learning_related_steps'], 'inner step limit')
     require(usage['ordinary_evaluations']+ordinary <= limits['ordinary_evaluations']-reserve['ordinary_evaluations'], 'ordinary reserve')
     require(usage['training_starts']+starts <= limits['training_starts'], 'training starts')
@@ -191,10 +191,13 @@ def validate(root, run_id, budget):
     config_hash = None
     if starts:
         if operation == 'train': require(execution.get('learning_ready') is True, 'LEARNING-READY absent')
+        if operation == 'b_fit': require(execution.get('residual_learning_ready') is True, 'B residual LEARNING-READY absent')
         config_hash = digest(target_spec['logical_configuration'])
         require(config_hash == spec['logical_configuration_sha256'] == approval['logical_configuration_sha256'], 'logical config identity')
         require(usage['training_configurations']+int(config_hash not in identities) <= limits['training_configurations'], 'config cap')
-        require(type(target_spec['model_seed']) is int and spec['model_seed'] == target_spec['model_seed'], 'single model seed')
+        if operation == 'b_fit':
+            require(target_spec.get('model_seed') == target_spec['logical_configuration']['seed'] == spec.get('model_seed'), 'B fixed deterministic/MLP seed')
+        else: require(type(target_spec['model_seed']) is int and spec['model_seed'] == target_spec['model_seed'], 'single model seed')
     cpu_cap, wall_cap = spec['cpu_limit_seconds'], spec['wall_limit_seconds']
     require(type(cpu_cap) is int and 1 <= cpu_cap <= 14400 and type(wall_cap) is int and cpu_cap <= wall_cap <= 21600, 'finite resource ceilings')
     require(spec['logical_cpus'] == 1 and spec['memory_mib'] == 2048, 'one-core/2GiB contract')
@@ -243,7 +246,9 @@ def run(root, run_id):
         source_review_A=approval['source_review_A'],source_review_B=approval['source_review_B'],
         target_spec_sha256=digest(inner),steps_available=spec['max_learning_related_steps'],
         cpu_seconds_available=spec['cpu_limit_seconds'],deadline_utc=budget['deadline_utc'],
-        resource_receipt=str((out/'registration.json').relative_to(root)),learning_ready=execution.get('learning_ready') is True)
+        resource_receipt=str((out/'registration.json').relative_to(root)),learning_ready=execution.get('learning_ready') is True,
+        residual_learning_ready=execution.get('residual_learning_ready') is True,
+        logical_configuration_sha256=config_hash)
     atomic(out/'runner_permit.json',permit)
     command = [str(root/'.venv_v7/bin/python'),'-m','scripts.v7_learning_runner','--child',run_id]
     started_wall = time.monotonic(); child = None; waited = None; status = None; timed_out = False; parent_error = None
@@ -281,7 +286,8 @@ def run(root, run_id):
     accounting = counters_from_journal(out/'target/registration_progress.jsonl',spec['max_learning_related_steps'])
     result = None; result_error = None
     try:
-        result=json.loads((out/'target/result.json').read_text())
+        summary_name='runner_summary.json' if spec['operation'] in ('public_replay','b_fit') else 'result.json'
+        result=json.loads((out/'target'/summary_name).read_text())
         require(result['status'] in ('COMPLETE','PREFIX_COMPLETE'), 'target did not finish its declared stage')
         require(result['learning_related_steps'] == accounting['attempts'], 'result/journal attempt mismatch')
         require(result['environment_steps'] == accounting['completed'], 'result/journal completed mismatch')
@@ -344,7 +350,8 @@ def child(root, run_id):
             resource_receipt=permit['resource_receipt'],runner_run_id=run_id,
             learning_related_steps_available=permit['steps_available'])
         module.collect_one(root=root,spec=inner,output=out/'target',permit=teacher_permit)
-    elif spec['operation'] in ('candidate_eval','model_check'):
+    elif spec['operation'] in ('candidate_eval','model_check','public_replay','b_fit'):
+        if spec['operation']=='b_fit': require(permit['residual_learning_ready'] is True, 'B residual data/method gate absent')
         module.run_one(root=root,spec=inner,output=out/'target',permit=dict(permit,
             launch_gate=True,spec_identity=digest(inner)))
     else:

@@ -36,3 +36,7 @@
 
 
 V6源码收尾：A/B已验证报告的接口/源码安全缺口修复；实际成本探针和学习训练仍0。普通数据轨迹关闭全微步trace以控制文件/内存，但保留完整决策、任务、workers、reports和进度；不改变物理机制。
+
+
+## V7 actual foundation (not formal training)
+20teacher parents COMPLETE,12fit/8heldoutsignal,2374paid public advances. D composite audit V7_D_MODEL_AUDIT_1 PASS8assertions, actualBC10/PPO4/critic4syntheticupdates, CPU5.750428s/RSS312049664B. Auditartifact AUDIT_ONLY_NOT_A_RESEARCH_MODEL.pt is forbidden deployment. C1literalconfig8c74d305 and new48dimownassociation schema frozen. FreshA/B readiness scopes only one real12ep costprefix, full240/triple-seed/scratch stillheld pending actualcost. V6weights/runs immutable, no oldPPO/MLPrescue.
