@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "V7_LEARNING_STAGE_ACTIVE",
+  "status": "V7_FINITE_METHOD_EVALUATION_COMPLETE_OBSERVATIONAL_DIAGNOSTIC_PENDING",
   "stage": "V7_B_DATA_REVIEWED_D_C3_TO100_RUNNING",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
@@ -899,7 +899,7 @@
     "future_unpublished_results_private_only": true
   },
   "active_agents": [],
-  "updated_at_utc": "2026-12-07T00:00:03.489184+00:00",
+  "updated_at_utc": "2026-12-07T01:49:19.227342+00:00",
   "phase": "V6 independent diagnosis, learning environment and new-budget gate",
   "next_action": "Read V6_REPORT and final A/B. Read-only model/information/application contract triage only; no automatic training, confirmation, scale, topic switch or public push.",
   "github_v5_publication": {
@@ -3138,19 +3138,22 @@
   "active_deadline_utc": "2026-12-09T07:02:01+00:00",
   "historical_top_level_budget_scope": "V1-V5 preserved; active V7 ledger supersedes for new work",
   "v7_runtime_snapshot": {
-    "ordinary_evaluations": 378,
+    "ordinary_evaluations": 437,
     "counterfactual_branches": 1214,
     "training_starts": 11,
     "training_configurations": 5,
-    "learning_related_environment_steps": 359871,
-    "learning_completed_environment_steps": 359151,
-    "learning_conservative_unobserved_capacity_charged": 719,
+    "learning_related_environment_steps": 381389,
+    "learning_completed_environment_steps": 379165,
+    "learning_conservative_unobserved_capacity_charged": 2221,
     "learning_steps_reserved": 0,
     "active_run_ids": [],
-    "cpu_reserved_seconds": 4717.0
+    "measured_experiment_cpu_seconds": 28821.29571800001,
+    "measured_runner_cpu_seconds": 45.556453744999985,
+    "measured_administration_cpu_seconds": 299.8588924330003,
+    "cpu_reserved_seconds": 5307.0
   },
-  "v7_next_action": "No Ridge retry/cap raise. Conservatively closed named terminal lease; original blockers/raw/unknown counts retained. Review exact57 unchanged remaining configs and Cpair before bounded continuation.",
-  "v7_current_queue": "MAIN66_STOPPED_AFTER9_RIDGE_CPU_CAP; EXACT57_UNATTEMPTED_CONTINUATION_PENDING_REVIEW",
+  "v7_next_action": "Private freeze MF550b/source80/raw675 and actual437closedbook; exact A/B one-prefix packet and one-file observation promotion gate, thenatmost1paidprefix. No more methods/tuning/confirmation without evidence; no publicpush.",
+  "v7_current_queue": "ALL68_TERMINAL_64COMPLETE_4CENSORED; PROPOSED_SINGLE_OBSERVATIONAL_PREFIX_HELD",
   "v7_confirmation_metadata": {
     "manifest": "research/v7/confirmation_manifest.json",
     "status": "UNUSED_SEALED_BEFORE_METHOD_DESIGN",
@@ -3163,11 +3166,16 @@
     "count": 4,
     "independent_native_authors": 4,
     "independent_worktrees": 4,
-    "methods_implemented": 0,
-    "methods_experimented": 0,
-    "review_status": "FRESH_A_B_PENDING",
+    "methods_implemented": 4,
+    "methods_experimented": 4,
+    "review_status": "ACTUAL_FINITE_EVALUATION_DONE_FINAL_INDEPENDENT_REVIEW_PENDING",
     "worktree_base": "735654a3a45cc6f7348f8b58b866b4ac76d8786c",
     "D_scientific_revisions": 1,
-    "D_current_revision": "critic SI coordinate only; affected audit actualPASS; physical training held"
-  }
+    "D_current_revision": "critic SI coordinate only; affected audit actualPASS; physical training held",
+    "C_scientific_revisions": 1,
+    "C_current_revision": "Adopt exact f02support-calendar source only for separatelygated2ACTUALprobe; no futureCscience revision or outcome claim"
+  },
+  "v7_execution_hold": true,
+  "v7_execution_scope": "NONE; one prefix source/config/backup/Root gates pending",
+  "execution_hold_scope": "legacy/general gate; live V7 scoped gate is authoritative in TRAINING_BUDGET_V7 on server"
 }

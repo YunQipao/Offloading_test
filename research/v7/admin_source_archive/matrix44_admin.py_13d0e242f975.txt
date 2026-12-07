@@ -1,0 +1,227 @@
+"""UNRUN exact44 unchanged continuation after20successes/two censored failures.
+Root separately commits both fixedID accounting closures. No automatic closure/retry.
+"""
+import argparse, datetime, fcntl, hashlib, json, os, pathlib, resource, subprocess, sys
+
+MF = '550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256'
+SHARED = 'V7_SHARED_SEPARATE_MN06_ACTUAL'
+OWN = 'work/v7_learning_proposals/matrix_release/'
+EVIDENCE = ('research/v7/b_shared_zero_artifact_proof.json',
+            'research/v7/b_full20_actual_fit_value.md','research/v7/b_full20_actual_fit_reliability.md',
+            'research/v7/frozen_D1_principal240.json','research/v7/c3_principal240_value.md',
+            'research/v7/c3_principal240_reliability.md')
+ROLES = ('ALL_LOCAL','AVG_M0','AVG_M1','CPU_M0','SEP_M0','SEP_M1','DEV_PRIOR',
+         'D_BC','D_PPO240','B_RIDGE','B_MLP31001','B_CELL','B_SUPPORT_ZERO','B_COMPONENT_ZERO')
+
+def need(ok, why):
+    if not ok: raise RuntimeError(why)
+
+def digest(v):
+    return hashlib.sha256(json.dumps(v,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+
+def path(root, rel):
+    p=pathlib.Path(rel)
+    need(not p.is_absolute() and '..' not in p.parts, 'relative project path required')
+    need(not any('sealed' in x.lower() or 'reserved_confirmation' in x.lower() for x in p.parts), 'forbidden payload')
+    p=(root/p).resolve(); need(p.is_relative_to(root), 'outside project'); return p
+
+def sha(p):
+    h=hashlib.sha256()
+    with p.open('rb') as f:
+        for b in iter(lambda:f.read(1048576),b''): h.update(b)
+    return h.hexdigest()
+
+def read(root,rel): return json.loads(path(root,rel).read_text())
+
+def save(p,v,replace=False):
+    q=p.with_name(p.name+'.matrix.tmp') if replace else p
+    with q.open('x') as f:
+        json.dump(v,f,sort_keys=True,indent=2,allow_nan=False); f.write('\n'); f.flush(); os.fsync(f.fileno())
+    if replace: os.replace(q,p)
+    fd=os.open(p.parent,os.O_RDONLY)
+    try: os.fsync(fd)
+    finally: os.close(fd)
+
+def source(root):
+    m={str(p.relative_to(root)):sha(p) for d in ('simulator','baselines','methods','scripts')
+       for p in sorted((root/d).rglob('*.py')) if not p.name.startswith('._')}
+    m['requirements-v6-lock.txt']=sha(root/'requirements-v6-lock.txt')
+    need(digest(m)==MF,'actual full MF550b required'); return m
+
+def expected():
+    ids=[]
+    for clock in ('FIXED','ACTUAL'):
+        for cell in (('MN06','MN09','GRAY09') if clock=='FIXED' else ('MN06','MN09')):
+            for role in ROLES:
+                if role=='DEV_PRIOR' and clock=='FIXED': continue
+                ids.append(SHARED if (role,cell,clock)==('SEP_M0','MN06','ACTUAL')
+                           else 'V7_DEV_'+role+'_'+cell+'_'+clock)
+    return ids
+
+def hashes(root,bindings):
+    for rel,h in bindings.items(): need(sha(path(root,rel))==h,'changed input: '+rel)
+
+def reviews(root,decision):
+    need(decision['source_sha256']==MF,'review source')
+    need(sha(pathlib.Path(__file__).resolve())==decision['admin_source_sha256'],'exact reviewed administration source')
+    need(set(decision['artifact_evidence'])==set(EVIDENCE),'actual artifact/BC/seed/ZERO review evidence required')
+    hashes(root,decision['artifact_evidence'])
+    rr=decision['reviews']; need(set(rr)=={'A','B'},'two exact independent reviews required')
+    need(rr['A']['path']!=rr['B']['path'],'distinct reviews required')
+    for r in rr.values(): need(sha(path(root,r['path']))==r['sha256'],'review changed')
+    # Semantic scope/independence/admission remain Root and reviewer duties.
+    return dict(decision['artifact_evidence'],**{r['path']:r['sha256'] for r in rr.values()})
+
+def unattempted(root,ids):
+    attempted={json.loads(x).get('run_id') for x in path(root,'experiments/v7/REGISTRY.jsonl').read_text().splitlines() if x}
+    for rid in ids:
+        need(rid not in attempted and not path(root,'results/v7/raw/'+rid).exists(),'attempted ID; inspect, never retry: '+rid)
+
+def budget_check(root,remaining,other):
+    b=read(root,'TRAINING_BUDGET_V7.json'); u=b['usage']; e=b['execution']; r=b['confirmation_reserve']; l=b['limits']
+    need(b['phase']=='V7' and datetime.datetime.now(datetime.timezone.utc)<datetime.datetime.fromisoformat(b['deadline_utc']),'phase/deadline')
+    need(not u['active_run_ids'] and not u.get('blocking_records') and not e['run_approvals'],'active/unresolved/foreign approvals')
+    need(not u.get('learning_steps_reserved') and not u.get('counterfactual_reserved_branches'),'open interaction reservation')
+    need(r['ordinary_evaluations']==150 and r['cpu_seconds']==43200 and r['training_environment_steps']==750000,'Root must separately authorize reserve150; never lower it here')
+    # other is independently reviewed remaining-work ledger, INCLUDING shared baseline
+    # and C actor, boundary/curve obligations, and their caps, excluding these66.
+    need(set(other)=={'ordinary','guarded_cpu_seconds','advances'},'remaining work schema')
+    need(all(type(x) is int and x>=0 for x in other.values()) and other['ordinary']>=2 and other['guarded_cpu_seconds']>=720 and other['advances']>=10000,'shared+C obligation missing')
+    measured=sum(u[k] for k in ('measured_experiment_cpu_seconds','measured_runner_cpu_seconds','measured_administration_cpu_seconds'))
+    need(u['ordinary_evaluations']+remaining+other['ordinary']<=l['ordinary_evaluations']-r['ordinary_evaluations'],'whole remaining fair ordinary envelope')
+    need(measured+u['cpu_reserved_seconds']+remaining*360+other['guarded_cpu_seconds']<=l['cpu_seconds']-r['cpu_seconds'],'whole remaining fair CPU envelope')
+    need(u['learning_related_environment_steps']+remaining*5000+other['advances']<=l['training_environment_steps']-r['training_environment_steps'],'whole remaining fair steps envelope')
+    hashes(root,b['legacy_hashes']); return b
+
+
+
+PREFIX_RECEIPT_SEALS = {'results/v7/raw/V7_DEV_ALL_LOCAL_MN06_FIXED/receipt.json': '2aa4099de5291bc71432e6268743cf8957f64948ad1a5a644cabc2022abca7fb', 'results/v7/raw/V7_DEV_AVG_M0_MN06_FIXED/receipt.json': 'db232d6afbea39d502ed02d2578fc54096418a47aa234458c9232503b925eb79', 'results/v7/raw/V7_DEV_AVG_M1_MN06_FIXED/receipt.json': '50196740b47475b123815977801a944dd66c3ef0079a725c86e45f39639f22ce', 'results/v7/raw/V7_DEV_CPU_M0_MN06_FIXED/receipt.json': 'c368edb21c665bd0c2e91fec7004e8a81030582db24d9d7c2818bc52dfeff8e0', 'results/v7/raw/V7_DEV_SEP_M0_MN06_FIXED/receipt.json': '3661e5c97f00e23b798aa2a6e15037c0f4ebd1efef0d0c196b5372ab03adc77e', 'results/v7/raw/V7_DEV_SEP_M1_MN06_FIXED/receipt.json': '3f38ad16d4bbbbfba5f7e41bb60e5fff2bf23a743695f968a6ca9163212dac4e', 'results/v7/raw/V7_DEV_D_BC_MN06_FIXED/receipt.json': 'd15ee3289ac7a6330554b0411bea522b192bc3707e3524d6b013e1c3bba02af8', 'results/v7/raw/V7_DEV_D_PPO240_MN06_FIXED/receipt.json': 'd36f07deac76159b86ac9d94af77131c20de9f8aca3c6576d21e3390e289cfa4', 'results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/receipt.json': '1ae1a4e234332cd1c8f89fc07bde162a5fadf35db8be6eef85dfa33913cbfa2b', 'results/v7/raw/V7_DEV_B_MLP31001_MN06_FIXED/receipt.json': 'ad9f8393e292632228864df3b1c8a01ca3ad0cc1b71157a0e6182b9d624bdd2b', 'results/v7/raw/V7_DEV_B_CELL_MN06_FIXED/receipt.json': '96c2a70316ff27234bad9d33942c43b094a2dc183624758533aeedc0fd9c99df', 'results/v7/raw/V7_DEV_B_SUPPORT_ZERO_MN06_FIXED/receipt.json': '701a953fc960c9656ff7fb4f9f83c7c7d700c3bc59cce6fc0ac7377f5515c034', 'results/v7/raw/V7_DEV_B_COMPONENT_ZERO_MN06_FIXED/receipt.json': 'f45ed3e863f1724d4ba8eb2f2cc6cb9895f132f4d4ce95afbd41d91d785e8cad', 'results/v7/raw/V7_DEV_ALL_LOCAL_MN09_FIXED/receipt.json': '393e0bccc2d649ac20d8eff3dde752898c7a20e35af7c8f0a689ffb51ed571bd', 'results/v7/raw/V7_DEV_AVG_M0_MN09_FIXED/receipt.json': '17e9e2de0d690d1df7ec4c05b9739f5af3f67d4992bb8f35b7cfd8ab4d635ffd', 'results/v7/raw/V7_DEV_AVG_M1_MN09_FIXED/receipt.json': '5a8c45e6eb90827afc34cf5b15d8f2cd6cbb6c576c80d9e7b45810df27ec04b3', 'results/v7/raw/V7_DEV_CPU_M0_MN09_FIXED/receipt.json': '20dc722991833d1e3d25e08c032c2eeffea457d889448d04aecc605eb84d2c52', 'results/v7/raw/V7_DEV_SEP_M0_MN09_FIXED/receipt.json': '4ef132bd3667d01ab0eb00454f63cdd3907d76010f9e6bd55a5dc8a4865e8990', 'results/v7/raw/V7_DEV_SEP_M1_MN09_FIXED/receipt.json': '02e35403a3b529eef78b21f931e4ba6512449695249ea966ee76f4d7d601a263', 'results/v7/raw/V7_DEV_D_BC_MN09_FIXED/receipt.json': 'c956bd5a1a1b7c34914804a75f176dfd81dc51780b427486466e455363048a36', 'results/v7/raw/V7_DEV_D_PPO240_MN09_FIXED/receipt.json': 'f5fc769d39fbb4d993d712d41241e71f7da52c324ad0f450def7a086736722e4', 'results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/receipt.json': '5f3b5ee0ac0e3636c6d8cb4d89d2e4f59b7e8d6bf7b730a175602f248a99fca2'}
+FIRST_HISTORY_SEALS = {'research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/PREPARED.json': '495bf20abd84c2f1dde5ca576b48dab76af0f73b2fe55de971de9a94282b764a', 'research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/budget_after.json': 'fc73ec9cc3b9731715e966ef3b97eb9e5ee483da9b8cf63b545ebd02d6f4e979', 'research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/COMMITTED.json': '2bf1fe4df40beed8171ee3d46b7802fa86f206d2183a694c6d4a356f4cd9c3e0', 'research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/closed_controlled_limitation.json': 'a0bf0b2cb738533d0862bf139ed49260e868732787fef2a3d96e013bd14c1336', 'research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/budget_before.json': 'f4c89ed8d9d9ccb2af3180912bd6e1bb31e87cf9a177e86d4f19bf89b99d384a'}
+FIRST_HISTORY='research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385'
+ORIGINAL_PERMIT='logs/v7/matrix66_root_final_permit.json'
+ORIGINAL_PERMIT_SHA='e1802bcf9b7495ecd859c721972aa8eb8f67318fe40b7c918343fcc649bc9ec0'
+RECON_SOURCES={'work/v7_learning_proposals/failure_accounting/reconcile_terminal_bound.py.txt':'427e77b5b396974fa3c809511a64558d18084102ec4a2f8dc91ba11941198a85','work/v7_learning_proposals/failure_accounting_mn09/reconcile_terminal_bound.py.txt':'c6cbc3a1e4a20a290ea70a1548706c40657836e33dec07810d73d5d0a279a059'}
+FAILURES={8:('V7_DEV_B_RIDGE_MN06_FIXED',4281,4280,719),21:('V7_DEV_B_RIDGE_MN09_FIXED',4186,4185,814)}
+
+def prefix_and_closure(root,p,initial=False):
+    need(sha(path(root,ORIGINAL_PERMIT))==ORIGINAL_PERMIT_SHA,'original66 permit unchanged')
+    old=read(root,ORIGINAL_PERMIT); original=[x for x in expected() if x!=SHARED]
+    need(old['ordered_run_ids']==original and len(original)==66,'literal original66')
+    ids=original[22:]; need(len(ids)==44 and p['ordered_run_ids']==ids,'exact44 suffix, no ranking/filter')
+    need(p['rows']=={rid:old['rows'][rid] for rid in ids},'unchanged44 canonical seals')
+    need(p['reviews']==old['reviews'] and p['artifact_evidence']==old['artifact_evidence'],'original runner review paths/evidence')
+    hashes(root,PREFIX_RECEIPT_SEALS); hashes(root,FIRST_HISTORY_SEALS); hashes(root,p['binding_hashes'])
+    records=[json.loads(x) for x in path(root,'experiments/v7/REGISTRY.jsonl').read_text().splitlines() if x]
+    for index,rid in enumerate(original[:22]):
+        receipt=read(root,'results/v7/raw/'+rid+'/receipt.json'); rr=[x for x in records if x.get('run_id')==rid]
+        failed=index in FAILURES
+        need([x['status'] for x in rr]==['STARTED','FAILED' if failed else 'SUCCEEDED'] and rr[-1]==receipt,'prefix one terminal event, no reruns')
+        need(receipt['source_sha256']==MF,'prefix frozen source')
+        if failed:
+            run,attempts,completed,reserved=FAILURES[index]; acc=receipt['interaction_accounting']
+            need(rid==run and receipt['status']=='FAILED' and receipt['exit_code']==-9 and receipt['partial_counter_unknown'] is True and receipt['unresolved_step_capacity']==reserved,'preserve two censored raw receipts')
+            need((acc['attempts'],acc['completed'])==(attempts,completed),'failed original counters retained')
+        else: need(receipt['status']=='SUCCEEDED' and receipt['exit_code']==0 and not receipt['partial_counter_unknown'] and receipt['unresolved_step_capacity']==0,'20 actual successful prefix receipts')
+    firststate=read(root,'logs/v7/matrix66_dispatch_state.json'); nextstate=read(root,'logs/v7/matrix57_dispatch_state.json')
+    need(firststate['status']==nextstate['status']=='STOPPED','prior dispatchers remain stopped')
+    need([x['run_id'] for x in firststate['completed']]==original[:9] and [x['run_id'] for x in nextstate['completed']]==original[9:22],'two actual stopped prefixes')
+    need(p['closure_directories']['MN06']==FIRST_HISTORY,'literal first history preserved')
+    second=p['closure_directories']['MN09']; need(second.startswith('research/v7/terminal_failure_history/') and second!=FIRST_HISTORY,'Root actual second committed path required')
+    histories=[]; afters=[]
+    for label,index in (('MN06',8),('MN09',21)):
+        closure=p['closure_directories'][label]; required={closure+'/'+x for x in ('budget_before.json','budget_after.json','closed_controlled_limitation.json','PREPARED.json','COMMITTED.json')}
+        need(required.issubset(p['binding_hashes']),'all ten history files sealed by exact continuation reviews')
+        h=read(root,closure+'/closed_controlled_limitation.json'); after=read(root,closure+'/budget_after.json'); commit=read(root,closure+'/COMMITTED.json')
+        run,attempts,completed,charged=FAILURES[index]
+        need(commit['hold'] is True and commit['budget_sha256']==sha(path(root,closure+'/budget_after.json')),'durable committed budget hash')
+        need(h['schema']=='v7-terminal-bound-closure-1' and h['run_id']==run and h['status']=='CLOSED_CONTROLLED_LIMITATION','exact two fixedID histories')
+        need((h['observed_attempts'],h['observed_completed'],h['unsettled_attempts'],h['conservative_unobserved_capacity_charged'],h['total_attempts_plus_capacity_charge'])==(attempts,completed,1,charged,5000),'full conservative bound for each; never actual5000')
+        need(h['missing_action_and_physical_counters_remain_unknown'] is True and h['no_result_or_J_imputed'] is True and h['no_retry'] is True,'unknown counters/J retained')
+        histories.append(dict(h,history_directory=closure)); afters.append(after)
+    for rel,h in RECON_SOURCES.items(): need(p['binding_hashes'].get(rel)==h and sha(path(root,rel))==h,'two exact independently reviewed closure sources')
+    before_second=read(root,second+'/budget_before.json')
+    need(before_second['usage']['closed_controlled_limitation_history']==[histories[0]],'second transaction preserves first literal history')
+    b=read(root,'TRAINING_BUDGET_V7.json'); u=b['usage']; final=afters[1]
+    need(final['usage']['ordinary_evaluations']==391 and final['usage']['learning_related_environment_steps']==366365 and final['usage']['learning_conservative_unobserved_capacity_charged']==1533,'exact second committed totals')
+    need(not final['usage']['learning_steps_reserved'] and not final['usage']['blocking_records'] and final['execution']['hold'] is True,'second committed closure closed')
+    need(u['closed_controlled_limitation_history']==histories and u['learning_conservative_unobserved_capacity_charged']==1533,'both histories/1533 conservative charge unchanged')
+    need(u['learning_related_environment_steps']>=366365 and not u.get('learning_steps_reserved') and not u.get('blocking_records'),'live bounded ledger closed')
+    need(b['limits']==final['limits'] and b['deadline_utc']==final['deadline_utc'],'no cap/deadline expansion')
+    if initial:
+        need(u['ordinary_evaluations']==391 and u['learning_related_environment_steps']==366365 and b['execution']['hold'] is True,'exact initial closed391 state')
+        need(all(not pathlib.Path('/proc/'+str(pid)).exists() for pid in (289075,289074,289030,289507,289506,289454)),'old named PID present/reused; manual inspection, never kill')
+    return old,ids
+def continuation_reviews(root,p):
+    fresh=p['continuation_reviews']; need(set(fresh)=={'A','B'},'fresh continuation A/B')
+    need(fresh['A']['path']!=fresh['B']['path'],'distinct continuation review paths')
+    oldpaths={v['path'] for v in p['reviews'].values()}
+    for r in fresh.values():
+        need(r['path'] not in oldpaths and p['binding_hashes'].get(r['path'])==r['sha256'],'new reviews sealed administratively, original canonical reviews retained')
+    hashes(root,p['binding_hashes'])
+
+def dispatch44(root,p):
+    need(__debug__ and sys.platform=='linux','nonoptimized Linux required')
+    need(p['root_authorized'] is True and p['scope']=='EXACT44_UNATTEMPTED_UNCHANGED_STOP_FIRST_FAILURE','Root exact continuation authority')
+    need(p.get('automatic_failure_reconciliation') is False,'future failure closure not authorized by this source')
+    rr=reviews(root,p); continuation_reviews(root,p)
+    need(p['remaining_work']['ordinary']==15 and p['remaining_work']['guarded_cpu_seconds']>=5400 and p['remaining_work']['advances']>=75000,'pair2+boundary12+unallocated_spare1 protected envelope; spare not an authorized run')
+    mutex=path(root,'experiments/v7/MATRIX_RELEASE_DISPATCH.lock').open('a'); fcntl.flock(mutex,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    source(root); old,ids=prefix_and_closure(root,p,True); unattempted(root,ids)
+    # Validate all44 canonical seals BEFORE any new registration/approval.
+    for rid in ids:
+        c=read(root,'configs/v7/'+rid+'.json'); inner=read(root,c['target_spec']); row=p['rows'][rid]
+        need(sha(path(root,'configs/v7/'+rid+'.json'))==row['config_sha256'] and sha(path(root,c['target_spec']))==row['inner_sha256'],'unchanged44 final seals')
+        need(c['source_review_A']==old['reviews']['A']['path'] and c['source_review_B']==old['reviews']['B']['path'],'original outer review fields')
+        need((c['cpu_limit_seconds'],c['wall_limit_seconds'],c['max_learning_related_steps'])==(300,900,5000),'unchanged caps')
+        need(inner['launch_authorized'] is True and c['launch_authorized'] is True,'original launch flags')
+        hashes(root,c['inputs_sha256']); hashes(root,inner['source_inputs'])
+    budget_check(root,44,p['remaining_work'])
+    statepath=path(root,p['state_path']); need(p['state_path'].startswith('logs/v7/'),'fresh dispatch state under logs/v7')
+    state=dict(status='ACTIVE',ordered_run_ids=ids,completed=[],current=None,pid=os.getpid(),prefix_count=22,censored_prefix_ids=[v[0] for v in FAILURES.values()]); save(statepath,state)
+    env=os.environ.copy()
+    for k in ('PYTHONPATH','PYTHONOPTIMIZE'): env.pop(k,None)
+    for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS','VECLIB_MAXIMUM_THREADS','TORCH_NUM_THREADS'): env[k]='1'
+    env['CUDA_VISIBLE_DEVICES']=''; child=None
+    try:
+        for index,rid in enumerate(ids):
+            lock=path(root,'experiments/v7/COST_RUNNER.lock').open('a'); fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+            try:
+                b=budget_check(root,len(ids)-index,p['remaining_work']); need(b['execution']['hold'] is True and b['usage']['ordinary_evaluations']==391+index,'closed serial ledger; no intervening extra ordinary')
+                source_manifest=source(root); prefix_and_closure(root,p); continuation_reviews(root,p); hashes(root,rr); unattempted(root,[rid])
+                c=read(root,'configs/v7/'+rid+'.json'); inner=read(root,c['target_spec']); row=p['rows'][rid]
+                need(sha(path(root,'configs/v7/'+rid+'.json'))==row['config_sha256'] and sha(path(root,c['target_spec']))==row['inner_sha256'],'unchanged final bytes')
+                hashes(root,c['inputs_sha256']); hashes(root,inner['source_inputs']); need(digest(inner['source_inputs'])==inner['source_sha256'],'original inner dependency seal')
+                approval=dict(config_sha256=row['config_sha256'],source_sha256=MF,source_manifest=source_manifest,source_review_A=old['reviews']['A']['path'],source_review_B=old['reviews']['B']['path'])
+                e=b['execution']; e['run_approvals']={rid:approval}; e['hold']=False
+                need(MF in e['approved_code_hashes'],'original code approval identity retained')
+                if row['config_sha256'] not in e['approved_config_hashes']: e['approved_config_hashes'].append(row['config_sha256'])
+                save(root/'TRAINING_BUDGET_V7.json',b,True)
+            finally: lock.close()
+            state['current']=rid; save(statepath,state,True)
+            with path(root,'logs/v7/'+rid+'.runner.log').open('xb') as log:
+                child=subprocess.Popen([str(root/'.venv_v7/bin/python'),'-m','scripts.v7_learning_runner','--run',rid],cwd=root,env=env,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
+                state['runner_pid']=child.pid; save(statepath,state,True); rc=child.wait()
+            receipt=read(root,'results/v7/raw/'+rid+'/receipt.json')
+            state['completed'].append(dict(run_id=rid,exit_code=rc,status=receipt['status']))
+            need(rc==0 and receipt['status']=='SUCCEEDED' and receipt['exit_code']==0 and not receipt.get('partial_counter_unknown') and not receipt.get('unresolved_step_capacity'),'first new failure; preserve bounded/unknown evidence and stop, no automatic closure/retry')
+        state['status']='SUCCEEDED'; state['current']=None
+    except BaseException as ex:
+        state['status']='RUNNER_STILL_ACTIVE' if child is not None and child.poll() is None else 'STOPPED'; state['error']=type(ex).__name__+': '+str(ex)
+        state['recovery']='Inspect named process/raw/journal/ledger. No retry, cap change, unknown-counter imputation or automatic blocker clearance. Any suffix continuation needs fresh exact review.'
+        raise
+    finally:
+        if child is None or child.poll() is not None:
+            close_lock=path(root,'experiments/v7/COST_RUNNER.lock').open('a')
+            try:
+                fcntl.flock(close_lock,fcntl.LOCK_EX|fcntl.LOCK_NB); b=read(root,'TRAINING_BUDGET_V7.json')
+                if not b['usage']['active_run_ids']: b['execution']['hold']=True; save(root/'TRAINING_BUDGET_V7.json',b,True)
+            except BlockingIOError: state['gate_close']='lock busy; inspect named process, never force ledger mutation'
+            finally: close_lock.close()
+        ru=resource.getrusage(resource.RUSAGE_SELF); state['partial_dispatch_self_cpu_seconds']=ru.ru_utime+ru.ru_stime
+        state['cpu_scope']='partial self only; child costs already billed by runner; startup/imports/finalwrite/tool/provider unmetered'
+        save(statepath,state,True); mutex.close()
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__); parser.add_argument('--root',required=True); parser.add_argument('--permit',required=True)
+    a=parser.parse_args(); root=pathlib.Path(a.root).resolve(); dispatch44(root,read(root,a.permit))
+if __name__=='__main__': main()

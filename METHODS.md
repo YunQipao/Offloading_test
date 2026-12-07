@@ -48,3 +48,8 @@ B includes λ0 weighted minimum-norm support-key CELL as a mature identifiabilit
 
 ## Actual post-D source epoch
 Full80entry source550b is now applied locally/server after firstD240 freeze; oldD actor7552b6b9c8f60785e59d9e98eaacf90f048b1f27d686cb8a1f0b46fc5c1c331b and MF538 unchanged. B seed/provenance v2 readiness and C narrow actor/audit/telemetry are activated as source only, not research-effect conclusions. ExactRidge/CELL/MLP31001 fits remain before first training starts; Caffected and alldeployment/confirmation are separately held. No physics/kernel/baseline or Dnumeric behavior changed.
+
+
+## V7 actual finite-screen checkpoint
+
+V7 actual update: RIDGE/CELL/MLP31001 full20 fits all COMPLETE underMF550b. MLP100epochs/600updates, selectedepoch1. SharedsupportZERO operative identity verified on actual artifacts; CELLowncomponentZERO remains required. Drev1 first240complete/frozen, ownBC retained. These are actual trained mature tools/candidates, not efficacy claims. B first FIXEDMN06closedloop hit300CPU cap, incompleteJ; no method revision or capraise adopted. Remaining57 andCpair gated separately.

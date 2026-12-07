@@ -1,0 +1,125 @@
+{
+  "actual_initial_prefix_count": 50,
+  "completed": [
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_SUPPORT_ZERO_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_COMPONENT_ZERO_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_ALL_LOCAL_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_AVG_M0_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_AVG_M1_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_CPU_M0_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_SEP_M0_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_SEP_M1_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_DEV_PRIOR_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_D_BC_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_D_PPO240_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_RIDGE_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_MLP31001_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_CELL_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_SUPPORT_ZERO_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "accounting": "SETTLED_SUCCESS",
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_COMPONENT_ZERO_MN09_ACTUAL",
+      "status": "SUCCEEDED"
+    }
+  ],
+  "cpu_scope": "partial self only; children billed once by runner; startup/finalwrite/tool/provider unmetered",
+  "current": null,
+  "ordered_run_ids": [
+    "V7_DEV_B_SUPPORT_ZERO_MN06_ACTUAL",
+    "V7_DEV_B_COMPONENT_ZERO_MN06_ACTUAL",
+    "V7_DEV_ALL_LOCAL_MN09_ACTUAL",
+    "V7_DEV_AVG_M0_MN09_ACTUAL",
+    "V7_DEV_AVG_M1_MN09_ACTUAL",
+    "V7_DEV_CPU_M0_MN09_ACTUAL",
+    "V7_DEV_SEP_M0_MN09_ACTUAL",
+    "V7_DEV_SEP_M1_MN09_ACTUAL",
+    "V7_DEV_DEV_PRIOR_MN09_ACTUAL",
+    "V7_DEV_D_BC_MN09_ACTUAL",
+    "V7_DEV_D_PPO240_MN09_ACTUAL",
+    "V7_DEV_B_RIDGE_MN09_ACTUAL",
+    "V7_DEV_B_MLP31001_MN09_ACTUAL",
+    "V7_DEV_B_CELL_MN09_ACTUAL",
+    "V7_DEV_B_SUPPORT_ZERO_MN09_ACTUAL",
+    "V7_DEV_B_COMPONENT_ZERO_MN09_ACTUAL"
+  ],
+  "partial_dispatch_self_cpu_seconds": 4.981595,
+  "pid": 290376,
+  "runner_pid": 290407,
+  "status": "FINITE_ATTEMPTS_COMPLETE_WITH_PRESERVED_OUTCOMES"
+}

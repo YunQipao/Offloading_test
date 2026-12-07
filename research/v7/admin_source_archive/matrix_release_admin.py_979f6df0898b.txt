@@ -1,0 +1,204 @@
+"""UNRUN proposal. Root-only future draft promotion / exact 66-row serial release.
+Stdlib only. No self approval. Shared C baseline is NEVER dispatched here.
+Root installs reviewed final drafts and creates the separate exact release permit.
+"""
+import argparse, datetime, fcntl, hashlib, json, os, pathlib, resource, subprocess, sys
+
+MF = '550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256'
+SHARED = 'V7_SHARED_SEPARATE_MN06_ACTUAL'
+OWN = 'work/v7_learning_proposals/matrix_release/'
+EVIDENCE = ('research/v7/b_shared_zero_artifact_proof.json',
+            'research/v7/b_full20_actual_fit_value.md','research/v7/b_full20_actual_fit_reliability.md',
+            'research/v7/frozen_D1_principal240.json','research/v7/c3_principal240_value.md',
+            'research/v7/c3_principal240_reliability.md')
+ROLES = ('ALL_LOCAL','AVG_M0','AVG_M1','CPU_M0','SEP_M0','SEP_M1','DEV_PRIOR',
+         'D_BC','D_PPO240','B_RIDGE','B_MLP31001','B_CELL','B_SUPPORT_ZERO','B_COMPONENT_ZERO')
+
+def need(ok, why):
+    if not ok: raise RuntimeError(why)
+
+def digest(v):
+    return hashlib.sha256(json.dumps(v,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+
+def path(root, rel):
+    p=pathlib.Path(rel)
+    need(not p.is_absolute() and '..' not in p.parts, 'relative project path required')
+    need(not any('sealed' in x.lower() or 'reserved_confirmation' in x.lower() for x in p.parts), 'forbidden payload')
+    p=(root/p).resolve(); need(p.is_relative_to(root), 'outside project'); return p
+
+def sha(p):
+    h=hashlib.sha256()
+    with p.open('rb') as f:
+        for b in iter(lambda:f.read(1048576),b''): h.update(b)
+    return h.hexdigest()
+
+def read(root,rel): return json.loads(path(root,rel).read_text())
+
+def save(p,v,replace=False):
+    q=p.with_name(p.name+'.matrix.tmp') if replace else p
+    with q.open('x') as f:
+        json.dump(v,f,sort_keys=True,indent=2,allow_nan=False); f.write('\n'); f.flush(); os.fsync(f.fileno())
+    if replace: os.replace(q,p)
+    fd=os.open(p.parent,os.O_RDONLY)
+    try: os.fsync(fd)
+    finally: os.close(fd)
+
+def source(root):
+    m={str(p.relative_to(root)):sha(p) for d in ('simulator','baselines','methods','scripts')
+       for p in sorted((root/d).rglob('*.py')) if not p.name.startswith('._')}
+    m['requirements-v6-lock.txt']=sha(root/'requirements-v6-lock.txt')
+    need(digest(m)==MF,'actual full MF550b required'); return m
+
+def expected():
+    ids=[]
+    for clock in ('FIXED','ACTUAL'):
+        for cell in (('MN06','MN09','GRAY09') if clock=='FIXED' else ('MN06','MN09')):
+            for role in ROLES:
+                if role=='DEV_PRIOR' and clock=='FIXED': continue
+                ids.append(SHARED if (role,cell,clock)==('SEP_M0','MN06','ACTUAL')
+                           else 'V7_DEV_'+role+'_'+cell+'_'+clock)
+    return ids
+
+def hashes(root,bindings):
+    for rel,h in bindings.items(): need(sha(path(root,rel))==h,'changed input: '+rel)
+
+def reviews(root,decision):
+    need(decision['source_sha256']==MF,'review source')
+    need(sha(pathlib.Path(__file__).resolve())==decision['admin_source_sha256'],'exact reviewed administration source')
+    need(set(decision['artifact_evidence'])==set(EVIDENCE),'actual artifact/BC/seed/ZERO review evidence required')
+    hashes(root,decision['artifact_evidence'])
+    rr=decision['reviews']; need(set(rr)=={'A','B'},'two exact independent reviews required')
+    need(rr['A']['path']!=rr['B']['path'],'distinct reviews required')
+    for r in rr.values(): need(sha(path(root,r['path']))==r['sha256'],'review changed')
+    # Semantic scope/independence/admission remain Root and reviewer duties.
+    return dict(decision['artifact_evidence'],**{r['path']:r['sha256'] for r in rr.values()})
+
+def unattempted(root,ids):
+    attempted={json.loads(x).get('run_id') for x in path(root,'experiments/v7/REGISTRY.jsonl').read_text().splitlines() if x}
+    for rid in ids:
+        need(rid not in attempted and not path(root,'results/v7/raw/'+rid).exists(),'attempted ID; inspect, never retry: '+rid)
+
+def budget_check(root,remaining,other):
+    b=read(root,'TRAINING_BUDGET_V7.json'); u=b['usage']; e=b['execution']; r=b['confirmation_reserve']; l=b['limits']
+    need(b['phase']=='V7' and datetime.datetime.now(datetime.timezone.utc)<datetime.datetime.fromisoformat(b['deadline_utc']),'phase/deadline')
+    need(not u['active_run_ids'] and not u.get('blocking_records') and not e['run_approvals'],'active/unresolved/foreign approvals')
+    need(not u.get('learning_steps_reserved') and not u.get('counterfactual_reserved_branches'),'open interaction reservation')
+    need(r['ordinary_evaluations']==150 and r['cpu_seconds']==43200 and r['training_environment_steps']==750000,'Root must separately authorize reserve150; never lower it here')
+    # other is independently reviewed remaining-work ledger, INCLUDING shared baseline
+    # and C actor, boundary/curve obligations, and their caps, excluding these66.
+    need(set(other)=={'ordinary','guarded_cpu_seconds','advances'},'remaining work schema')
+    need(all(type(x) is int and x>=0 for x in other.values()) and other['ordinary']>=2 and other['guarded_cpu_seconds']>=720 and other['advances']>=10000,'shared+C obligation missing')
+    measured=sum(u[k] for k in ('measured_experiment_cpu_seconds','measured_runner_cpu_seconds','measured_administration_cpu_seconds'))
+    need(u['ordinary_evaluations']+remaining+other['ordinary']<=l['ordinary_evaluations']-r['ordinary_evaluations'],'whole remaining fair ordinary envelope')
+    need(measured+u['cpu_reserved_seconds']+remaining*360+other['guarded_cpu_seconds']<=l['cpu_seconds']-r['cpu_seconds'],'whole remaining fair CPU envelope')
+    need(u['learning_related_environment_steps']+remaining*5000+other['advances']<=l['training_environment_steps']-r['training_environment_steps'],'whole remaining fair steps envelope')
+    hashes(root,b['legacy_hashes']); return b
+
+def promote(root,decision,output):
+    """Only fresh work drafts. Never canonical configs, budget or approvals."""
+    source(root); rr=reviews(root,decision); held=decision['held_directory']
+    need(held.startswith('work/v7_learning_proposals/development_matrix/'),'held matrix subtree')
+    req=read(root,held+'/matrix_requirements.json')
+    need(sha(path(root,held+'/matrix_requirements.json'))==decision['requirements_sha256'],'requirements seal')
+    ids=expected(); need(len(ids)==67 and len(set(ids))==67,'matrix identity')
+    need(req['physical_attempts']==67 and len(req['prior_derivations'])==3 and
+         {x['run_id'] for x in req['rows'] if not x['derived_requirement']}==set(ids),'complete67/three derivations')
+    need(set(decision['held_rows'])==set(ids),'exact A/B reviewed held rows required')
+    unattempted(root,ids); budget_check(root,66,decision['remaining_work'])
+    out=path(root,OWN+output); need(pathlib.Path(output).name==output and output not in ('','.','..'),'single fresh output')
+    need(not out.exists(),'no overwrite'); out.mkdir(parents=True)
+    rows=[]
+    for rid in ids:
+        base=held+'/'+rid; seals=decision['held_rows'][rid]
+        inner=read(root,base+'/inner.HELD.json'); outer=read(root,base+'/outer.HELD.json')
+        need(sha(path(root,base+'/inner.HELD.json'))==seals['inner_sha256'] and sha(path(root,base+'/outer.HELD.json'))==seals['outer_sha256'],'held review seal')
+        need(inner['run_id']==outer['run_id']==rid and inner['launch_authorized'] is False and outer['launch_authorized'] is False,'held identity')
+        need(inner['operation']==outer['operation']=='candidate_eval' and outer['target_module']=='scripts.v7_candidate_entry','candidate only')
+        need((outer['cpu_limit_seconds'],outer['wall_limit_seconds'],outer['logical_cpus'],outer['memory_mib'])==(300,900,1,2048),'reviewed resource ceiling')
+        for obj in (inner,outer):
+            need((obj['ordinary_units'],obj['training_starts'],obj['counterfactual_branches'],obj['max_learning_related_steps'])==(1,0,0,5000),'physical accounting')
+        need(digest(inner['source_inputs'])==inner['source_sha256'],'inner dependency digest'); hashes(root,inner['source_inputs'])
+        target='configs/v7/learning_target_'+rid+'.json'; need(outer['target_spec']==target,'canonical target')
+        bindings=dict(outer['inputs_sha256']); need(bindings.pop(target)==seals['inner_sha256'],'held inner binding'); hashes(root,bindings)
+        need(not path(root,target).exists() and not path(root,'configs/v7/'+rid+'.json').exists(),'canonical already exists')
+        # Reviewed immutable metadata/models remain exactly those from held bytes.
+        if rid!=SHARED:
+            inner['launch_authorized']=outer['launch_authorized']=True
+            inner['source_inputs'].update(rr); inner['source_sha256']=digest(inner['source_inputs'])
+            outer['source_review_A']=decision['reviews']['A']['path']; outer['source_review_B']=decision['reviews']['B']['path']
+            outer['inputs_sha256'].update(rr)
+        d=out/rid; d.mkdir(); save(d/'inner.RELEASE_DRAFT.json',inner)
+        outer['inputs_sha256'][target]=sha(d/'inner.RELEASE_DRAFT.json'); save(d/'outer.RELEASE_DRAFT.json',outer)
+        rows.append(dict(run_id=rid,inner_sha256=sha(d/'inner.RELEASE_DRAFT.json'),config_sha256=sha(d/'outer.RELEASE_DRAFT.json'),shared_held=rid==SHARED))
+    save(out/'release_draft_seals.json',dict(status='ROOT_FINAL_ATTESTATION_REQUIRED_NOT_AUTHORITY',source_sha256=MF,rows=rows,prior_derivations=req['prior_derivations']))
+
+def dispatch(root,permit):
+    need(__debug__ and sys.platform=='linux','nonoptimized Linux required')
+    need(permit['root_authorized'] is True and permit['scope']=='EXACT66_MAIN_EXCLUDING_SHARED_C_PAIR','Root exact scope')
+    rr=reviews(root,permit); hashes(root,permit['binding_hashes'])
+    ids=[x for x in expected() if x!=SHARED]
+    need(permit['ordered_run_ids']==ids and set(permit['rows'])==set(ids),'all66 in deterministic order, no shared')
+    # Dispatcher mutex remains owned during child lifetime; COST_RUNNER lock is
+    # handed to the existing runner, which performs fresh actual resource preflight.
+    mutex=path(root,'experiments/v7/MATRIX_RELEASE_DISPATCH.lock').open('a'); fcntl.flock(mutex,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    source(root); unattempted(root,ids)
+    statepath=path(root,permit['state_path']); need(str(statepath.relative_to(root)).startswith('logs/v7/'),'state under logs/v7')
+    state=dict(status='ACTIVE',completed=[],current=None,pid=os.getpid()); save(statepath,state)
+    env=os.environ.copy()
+    for k in ('PYTHONPATH','PYTHONOPTIMIZE'): env.pop(k,None)
+    for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS','VECLIB_MAXIMUM_THREADS','TORCH_NUM_THREADS'): env[k]='1'
+    env['CUDA_VISIBLE_DEVICES']=''; child=None
+    try:
+        for index,rid in enumerate(ids):
+            lock=path(root,'experiments/v7/COST_RUNNER.lock').open('a'); fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+            try:
+                b=budget_check(root,len(ids)-index,permit['remaining_work']); m=source(root); hashes(root,rr); hashes(root,permit['binding_hashes']); unattempted(root,[rid])
+                c=read(root,'configs/v7/'+rid+'.json'); inner=read(root,c['target_spec']); row=permit['rows'][rid]
+                need(sha(path(root,'configs/v7/'+rid+'.json'))==row['config_sha256'] and sha(path(root,c['target_spec']))==row['inner_sha256'],'final config seals')
+                need(c['launch_authorized'] is True and inner['launch_authorized'] is True,'final release flags')
+                hashes(root,c['inputs_sha256']); hashes(root,inner['source_inputs'])
+                need(digest(inner['source_inputs'])==inner['source_sha256'],'final inner digest')
+                approval=dict(config_sha256=row['config_sha256'],source_sha256=MF,source_manifest=m,
+                              source_review_A=permit['reviews']['A']['path'],source_review_B=permit['reviews']['B']['path'])
+                e=b['execution']; e['run_approvals']={rid:approval}; e['hold']=False
+                if MF not in e['approved_code_hashes']: e['approved_code_hashes'].append(MF)
+                if row['config_sha256'] not in e['approved_config_hashes']: e['approved_config_hashes'].append(row['config_sha256'])
+                save(root/'TRAINING_BUDGET_V7.json',b,True)
+            finally: lock.close()
+            state['current']=rid; save(statepath,state,True)
+            with path(root,'logs/v7/'+rid+'.runner.log').open('xb') as log:
+                child=subprocess.Popen([str(root/'.venv_v7/bin/python'),'-m','scripts.v7_learning_runner','--run',rid],cwd=root,env=env,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
+                state['runner_pid']=child.pid; save(statepath,state,True); rc=child.wait()
+            receipt=read(root,'results/v7/raw/'+rid+'/receipt.json')
+            state['completed'].append(dict(run_id=rid,exit_code=rc,status=receipt['status']))
+            need(rc==0 and receipt['status']=='SUCCEEDED' and not receipt.get('partial_counter_unknown') and not receipt.get('unresolved_step_capacity'),'first failure; stop, no retry')
+        state['status']='SUCCEEDED'; state['current']=None
+    except BaseException as ex:
+        state['status']='RUNNER_STILL_ACTIVE' if child is not None and child.poll() is None else 'STOPPED'
+        state['error']=type(ex).__name__+': '+str(ex)
+        state['recovery']='Inspect named PID/raw/ledger/approvals before new permission. Never automatically kill, replay, clear blocking records or undo billing.'
+        raise
+    finally:
+        # Close the execution gate if stopped before runner registration. Preserve
+        # every approval, reservation and raw/registry record for Root inspection.
+        if child is None or child.poll() is not None:
+            close_lock=path(root,'experiments/v7/COST_RUNNER.lock').open('a')
+            try:
+                fcntl.flock(close_lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+                final_budget=read(root,'TRAINING_BUDGET_V7.json')
+                if not final_budget['usage']['active_run_ids']:
+                    final_budget['execution']['hold']=True; save(root/'TRAINING_BUDGET_V7.json',final_budget,True)
+            except BlockingIOError:
+                state['gate_close']='lock busy; inspect named process and ledger, no forced mutation'
+            finally: close_lock.close()
+        ru=resource.getrusage(resource.RUSAGE_SELF); state['partial_dispatch_self_cpu_seconds']=ru.ru_utime+ru.ru_stime
+        state['measurement_scope']='self after process startup; imports/startup/finalwrite/tool/provider unmetered; child costs already in runner, never counted twice'
+        save(statepath,state,True); mutex.close()
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__); p.add_argument('mode',choices=['promote-drafts','dispatch']); p.add_argument('--root',required=True); p.add_argument('--decision',required=True); p.add_argument('--output-name')
+    a=p.parse_args(); root=pathlib.Path(a.root).resolve(); d=read(root,a.decision)
+    if a.mode=='promote-drafts': need(a.output_name is not None,'fresh output name'); promote(root,d,a.output_name)
+    else: dispatch(root,d)
+
+if __name__=='__main__': main()

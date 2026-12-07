@@ -1,0 +1,74 @@
+{
+  "conservative_unobserved_capacity_charged": 814,
+  "missing_action_and_physical_counters_remain_unknown": true,
+  "no_launch_authorization": true,
+  "no_result_or_J_imputed": true,
+  "no_retry": true,
+  "observed_attempts": 4186,
+  "observed_completed": 4185,
+  "original_blocking_records": [
+    {
+      "accounting": {
+        "attempts": 4186,
+        "completed": 4185,
+        "counts": {
+          "environment_steps": 4185,
+          "location_actions": 200,
+          "no_action_advances": 0,
+          "upload_heads": 4185,
+          "upload_proposals": 58
+        },
+        "error": null,
+        "final": false
+      },
+      "reason": "unresolved step journal",
+      "reserved_steps": 814,
+      "run_id": "V7_DEV_B_RIDGE_MN09_FIXED"
+    },
+    {
+      "attempted": 4186,
+      "completed": 4185,
+      "reason": "in-flight attempted interaction has incomplete action/physical counters",
+      "reserved_steps": 0,
+      "run_id": "V7_DEV_B_RIDGE_MN09_FIXED"
+    }
+  ],
+  "raw_sha256": {
+    "EXPERIMENT_REGISTRY.jsonl": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
+    "TRAINING_BUDGET.json": "359c71aeb59cef9fe3e0b21e261584f52b403299688226a045ec8de171686f61",
+    "TRAINING_BUDGET_V7.json": "33394f76722c0fe7efc2d911fffc179a0623dd7f16031cfd4fa002a986dd1eb9",
+    "configs/v7/V7_DEV_B_RIDGE_MN09_FIXED.json": "0bfc5391fdc107ff7a49c57a57b499e86ad7848066f6f26afdcfdb2695807028",
+    "experiments/v6/REGISTRY.jsonl": "33501b57365e937d3dcb5ec5787af4a98c99418186d99f2896c419f2d04386b0",
+    "experiments/v7/REGISTRY.jsonl": "55d21f22fb9244541f74eec62329b103dc64bc9258f04ad38a1dede8ea21bb11",
+    "logs/v7/budget_after_matrix_next13.json": "33394f76722c0fe7efc2d911fffc179a0623dd7f16031cfd4fa002a986dd1eb9",
+    "logs/v7/matrix57_dispatch_state.json": "f774c9b086cbe2c4cde82ff73991c8388165f254f70a9ba29ed316dd1713cd2a",
+    "logs/v7/registry_after_matrix_next13.jsonl": "55d21f22fb9244541f74eec62329b103dc64bc9258f04ad38a1dede8ea21bb11",
+    "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/COMMITTED.json": "2bf1fe4df40beed8171ee3d46b7802fa86f206d2183a694c6d4a356f4cd9c3e0",
+    "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/PREPARED.json": "495bf20abd84c2f1dde5ca576b48dab76af0f73b2fe55de971de9a94282b764a",
+    "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/budget_after.json": "fc73ec9cc3b9731715e966ef3b97eb9e5ee483da9b8cf63b545ebd02d6f4e979",
+    "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/budget_before.json": "f4c89ed8d9d9ccb2af3180912bd6e1bb31e87cf9a177e86d4f19bf89b99d384a",
+    "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/closed_controlled_limitation.json": "a0bf0b2cb738533d0862bf139ed49260e868732787fef2a3d96e013bd14c1336",
+    "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/receipt.json": "1ae1a4e234332cd1c8f89fc07bde162a5fadf35db8be6eef85dfa33913cbfa2b",
+    "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/pid.json": "6dcd68c73e344dc62e9d7a8f357de478bcf7c0469982369336462b63e0804a79",
+    "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/receipt.json": "5f3b5ee0ac0e3636c6d8cb4d89d2e4f59b7e8d6bf7b730a175602f248a99fca2",
+    "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/registration.json": "7f344f34bdd458143e98d2ad5baaad8053ba485cf1aa0c09bd7a372d63a34bcf",
+    "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/runner_permit.json": "4bd1fb79b60a3dcc97fb7d3a6264a2d4d27611c1aa4901e45f276842d9c5625a",
+    "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/target.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/target/physical_config_recipe.json": "697f12b2f118d5a641f27e26e277d0d55e599ae9b69e8bdcf1ca0cfe44e31cab",
+    "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/target/registration_progress.jsonl": "dfaeb06cdf83f2fe09150134660066a0b790e5badc2e6ac139913746ced65e30",
+    "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/target/spec.json": "674fe8b5c34897a281bbaf75478608ffa8d8cb807b5cb23d417a335d03e2e916",
+    "work/v7_learning_proposals/failure_accounting/reconcile_terminal_bound.py.txt": "427e77b5b396974fa3c809511a64558d18084102ec4a2f8dc91ba11941198a85"
+  },
+  "run_id": "V7_DEV_B_RIDGE_MN09_FIXED",
+  "schema": "v7-terminal-bound-closure-1",
+  "status": "CLOSED_CONTROLLED_LIMITATION",
+  "total_attempts_plus_capacity_charge": 5000,
+  "transaction": "20261207T002100-55006b07be35450f94dc4d1be23e3394",
+  "unsettled_attempts": 1,
+  "wait4_proof": {
+    "exit_code": -9,
+    "pid": 289507,
+    "receipt": "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/receipt.json",
+    "target_cpu_seconds": 299.567163
+  }
+}

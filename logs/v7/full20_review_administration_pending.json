@@ -1354,6 +1354,201 @@
       "id": "V7_MATRIX_FIRST9_ANALYSIS_2",
       "cpu_seconds": 0.300847,
       "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_MATRIX57_LAUNCH_SYNC",
+      "cpu_seconds": 0.142711,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge"
+    },
+    {
+      "id": "V7_MATRIX57_STATUS1",
+      "cpu_seconds": 0.075912,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge"
+    },
+    {
+      "id": "V7_MATRIX57_STATUS2",
+      "cpu_seconds": 0.074651,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge"
+    },
+    {
+      "id": "V7_MATRIX57_STATUS3",
+      "cpu_seconds": 0.075308,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge"
+    },
+    {
+      "id": "V7_MATRIX57_STATUS4",
+      "cpu_seconds": 0.073918,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge"
+    },
+    {
+      "id": "V7_MATRIX57_STOP_READ",
+      "cpu_seconds": 0.078054,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge"
+    },
+    {
+      "id": "V7_MATRIX_NEXT13_ARCHIVE",
+      "cpu_seconds": 3.998011,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge"
+    },
+    {
+      "id": "V7_MATRIX_NEXT13_EXTRACT",
+      "cpu_seconds": 0.116516,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge"
+    },
+    {
+      "id": "V7_MATRIX_FIRST22_ANALYSIS",
+      "cpu_seconds": 0.829783,
+      "scope": "analyst own partial stdlib read/hash/arithmetic; no physics/model/targets"
+    },
+    {
+      "id": "V7_RIDGE_MN09_TERMINAL_CLOSURE_SELF",
+      "cpu_seconds": 0.320556,
+      "scope": "partial measured self administration only; no target/runner doublecharge"
+    },
+    {
+      "id": "V7_MATRIX44_SYNC_LAUNCH",
+      "cpu_seconds": 0.20189,
+      "scope": "partial measured self administration only; no target/runner doublecharge"
+    },
+    {
+      "id": "V7_MATRIX44_STATUS1",
+      "cpu_seconds": 0.076565,
+      "scope": "partial measured self administration only; no target/runner doublecharge"
+    },
+    {
+      "id": "V7_MATRIX44_STATUS2",
+      "cpu_seconds": 0.074353,
+      "scope": "partial own measured administration only"
+    },
+    {
+      "id": "V7_MATRIX_NEXT2_ARCHIVE",
+      "cpu_seconds": 0.573518,
+      "scope": "partial own measured administration only"
+    },
+    {
+      "id": "V7_MATRIX_NEXT2_EXTRACT",
+      "cpu_seconds": 0.069877,
+      "scope": "partial own measured administration only"
+    },
+    {
+      "id": "V7_CELL_MN09_TERMINAL_CLOSURE_SELF",
+      "cpu_seconds": 0.357261,
+      "scope": "measured partial own administration only, no target/runner doublecharge"
+    },
+    {
+      "id": "V7_MATRIX42_SYNC_LAUNCH",
+      "cpu_seconds": 0.332524,
+      "scope": "measured partial own administration only, no target/runner doublecharge"
+    },
+    {
+      "id": "V7_MATRIX42_STATUS1",
+      "cpu_seconds": 0.07561,
+      "scope": "measured partial own administration only, no target/runner doublecharge"
+    },
+    {
+      "id": "V7_MATRIX42_STATUS2",
+      "cpu_seconds": 0.080158,
+      "scope": "measured partial own administration only, no target/runner doublecharge"
+    },
+    {
+      "id": "V7_MAIN66_DISPATCH_SELF",
+      "cpu_seconds": 1.397502,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_MAIN57_DISPATCH_SELF",
+      "cpu_seconds": 4.656809,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_MAIN44_DISPATCH_SELF",
+      "cpu_seconds": 2.151402,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_MAIN42_DISPATCH_SELF",
+      "cpu_seconds": 9.2448,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_FINAL16_DISPATCH_SELF",
+      "cpu_seconds": 4.981595,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_MAIN66_ARCHIVE_LAST16",
+      "cpu_seconds": 5.454676,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_MAIN66_EXTRACT_LAST16",
+      "cpu_seconds": 0.132871,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_MAIN66_TARGET_STATUSFINAL",
+      "cpu_seconds": 0.078357,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_C_PAIR_SYNC_LAUNCH",
+      "cpu_seconds": 0.28541,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_C_PAIR_STATUS",
+      "cpu_seconds": 0.082288,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_C_PAIR_ARCHIVE",
+      "cpu_seconds": 1.082389,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_C_PAIR_EXTRACT",
+      "cpu_seconds": 0.086689,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_MAIN66_ANALYSIS_ADMIN1",
+      "cpu_seconds": 2.29561,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_MAIN66_ANALYSIS_ADMIN2",
+      "cpu_seconds": 0.006664,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_C_INTEGRATION_ADMIN",
+      "cpu_seconds": 0.667812,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_FIXED_PRIOR_ACTUAL_AUDIT",
+      "cpu_seconds": 0.09923,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_FIXED_PRIOR_MATERIALIZATION",
+      "cpu_seconds": 0.088274,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_FULL68_BACKUP_ARCHIVE",
+      "cpu_seconds": 8.172203,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_DIAG_PACKET_SOURCEONLY_WRITER",
+      "cpu_seconds": 0.189125,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_DIAG_GITPORTABILITY_WRITER",
+      "cpu_seconds": 0.001316,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge"
     }
   ],
   "note": "Do not merge into live server budget while learning runner owns an in-memory budget snapshot; reconcile each unique ID once after terminal receipt. Reviewer measured portions added only from finalized reports.",
@@ -1388,6 +1583,8 @@
     "C reserve150 promoter metadata execution, source-only generator and reserve/matrix document preparation administration unmetered except explicit receipts; no target calls.",
     "Successful C raw receipt metadata read then absent target/result.json raised FileNotFoundError: actual target uses runner_summary.json. Pure metadata administrative mistake, no target repeated; CPU unmetered not zero.",
     "Initial matrix archive dependency check started before SCP completed and found no file; no unpack/target/config writes. Retried metadata check ONLY after successful transfer. Failed-check CPU unmetered; no experiment replay. Matrix final draft/canonical promotion and independent final reviews metadata CPU unmetered.",
-    "Failure accounting two independent audits/source preparation/approval metadata: unmetered administration except closure wrapper actualpartial.719 are conservatively charged UNOBSERVED capacity, not actual steps or recovered physical/action counts."
+    "Failure accounting two independent audits/source preparation/approval metadata: unmetered administration except closure wrapper actualpartial.719 are conservatively charged UNOBSERVED capacity, not actual steps or recovered physical/action counts.",
+    "One read-only matrix57 SSH status tool invocation did not execute because automatic permission review timed out; allowed single retry succeeded. No unsafe-action finding, no target/experiment attempt, no budget reset. Provider/tool timeout is unmeasured administration, not measured experiment CPU.",
+    "Remaining source/config/packet/projection/final review administration unmetered unless explicit partial receipt; Git/sourcefreeze/provider not represented as zero. All68/437 results explicit; targetCPU is whole simulation task, not isolated online controller time."
   ]
 }

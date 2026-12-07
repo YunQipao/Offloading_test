@@ -1,0 +1,116 @@
+"""SOURCE ONLY: reviewed administrative transaction; no targets, no CLI, no import side effects.
+Do not execute before Director and independent A approve these exact bytes.
+This closes only the named terminal lease; hold and every launch gate remain closed.
+"""
+import copy
+import datetime as dt
+import fcntl
+import hashlib
+import json
+import os
+from pathlib import Path
+import sys
+import uuid
+
+RUN = "V7_DEV_B_RIDGE_MN06_FIXED"
+SOURCE = "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256"
+ROOT = Path("/luot/luotao/Offloading_TMC_Research")
+EXPECTED = {'TRAINING_BUDGET_V7.json': 'f4c89ed8d9d9ccb2af3180912bd6e1bb31e87cf9a177e86d4f19bf89b99d384a', 'experiments/v7/REGISTRY.jsonl': '3b29a2207a0e10c63aa196add4ef2547f9040c401ae9ba9bba03789a1360ea92', 'logs/v7/budget_after_matrix_first9.json': 'f4c89ed8d9d9ccb2af3180912bd6e1bb31e87cf9a177e86d4f19bf89b99d384a', 'logs/v7/registry_after_matrix_first9.jsonl': '3b29a2207a0e10c63aa196add4ef2547f9040c401ae9ba9bba03789a1360ea92', 'logs/v7/matrix66_dispatch_state.json': 'eb1ed7979232a0a3271a7f88fce136a2b98d514dc830dce82f1759ac52f05998', 'configs/v7/V7_DEV_B_RIDGE_MN06_FIXED.json': '971b9af91ad87148b90f4a9508b53e010cf9bf6cbbdd3ff4eb547bba85ce1159', 'results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/pid.json': '335b9fc8f42231beffde093cb8c17d9b0ece8ddd8d9cba7247f9afe5ab394871', 'results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/receipt.json': '1ae1a4e234332cd1c8f89fc07bde162a5fadf35db8be6eef85dfa33913cbfa2b', 'results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/registration.json': '1f93d0151792fefb1cecb6720508c3282dcb06d0246377e82b08bcf5bbf71ebb', 'results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/runner_permit.json': '66819168976e9e7d805f278f3c77e9fe9fdb4f8a4662083db1d975dca54964fe', 'results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/target/physical_config_recipe.json': '3eab675e5ddbc848b0a60f3a337dea9ad93989935379c244ae59b867139d44dd', 'results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/target/registration_progress.jsonl': '273fa823eb6b89fe407d74889a00eb3228fc4e06b6b91817e519a009aa0777ac', 'results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/target/spec.json': '0b2f71ee5921e1467624821bc2be0115887ee5c04fd80dcc40c1fde4b136bf86', 'results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/target.log': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855', 'EXPERIMENT_REGISTRY.jsonl': '6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5', 'TRAINING_BUDGET.json': '359c71aeb59cef9fe3e0b21e261584f52b403299688226a045ec8de171686f61', 'experiments/v6/REGISTRY.jsonl': '33501b57365e937d3dcb5ec5787af4a98c99418186d99f2896c419f2d04386b0'}
+
+def require(ok, reason):
+    if not ok: raise RuntimeError(reason)
+
+def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
+def encode(value): return (json.dumps(value,sort_keys=True,indent=2,allow_nan=False)+"\n").encode()
+def sync_dir(path):
+    fd=os.open(path,os.O_RDONLY)
+    try: os.fsync(fd)
+    finally: os.close(fd)
+def exclusive(path,data):
+    with path.open("xb") as f: f.write(data); f.flush(); os.fsync(f.fileno())
+    sync_dir(path.parent)
+
+def reconcile(root, director_approval, independent_A_approval):
+    # Approval files must independently name this exact source hash and permit only this closure.
+    require(__debug__ and sys.platform=="linux" and Path(root).resolve()==ROOT,"exact Linux project only")
+    root=ROOT
+    own_hash=sha(Path(__file__))
+    for approval in (director_approval, independent_A_approval):
+        path=Path(approval).resolve()
+        require(path.is_relative_to(root/'research/v7'),"approval outside review directory")
+        a=json.loads(path.read_text())
+        require(a['decision']=="APPROVE_TERMINAL_BOUND_CLOSURE" and a['run_id']==RUN and a['proposal_sha256']==own_hash,"approval seal")
+    require(Path(director_approval).resolve()!=Path(independent_A_approval).resolve(),"distinct approval files required")
+    lock=(root/'experiments/v7/COST_RUNNER.lock').open('a')
+    fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    try:
+        # Named registered processes only. wait4 receipt proves original child reaped;
+        # present/reused PID fails closed and requires fresh manual review, never kill.
+        require(all(not Path('/proc/'+str(pid)).exists() for pid in (289075,289074,289030)),"named PID still present")
+        for f,h in EXPECTED.items(): require(sha(root/f)==h,"evidence changed: "+f)
+        before=(root/'TRAINING_BUDGET_V7.json').read_bytes(); b=json.loads(before)
+        require(b['phase']=='V7' and b['execution']['hold'] is True and not b['execution']['run_approvals'],"hold/approval gate")
+        require(dt.datetime.now(dt.timezone.utc)<dt.datetime.fromisoformat(b['deadline_utc']),"deadline; no reset")
+        require(b['confirmation_reserve']['ordinary_evaluations']==150,"reserve150")
+        require(b['limits']['ordinary_evaluations']==600 and b['limits']['training_environment_steps']==3000000,"original caps")
+        for f,h in b['legacy_hashes'].items(): require(EXPECTED[f]==h==sha(root/f),"full legacy seal")
+        manifest={str(q.relative_to(root)):sha(q) for d in ('simulator','baselines','methods','scripts') for q in sorted((root/d).rglob('*.py')) if not q.name.startswith('._')}
+        manifest['requirements-v6-lock.txt']=sha(root/'requirements-v6-lock.txt')
+        digest=hashlib.sha256(json.dumps(manifest,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+        require(digest==SOURCE,"frozen source550b")
+        receipt=json.loads((root/('results/v7/raw/'+RUN+'/receipt.json')).read_text())
+        registry=[json.loads(x) for x in (root/'experiments/v7/REGISTRY.jsonl').read_text().splitlines()]
+        records=[x for x in registry if x.get('run_id')==RUN]
+        require([x['status'] for x in records]==['STARTED','FAILED'] and records[-1]==receipt,"terminal registry evidence")
+        require(receipt['status']=='FAILED' and receipt['exit_code']==-9 and receipt['pid']==289075 and receipt['source_sha256']==SOURCE,"terminal identity")
+        require(receipt['measured_target_cpu_seconds']==299.61409499999996 and receipt['parent_error'] is None and not receipt['timed_out'],"wait4 termination/CPU proof")
+        acc=receipt['interaction_accounting']
+        require(acc==dict(attempts=4281,completed=4280,counts=dict(environment_steps=4280,location_actions=200,no_action_advances=0,upload_heads=4280,upload_proposals=20),error=None,final=False),"exact observed counters")
+        u=b['usage']; old=copy.deepcopy(u)
+        require(not u['active_run_ids'] and u['learning_steps_reserved']==719 and u['learning_related_environment_steps']==359152,"idle exact lease")
+        require(len(u['blocking_records'])==2 and all(x['run_id']==RUN for x in u['blocking_records']),"only known blockers")
+        require(u['blocking_records']==json.loads((root/'logs/v7/budget_after_matrix_first9.json').read_text())['usage']['blocking_records'],"exact original blockers")
+        require(json.loads((root/'logs/v7/matrix66_dispatch_state.json').read_text())['status']=='STOPPED',"dispatcher must stay stopped")
+        # The budget already contains4281 attempts, target CPU, runner CPU, one ordinary,
+        # and10seconds tail capacity. Do not add any of these a second time.
+        tx=dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%S')+'-'+uuid.uuid4().hex
+        directory=root/'research/v7/terminal_failure_history'/tx
+        directory.mkdir(parents=True,exist_ok=False); sync_dir(directory.parent)
+        history=dict(schema='v7-terminal-bound-closure-1',transaction=tx,run_id=RUN,
+            status='CLOSED_CONTROLLED_LIMITATION',original_blocking_records=copy.deepcopy(u['blocking_records']),
+            observed_attempts=4281,observed_completed=4280,unsettled_attempts=1,
+            conservative_unobserved_capacity_charged=719,total_attempts_plus_capacity_charge=5000,
+            missing_action_and_physical_counters_remain_unknown=True,raw_sha256=EXPECTED,
+            wait4_proof=dict(receipt=raw_receipt(),pid=289075,exit_code=-9,target_cpu_seconds=299.61409499999996),
+            no_result_or_J_imputed=True,no_retry=True,no_launch_authorization=True)
+        relative=str(directory.relative_to(root))
+        u['learning_related_environment_steps']+=719
+        u['learning_conservative_unobserved_capacity_charged']=u.get('learning_conservative_unobserved_capacity_charged',0)+719
+        u.setdefault('closed_controlled_limitation_history',[]).append(dict(history,history_directory=relative))
+        u['learning_steps_reserved']=0
+        u['blocking_records']=[]
+        allowed={'learning_related_environment_steps','learning_conservative_unobserved_capacity_charged','closed_controlled_limitation_history','learning_steps_reserved','blocking_records'}
+        require(all(u[k]==v for k,v in old.items() if k not in allowed),"unrelated usage mutation")
+        require(u['learning_related_environment_steps']+u['learning_steps_reserved']==old['learning_related_environment_steps']+old['learning_steps_reserved'],"charged capacity conserved")
+        require(u['ordinary_evaluations']<=b['limits']['ordinary_evaluations']-150,"ordinary reserve")
+        require(u['learning_related_environment_steps']<=b['limits']['training_environment_steps']-b['confirmation_reserve']['training_environment_steps'],"step reserve")
+        after=encode(b)
+        # Durable evidence/intent first; a crash at any later point leaves hold true.
+        exclusive(directory/'budget_before.json',before)
+        exclusive(directory/'budget_after.json',after)
+        exclusive(directory/'closed_controlled_limitation.json',encode(history))
+        exclusive(directory/'PREPARED.json',encode(dict(before_sha256=hashlib.sha256(before).hexdigest(),after_sha256=hashlib.sha256(after).hexdigest())))
+        for f,h in EXPECTED.items(): require(sha(root/f)==h,"changed during preparation: "+f)
+        require(all(not Path('/proc/'+str(pid)).exists() for pid in (289075,289074,289030)),"named PID appeared")
+        temp=root/('TRAINING_BUDGET_V7.json.terminal-bound.'+tx)
+        exclusive(temp,after)
+        os.replace(temp,root/'TRAINING_BUDGET_V7.json'); sync_dir(root)
+        exclusive(directory/'COMMITTED.json',encode(dict(budget_sha256=sha(root/'TRAINING_BUDGET_V7.json'),hold=True)))
+        # Exclusive history writes are procedural append-only, not OS immutable.
+        # Seal regular evidence files read-only after commit; retain hashes always.
+        for q in directory.iterdir(): os.chmod(q,0o444)
+        sync_dir(directory)
+        return relative
+    finally: lock.close()
+
+def raw_receipt(): return 'results/v7/raw/'+RUN+'/receipt.json'

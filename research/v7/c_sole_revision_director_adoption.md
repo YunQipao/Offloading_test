@@ -1,0 +1,9 @@
+# Director adoption: sole C revision1/1, bounded source freeze
+
+Adopt the already independently reviewed CSupportEFT source f02de38dda2f2aa003a427798953c0b7165f6049804914ddfaca49dbf8fb3c75 under unchanged actual MF550b. This consumes C's only scientific revision. No phase/credit/risk/tie/weight/fallback or actor modification after its outcome; no renamed further method. It is a mature calendar historical-information adaptation, not a new posterior-inference or scheduling framework. No original contribution or useful gain is certified.
+
+Scope: known E2 MN/.6, ACTUAL_WALL, M0_COMMON, full-Q bootstrap,100static-phase support/50-over100 consumptioncap on host1 with fixed CPU execution. Necessary support under admitted idling relaxation is not a Bayesian posterior or Linux service guarantee. Actual affected audit COMPLETE,522static checks/508wirebounded/14AMBIGUOUS; both independent actual dispositions accept only exact conditional theory, no blanket empirical containment. Preapproved missing fixtures/non-tiepartial ranking witness remain limitations.
+
+Only the separately source/config/final-byte/resource gated adjacent SEPARATE→C pair may execute after main queue is terminal/idle/reconciled/held. One shared SEPARATE physical ID fills main67 missing role once. Required200-task completeJ and callback cost/status telemetry/fallback validity; missing/error evidence UNKNOWN, fallback/terminal invalidates C mechanism gain. No actualJ is known here; no extra fixture, replay, tuning, confirmation, scale, publication or resource increase authorized. Existing two exact pair reviews and original stopping criteria remain unchanged.
+
+Root freeze/adoption is not execution permission. Current main42 is active; do not run promotion helper from stale local budget or interpose any work between future baseline and C. Reserve150ordinary/43200CPU/750000steps remains protected.

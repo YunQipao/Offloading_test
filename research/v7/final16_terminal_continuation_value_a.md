@@ -1,0 +1,54 @@
+# Independent value/protocol review — final16 terminal continuation
+
+**CONDITIONAL ADMIT of this prospective resource-administration amendment and bounded GO-RESEARCH for the exact16 untouched rows.** Two strict terminal predicates may permit the next unattempted row after durable accounting; neither permits a retry, cap/method change, success relabeling or filled final J. This replaces stop-first-failure only prospectively for the explicitly reviewed B cases. All other failures still stop. Root final permit/live gates and independent reliability review remain required; no GO-CONFIRM/SCALE or efficacy claim follows.
+
+## Raw-first evidence
+
+Read all50 actual prefix receipts before matrix_first50_analysis.md and the new source/proposal/process-premise report. Prefix contains46SUCCEEDED and four FAILED: three preserved CPU-compatible censors at original indices8,21,23 and CELL MN06 ACTUAL at49. Read the latest receipt/result/journal facts: FAILED/exit1, targetCPU275.718380s,5000attempts=5000completed, FINALtrue/errorNone, partial_counter_unknownfalse, capacity0; target error exactly RuntimeError/step cap, mean_flow_ms null and unfinished IDs89,177,193. This is not another CPU kill or an unresolved lease.
+
+Its exact accumulated reward−35337/40 means accrued all-required mean holding883.425model-ms. Shared step source returns negative holding increment divided by200; holding increases nonnegatively for mandatory unfinished released tasks. Thus any completion extension preserving the accrued history has J≥883.425ms. This is an accounting lower bound, not final J or an average over197finished tasks. It already precludes recovering a quality win over the completed local ACTUAL100.905ms in this world. The earlier three killed failures lack this reward record and receive no invented bound. Current CELL still has Jnull, not883.425filled into the objective column.
+
+Current local ledger419ordinary/379004aggregate/376780completed/2221conservative charge equals completed+3older unsettled observed attempts+conservative capacity. No active IDs, open lease or blockers; holdtrue. Case4adds5000actual completed steps and no fourth conservative closure. The three historical failed raw receipts and literal histories remain separate. Their unknown final Js/in-flight details remain unknown.
+
+The reviewed first50analysis retains mixed/negative science: all fixed PPO equals BC/local; MLP's ownZERO comparison changes sign between MN worlds but lacks a mature-baseline win; CELL fixed harms/censoring remain. MN/.6 ACTUAL Ridge and MLP do complete, but have J162.970/175.910ms against local100.905ms; ownZERO/sharedSeparate controls are still missing. These descriptive known-world contrasts do not select a primary or identify a causal residual defect. Completing the untouched controls/world remains useful even if the final conclusion is negative.
+
+## Exact final16 and source binding
+
+Independently compared every16canonical outer/inner pair against original66permit seals: zero mismatches. No local raw directory/registry attempt exists for those16. They are exactly original ordered_run_ids[50:], allACTUAL, starting SUPPORT_ZERO_MN06_ACTUAL and ending COMPONENT_ZERO_MN09_ACTUAL. Source550b, models/artifacts/training lineage/seeds, worlds/clock/rights,300CPU/900wall/5000advances and1ordinary charges are unchanged. All prescribed ACTUAL roles survive fixed/actual negatives and censoring. Shared Separate/C immediate pair stays separate; prior projections remain pending. The four failed rows remain in the attempted-evidence matrix, so finite completion is not a claim of67successful physical results or70completed conceptual rows.
+
+Actual administration source is work/v7_learning_proposals/bounded_terminal_continuation/admin.py.txt SHA25636594ac30bbec6938add1632724cf07275e9d9bbe12b302d6f5fafb326ec1223. Read its complete journal/initial/terminal predicates, before→after transaction and dispatch branches. It independently derives a contiguous50terminal prefix from actual registry/receipts, binds source/config, requires46successes/fourfailures and exact419clean accounting plus initial budget/registry hashes; a permit count alone is insufficient. All50receipt seals, known settled case4 raw/result/journal, three actual histories, original66 authority and fresh amendment A/B must be independently bound by Root. Original canonical review paths remain runner authority; new reports authorize the new administration scope without altering canonical bytes.
+
+## Prospective administrative exception, unchanged scientific failure
+
+The settled-step-cap branch requires the dispatcher's own just-reaped whitelisted frozen B row, exact FAILED/exit1/step-cap result, complete strict5000 alternating register/complete journal plus final record, known finite wait4/runnerCPU, exact registry/PID/source/config, absent registered processes, nonempty valid unfinished IDs and no completed physical_result. Under lock the whole post-run budget must equal the captured launch budget plus exactly the frozen runner deltas. It writes/fsyncs an exclusive censor record and verifies budget unchanged: no new charge, closure, blocker clearing or successful outcome. This correctly distinguishes an already-settled known censor from an unknown-capacity failure.
+
+The separate−9 branch requires own reaped explicit B row, cap-compatible known299–301targetCPU, trusted wait4 scope, no result ambiguity, strict incomplete journal with exactly one in-flight attempt, reserved5000−attempt, exact two blockers and reproduction of every before→after budget/usage/CPU/tail/history delta. It conservatively charges only unused capacity, never removes/duplicates ordinary or CPU or calls that capacity observed work. Launch/before/after/raw hashes/history/PREPARED are fsynced; locked stable evidence/process checks precede atomic ledger replacement and COMMITTED record. The next row starts only after durable commit, rechecked generated seals and clean protected budget. An interrupted transaction or unexpected predicate does not auto-recover; it stops for inspection.
+
+These exceptions classify resource/accounting terminal states, not objective ranks or favorable policies. They apply to explicit remaining B IDs independent of their outcomes. Finite16order, caps, no retries and preserved failures keep outcome selection unchanged. A 5000step censor may demonstrate poor completion under the budget while remaining a valid failed observation. Advancing to an unrelated untouched comparator does not erase that limitation. Old stopped dispatches and prior stop-first protocol remain historical evidence; this review does not retrospectively authorize them.
+
+## Process premise and finite autonomy boundary
+
+Read frozen research/v7/b_target_single_process_safety_b.md, SHA256a44d9ae3d6c8d5ae0a3e2b555879f53989dd16d6f578a437cdc4a92c3310f1bf. Its B-only source argument is consistent with the inspected candidate/B JSON inference paths: fixed whitelist imports, primitive JSON artifacts/purePython predictor, synchronous baseline/public-helper/application/stepper chain; no fitting/Torch model/optimizer or artifact-selected executable route is reached. Runner creates/reaps the registered target through wait4. The bound is ordinary trusted Linux CPython/runtime/module resolution, not hostile-runtime containment or proof for D/other operations. NamedPIDabsence or a permit certified:true boolean alone would not exclude an unobserved descendant.
+
+Root must bind the actual independent report/MF and accept the trusted deployed runtime premise with no credible drift/injection evidence. If code/import/serialization/runtime provenance changes, wait4/CPU is uncertain, descendants are possible, ledger/raw/journal differs, PID is live/reused, deadline/headroom fails or a non-B failure occurs, STOP. A source proof conditional on trusted runtime is an explicit practical boundary; it is not a demand for new generic infrastructure/tests or a cryptographic attestation of every binary. This value review does not independently measure the remote process tree or certify a replaced venv.
+
+Only the exact16next IDs may be attempted once. Non-B rows cannot inherit B failure closure. End state must say finite attempts complete with preserved outcomes, not all tests passed. No extra experiment, tuning, trace repair, model forward, cap increase, reserve spend or discretionary spare run is admitted.
+
+## Cost and value gates
+
+419+16+other15=450=600−150.16ceilings5760guardedCPU/80000advances plus other15at least5400CPU/75000advances gives11160CPU/155000advances, additional to settled/reserved prior work. These are capacities, not predicted costs or service guarantees. Other15covers shared+C2, conditionalboundary12 andUNALLOCATEDspare1; spare has no named authority and boundary needs a retained-primary gate. Preserve150ordinary/43200CPU/750000steps, existing2221conservative accounting, deadlines and actual runner limits. Administration selfCPU is separate from child receipt costs once; unmeasured tails/tool/provider remain explicit.
+
+Final value conclusions require actual complete all200-task J, mandatory mature/prior/ownBC/ownZERO/CELL contrasts and inclusive ACTUAL delays, with all censors/negative fixed/Gray results retained. Tiny unexplained tick effects, lower inference time alone, selective task means or training loss cannot establish net benefit. Missing indispensable controls remain INCONCLUSIVE. The amendment improves completion of the prespecified evidence inventory; it does not weaken the contribution bar or grant confirmation after a favorable remaining row.
+
+## Six-field disposition
+
+| Field | Assessment |
+|---|---|
+| Covered claim |46complete outcomes/fourcensors, clean settled case4 and unchanged finite16are evidenced. |
+| Remaining space | Complete remaining ownZERO/mature/actual-world comparisons without losing known failed observations. |
+| Defect/limit | Four finalJs censored, earlier3in-flight details unknown; substantial negative evidence and incomplete controls remain. |
+| Resolving evidence | Actual final16complete/censored records with exact terminal accounting, then independent failure-aware comparative review. |
+| Cheapest validation | Same16configs/caps; only two narrowly proved B accounting exceptions, every other fault STOP; no retries/repair/tests. |
+| Current-stage decision | CONDITIONAL ADMIT prospective resource amendment/GO-RESEARCH; no self-approval/launch/GO-CONFIRM/SCALE. |
+
+Only this assigned report is written and frozen on completion. Standard-library metadata/hash/source reads only; no helper/project/framework/model imports, NN/forward/deserialization, physics/target/training/tests, sealed reads or source/raw/config/budget/state changes. Own/tool/provider/startup overhead is unmetered, not zero. Independent native context shares filesystem permissions.

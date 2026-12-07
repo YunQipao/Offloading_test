@@ -43,3 +43,8 @@ Four FIXED arms, one PUBLICvalidationMN/.6world: AVG89.41, A-both87.045, placeme
 
 ## V7-B initial CF resource probe is censored, not a mechanism failure
 V7_B_CF_GATE_1 charged1ordinary/1CF, CPU13.406857s; parent41+branch310advances,28tasksunfinished, no complete labels. Clone/preview steps progressed but fullanchoridentity notverified. Original12s branchcap was below knownfullFIT01teacher17.066s. One prospectively reviewed technicalresourceamendment30CPU/60wall, whole240/360 unchanged, allfailurecountspreserved, no nextcapextension; user600/5kCF/48h andB2000 unchanged. RemainsINCONCLUSIVE until complete dependencygate.
+
+
+## V7 actual finite-screen checkpoint
+
+V7_B_RIDGE_MN06_FIXED resource-censored: target299.614095CPU,308.244515wall,512319488peakbytes,exit-9.4281registered/4280complete;200location/20nonnullupload proposals;4260Noneproposals, lastnonnulladvance45. No physical_result/result/decisionstream persisted; J and unfinishedtask details UNKNOWN. None pauses selectedpayload perAPI but actualeligibility/state cannotbe reconstructed. Receding-horizon procrastination is a hypothesis, not establishedcause. Noautomaticcapraise/retry/efficacyNO-GO; preservedraw andconservative history. OtherB/D/C methodsnotuniversallyfalsified.

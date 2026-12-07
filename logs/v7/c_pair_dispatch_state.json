@@ -1,0 +1,29 @@
+{
+  "C_mechanism_evidence_complete": true,
+  "C_mechanism_final_valid": true,
+  "C_mechanism_valid": true,
+  "completed": [
+    {
+      "exit_code": 0,
+      "run_id": "V7_SHARED_SEPARATE_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_C_SUPPORT_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    }
+  ],
+  "cpu": 0,
+  "cpu_scope": "partial self only; children billed once by runner; startup/finalwrite/tool/provider unmetered",
+  "current": null,
+  "interpretation": "Physical result preserved. Missing/error evidence is unknown; false validity/fallback is no C mechanism gain; no efficacy approval.",
+  "partial_dispatch_self_cpu_seconds": 0.549867,
+  "pid": 290544,
+  "run_order": [
+    "V7_SHARED_SEPARATE_MN06_ACTUAL",
+    "V7_C_SUPPORT_MN06_ACTUAL"
+  ],
+  "runner_pid": 290547,
+  "status": "SUCCEEDED"
+}

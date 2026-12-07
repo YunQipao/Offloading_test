@@ -1,0 +1,15 @@
+{
+  "cpu_seconds_available": 300,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "learning_ready": true,
+  "logical_configuration_sha256": null,
+  "operation": "candidate_eval",
+  "residual_learning_ready": true,
+  "resource_receipt": "results/v7/raw/V7_DEV_B_COMPONENT_ZERO_GRAY09_FIXED/registration.json",
+  "run_id": "V7_DEV_B_COMPONENT_ZERO_GRAY09_FIXED",
+  "source_review_A": "research/v7/matrix_exact_value_a.md",
+  "source_review_B": "research/v7/matrix_exact_reliability_b.md",
+  "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "steps_available": 5000,
+  "target_spec_sha256": "51d3aff89a741432950a5bd237f205626befadfae96116fcd4b82955f3555aa5"
+}

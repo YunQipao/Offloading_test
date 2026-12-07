@@ -1,0 +1,14 @@
+{
+  "status": "ALL755_SOURCE_RAW_MEMBERS_VERIFIED",
+  "archive_path": "logs/v7/transfers/main68_source55_raw_backup.tar.gz",
+  "archive_sha256": "afa3ec330a2b93c886c42989e23605fc088309189bf7b70284be84a03953b375",
+  "archive_bytes": 11737788,
+  "source_members": 80,
+  "raw_members": 675,
+  "physical_attempts": 68,
+  "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "manifest_path": "research/v7/frozen_main68_mf550b.json",
+  "manifest_sha256": "42754f837e54868320206dde0cddb775eebe778aacf72860fb272d6b33f8836e",
+  "measured_partial_self_cpu_seconds": 8.172203,
+  "measurement_scope": "local source/raw hash+tarcreate/fullmemberverification throughprewrite; imports/finalwrite/tools/provider unmetered, no target/physics"
+}

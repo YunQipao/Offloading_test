@@ -1,3 +1,9 @@
+# Current V7 actual execution status
+
+The preserved chronological sections below include historical PROPOSED/HELD states. Current actual state: D firstC3rev1 replica finished240episodes; B RIDGE/CELL/MLP31001 reallyfitted,5logicalconfigurations/11starts cumulative. Full14-role FIXED/ACTUAL finite screen is in progress; resource-censored Ridge raw remains FAILED withunknownJ. One terminal-bound accounting closure retains719unobservedcapacity as conservative budget charge, never observedsteps. No new hyperparameters/seed/checkpoint selection or confirmation has occurred. Currentprotectedreserve150ordinary/43200CPU/750000advances. See authoritativeTRAINING_BUDGET_V7,STATE,DASHBOARD, frozen actual reports and TRAINING_CURVES.
+
+## Preserved chronological protocol
+
 # V7 learning protocol — proposed gates, not training performed
 
 Formal training held until independent MODEL-READY, BENCHMARK-READY and LEARNING-READY. M0 old feature/clock/selected-label failures retained; no retune old networks. M1 public location/upload controls, common legality and fixed FCFS/CPU cap, same offered work/control path to every method. FIXED_CLOCK identical for training/structural tests; ACTUAL_CLOCK actor-only inference and common legality measured in physical time, no training critic or optimizer in evaluation.

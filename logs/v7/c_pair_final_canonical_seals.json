@@ -1,0 +1,18 @@
+{
+  "rows": {
+    "V7_C_SUPPORT_MN06_ACTUAL": {
+      "config_sha256": "db9cff30a19ba5d959848d5bf5b64b1dfa8f19573ccfc39f445524a62d67e82f",
+      "inner_sha256": "027ae683c9d3f19ff4b667e108daa44413aa141ea3db1bcacedfd1920c5f8e55"
+    },
+    "V7_SHARED_SEPARATE_MN06_ACTUAL": {
+      "config_sha256": "35b7b49916f353fd6e59afb4124a65ef401d4869fd75b379f957b108a806dee3",
+      "inner_sha256": "f3e480e0d86d215320061dd4be52a967211026f8a026394fb9348f086ec9b895"
+    }
+  },
+  "run_order": [
+    "V7_SHARED_SEPARATE_MN06_ACTUAL",
+    "V7_C_SUPPORT_MN06_ACTUAL"
+  ],
+  "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "status": "ROOT_FINAL_BYTE_ATTESTATION_REQUIRED_NOT_AUTHORITY"
+}

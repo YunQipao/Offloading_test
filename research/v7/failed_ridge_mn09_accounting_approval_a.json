@@ -1,0 +1,9 @@
+{
+  "decision": "APPROVE_TERMINAL_BOUND_CLOSURE",
+  "proposal_sha256": "c6cbc3a1e4a20a290ea70a1548706c40657836e33dec07810d73d5d0a279a059",
+  "review_path": "research/v7/failed_ridge_mn09_accounting_review_a.md",
+  "review_sha256": "8f1aff7b73d84cda6344579a3828a8fb8e01a941e14e301b93ac0b315063c2b5",
+  "reviewer": "independent_native_administrative_A_MN09",
+  "run_id": "V7_DEV_B_RIDGE_MN09_FIXED",
+  "scope": "Exact MN09814 conservative terminal-bound closure only; prior719 history unchanged; hold true, no run/retry/capraise/GO; fresh server gates and separate Root adoption required."
+}

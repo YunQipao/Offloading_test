@@ -235,3 +235,8 @@ Gray batch1000fullcalls CPU1.181673758s, selfrusage1.182743s; onehost onebatch. 
 ## V7 C3 cumulative100: first deployed curve, development only
 
 The three preregistered FIXED_5MS actor-only evaluations all completed200required jobs. MN/.6:95.515ms, MN/.9:94.930ms, GRAY/.9:21.080ms mean all-task flow; seed IDs783974200425960/960675681931159/8714264879169262. All600 final routes were local/device_result, with zero uploaded application bytes or payload slots. This is observed deployment behavior at100, distinct from stochastic training entropy/action sampling; no cause or convergence claim follows. New evaluations used251advances,17.177841targetCPU seconds and.475515796runnerCPU seconds, billed3ordinary. Raw IDs V7_D_C3_CURVE100_MN06/MN09/GRAY09; independent reports research/v7/d_curve100_analysis.md and d_curve100_reliability.md. Historical same-world FIRST_AVG89.410ms is contextual only until exact reuse certification; full current matrix remains pending. No confidence interval/training-seed replication/independent confirmation is supplied by these3development worlds. Principal240unchanged, resource100→120active, no efficacy stopping/retuning.
+
+
+## V7 actual finite-screen checkpoint
+
+V7 first complete FIXEDMN06world seed783974200425960 (E2development,source550b): ALL_LOCAL95.515,AVG/M0 89.410,AVG/M1 89.270,CPU_ONLY129.485,SEPARATE/M0 91.000,SEPARATE/M1 90.680,D-ownBC95.515,D-PPO24095.515ms. Each200requiredtaskscomplete. RidgefirstrowFAILED/resourcecensored, Junknown andexcludedfromnumericalrankingbutfailurepreserved. Oneknownworld, noCI/confirmation/generalizationclaim; actual-clockmatrixnotyetrun. Source raw V7_DEV_*_MN06_FIXED,analysis research/v7/b_first_closed_loop_failure_analysis.md.

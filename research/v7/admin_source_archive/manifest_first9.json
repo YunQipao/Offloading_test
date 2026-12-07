@@ -1,0 +1,40 @@
+{
+  "scope": "private recovery source mirrors; not new approvals; NO execution of proposals from archive",
+  "paths": {
+    "work/v7_learning_proposals/c_release_prepare/promote_c_affected_reserve150_proposal.py.txt": {
+      "archive_path": "research/v7/admin_source_archive/promote_c_affected_reserve150_proposal.py_2589d2fa5978.txt",
+      "sha256": "2589d2fa5978d04dfdb32e9f3926cfa4f66fe1ff38f86a6de0cc862a5a0fb9c3",
+      "restore_original_work_path_before_invocation": true
+    },
+    "work/v7_learning_proposals/c_release_prepare/activate_c_affected_reserve150.py.txt": {
+      "archive_path": "research/v7/admin_source_archive/activate_c_affected_reserve150.py_b69fb44aadbd.txt",
+      "sha256": "b69fb44aadbdad8b297a7c50a7343d43088a46377be1d51556b9db80afc449b4",
+      "restore_original_work_path_before_invocation": true
+    },
+    "work/v7_learning_proposals/matrix_release/matrix_release_admin.py.txt": {
+      "archive_path": "research/v7/admin_source_archive/matrix_release_admin.py_979f6df0898b.txt",
+      "sha256": "979f6df0898b5d769b6b10ebc2bd2ec4f1ca3dd86eebd5641c935444496b0557",
+      "restore_original_work_path_before_invocation": true
+    },
+    "work/v7_learning_proposals/matrix57_continuation/matrix57_admin.py.txt": {
+      "archive_path": "research/v7/admin_source_archive/matrix57_admin.py_8aa49d4f714f.txt",
+      "sha256": "8aa49d4f714fa34052a6bd825948403bcabd61327fdc5d9ec0c7ce12be6ece7a",
+      "restore_original_work_path_before_invocation": true
+    },
+    "work/v7_learning_proposals/c_pair_release/c_pair_admin.py.txt": {
+      "archive_path": "research/v7/admin_source_archive/c_pair_admin.py_4fdccd558c32.txt",
+      "sha256": "4fdccd558c32021bbb6442c58e024c724bfeb5755b420da670401e90ec080cae",
+      "restore_original_work_path_before_invocation": true
+    },
+    "work/v7_learning_proposals/failure_accounting/reconcile_terminal_bound.py.txt": {
+      "archive_path": "research/v7/admin_source_archive/reconcile_terminal_bound.py_427e77b5b396.txt",
+      "sha256": "427e77b5b396974fa3c809511a64558d18084102ec4a2f8dc91ba11941198a85",
+      "restore_original_work_path_before_invocation": true
+    },
+    "work/v7_learning_proposals/matrix_analysis/analyze_matrix.py.txt": {
+      "archive_path": "research/v7/admin_source_archive/analyze_matrix.py_5e91ce8b92c3.txt",
+      "sha256": "5e91ce8b92c36975d8ddc1bdcb44b080455d3269cbe6c53976ff199dca0893d7",
+      "restore_original_work_path_before_invocation": true
+    }
+  }
+}

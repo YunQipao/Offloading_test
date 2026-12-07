@@ -1,0 +1,27 @@
+{
+  "work/v7_learning_proposals/failure_accounting_mn09/reconcile_terminal_bound.py.txt": {
+    "archive_path": "research/v7/admin_source_archive/reconcile_terminal_bound.py_c6cbc3a1e4a2.txt",
+    "sha256": "c6cbc3a1e4a20a290ea70a1548706c40657836e33dec07810d73d5d0a279a059",
+    "scope": "private recovery mirror; original work path restore needed before any separately approved invocation"
+  },
+  "work/v7_learning_proposals/failure_accounting_cell_mn09/reconcile_terminal_bound.py.txt": {
+    "archive_path": "research/v7/admin_source_archive/reconcile_terminal_bound.py_e7ffcaa29385.txt",
+    "sha256": "e7ffcaa293856eea38b0ee52040bb02f05788f76b12aa37b9959bc15174508c1",
+    "scope": "private recovery mirror; original work path restore needed before any separately approved invocation"
+  },
+  "work/v7_learning_proposals/matrix44_continuation/matrix44_admin.py.txt": {
+    "archive_path": "research/v7/admin_source_archive/matrix44_admin.py_13d0e242f975.txt",
+    "sha256": "13d0e242f9755aa07cf710001a961763df66c60985aa139da7304eb2889ba428",
+    "scope": "private recovery mirror; original work path restore needed before any separately approved invocation"
+  },
+  "work/v7_learning_proposals/matrix42_continuation/matrix42_admin.py.txt": {
+    "archive_path": "research/v7/admin_source_archive/matrix42_admin.py_ed208ac10b11.txt",
+    "sha256": "ed208ac10b11839dd12ae0f6adb03e9a7e8b81eabd641a4ef0ed4fc604aeaac0",
+    "scope": "private recovery mirror; original work path restore needed before any separately approved invocation"
+  },
+  "work/v7_learning_proposals/bounded_terminal_continuation/admin.py.txt": {
+    "archive_path": "research/v7/admin_source_archive/admin.py_36594ac30bbe.txt",
+    "sha256": "36594ac30bbec6938add1632724cf07275e9d9bbe12b302d6f5fafb326ec1223",
+    "scope": "private recovery mirror; original work path restore needed before any separately approved invocation"
+  }
+}

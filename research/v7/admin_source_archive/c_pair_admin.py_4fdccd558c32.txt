@@ -1,0 +1,154 @@
+"""UNRUN stdlib Root proposal: fresh pair drafts, then exact adjacent dispatch.
+No standalone approval. Root installs/attests final canonical files separately.
+"""
+import argparse, datetime, fcntl, hashlib, json, os, pathlib, resource, subprocess, sys
+MF='550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256'
+IDS=('V7_SHARED_SEPARATE_MN06_ACTUAL','V7_C_SUPPORT_MN06_ACTUAL')
+HELD='work/v7_learning_proposals/c_finite_packets/postD_C_actual_pair_initial'
+OWN='work/v7_learning_proposals/c_pair_release/'
+DISPOSITIONS=('research/v7/c_affected_actual_disposition_a.json','research/v7/c_affected_actual_disposition_b.json')
+
+def need(v,m):
+    if not v: raise RuntimeError(m)
+def digest(v): return hashlib.sha256(json.dumps(v,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+def path(root,s):
+    p=pathlib.Path(s); need(not p.is_absolute() and '..' not in p.parts,'project relative path')
+    need(not any('sealed' in x.lower() or 'reserved_confirmation' in x.lower() for x in p.parts),'forbidden payload')
+    p=(root/p).resolve(); need(p.is_relative_to(root),'outside project'); return p
+def sha(p):
+    h=hashlib.sha256()
+    with p.open('rb') as f:
+        for b in iter(lambda:f.read(1048576),b''): h.update(b)
+    return h.hexdigest()
+def read(root,s): return json.loads(path(root,s).read_text())
+def hashes(root,rows):
+    for p,h in rows.items(): need(sha(path(root,p))==h,'changed binding: '+p)
+def save(p,v,replace=False):
+    q=p.with_name(p.name+'.pair.tmp') if replace else p
+    with q.open('x') as f:
+        json.dump(v,f,sort_keys=True,indent=2,allow_nan=False); f.write('\n'); f.flush(); os.fsync(f.fileno())
+    if replace: os.replace(q,p)
+    fd=os.open(p.parent,os.O_RDONLY)
+    try: os.fsync(fd)
+    finally: os.close(fd)
+def source(root):
+    m={str(p.relative_to(root)):sha(p) for d in ('simulator','baselines','methods','scripts') for p in sorted((root/d).rglob('*.py')) if not p.name.startswith('._')}
+    m['requirements-v6-lock.txt']=sha(root/'requirements-v6-lock.txt'); need(digest(m)==MF,'full actual550b required'); return m
+def evidence(root,d):
+    need(d['source_sha256']==MF and sha(pathlib.Path(__file__).resolve())==d['admin_source_sha256'],'exact reviewed source')
+    need(set(d['reviews'])=={'A','B'} and d['reviews']['A']['path']!=d['reviews']['B']['path'],'two fresh exact independent reviews')
+    rr={v['path']:v['sha256'] for v in d['reviews'].values()}; hashes(root,rr); hashes(root,d['binding_hashes'])
+    for p in DISPOSITIONS:
+        need(p in d['binding_hashes'],'actual dispositions must be sealed')
+        a=read(root,p); need(a['decision']=='PASS' and a['source_sha256']==MF and a['wire_ambiguity_count']==14 and a['containment']=='CONDITIONAL_THEORY_NO_DEMONSTRATED_COUNTEREXAMPLE','scoped actual disposition')
+        hashes(root,a['audit_evidence_sha256'])
+    return rr
+def attempted(root,ids):
+    records=[json.loads(x) for x in path(root,'experiments/v7/REGISTRY.jsonl').read_text().splitlines() if x]
+    for rid in ids: need(not path(root,'results/v7/raw/'+rid).exists() and not any(x.get('run_id')==rid for x in records),'attempted ID; no retry')
+def idle(root,count,allowed=()):
+    b=read(root,'TRAINING_BUDGET_V7.json'); u=b['usage']; e=b['execution']; r=b['confirmation_reserve']; l=b['limits']
+    need(b['phase']=='V7' and datetime.datetime.now(datetime.timezone.utc)<datetime.datetime.fromisoformat(b['deadline_utc']),'phase/deadline')
+    need(not u['active_run_ids'] and not u.get('blocking_records') and not u.get('learning_steps_reserved') and not u.get('counterfactual_reserved_branches'),'active/unresolved work')
+    need(set(e['run_approvals'])==set(allowed),'foreign/stale approvals')
+    need(r==dict(ordinary_evaluations=150,cpu_seconds=43200,training_environment_steps=750000),'reserve150 must already be authorized')
+    need(u['ordinary_evaluations']+count<=l['ordinary_evaluations']-150,'pair ordinary headroom')
+    measured=sum(u[k] for k in ('measured_experiment_cpu_seconds','measured_runner_cpu_seconds','measured_administration_cpu_seconds'))
+    need(measured+u['cpu_reserved_seconds']+count*360<=l['cpu_seconds']-43200,'pair guarded CPU')
+    need(u['learning_related_environment_steps']+count*5000<=l['training_environment_steps']-750000,'pair advances')
+    hashes(root,b['legacy_hashes']); return b
+def check_config(inner,outer,rid):
+    need(inner['run_id']==outer['run_id']==rid and inner['operation']==outer['operation']=='candidate_eval','exact pair identity')
+    need(outer['target_module']=='scripts.v7_candidate_entry' and outer['target_spec']=='configs/v7/learning_target_'+rid+'.json','candidate target')
+    need((inner['policy'],inner['application'],inner['rho'],inner['seed'],inner['clock'],inner['upload_rule'],inner['users'],inner['jobs_per_user'],inner['split'])==
+         ('SEPARATE' if rid==IDS[0] else 'ROUTE_C','MOBILENET',.6,783974200425960,'ACTUAL_WALL','M0_COMMON',20,10,'validation'),'same exact public world and clock')
+    need((outer['cpu_limit_seconds'],outer['wall_limit_seconds'],outer['logical_cpus'],outer['memory_mib'])==(300,900,1,2048),'pair resource caps')
+    for x in (inner,outer): need((x['ordinary_units'],x['training_starts'],x['counterfactual_branches'],x['max_learning_related_steps'])==(1,0,0,5000),'pair charges')
+    need(digest(inner['source_inputs'])==inner['source_sha256'],'inner source digest')
+def promote(root,d,name):
+    source(root); rr=evidence(root,d); b=idle(root,2); need(b['execution']['hold'] is True,'initial closed hold required'); attempted(root,IDS)
+    need(sha(path(root,HELD+'/provenance.HELD.json'))==d['provenance_sha256'],'exact provenance')
+    prov=read(root,HELD+'/provenance.HELD.json'); need(prov['run_order']==list(IDS) and prov['source_sha256']==MF,'pair provenance order')
+    need(set(d['held_rows'])==set(IDS),'exact two reviewed held rows')
+    need(pathlib.Path(name).name==name and name not in ('','.','..'),'fresh component'); out=path(root,OWN+name); need(not out.exists(),'no overwrite'); out.mkdir(parents=True)
+    rows={}
+    for rid in IDS:
+        directory=HELD+'/'+rid; row=d['held_rows'][rid]; inner=read(root,directory+'/inner.HELD.json'); outer=read(root,directory+'/outer.HELD.json')
+        need(sha(path(root,directory+'/inner.HELD.json'))==row['inner_sha256'] and sha(path(root,directory+'/outer.HELD.json'))==row['outer_sha256'],'reviewed held seals')
+        check_config(inner,outer,rid); need(inner['launch_authorized'] is False and outer['launch_authorized'] is False,'held flags')
+        hashes(root,inner['source_inputs']); inputs=dict(outer['inputs_sha256']); need(inputs.pop(outer['target_spec'])==row['inner_sha256'],'held inner binding'); hashes(root,inputs)
+        need(not path(root,outer['target_spec']).exists() and not path(root,'configs/v7/'+rid+'.json').exists(),'canonical exists; explicit reconciliation required')
+        if rid==IDS[0]:
+            main=read(root,d['main_shared_inner_path']); need(sha(path(root,d['main_shared_inner_path']))==d['main_shared_inner_sha256'],'main shared seal')
+            ignored={'source_inputs','source_sha256','launch_authorized'}
+            need({k:v for k,v in main.items() if k not in ignored}=={k:v for k,v in inner.items() if k not in ignored},'same operative main baseline')
+            need(main['launch_authorized'] is False,'main baseline must remain held')
+            for p,h in source(root).items(): need(main['source_inputs'].get(p)==inner['source_inputs'].get(p)==h,'same actual runtime source')
+        inner['launch_authorized']=outer['launch_authorized']=True
+        inner['source_inputs'].update(rr); inner['source_sha256']=digest(inner['source_inputs'])
+        outer['inputs_sha256'].update(rr); outer['source_review_A']=d['reviews']['A']['path']; outer['source_review_B']=d['reviews']['B']['path']
+        dest=out/rid; dest.mkdir(); save(dest/'inner.RELEASE_DRAFT.json',inner); outer['inputs_sha256'][outer['target_spec']]=sha(dest/'inner.RELEASE_DRAFT.json'); save(dest/'outer.RELEASE_DRAFT.json',outer)
+        rows[rid]=dict(inner_sha256=sha(dest/'inner.RELEASE_DRAFT.json'),config_sha256=sha(dest/'outer.RELEASE_DRAFT.json'))
+    save(out/'pair_draft_seals.json',dict(status='ROOT_FINAL_BYTE_ATTESTATION_REQUIRED_NOT_AUTHORITY',run_order=list(IDS),rows=rows,source_sha256=MF))
+def dispatch(root,d):
+    need(__debug__ and sys.platform=='linux','nonoptimized Linux only')
+    need(d['root_authorized'] is True and d['scope']=='EXACT_ADJACENT_SHARED_THEN_C' and d['run_order']==list(IDS) and set(d['rows'])==set(IDS),'exact Root pair permission')
+    rr=evidence(root,d); source(root); attempted(root,IDS)
+    mutex=path(root,'experiments/v7/MATRIX_RELEASE_DISPATCH.lock').open('a'); fcntl.flock(mutex,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    need(type(d['cpu']) is int and d['cpu'] in os.sched_getaffinity(0),'authorized available core'); os.sched_setaffinity(0,{d['cpu']})
+    statepath=path(root,d['state_path']); need(d['state_path'].startswith('logs/v7/'),'fresh log state'); state=dict(status='ACTIVE',run_order=list(IDS),completed=[],current=None,pid=os.getpid(),cpu=d['cpu']); save(statepath,state)
+    env=os.environ.copy()
+    for k in ('PYTHONPATH','PYTHONOPTIMIZE'): env.pop(k,None)
+    for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS','VECLIB_MAXIMUM_THREADS','TORCH_NUM_THREADS'): env[k]='1'
+    env['CUDA_VISIBLE_DEVICES']=''; child=None; registry_after_base=None
+    try:
+        for index,rid in enumerate(IDS):
+            lock=path(root,'experiments/v7/COST_RUNNER.lock').open('a'); fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+            try:
+                b=idle(root,2-index); need(b['execution']['hold'] is True,'closed hold before each one-shot approval')
+                m=source(root); evidence(root,d); attempted(root,[rid])
+                if index: need(sha(path(root,'experiments/v7/REGISTRY.jsonl'))==registry_after_base,'intervening registered work; pair invalid')
+                outer=read(root,'configs/v7/'+rid+'.json'); inner=read(root,outer['target_spec']); check_config(inner,outer,rid)
+                need(sha(path(root,'configs/v7/'+rid+'.json'))==d['rows'][rid]['config_sha256'] and sha(path(root,outer['target_spec']))==d['rows'][rid]['inner_sha256'],'final pair seals')
+                need(inner['launch_authorized'] is True and outer['launch_authorized'] is True,'final pair flags'); hashes(root,outer['inputs_sha256']); hashes(root,inner['source_inputs'])
+                e=b['execution']; e['run_approvals']={rid:dict(config_sha256=d['rows'][rid]['config_sha256'],source_sha256=MF,source_manifest=m,source_review_A=d['reviews']['A']['path'],source_review_B=d['reviews']['B']['path'])}; e['hold']=False
+                if MF not in e['approved_code_hashes']: e['approved_code_hashes'].append(MF)
+                if d['rows'][rid]['config_sha256'] not in e['approved_config_hashes']: e['approved_config_hashes'].append(d['rows'][rid]['config_sha256'])
+                save(root/'TRAINING_BUDGET_V7.json',b,True)
+            finally: lock.close()
+            state['current']=rid; save(statepath,state,True)
+            with path(root,'logs/v7/'+rid+'.runner.log').open('xb') as log:
+                child=subprocess.Popen([str(root/'.venv_v7/bin/python'),'-m','scripts.v7_learning_runner','--run',rid],cwd=root,env=env,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
+                state['runner_pid']=child.pid; save(statepath,state,True); rc=child.wait()
+            receipt=read(root,'results/v7/raw/'+rid+'/receipt.json'); state['completed'].append(dict(run_id=rid,exit_code=rc,status=receipt['status']))
+            need(rc==0 and receipt['status']=='SUCCEEDED' and receipt['exit_code']==0 and not receipt.get('partial_counter_unknown') and not receipt.get('unresolved_step_capacity'),'stop first failure; never retry')
+            if index:
+                result=read(root,'results/v7/raw/'+rid+'/target/result.json')
+                final=read(root,'results/v7/raw/'+rid+'/target/mechanism_final.json')
+                need(path(root,'results/v7/raw/'+rid+'/target/mechanism.jsonl').is_file(),'C mechanism journal missing; evidence unknown')
+                state['C_mechanism_valid']=result.get('mechanism_valid')
+                state['C_mechanism_evidence_complete']=result.get('mechanism_evidence_complete')
+                state['C_mechanism_final_valid']=final.get('mechanism_valid')
+                state['interpretation']='Physical result preserved. Missing/error evidence is unknown; false validity/fallback is no C mechanism gain; no efficacy approval.'
+                need(result.get('status')=='COMPLETE' and result.get('error') is None and not result.get('incomplete_advance_accounting'),'C physical result incomplete')
+            registry_after_base=sha(path(root,'experiments/v7/REGISTRY.jsonl'))
+        state['status']='SUCCEEDED'; state['current']=None
+    except BaseException as ex:
+        state['status']='RUNNER_STILL_ACTIVE' if child is not None and child.poll() is None else 'STOPPED'; state['error']=type(ex).__name__+': '+str(ex)
+        state['recovery']='Inspect named PID/raw/ledger before further permission; no kill/relaunch/retry/charge rollback.'; raise
+    finally:
+        if child is None or child.poll() is not None:
+            lock=path(root,'experiments/v7/COST_RUNNER.lock').open('a')
+            try:
+                fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB); b=read(root,'TRAINING_BUDGET_V7.json')
+                if not b['usage']['active_run_ids']: b['execution']['hold']=True; save(root/'TRAINING_BUDGET_V7.json',b,True)
+            except BlockingIOError: state['gate_close']='lock busy; inspect, never force mutation'
+            finally: lock.close()
+        ru=resource.getrusage(resource.RUSAGE_SELF); state['partial_dispatch_self_cpu_seconds']=ru.ru_utime+ru.ru_stime; state['cpu_scope']='partial self only; children billed once by runner; startup/finalwrite/tool/provider unmetered'
+        save(statepath,state,True); mutex.close()
+def main():
+    p=argparse.ArgumentParser(description=__doc__); p.add_argument('mode',choices=['promote-drafts','dispatch']); p.add_argument('--root',required=True); p.add_argument('--decision',required=True); p.add_argument('--output-name')
+    a=p.parse_args(); root=pathlib.Path(a.root).resolve(); d=read(root,a.decision)
+    if a.mode=='promote-drafts': need(a.output_name is not None,'fresh name'); promote(root,d,a.output_name)
+    else: dispatch(root,d)
+if __name__=='__main__': main()

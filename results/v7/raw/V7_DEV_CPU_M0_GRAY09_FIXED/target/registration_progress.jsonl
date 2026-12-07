@@ -1,0 +1,1190 @@
+{"event": "REGISTER", "id": "V7_DEV_CPU_M0_GRAY09_FIXED/parent", "kind": "ordinary"}
+{"event": "ADVANCE_REGISTER", "ordinal": 1}
+{"environment_steps": 1, "event": "ADVANCE_COMPLETE", "learning_related_steps": 1, "location_actions": 0, "no_action_advances": 0, "upload_heads": 1, "upload_proposals": 0}
+{"event": "ADVANCE_REGISTER", "ordinal": 2}
+{"environment_steps": 2, "event": "ADVANCE_COMPLETE", "learning_related_steps": 2, "location_actions": 35, "no_action_advances": 0, "upload_heads": 2, "upload_proposals": 0}
+{"event": "ADVANCE_REGISTER", "ordinal": 3}
+{"environment_steps": 3, "event": "ADVANCE_COMPLETE", "learning_related_steps": 3, "location_actions": 73, "no_action_advances": 0, "upload_heads": 3, "upload_proposals": 1}
+{"event": "ADVANCE_REGISTER", "ordinal": 4}
+{"environment_steps": 4, "event": "ADVANCE_COMPLETE", "learning_related_steps": 4, "location_actions": 110, "no_action_advances": 0, "upload_heads": 4, "upload_proposals": 2}
+{"event": "ADVANCE_REGISTER", "ordinal": 5}
+{"environment_steps": 5, "event": "ADVANCE_COMPLETE", "learning_related_steps": 5, "location_actions": 149, "no_action_advances": 0, "upload_heads": 5, "upload_proposals": 3}
+{"event": "ADVANCE_REGISTER", "ordinal": 6}
+{"environment_steps": 6, "event": "ADVANCE_COMPLETE", "learning_related_steps": 6, "location_actions": 187, "no_action_advances": 0, "upload_heads": 6, "upload_proposals": 4}
+{"event": "ADVANCE_REGISTER", "ordinal": 7}
+{"environment_steps": 7, "event": "ADVANCE_COMPLETE", "learning_related_steps": 7, "location_actions": 200, "no_action_advances": 0, "upload_heads": 7, "upload_proposals": 5}
+{"event": "ADVANCE_REGISTER", "ordinal": 8}
+{"environment_steps": 8, "event": "ADVANCE_COMPLETE", "learning_related_steps": 8, "location_actions": 200, "no_action_advances": 0, "upload_heads": 8, "upload_proposals": 6}
+{"event": "ADVANCE_REGISTER", "ordinal": 9}
+{"environment_steps": 9, "event": "ADVANCE_COMPLETE", "learning_related_steps": 9, "location_actions": 200, "no_action_advances": 0, "upload_heads": 9, "upload_proposals": 7}
+{"event": "ADVANCE_REGISTER", "ordinal": 10}
+{"environment_steps": 10, "event": "ADVANCE_COMPLETE", "learning_related_steps": 10, "location_actions": 200, "no_action_advances": 0, "upload_heads": 10, "upload_proposals": 8}
+{"event": "ADVANCE_REGISTER", "ordinal": 11}
+{"environment_steps": 11, "event": "ADVANCE_COMPLETE", "learning_related_steps": 11, "location_actions": 200, "no_action_advances": 0, "upload_heads": 11, "upload_proposals": 9}
+{"event": "ADVANCE_REGISTER", "ordinal": 12}
+{"environment_steps": 12, "event": "ADVANCE_COMPLETE", "learning_related_steps": 12, "location_actions": 200, "no_action_advances": 0, "upload_heads": 12, "upload_proposals": 10}
+{"event": "ADVANCE_REGISTER", "ordinal": 13}
+{"environment_steps": 13, "event": "ADVANCE_COMPLETE", "learning_related_steps": 13, "location_actions": 200, "no_action_advances": 0, "upload_heads": 13, "upload_proposals": 11}
+{"event": "ADVANCE_REGISTER", "ordinal": 14}
+{"environment_steps": 14, "event": "ADVANCE_COMPLETE", "learning_related_steps": 14, "location_actions": 200, "no_action_advances": 0, "upload_heads": 14, "upload_proposals": 12}
+{"event": "ADVANCE_REGISTER", "ordinal": 15}
+{"environment_steps": 15, "event": "ADVANCE_COMPLETE", "learning_related_steps": 15, "location_actions": 200, "no_action_advances": 0, "upload_heads": 15, "upload_proposals": 13}
+{"event": "ADVANCE_REGISTER", "ordinal": 16}
+{"environment_steps": 16, "event": "ADVANCE_COMPLETE", "learning_related_steps": 16, "location_actions": 200, "no_action_advances": 0, "upload_heads": 16, "upload_proposals": 14}
+{"event": "ADVANCE_REGISTER", "ordinal": 17}
+{"environment_steps": 17, "event": "ADVANCE_COMPLETE", "learning_related_steps": 17, "location_actions": 200, "no_action_advances": 0, "upload_heads": 17, "upload_proposals": 15}
+{"event": "ADVANCE_REGISTER", "ordinal": 18}
+{"environment_steps": 18, "event": "ADVANCE_COMPLETE", "learning_related_steps": 18, "location_actions": 200, "no_action_advances": 0, "upload_heads": 18, "upload_proposals": 16}
+{"event": "ADVANCE_REGISTER", "ordinal": 19}
+{"environment_steps": 19, "event": "ADVANCE_COMPLETE", "learning_related_steps": 19, "location_actions": 200, "no_action_advances": 0, "upload_heads": 19, "upload_proposals": 17}
+{"event": "ADVANCE_REGISTER", "ordinal": 20}
+{"environment_steps": 20, "event": "ADVANCE_COMPLETE", "learning_related_steps": 20, "location_actions": 200, "no_action_advances": 0, "upload_heads": 20, "upload_proposals": 18}
+{"event": "ADVANCE_REGISTER", "ordinal": 21}
+{"environment_steps": 21, "event": "ADVANCE_COMPLETE", "learning_related_steps": 21, "location_actions": 200, "no_action_advances": 0, "upload_heads": 21, "upload_proposals": 19}
+{"event": "ADVANCE_REGISTER", "ordinal": 22}
+{"environment_steps": 22, "event": "ADVANCE_COMPLETE", "learning_related_steps": 22, "location_actions": 200, "no_action_advances": 0, "upload_heads": 22, "upload_proposals": 20}
+{"event": "ADVANCE_REGISTER", "ordinal": 23}
+{"environment_steps": 23, "event": "ADVANCE_COMPLETE", "learning_related_steps": 23, "location_actions": 200, "no_action_advances": 0, "upload_heads": 23, "upload_proposals": 21}
+{"event": "ADVANCE_REGISTER", "ordinal": 24}
+{"environment_steps": 24, "event": "ADVANCE_COMPLETE", "learning_related_steps": 24, "location_actions": 200, "no_action_advances": 0, "upload_heads": 24, "upload_proposals": 22}
+{"event": "ADVANCE_REGISTER", "ordinal": 25}
+{"environment_steps": 25, "event": "ADVANCE_COMPLETE", "learning_related_steps": 25, "location_actions": 200, "no_action_advances": 0, "upload_heads": 25, "upload_proposals": 23}
+{"event": "ADVANCE_REGISTER", "ordinal": 26}
+{"environment_steps": 26, "event": "ADVANCE_COMPLETE", "learning_related_steps": 26, "location_actions": 200, "no_action_advances": 0, "upload_heads": 26, "upload_proposals": 24}
+{"event": "ADVANCE_REGISTER", "ordinal": 27}
+{"environment_steps": 27, "event": "ADVANCE_COMPLETE", "learning_related_steps": 27, "location_actions": 200, "no_action_advances": 0, "upload_heads": 27, "upload_proposals": 25}
+{"event": "ADVANCE_REGISTER", "ordinal": 28}
+{"environment_steps": 28, "event": "ADVANCE_COMPLETE", "learning_related_steps": 28, "location_actions": 200, "no_action_advances": 0, "upload_heads": 28, "upload_proposals": 26}
+{"event": "ADVANCE_REGISTER", "ordinal": 29}
+{"environment_steps": 29, "event": "ADVANCE_COMPLETE", "learning_related_steps": 29, "location_actions": 200, "no_action_advances": 0, "upload_heads": 29, "upload_proposals": 27}
+{"event": "ADVANCE_REGISTER", "ordinal": 30}
+{"environment_steps": 30, "event": "ADVANCE_COMPLETE", "learning_related_steps": 30, "location_actions": 200, "no_action_advances": 0, "upload_heads": 30, "upload_proposals": 28}
+{"event": "ADVANCE_REGISTER", "ordinal": 31}
+{"environment_steps": 31, "event": "ADVANCE_COMPLETE", "learning_related_steps": 31, "location_actions": 200, "no_action_advances": 0, "upload_heads": 31, "upload_proposals": 29}
+{"event": "ADVANCE_REGISTER", "ordinal": 32}
+{"environment_steps": 32, "event": "ADVANCE_COMPLETE", "learning_related_steps": 32, "location_actions": 200, "no_action_advances": 0, "upload_heads": 32, "upload_proposals": 30}
+{"event": "ADVANCE_REGISTER", "ordinal": 33}
+{"environment_steps": 33, "event": "ADVANCE_COMPLETE", "learning_related_steps": 33, "location_actions": 200, "no_action_advances": 0, "upload_heads": 33, "upload_proposals": 31}
+{"event": "ADVANCE_REGISTER", "ordinal": 34}
+{"environment_steps": 34, "event": "ADVANCE_COMPLETE", "learning_related_steps": 34, "location_actions": 200, "no_action_advances": 0, "upload_heads": 34, "upload_proposals": 32}
+{"event": "ADVANCE_REGISTER", "ordinal": 35}
+{"environment_steps": 35, "event": "ADVANCE_COMPLETE", "learning_related_steps": 35, "location_actions": 200, "no_action_advances": 0, "upload_heads": 35, "upload_proposals": 33}
+{"event": "ADVANCE_REGISTER", "ordinal": 36}
+{"environment_steps": 36, "event": "ADVANCE_COMPLETE", "learning_related_steps": 36, "location_actions": 200, "no_action_advances": 0, "upload_heads": 36, "upload_proposals": 34}
+{"event": "ADVANCE_REGISTER", "ordinal": 37}
+{"environment_steps": 37, "event": "ADVANCE_COMPLETE", "learning_related_steps": 37, "location_actions": 200, "no_action_advances": 0, "upload_heads": 37, "upload_proposals": 35}
+{"event": "ADVANCE_REGISTER", "ordinal": 38}
+{"environment_steps": 38, "event": "ADVANCE_COMPLETE", "learning_related_steps": 38, "location_actions": 200, "no_action_advances": 0, "upload_heads": 38, "upload_proposals": 36}
+{"event": "ADVANCE_REGISTER", "ordinal": 39}
+{"environment_steps": 39, "event": "ADVANCE_COMPLETE", "learning_related_steps": 39, "location_actions": 200, "no_action_advances": 0, "upload_heads": 39, "upload_proposals": 37}
+{"event": "ADVANCE_REGISTER", "ordinal": 40}
+{"environment_steps": 40, "event": "ADVANCE_COMPLETE", "learning_related_steps": 40, "location_actions": 200, "no_action_advances": 0, "upload_heads": 40, "upload_proposals": 38}
+{"event": "ADVANCE_REGISTER", "ordinal": 41}
+{"environment_steps": 41, "event": "ADVANCE_COMPLETE", "learning_related_steps": 41, "location_actions": 200, "no_action_advances": 0, "upload_heads": 41, "upload_proposals": 39}
+{"event": "ADVANCE_REGISTER", "ordinal": 42}
+{"environment_steps": 42, "event": "ADVANCE_COMPLETE", "learning_related_steps": 42, "location_actions": 200, "no_action_advances": 0, "upload_heads": 42, "upload_proposals": 40}
+{"event": "ADVANCE_REGISTER", "ordinal": 43}
+{"environment_steps": 43, "event": "ADVANCE_COMPLETE", "learning_related_steps": 43, "location_actions": 200, "no_action_advances": 0, "upload_heads": 43, "upload_proposals": 41}
+{"event": "ADVANCE_REGISTER", "ordinal": 44}
+{"environment_steps": 44, "event": "ADVANCE_COMPLETE", "learning_related_steps": 44, "location_actions": 200, "no_action_advances": 0, "upload_heads": 44, "upload_proposals": 42}
+{"event": "ADVANCE_REGISTER", "ordinal": 45}
+{"environment_steps": 45, "event": "ADVANCE_COMPLETE", "learning_related_steps": 45, "location_actions": 200, "no_action_advances": 0, "upload_heads": 45, "upload_proposals": 43}
+{"event": "ADVANCE_REGISTER", "ordinal": 46}
+{"environment_steps": 46, "event": "ADVANCE_COMPLETE", "learning_related_steps": 46, "location_actions": 200, "no_action_advances": 0, "upload_heads": 46, "upload_proposals": 44}
+{"event": "ADVANCE_REGISTER", "ordinal": 47}
+{"environment_steps": 47, "event": "ADVANCE_COMPLETE", "learning_related_steps": 47, "location_actions": 200, "no_action_advances": 0, "upload_heads": 47, "upload_proposals": 45}
+{"event": "ADVANCE_REGISTER", "ordinal": 48}
+{"environment_steps": 48, "event": "ADVANCE_COMPLETE", "learning_related_steps": 48, "location_actions": 200, "no_action_advances": 0, "upload_heads": 48, "upload_proposals": 46}
+{"event": "ADVANCE_REGISTER", "ordinal": 49}
+{"environment_steps": 49, "event": "ADVANCE_COMPLETE", "learning_related_steps": 49, "location_actions": 200, "no_action_advances": 0, "upload_heads": 49, "upload_proposals": 47}
+{"event": "ADVANCE_REGISTER", "ordinal": 50}
+{"environment_steps": 50, "event": "ADVANCE_COMPLETE", "learning_related_steps": 50, "location_actions": 200, "no_action_advances": 0, "upload_heads": 50, "upload_proposals": 48}
+{"event": "ADVANCE_REGISTER", "ordinal": 51}
+{"environment_steps": 51, "event": "ADVANCE_COMPLETE", "learning_related_steps": 51, "location_actions": 200, "no_action_advances": 0, "upload_heads": 51, "upload_proposals": 49}
+{"event": "ADVANCE_REGISTER", "ordinal": 52}
+{"environment_steps": 52, "event": "ADVANCE_COMPLETE", "learning_related_steps": 52, "location_actions": 200, "no_action_advances": 0, "upload_heads": 52, "upload_proposals": 50}
+{"event": "ADVANCE_REGISTER", "ordinal": 53}
+{"environment_steps": 53, "event": "ADVANCE_COMPLETE", "learning_related_steps": 53, "location_actions": 200, "no_action_advances": 0, "upload_heads": 53, "upload_proposals": 51}
+{"event": "ADVANCE_REGISTER", "ordinal": 54}
+{"environment_steps": 54, "event": "ADVANCE_COMPLETE", "learning_related_steps": 54, "location_actions": 200, "no_action_advances": 0, "upload_heads": 54, "upload_proposals": 52}
+{"event": "ADVANCE_REGISTER", "ordinal": 55}
+{"environment_steps": 55, "event": "ADVANCE_COMPLETE", "learning_related_steps": 55, "location_actions": 200, "no_action_advances": 0, "upload_heads": 55, "upload_proposals": 53}
+{"event": "ADVANCE_REGISTER", "ordinal": 56}
+{"environment_steps": 56, "event": "ADVANCE_COMPLETE", "learning_related_steps": 56, "location_actions": 200, "no_action_advances": 0, "upload_heads": 56, "upload_proposals": 54}
+{"event": "ADVANCE_REGISTER", "ordinal": 57}
+{"environment_steps": 57, "event": "ADVANCE_COMPLETE", "learning_related_steps": 57, "location_actions": 200, "no_action_advances": 0, "upload_heads": 57, "upload_proposals": 55}
+{"event": "ADVANCE_REGISTER", "ordinal": 58}
+{"environment_steps": 58, "event": "ADVANCE_COMPLETE", "learning_related_steps": 58, "location_actions": 200, "no_action_advances": 0, "upload_heads": 58, "upload_proposals": 56}
+{"event": "ADVANCE_REGISTER", "ordinal": 59}
+{"environment_steps": 59, "event": "ADVANCE_COMPLETE", "learning_related_steps": 59, "location_actions": 200, "no_action_advances": 0, "upload_heads": 59, "upload_proposals": 57}
+{"event": "ADVANCE_REGISTER", "ordinal": 60}
+{"environment_steps": 60, "event": "ADVANCE_COMPLETE", "learning_related_steps": 60, "location_actions": 200, "no_action_advances": 0, "upload_heads": 60, "upload_proposals": 58}
+{"event": "ADVANCE_REGISTER", "ordinal": 61}
+{"environment_steps": 61, "event": "ADVANCE_COMPLETE", "learning_related_steps": 61, "location_actions": 200, "no_action_advances": 0, "upload_heads": 61, "upload_proposals": 59}
+{"event": "ADVANCE_REGISTER", "ordinal": 62}
+{"environment_steps": 62, "event": "ADVANCE_COMPLETE", "learning_related_steps": 62, "location_actions": 200, "no_action_advances": 0, "upload_heads": 62, "upload_proposals": 60}
+{"event": "ADVANCE_REGISTER", "ordinal": 63}
+{"environment_steps": 63, "event": "ADVANCE_COMPLETE", "learning_related_steps": 63, "location_actions": 200, "no_action_advances": 0, "upload_heads": 63, "upload_proposals": 61}
+{"event": "ADVANCE_REGISTER", "ordinal": 64}
+{"environment_steps": 64, "event": "ADVANCE_COMPLETE", "learning_related_steps": 64, "location_actions": 200, "no_action_advances": 0, "upload_heads": 64, "upload_proposals": 62}
+{"event": "ADVANCE_REGISTER", "ordinal": 65}
+{"environment_steps": 65, "event": "ADVANCE_COMPLETE", "learning_related_steps": 65, "location_actions": 200, "no_action_advances": 0, "upload_heads": 65, "upload_proposals": 63}
+{"event": "ADVANCE_REGISTER", "ordinal": 66}
+{"environment_steps": 66, "event": "ADVANCE_COMPLETE", "learning_related_steps": 66, "location_actions": 200, "no_action_advances": 0, "upload_heads": 66, "upload_proposals": 64}
+{"event": "ADVANCE_REGISTER", "ordinal": 67}
+{"environment_steps": 67, "event": "ADVANCE_COMPLETE", "learning_related_steps": 67, "location_actions": 200, "no_action_advances": 0, "upload_heads": 67, "upload_proposals": 65}
+{"event": "ADVANCE_REGISTER", "ordinal": 68}
+{"environment_steps": 68, "event": "ADVANCE_COMPLETE", "learning_related_steps": 68, "location_actions": 200, "no_action_advances": 0, "upload_heads": 68, "upload_proposals": 66}
+{"event": "ADVANCE_REGISTER", "ordinal": 69}
+{"environment_steps": 69, "event": "ADVANCE_COMPLETE", "learning_related_steps": 69, "location_actions": 200, "no_action_advances": 0, "upload_heads": 69, "upload_proposals": 67}
+{"event": "ADVANCE_REGISTER", "ordinal": 70}
+{"environment_steps": 70, "event": "ADVANCE_COMPLETE", "learning_related_steps": 70, "location_actions": 200, "no_action_advances": 0, "upload_heads": 70, "upload_proposals": 68}
+{"event": "ADVANCE_REGISTER", "ordinal": 71}
+{"environment_steps": 71, "event": "ADVANCE_COMPLETE", "learning_related_steps": 71, "location_actions": 200, "no_action_advances": 0, "upload_heads": 71, "upload_proposals": 69}
+{"event": "ADVANCE_REGISTER", "ordinal": 72}
+{"environment_steps": 72, "event": "ADVANCE_COMPLETE", "learning_related_steps": 72, "location_actions": 200, "no_action_advances": 0, "upload_heads": 72, "upload_proposals": 70}
+{"event": "ADVANCE_REGISTER", "ordinal": 73}
+{"environment_steps": 73, "event": "ADVANCE_COMPLETE", "learning_related_steps": 73, "location_actions": 200, "no_action_advances": 0, "upload_heads": 73, "upload_proposals": 71}
+{"event": "ADVANCE_REGISTER", "ordinal": 74}
+{"environment_steps": 74, "event": "ADVANCE_COMPLETE", "learning_related_steps": 74, "location_actions": 200, "no_action_advances": 0, "upload_heads": 74, "upload_proposals": 72}
+{"event": "ADVANCE_REGISTER", "ordinal": 75}
+{"environment_steps": 75, "event": "ADVANCE_COMPLETE", "learning_related_steps": 75, "location_actions": 200, "no_action_advances": 0, "upload_heads": 75, "upload_proposals": 73}
+{"event": "ADVANCE_REGISTER", "ordinal": 76}
+{"environment_steps": 76, "event": "ADVANCE_COMPLETE", "learning_related_steps": 76, "location_actions": 200, "no_action_advances": 0, "upload_heads": 76, "upload_proposals": 74}
+{"event": "ADVANCE_REGISTER", "ordinal": 77}
+{"environment_steps": 77, "event": "ADVANCE_COMPLETE", "learning_related_steps": 77, "location_actions": 200, "no_action_advances": 0, "upload_heads": 77, "upload_proposals": 75}
+{"event": "ADVANCE_REGISTER", "ordinal": 78}
+{"environment_steps": 78, "event": "ADVANCE_COMPLETE", "learning_related_steps": 78, "location_actions": 200, "no_action_advances": 0, "upload_heads": 78, "upload_proposals": 76}
+{"event": "ADVANCE_REGISTER", "ordinal": 79}
+{"environment_steps": 79, "event": "ADVANCE_COMPLETE", "learning_related_steps": 79, "location_actions": 200, "no_action_advances": 0, "upload_heads": 79, "upload_proposals": 77}
+{"event": "ADVANCE_REGISTER", "ordinal": 80}
+{"environment_steps": 80, "event": "ADVANCE_COMPLETE", "learning_related_steps": 80, "location_actions": 200, "no_action_advances": 0, "upload_heads": 80, "upload_proposals": 78}
+{"event": "ADVANCE_REGISTER", "ordinal": 81}
+{"environment_steps": 81, "event": "ADVANCE_COMPLETE", "learning_related_steps": 81, "location_actions": 200, "no_action_advances": 0, "upload_heads": 81, "upload_proposals": 79}
+{"event": "ADVANCE_REGISTER", "ordinal": 82}
+{"environment_steps": 82, "event": "ADVANCE_COMPLETE", "learning_related_steps": 82, "location_actions": 200, "no_action_advances": 0, "upload_heads": 82, "upload_proposals": 80}
+{"event": "ADVANCE_REGISTER", "ordinal": 83}
+{"environment_steps": 83, "event": "ADVANCE_COMPLETE", "learning_related_steps": 83, "location_actions": 200, "no_action_advances": 0, "upload_heads": 83, "upload_proposals": 81}
+{"event": "ADVANCE_REGISTER", "ordinal": 84}
+{"environment_steps": 84, "event": "ADVANCE_COMPLETE", "learning_related_steps": 84, "location_actions": 200, "no_action_advances": 0, "upload_heads": 84, "upload_proposals": 82}
+{"event": "ADVANCE_REGISTER", "ordinal": 85}
+{"environment_steps": 85, "event": "ADVANCE_COMPLETE", "learning_related_steps": 85, "location_actions": 200, "no_action_advances": 0, "upload_heads": 85, "upload_proposals": 83}
+{"event": "ADVANCE_REGISTER", "ordinal": 86}
+{"environment_steps": 86, "event": "ADVANCE_COMPLETE", "learning_related_steps": 86, "location_actions": 200, "no_action_advances": 0, "upload_heads": 86, "upload_proposals": 84}
+{"event": "ADVANCE_REGISTER", "ordinal": 87}
+{"environment_steps": 87, "event": "ADVANCE_COMPLETE", "learning_related_steps": 87, "location_actions": 200, "no_action_advances": 0, "upload_heads": 87, "upload_proposals": 85}
+{"event": "ADVANCE_REGISTER", "ordinal": 88}
+{"environment_steps": 88, "event": "ADVANCE_COMPLETE", "learning_related_steps": 88, "location_actions": 200, "no_action_advances": 0, "upload_heads": 88, "upload_proposals": 86}
+{"event": "ADVANCE_REGISTER", "ordinal": 89}
+{"environment_steps": 89, "event": "ADVANCE_COMPLETE", "learning_related_steps": 89, "location_actions": 200, "no_action_advances": 0, "upload_heads": 89, "upload_proposals": 87}
+{"event": "ADVANCE_REGISTER", "ordinal": 90}
+{"environment_steps": 90, "event": "ADVANCE_COMPLETE", "learning_related_steps": 90, "location_actions": 200, "no_action_advances": 0, "upload_heads": 90, "upload_proposals": 88}
+{"event": "ADVANCE_REGISTER", "ordinal": 91}
+{"environment_steps": 91, "event": "ADVANCE_COMPLETE", "learning_related_steps": 91, "location_actions": 200, "no_action_advances": 0, "upload_heads": 91, "upload_proposals": 89}
+{"event": "ADVANCE_REGISTER", "ordinal": 92}
+{"environment_steps": 92, "event": "ADVANCE_COMPLETE", "learning_related_steps": 92, "location_actions": 200, "no_action_advances": 0, "upload_heads": 92, "upload_proposals": 90}
+{"event": "ADVANCE_REGISTER", "ordinal": 93}
+{"environment_steps": 93, "event": "ADVANCE_COMPLETE", "learning_related_steps": 93, "location_actions": 200, "no_action_advances": 0, "upload_heads": 93, "upload_proposals": 91}
+{"event": "ADVANCE_REGISTER", "ordinal": 94}
+{"environment_steps": 94, "event": "ADVANCE_COMPLETE", "learning_related_steps": 94, "location_actions": 200, "no_action_advances": 0, "upload_heads": 94, "upload_proposals": 92}
+{"event": "ADVANCE_REGISTER", "ordinal": 95}
+{"environment_steps": 95, "event": "ADVANCE_COMPLETE", "learning_related_steps": 95, "location_actions": 200, "no_action_advances": 0, "upload_heads": 95, "upload_proposals": 93}
+{"event": "ADVANCE_REGISTER", "ordinal": 96}
+{"environment_steps": 96, "event": "ADVANCE_COMPLETE", "learning_related_steps": 96, "location_actions": 200, "no_action_advances": 0, "upload_heads": 96, "upload_proposals": 94}
+{"event": "ADVANCE_REGISTER", "ordinal": 97}
+{"environment_steps": 97, "event": "ADVANCE_COMPLETE", "learning_related_steps": 97, "location_actions": 200, "no_action_advances": 0, "upload_heads": 97, "upload_proposals": 95}
+{"event": "ADVANCE_REGISTER", "ordinal": 98}
+{"environment_steps": 98, "event": "ADVANCE_COMPLETE", "learning_related_steps": 98, "location_actions": 200, "no_action_advances": 0, "upload_heads": 98, "upload_proposals": 96}
+{"event": "ADVANCE_REGISTER", "ordinal": 99}
+{"environment_steps": 99, "event": "ADVANCE_COMPLETE", "learning_related_steps": 99, "location_actions": 200, "no_action_advances": 0, "upload_heads": 99, "upload_proposals": 97}
+{"event": "ADVANCE_REGISTER", "ordinal": 100}
+{"environment_steps": 100, "event": "ADVANCE_COMPLETE", "learning_related_steps": 100, "location_actions": 200, "no_action_advances": 0, "upload_heads": 100, "upload_proposals": 98}
+{"event": "ADVANCE_REGISTER", "ordinal": 101}
+{"environment_steps": 101, "event": "ADVANCE_COMPLETE", "learning_related_steps": 101, "location_actions": 200, "no_action_advances": 0, "upload_heads": 101, "upload_proposals": 99}
+{"event": "ADVANCE_REGISTER", "ordinal": 102}
+{"environment_steps": 102, "event": "ADVANCE_COMPLETE", "learning_related_steps": 102, "location_actions": 200, "no_action_advances": 0, "upload_heads": 102, "upload_proposals": 100}
+{"event": "ADVANCE_REGISTER", "ordinal": 103}
+{"environment_steps": 103, "event": "ADVANCE_COMPLETE", "learning_related_steps": 103, "location_actions": 200, "no_action_advances": 0, "upload_heads": 103, "upload_proposals": 101}
+{"event": "ADVANCE_REGISTER", "ordinal": 104}
+{"environment_steps": 104, "event": "ADVANCE_COMPLETE", "learning_related_steps": 104, "location_actions": 200, "no_action_advances": 0, "upload_heads": 104, "upload_proposals": 102}
+{"event": "ADVANCE_REGISTER", "ordinal": 105}
+{"environment_steps": 105, "event": "ADVANCE_COMPLETE", "learning_related_steps": 105, "location_actions": 200, "no_action_advances": 0, "upload_heads": 105, "upload_proposals": 103}
+{"event": "ADVANCE_REGISTER", "ordinal": 106}
+{"environment_steps": 106, "event": "ADVANCE_COMPLETE", "learning_related_steps": 106, "location_actions": 200, "no_action_advances": 0, "upload_heads": 106, "upload_proposals": 104}
+{"event": "ADVANCE_REGISTER", "ordinal": 107}
+{"environment_steps": 107, "event": "ADVANCE_COMPLETE", "learning_related_steps": 107, "location_actions": 200, "no_action_advances": 0, "upload_heads": 107, "upload_proposals": 105}
+{"event": "ADVANCE_REGISTER", "ordinal": 108}
+{"environment_steps": 108, "event": "ADVANCE_COMPLETE", "learning_related_steps": 108, "location_actions": 200, "no_action_advances": 0, "upload_heads": 108, "upload_proposals": 106}
+{"event": "ADVANCE_REGISTER", "ordinal": 109}
+{"environment_steps": 109, "event": "ADVANCE_COMPLETE", "learning_related_steps": 109, "location_actions": 200, "no_action_advances": 0, "upload_heads": 109, "upload_proposals": 107}
+{"event": "ADVANCE_REGISTER", "ordinal": 110}
+{"environment_steps": 110, "event": "ADVANCE_COMPLETE", "learning_related_steps": 110, "location_actions": 200, "no_action_advances": 0, "upload_heads": 110, "upload_proposals": 108}
+{"event": "ADVANCE_REGISTER", "ordinal": 111}
+{"environment_steps": 111, "event": "ADVANCE_COMPLETE", "learning_related_steps": 111, "location_actions": 200, "no_action_advances": 0, "upload_heads": 111, "upload_proposals": 109}
+{"event": "ADVANCE_REGISTER", "ordinal": 112}
+{"environment_steps": 112, "event": "ADVANCE_COMPLETE", "learning_related_steps": 112, "location_actions": 200, "no_action_advances": 0, "upload_heads": 112, "upload_proposals": 110}
+{"event": "ADVANCE_REGISTER", "ordinal": 113}
+{"environment_steps": 113, "event": "ADVANCE_COMPLETE", "learning_related_steps": 113, "location_actions": 200, "no_action_advances": 0, "upload_heads": 113, "upload_proposals": 111}
+{"event": "ADVANCE_REGISTER", "ordinal": 114}
+{"environment_steps": 114, "event": "ADVANCE_COMPLETE", "learning_related_steps": 114, "location_actions": 200, "no_action_advances": 0, "upload_heads": 114, "upload_proposals": 112}
+{"event": "ADVANCE_REGISTER", "ordinal": 115}
+{"environment_steps": 115, "event": "ADVANCE_COMPLETE", "learning_related_steps": 115, "location_actions": 200, "no_action_advances": 0, "upload_heads": 115, "upload_proposals": 113}
+{"event": "ADVANCE_REGISTER", "ordinal": 116}
+{"environment_steps": 116, "event": "ADVANCE_COMPLETE", "learning_related_steps": 116, "location_actions": 200, "no_action_advances": 0, "upload_heads": 116, "upload_proposals": 114}
+{"event": "ADVANCE_REGISTER", "ordinal": 117}
+{"environment_steps": 117, "event": "ADVANCE_COMPLETE", "learning_related_steps": 117, "location_actions": 200, "no_action_advances": 0, "upload_heads": 117, "upload_proposals": 115}
+{"event": "ADVANCE_REGISTER", "ordinal": 118}
+{"environment_steps": 118, "event": "ADVANCE_COMPLETE", "learning_related_steps": 118, "location_actions": 200, "no_action_advances": 0, "upload_heads": 118, "upload_proposals": 116}
+{"event": "ADVANCE_REGISTER", "ordinal": 119}
+{"environment_steps": 119, "event": "ADVANCE_COMPLETE", "learning_related_steps": 119, "location_actions": 200, "no_action_advances": 0, "upload_heads": 119, "upload_proposals": 117}
+{"event": "ADVANCE_REGISTER", "ordinal": 120}
+{"environment_steps": 120, "event": "ADVANCE_COMPLETE", "learning_related_steps": 120, "location_actions": 200, "no_action_advances": 0, "upload_heads": 120, "upload_proposals": 118}
+{"event": "ADVANCE_REGISTER", "ordinal": 121}
+{"environment_steps": 121, "event": "ADVANCE_COMPLETE", "learning_related_steps": 121, "location_actions": 200, "no_action_advances": 0, "upload_heads": 121, "upload_proposals": 119}
+{"event": "ADVANCE_REGISTER", "ordinal": 122}
+{"environment_steps": 122, "event": "ADVANCE_COMPLETE", "learning_related_steps": 122, "location_actions": 200, "no_action_advances": 0, "upload_heads": 122, "upload_proposals": 120}
+{"event": "ADVANCE_REGISTER", "ordinal": 123}
+{"environment_steps": 123, "event": "ADVANCE_COMPLETE", "learning_related_steps": 123, "location_actions": 200, "no_action_advances": 0, "upload_heads": 123, "upload_proposals": 121}
+{"event": "ADVANCE_REGISTER", "ordinal": 124}
+{"environment_steps": 124, "event": "ADVANCE_COMPLETE", "learning_related_steps": 124, "location_actions": 200, "no_action_advances": 0, "upload_heads": 124, "upload_proposals": 122}
+{"event": "ADVANCE_REGISTER", "ordinal": 125}
+{"environment_steps": 125, "event": "ADVANCE_COMPLETE", "learning_related_steps": 125, "location_actions": 200, "no_action_advances": 0, "upload_heads": 125, "upload_proposals": 123}
+{"event": "ADVANCE_REGISTER", "ordinal": 126}
+{"environment_steps": 126, "event": "ADVANCE_COMPLETE", "learning_related_steps": 126, "location_actions": 200, "no_action_advances": 0, "upload_heads": 126, "upload_proposals": 124}
+{"event": "ADVANCE_REGISTER", "ordinal": 127}
+{"environment_steps": 127, "event": "ADVANCE_COMPLETE", "learning_related_steps": 127, "location_actions": 200, "no_action_advances": 0, "upload_heads": 127, "upload_proposals": 125}
+{"event": "ADVANCE_REGISTER", "ordinal": 128}
+{"environment_steps": 128, "event": "ADVANCE_COMPLETE", "learning_related_steps": 128, "location_actions": 200, "no_action_advances": 0, "upload_heads": 128, "upload_proposals": 126}
+{"event": "ADVANCE_REGISTER", "ordinal": 129}
+{"environment_steps": 129, "event": "ADVANCE_COMPLETE", "learning_related_steps": 129, "location_actions": 200, "no_action_advances": 0, "upload_heads": 129, "upload_proposals": 127}
+{"event": "ADVANCE_REGISTER", "ordinal": 130}
+{"environment_steps": 130, "event": "ADVANCE_COMPLETE", "learning_related_steps": 130, "location_actions": 200, "no_action_advances": 0, "upload_heads": 130, "upload_proposals": 128}
+{"event": "ADVANCE_REGISTER", "ordinal": 131}
+{"environment_steps": 131, "event": "ADVANCE_COMPLETE", "learning_related_steps": 131, "location_actions": 200, "no_action_advances": 0, "upload_heads": 131, "upload_proposals": 129}
+{"event": "ADVANCE_REGISTER", "ordinal": 132}
+{"environment_steps": 132, "event": "ADVANCE_COMPLETE", "learning_related_steps": 132, "location_actions": 200, "no_action_advances": 0, "upload_heads": 132, "upload_proposals": 130}
+{"event": "ADVANCE_REGISTER", "ordinal": 133}
+{"environment_steps": 133, "event": "ADVANCE_COMPLETE", "learning_related_steps": 133, "location_actions": 200, "no_action_advances": 0, "upload_heads": 133, "upload_proposals": 131}
+{"event": "ADVANCE_REGISTER", "ordinal": 134}
+{"environment_steps": 134, "event": "ADVANCE_COMPLETE", "learning_related_steps": 134, "location_actions": 200, "no_action_advances": 0, "upload_heads": 134, "upload_proposals": 132}
+{"event": "ADVANCE_REGISTER", "ordinal": 135}
+{"environment_steps": 135, "event": "ADVANCE_COMPLETE", "learning_related_steps": 135, "location_actions": 200, "no_action_advances": 0, "upload_heads": 135, "upload_proposals": 133}
+{"event": "ADVANCE_REGISTER", "ordinal": 136}
+{"environment_steps": 136, "event": "ADVANCE_COMPLETE", "learning_related_steps": 136, "location_actions": 200, "no_action_advances": 0, "upload_heads": 136, "upload_proposals": 134}
+{"event": "ADVANCE_REGISTER", "ordinal": 137}
+{"environment_steps": 137, "event": "ADVANCE_COMPLETE", "learning_related_steps": 137, "location_actions": 200, "no_action_advances": 0, "upload_heads": 137, "upload_proposals": 135}
+{"event": "ADVANCE_REGISTER", "ordinal": 138}
+{"environment_steps": 138, "event": "ADVANCE_COMPLETE", "learning_related_steps": 138, "location_actions": 200, "no_action_advances": 0, "upload_heads": 138, "upload_proposals": 136}
+{"event": "ADVANCE_REGISTER", "ordinal": 139}
+{"environment_steps": 139, "event": "ADVANCE_COMPLETE", "learning_related_steps": 139, "location_actions": 200, "no_action_advances": 0, "upload_heads": 139, "upload_proposals": 137}
+{"event": "ADVANCE_REGISTER", "ordinal": 140}
+{"environment_steps": 140, "event": "ADVANCE_COMPLETE", "learning_related_steps": 140, "location_actions": 200, "no_action_advances": 0, "upload_heads": 140, "upload_proposals": 138}
+{"event": "ADVANCE_REGISTER", "ordinal": 141}
+{"environment_steps": 141, "event": "ADVANCE_COMPLETE", "learning_related_steps": 141, "location_actions": 200, "no_action_advances": 0, "upload_heads": 141, "upload_proposals": 139}
+{"event": "ADVANCE_REGISTER", "ordinal": 142}
+{"environment_steps": 142, "event": "ADVANCE_COMPLETE", "learning_related_steps": 142, "location_actions": 200, "no_action_advances": 0, "upload_heads": 142, "upload_proposals": 140}
+{"event": "ADVANCE_REGISTER", "ordinal": 143}
+{"environment_steps": 143, "event": "ADVANCE_COMPLETE", "learning_related_steps": 143, "location_actions": 200, "no_action_advances": 0, "upload_heads": 143, "upload_proposals": 141}
+{"event": "ADVANCE_REGISTER", "ordinal": 144}
+{"environment_steps": 144, "event": "ADVANCE_COMPLETE", "learning_related_steps": 144, "location_actions": 200, "no_action_advances": 0, "upload_heads": 144, "upload_proposals": 142}
+{"event": "ADVANCE_REGISTER", "ordinal": 145}
+{"environment_steps": 145, "event": "ADVANCE_COMPLETE", "learning_related_steps": 145, "location_actions": 200, "no_action_advances": 0, "upload_heads": 145, "upload_proposals": 143}
+{"event": "ADVANCE_REGISTER", "ordinal": 146}
+{"environment_steps": 146, "event": "ADVANCE_COMPLETE", "learning_related_steps": 146, "location_actions": 200, "no_action_advances": 0, "upload_heads": 146, "upload_proposals": 144}
+{"event": "ADVANCE_REGISTER", "ordinal": 147}
+{"environment_steps": 147, "event": "ADVANCE_COMPLETE", "learning_related_steps": 147, "location_actions": 200, "no_action_advances": 0, "upload_heads": 147, "upload_proposals": 145}
+{"event": "ADVANCE_REGISTER", "ordinal": 148}
+{"environment_steps": 148, "event": "ADVANCE_COMPLETE", "learning_related_steps": 148, "location_actions": 200, "no_action_advances": 0, "upload_heads": 148, "upload_proposals": 146}
+{"event": "ADVANCE_REGISTER", "ordinal": 149}
+{"environment_steps": 149, "event": "ADVANCE_COMPLETE", "learning_related_steps": 149, "location_actions": 200, "no_action_advances": 0, "upload_heads": 149, "upload_proposals": 147}
+{"event": "ADVANCE_REGISTER", "ordinal": 150}
+{"environment_steps": 150, "event": "ADVANCE_COMPLETE", "learning_related_steps": 150, "location_actions": 200, "no_action_advances": 0, "upload_heads": 150, "upload_proposals": 148}
+{"event": "ADVANCE_REGISTER", "ordinal": 151}
+{"environment_steps": 151, "event": "ADVANCE_COMPLETE", "learning_related_steps": 151, "location_actions": 200, "no_action_advances": 0, "upload_heads": 151, "upload_proposals": 149}
+{"event": "ADVANCE_REGISTER", "ordinal": 152}
+{"environment_steps": 152, "event": "ADVANCE_COMPLETE", "learning_related_steps": 152, "location_actions": 200, "no_action_advances": 0, "upload_heads": 152, "upload_proposals": 150}
+{"event": "ADVANCE_REGISTER", "ordinal": 153}
+{"environment_steps": 153, "event": "ADVANCE_COMPLETE", "learning_related_steps": 153, "location_actions": 200, "no_action_advances": 0, "upload_heads": 153, "upload_proposals": 151}
+{"event": "ADVANCE_REGISTER", "ordinal": 154}
+{"environment_steps": 154, "event": "ADVANCE_COMPLETE", "learning_related_steps": 154, "location_actions": 200, "no_action_advances": 0, "upload_heads": 154, "upload_proposals": 152}
+{"event": "ADVANCE_REGISTER", "ordinal": 155}
+{"environment_steps": 155, "event": "ADVANCE_COMPLETE", "learning_related_steps": 155, "location_actions": 200, "no_action_advances": 0, "upload_heads": 155, "upload_proposals": 153}
+{"event": "ADVANCE_REGISTER", "ordinal": 156}
+{"environment_steps": 156, "event": "ADVANCE_COMPLETE", "learning_related_steps": 156, "location_actions": 200, "no_action_advances": 0, "upload_heads": 156, "upload_proposals": 154}
+{"event": "ADVANCE_REGISTER", "ordinal": 157}
+{"environment_steps": 157, "event": "ADVANCE_COMPLETE", "learning_related_steps": 157, "location_actions": 200, "no_action_advances": 0, "upload_heads": 157, "upload_proposals": 155}
+{"event": "ADVANCE_REGISTER", "ordinal": 158}
+{"environment_steps": 158, "event": "ADVANCE_COMPLETE", "learning_related_steps": 158, "location_actions": 200, "no_action_advances": 0, "upload_heads": 158, "upload_proposals": 156}
+{"event": "ADVANCE_REGISTER", "ordinal": 159}
+{"environment_steps": 159, "event": "ADVANCE_COMPLETE", "learning_related_steps": 159, "location_actions": 200, "no_action_advances": 0, "upload_heads": 159, "upload_proposals": 157}
+{"event": "ADVANCE_REGISTER", "ordinal": 160}
+{"environment_steps": 160, "event": "ADVANCE_COMPLETE", "learning_related_steps": 160, "location_actions": 200, "no_action_advances": 0, "upload_heads": 160, "upload_proposals": 158}
+{"event": "ADVANCE_REGISTER", "ordinal": 161}
+{"environment_steps": 161, "event": "ADVANCE_COMPLETE", "learning_related_steps": 161, "location_actions": 200, "no_action_advances": 0, "upload_heads": 161, "upload_proposals": 159}
+{"event": "ADVANCE_REGISTER", "ordinal": 162}
+{"environment_steps": 162, "event": "ADVANCE_COMPLETE", "learning_related_steps": 162, "location_actions": 200, "no_action_advances": 0, "upload_heads": 162, "upload_proposals": 160}
+{"event": "ADVANCE_REGISTER", "ordinal": 163}
+{"environment_steps": 163, "event": "ADVANCE_COMPLETE", "learning_related_steps": 163, "location_actions": 200, "no_action_advances": 0, "upload_heads": 163, "upload_proposals": 161}
+{"event": "ADVANCE_REGISTER", "ordinal": 164}
+{"environment_steps": 164, "event": "ADVANCE_COMPLETE", "learning_related_steps": 164, "location_actions": 200, "no_action_advances": 0, "upload_heads": 164, "upload_proposals": 162}
+{"event": "ADVANCE_REGISTER", "ordinal": 165}
+{"environment_steps": 165, "event": "ADVANCE_COMPLETE", "learning_related_steps": 165, "location_actions": 200, "no_action_advances": 0, "upload_heads": 165, "upload_proposals": 163}
+{"event": "ADVANCE_REGISTER", "ordinal": 166}
+{"environment_steps": 166, "event": "ADVANCE_COMPLETE", "learning_related_steps": 166, "location_actions": 200, "no_action_advances": 0, "upload_heads": 166, "upload_proposals": 164}
+{"event": "ADVANCE_REGISTER", "ordinal": 167}
+{"environment_steps": 167, "event": "ADVANCE_COMPLETE", "learning_related_steps": 167, "location_actions": 200, "no_action_advances": 0, "upload_heads": 167, "upload_proposals": 165}
+{"event": "ADVANCE_REGISTER", "ordinal": 168}
+{"environment_steps": 168, "event": "ADVANCE_COMPLETE", "learning_related_steps": 168, "location_actions": 200, "no_action_advances": 0, "upload_heads": 168, "upload_proposals": 166}
+{"event": "ADVANCE_REGISTER", "ordinal": 169}
+{"environment_steps": 169, "event": "ADVANCE_COMPLETE", "learning_related_steps": 169, "location_actions": 200, "no_action_advances": 0, "upload_heads": 169, "upload_proposals": 167}
+{"event": "ADVANCE_REGISTER", "ordinal": 170}
+{"environment_steps": 170, "event": "ADVANCE_COMPLETE", "learning_related_steps": 170, "location_actions": 200, "no_action_advances": 0, "upload_heads": 170, "upload_proposals": 168}
+{"event": "ADVANCE_REGISTER", "ordinal": 171}
+{"environment_steps": 171, "event": "ADVANCE_COMPLETE", "learning_related_steps": 171, "location_actions": 200, "no_action_advances": 0, "upload_heads": 171, "upload_proposals": 169}
+{"event": "ADVANCE_REGISTER", "ordinal": 172}
+{"environment_steps": 172, "event": "ADVANCE_COMPLETE", "learning_related_steps": 172, "location_actions": 200, "no_action_advances": 0, "upload_heads": 172, "upload_proposals": 170}
+{"event": "ADVANCE_REGISTER", "ordinal": 173}
+{"environment_steps": 173, "event": "ADVANCE_COMPLETE", "learning_related_steps": 173, "location_actions": 200, "no_action_advances": 0, "upload_heads": 173, "upload_proposals": 171}
+{"event": "ADVANCE_REGISTER", "ordinal": 174}
+{"environment_steps": 174, "event": "ADVANCE_COMPLETE", "learning_related_steps": 174, "location_actions": 200, "no_action_advances": 0, "upload_heads": 174, "upload_proposals": 172}
+{"event": "ADVANCE_REGISTER", "ordinal": 175}
+{"environment_steps": 175, "event": "ADVANCE_COMPLETE", "learning_related_steps": 175, "location_actions": 200, "no_action_advances": 0, "upload_heads": 175, "upload_proposals": 173}
+{"event": "ADVANCE_REGISTER", "ordinal": 176}
+{"environment_steps": 176, "event": "ADVANCE_COMPLETE", "learning_related_steps": 176, "location_actions": 200, "no_action_advances": 0, "upload_heads": 176, "upload_proposals": 174}
+{"event": "ADVANCE_REGISTER", "ordinal": 177}
+{"environment_steps": 177, "event": "ADVANCE_COMPLETE", "learning_related_steps": 177, "location_actions": 200, "no_action_advances": 0, "upload_heads": 177, "upload_proposals": 175}
+{"event": "ADVANCE_REGISTER", "ordinal": 178}
+{"environment_steps": 178, "event": "ADVANCE_COMPLETE", "learning_related_steps": 178, "location_actions": 200, "no_action_advances": 0, "upload_heads": 178, "upload_proposals": 176}
+{"event": "ADVANCE_REGISTER", "ordinal": 179}
+{"environment_steps": 179, "event": "ADVANCE_COMPLETE", "learning_related_steps": 179, "location_actions": 200, "no_action_advances": 0, "upload_heads": 179, "upload_proposals": 177}
+{"event": "ADVANCE_REGISTER", "ordinal": 180}
+{"environment_steps": 180, "event": "ADVANCE_COMPLETE", "learning_related_steps": 180, "location_actions": 200, "no_action_advances": 0, "upload_heads": 180, "upload_proposals": 178}
+{"event": "ADVANCE_REGISTER", "ordinal": 181}
+{"environment_steps": 181, "event": "ADVANCE_COMPLETE", "learning_related_steps": 181, "location_actions": 200, "no_action_advances": 0, "upload_heads": 181, "upload_proposals": 179}
+{"event": "ADVANCE_REGISTER", "ordinal": 182}
+{"environment_steps": 182, "event": "ADVANCE_COMPLETE", "learning_related_steps": 182, "location_actions": 200, "no_action_advances": 0, "upload_heads": 182, "upload_proposals": 180}
+{"event": "ADVANCE_REGISTER", "ordinal": 183}
+{"environment_steps": 183, "event": "ADVANCE_COMPLETE", "learning_related_steps": 183, "location_actions": 200, "no_action_advances": 0, "upload_heads": 183, "upload_proposals": 181}
+{"event": "ADVANCE_REGISTER", "ordinal": 184}
+{"environment_steps": 184, "event": "ADVANCE_COMPLETE", "learning_related_steps": 184, "location_actions": 200, "no_action_advances": 0, "upload_heads": 184, "upload_proposals": 182}
+{"event": "ADVANCE_REGISTER", "ordinal": 185}
+{"environment_steps": 185, "event": "ADVANCE_COMPLETE", "learning_related_steps": 185, "location_actions": 200, "no_action_advances": 0, "upload_heads": 185, "upload_proposals": 183}
+{"event": "ADVANCE_REGISTER", "ordinal": 186}
+{"environment_steps": 186, "event": "ADVANCE_COMPLETE", "learning_related_steps": 186, "location_actions": 200, "no_action_advances": 0, "upload_heads": 186, "upload_proposals": 184}
+{"event": "ADVANCE_REGISTER", "ordinal": 187}
+{"environment_steps": 187, "event": "ADVANCE_COMPLETE", "learning_related_steps": 187, "location_actions": 200, "no_action_advances": 0, "upload_heads": 187, "upload_proposals": 185}
+{"event": "ADVANCE_REGISTER", "ordinal": 188}
+{"environment_steps": 188, "event": "ADVANCE_COMPLETE", "learning_related_steps": 188, "location_actions": 200, "no_action_advances": 0, "upload_heads": 188, "upload_proposals": 186}
+{"event": "ADVANCE_REGISTER", "ordinal": 189}
+{"environment_steps": 189, "event": "ADVANCE_COMPLETE", "learning_related_steps": 189, "location_actions": 200, "no_action_advances": 0, "upload_heads": 189, "upload_proposals": 187}
+{"event": "ADVANCE_REGISTER", "ordinal": 190}
+{"environment_steps": 190, "event": "ADVANCE_COMPLETE", "learning_related_steps": 190, "location_actions": 200, "no_action_advances": 0, "upload_heads": 190, "upload_proposals": 188}
+{"event": "ADVANCE_REGISTER", "ordinal": 191}
+{"environment_steps": 191, "event": "ADVANCE_COMPLETE", "learning_related_steps": 191, "location_actions": 200, "no_action_advances": 0, "upload_heads": 191, "upload_proposals": 189}
+{"event": "ADVANCE_REGISTER", "ordinal": 192}
+{"environment_steps": 192, "event": "ADVANCE_COMPLETE", "learning_related_steps": 192, "location_actions": 200, "no_action_advances": 0, "upload_heads": 192, "upload_proposals": 190}
+{"event": "ADVANCE_REGISTER", "ordinal": 193}
+{"environment_steps": 193, "event": "ADVANCE_COMPLETE", "learning_related_steps": 193, "location_actions": 200, "no_action_advances": 0, "upload_heads": 193, "upload_proposals": 191}
+{"event": "ADVANCE_REGISTER", "ordinal": 194}
+{"environment_steps": 194, "event": "ADVANCE_COMPLETE", "learning_related_steps": 194, "location_actions": 200, "no_action_advances": 0, "upload_heads": 194, "upload_proposals": 192}
+{"event": "ADVANCE_REGISTER", "ordinal": 195}
+{"environment_steps": 195, "event": "ADVANCE_COMPLETE", "learning_related_steps": 195, "location_actions": 200, "no_action_advances": 0, "upload_heads": 195, "upload_proposals": 193}
+{"event": "ADVANCE_REGISTER", "ordinal": 196}
+{"environment_steps": 196, "event": "ADVANCE_COMPLETE", "learning_related_steps": 196, "location_actions": 200, "no_action_advances": 0, "upload_heads": 196, "upload_proposals": 194}
+{"event": "ADVANCE_REGISTER", "ordinal": 197}
+{"environment_steps": 197, "event": "ADVANCE_COMPLETE", "learning_related_steps": 197, "location_actions": 200, "no_action_advances": 0, "upload_heads": 197, "upload_proposals": 195}
+{"event": "ADVANCE_REGISTER", "ordinal": 198}
+{"environment_steps": 198, "event": "ADVANCE_COMPLETE", "learning_related_steps": 198, "location_actions": 200, "no_action_advances": 0, "upload_heads": 198, "upload_proposals": 196}
+{"event": "ADVANCE_REGISTER", "ordinal": 199}
+{"environment_steps": 199, "event": "ADVANCE_COMPLETE", "learning_related_steps": 199, "location_actions": 200, "no_action_advances": 0, "upload_heads": 199, "upload_proposals": 197}
+{"event": "ADVANCE_REGISTER", "ordinal": 200}
+{"environment_steps": 200, "event": "ADVANCE_COMPLETE", "learning_related_steps": 200, "location_actions": 200, "no_action_advances": 0, "upload_heads": 200, "upload_proposals": 198}
+{"event": "ADVANCE_REGISTER", "ordinal": 201}
+{"environment_steps": 201, "event": "ADVANCE_COMPLETE", "learning_related_steps": 201, "location_actions": 200, "no_action_advances": 0, "upload_heads": 201, "upload_proposals": 199}
+{"event": "ADVANCE_REGISTER", "ordinal": 202}
+{"environment_steps": 202, "event": "ADVANCE_COMPLETE", "learning_related_steps": 202, "location_actions": 200, "no_action_advances": 0, "upload_heads": 202, "upload_proposals": 200}
+{"event": "ADVANCE_REGISTER", "ordinal": 203}
+{"environment_steps": 203, "event": "ADVANCE_COMPLETE", "learning_related_steps": 203, "location_actions": 200, "no_action_advances": 0, "upload_heads": 203, "upload_proposals": 201}
+{"event": "ADVANCE_REGISTER", "ordinal": 204}
+{"environment_steps": 204, "event": "ADVANCE_COMPLETE", "learning_related_steps": 204, "location_actions": 200, "no_action_advances": 0, "upload_heads": 204, "upload_proposals": 202}
+{"event": "ADVANCE_REGISTER", "ordinal": 205}
+{"environment_steps": 205, "event": "ADVANCE_COMPLETE", "learning_related_steps": 205, "location_actions": 200, "no_action_advances": 0, "upload_heads": 205, "upload_proposals": 203}
+{"event": "ADVANCE_REGISTER", "ordinal": 206}
+{"environment_steps": 206, "event": "ADVANCE_COMPLETE", "learning_related_steps": 206, "location_actions": 200, "no_action_advances": 0, "upload_heads": 206, "upload_proposals": 204}
+{"event": "ADVANCE_REGISTER", "ordinal": 207}
+{"environment_steps": 207, "event": "ADVANCE_COMPLETE", "learning_related_steps": 207, "location_actions": 200, "no_action_advances": 0, "upload_heads": 207, "upload_proposals": 205}
+{"event": "ADVANCE_REGISTER", "ordinal": 208}
+{"environment_steps": 208, "event": "ADVANCE_COMPLETE", "learning_related_steps": 208, "location_actions": 200, "no_action_advances": 0, "upload_heads": 208, "upload_proposals": 206}
+{"event": "ADVANCE_REGISTER", "ordinal": 209}
+{"environment_steps": 209, "event": "ADVANCE_COMPLETE", "learning_related_steps": 209, "location_actions": 200, "no_action_advances": 0, "upload_heads": 209, "upload_proposals": 207}
+{"event": "ADVANCE_REGISTER", "ordinal": 210}
+{"environment_steps": 210, "event": "ADVANCE_COMPLETE", "learning_related_steps": 210, "location_actions": 200, "no_action_advances": 0, "upload_heads": 210, "upload_proposals": 208}
+{"event": "ADVANCE_REGISTER", "ordinal": 211}
+{"environment_steps": 211, "event": "ADVANCE_COMPLETE", "learning_related_steps": 211, "location_actions": 200, "no_action_advances": 0, "upload_heads": 211, "upload_proposals": 209}
+{"event": "ADVANCE_REGISTER", "ordinal": 212}
+{"environment_steps": 212, "event": "ADVANCE_COMPLETE", "learning_related_steps": 212, "location_actions": 200, "no_action_advances": 0, "upload_heads": 212, "upload_proposals": 210}
+{"event": "ADVANCE_REGISTER", "ordinal": 213}
+{"environment_steps": 213, "event": "ADVANCE_COMPLETE", "learning_related_steps": 213, "location_actions": 200, "no_action_advances": 0, "upload_heads": 213, "upload_proposals": 211}
+{"event": "ADVANCE_REGISTER", "ordinal": 214}
+{"environment_steps": 214, "event": "ADVANCE_COMPLETE", "learning_related_steps": 214, "location_actions": 200, "no_action_advances": 0, "upload_heads": 214, "upload_proposals": 212}
+{"event": "ADVANCE_REGISTER", "ordinal": 215}
+{"environment_steps": 215, "event": "ADVANCE_COMPLETE", "learning_related_steps": 215, "location_actions": 200, "no_action_advances": 0, "upload_heads": 215, "upload_proposals": 213}
+{"event": "ADVANCE_REGISTER", "ordinal": 216}
+{"environment_steps": 216, "event": "ADVANCE_COMPLETE", "learning_related_steps": 216, "location_actions": 200, "no_action_advances": 0, "upload_heads": 216, "upload_proposals": 214}
+{"event": "ADVANCE_REGISTER", "ordinal": 217}
+{"environment_steps": 217, "event": "ADVANCE_COMPLETE", "learning_related_steps": 217, "location_actions": 200, "no_action_advances": 0, "upload_heads": 217, "upload_proposals": 215}
+{"event": "ADVANCE_REGISTER", "ordinal": 218}
+{"environment_steps": 218, "event": "ADVANCE_COMPLETE", "learning_related_steps": 218, "location_actions": 200, "no_action_advances": 0, "upload_heads": 218, "upload_proposals": 216}
+{"event": "ADVANCE_REGISTER", "ordinal": 219}
+{"environment_steps": 219, "event": "ADVANCE_COMPLETE", "learning_related_steps": 219, "location_actions": 200, "no_action_advances": 0, "upload_heads": 219, "upload_proposals": 217}
+{"event": "ADVANCE_REGISTER", "ordinal": 220}
+{"environment_steps": 220, "event": "ADVANCE_COMPLETE", "learning_related_steps": 220, "location_actions": 200, "no_action_advances": 0, "upload_heads": 220, "upload_proposals": 218}
+{"event": "ADVANCE_REGISTER", "ordinal": 221}
+{"environment_steps": 221, "event": "ADVANCE_COMPLETE", "learning_related_steps": 221, "location_actions": 200, "no_action_advances": 0, "upload_heads": 221, "upload_proposals": 219}
+{"event": "ADVANCE_REGISTER", "ordinal": 222}
+{"environment_steps": 222, "event": "ADVANCE_COMPLETE", "learning_related_steps": 222, "location_actions": 200, "no_action_advances": 0, "upload_heads": 222, "upload_proposals": 220}
+{"event": "ADVANCE_REGISTER", "ordinal": 223}
+{"environment_steps": 223, "event": "ADVANCE_COMPLETE", "learning_related_steps": 223, "location_actions": 200, "no_action_advances": 0, "upload_heads": 223, "upload_proposals": 221}
+{"event": "ADVANCE_REGISTER", "ordinal": 224}
+{"environment_steps": 224, "event": "ADVANCE_COMPLETE", "learning_related_steps": 224, "location_actions": 200, "no_action_advances": 0, "upload_heads": 224, "upload_proposals": 222}
+{"event": "ADVANCE_REGISTER", "ordinal": 225}
+{"environment_steps": 225, "event": "ADVANCE_COMPLETE", "learning_related_steps": 225, "location_actions": 200, "no_action_advances": 0, "upload_heads": 225, "upload_proposals": 223}
+{"event": "ADVANCE_REGISTER", "ordinal": 226}
+{"environment_steps": 226, "event": "ADVANCE_COMPLETE", "learning_related_steps": 226, "location_actions": 200, "no_action_advances": 0, "upload_heads": 226, "upload_proposals": 224}
+{"event": "ADVANCE_REGISTER", "ordinal": 227}
+{"environment_steps": 227, "event": "ADVANCE_COMPLETE", "learning_related_steps": 227, "location_actions": 200, "no_action_advances": 0, "upload_heads": 227, "upload_proposals": 225}
+{"event": "ADVANCE_REGISTER", "ordinal": 228}
+{"environment_steps": 228, "event": "ADVANCE_COMPLETE", "learning_related_steps": 228, "location_actions": 200, "no_action_advances": 0, "upload_heads": 228, "upload_proposals": 226}
+{"event": "ADVANCE_REGISTER", "ordinal": 229}
+{"environment_steps": 229, "event": "ADVANCE_COMPLETE", "learning_related_steps": 229, "location_actions": 200, "no_action_advances": 0, "upload_heads": 229, "upload_proposals": 227}
+{"event": "ADVANCE_REGISTER", "ordinal": 230}
+{"environment_steps": 230, "event": "ADVANCE_COMPLETE", "learning_related_steps": 230, "location_actions": 200, "no_action_advances": 0, "upload_heads": 230, "upload_proposals": 228}
+{"event": "ADVANCE_REGISTER", "ordinal": 231}
+{"environment_steps": 231, "event": "ADVANCE_COMPLETE", "learning_related_steps": 231, "location_actions": 200, "no_action_advances": 0, "upload_heads": 231, "upload_proposals": 229}
+{"event": "ADVANCE_REGISTER", "ordinal": 232}
+{"environment_steps": 232, "event": "ADVANCE_COMPLETE", "learning_related_steps": 232, "location_actions": 200, "no_action_advances": 0, "upload_heads": 232, "upload_proposals": 230}
+{"event": "ADVANCE_REGISTER", "ordinal": 233}
+{"environment_steps": 233, "event": "ADVANCE_COMPLETE", "learning_related_steps": 233, "location_actions": 200, "no_action_advances": 0, "upload_heads": 233, "upload_proposals": 231}
+{"event": "ADVANCE_REGISTER", "ordinal": 234}
+{"environment_steps": 234, "event": "ADVANCE_COMPLETE", "learning_related_steps": 234, "location_actions": 200, "no_action_advances": 0, "upload_heads": 234, "upload_proposals": 232}
+{"event": "ADVANCE_REGISTER", "ordinal": 235}
+{"environment_steps": 235, "event": "ADVANCE_COMPLETE", "learning_related_steps": 235, "location_actions": 200, "no_action_advances": 0, "upload_heads": 235, "upload_proposals": 233}
+{"event": "ADVANCE_REGISTER", "ordinal": 236}
+{"environment_steps": 236, "event": "ADVANCE_COMPLETE", "learning_related_steps": 236, "location_actions": 200, "no_action_advances": 0, "upload_heads": 236, "upload_proposals": 234}
+{"event": "ADVANCE_REGISTER", "ordinal": 237}
+{"environment_steps": 237, "event": "ADVANCE_COMPLETE", "learning_related_steps": 237, "location_actions": 200, "no_action_advances": 0, "upload_heads": 237, "upload_proposals": 235}
+{"event": "ADVANCE_REGISTER", "ordinal": 238}
+{"environment_steps": 238, "event": "ADVANCE_COMPLETE", "learning_related_steps": 238, "location_actions": 200, "no_action_advances": 0, "upload_heads": 238, "upload_proposals": 236}
+{"event": "ADVANCE_REGISTER", "ordinal": 239}
+{"environment_steps": 239, "event": "ADVANCE_COMPLETE", "learning_related_steps": 239, "location_actions": 200, "no_action_advances": 0, "upload_heads": 239, "upload_proposals": 237}
+{"event": "ADVANCE_REGISTER", "ordinal": 240}
+{"environment_steps": 240, "event": "ADVANCE_COMPLETE", "learning_related_steps": 240, "location_actions": 200, "no_action_advances": 0, "upload_heads": 240, "upload_proposals": 238}
+{"event": "ADVANCE_REGISTER", "ordinal": 241}
+{"environment_steps": 241, "event": "ADVANCE_COMPLETE", "learning_related_steps": 241, "location_actions": 200, "no_action_advances": 0, "upload_heads": 241, "upload_proposals": 239}
+{"event": "ADVANCE_REGISTER", "ordinal": 242}
+{"environment_steps": 242, "event": "ADVANCE_COMPLETE", "learning_related_steps": 242, "location_actions": 200, "no_action_advances": 0, "upload_heads": 242, "upload_proposals": 240}
+{"event": "ADVANCE_REGISTER", "ordinal": 243}
+{"environment_steps": 243, "event": "ADVANCE_COMPLETE", "learning_related_steps": 243, "location_actions": 200, "no_action_advances": 0, "upload_heads": 243, "upload_proposals": 241}
+{"event": "ADVANCE_REGISTER", "ordinal": 244}
+{"environment_steps": 244, "event": "ADVANCE_COMPLETE", "learning_related_steps": 244, "location_actions": 200, "no_action_advances": 0, "upload_heads": 244, "upload_proposals": 242}
+{"event": "ADVANCE_REGISTER", "ordinal": 245}
+{"environment_steps": 245, "event": "ADVANCE_COMPLETE", "learning_related_steps": 245, "location_actions": 200, "no_action_advances": 0, "upload_heads": 245, "upload_proposals": 243}
+{"event": "ADVANCE_REGISTER", "ordinal": 246}
+{"environment_steps": 246, "event": "ADVANCE_COMPLETE", "learning_related_steps": 246, "location_actions": 200, "no_action_advances": 0, "upload_heads": 246, "upload_proposals": 244}
+{"event": "ADVANCE_REGISTER", "ordinal": 247}
+{"environment_steps": 247, "event": "ADVANCE_COMPLETE", "learning_related_steps": 247, "location_actions": 200, "no_action_advances": 0, "upload_heads": 247, "upload_proposals": 245}
+{"event": "ADVANCE_REGISTER", "ordinal": 248}
+{"environment_steps": 248, "event": "ADVANCE_COMPLETE", "learning_related_steps": 248, "location_actions": 200, "no_action_advances": 0, "upload_heads": 248, "upload_proposals": 246}
+{"event": "ADVANCE_REGISTER", "ordinal": 249}
+{"environment_steps": 249, "event": "ADVANCE_COMPLETE", "learning_related_steps": 249, "location_actions": 200, "no_action_advances": 0, "upload_heads": 249, "upload_proposals": 247}
+{"event": "ADVANCE_REGISTER", "ordinal": 250}
+{"environment_steps": 250, "event": "ADVANCE_COMPLETE", "learning_related_steps": 250, "location_actions": 200, "no_action_advances": 0, "upload_heads": 250, "upload_proposals": 248}
+{"event": "ADVANCE_REGISTER", "ordinal": 251}
+{"environment_steps": 251, "event": "ADVANCE_COMPLETE", "learning_related_steps": 251, "location_actions": 200, "no_action_advances": 0, "upload_heads": 251, "upload_proposals": 249}
+{"event": "ADVANCE_REGISTER", "ordinal": 252}
+{"environment_steps": 252, "event": "ADVANCE_COMPLETE", "learning_related_steps": 252, "location_actions": 200, "no_action_advances": 0, "upload_heads": 252, "upload_proposals": 250}
+{"event": "ADVANCE_REGISTER", "ordinal": 253}
+{"environment_steps": 253, "event": "ADVANCE_COMPLETE", "learning_related_steps": 253, "location_actions": 200, "no_action_advances": 0, "upload_heads": 253, "upload_proposals": 251}
+{"event": "ADVANCE_REGISTER", "ordinal": 254}
+{"environment_steps": 254, "event": "ADVANCE_COMPLETE", "learning_related_steps": 254, "location_actions": 200, "no_action_advances": 0, "upload_heads": 254, "upload_proposals": 252}
+{"event": "ADVANCE_REGISTER", "ordinal": 255}
+{"environment_steps": 255, "event": "ADVANCE_COMPLETE", "learning_related_steps": 255, "location_actions": 200, "no_action_advances": 0, "upload_heads": 255, "upload_proposals": 253}
+{"event": "ADVANCE_REGISTER", "ordinal": 256}
+{"environment_steps": 256, "event": "ADVANCE_COMPLETE", "learning_related_steps": 256, "location_actions": 200, "no_action_advances": 0, "upload_heads": 256, "upload_proposals": 254}
+{"event": "ADVANCE_REGISTER", "ordinal": 257}
+{"environment_steps": 257, "event": "ADVANCE_COMPLETE", "learning_related_steps": 257, "location_actions": 200, "no_action_advances": 0, "upload_heads": 257, "upload_proposals": 255}
+{"event": "ADVANCE_REGISTER", "ordinal": 258}
+{"environment_steps": 258, "event": "ADVANCE_COMPLETE", "learning_related_steps": 258, "location_actions": 200, "no_action_advances": 0, "upload_heads": 258, "upload_proposals": 256}
+{"event": "ADVANCE_REGISTER", "ordinal": 259}
+{"environment_steps": 259, "event": "ADVANCE_COMPLETE", "learning_related_steps": 259, "location_actions": 200, "no_action_advances": 0, "upload_heads": 259, "upload_proposals": 257}
+{"event": "ADVANCE_REGISTER", "ordinal": 260}
+{"environment_steps": 260, "event": "ADVANCE_COMPLETE", "learning_related_steps": 260, "location_actions": 200, "no_action_advances": 0, "upload_heads": 260, "upload_proposals": 258}
+{"event": "ADVANCE_REGISTER", "ordinal": 261}
+{"environment_steps": 261, "event": "ADVANCE_COMPLETE", "learning_related_steps": 261, "location_actions": 200, "no_action_advances": 0, "upload_heads": 261, "upload_proposals": 259}
+{"event": "ADVANCE_REGISTER", "ordinal": 262}
+{"environment_steps": 262, "event": "ADVANCE_COMPLETE", "learning_related_steps": 262, "location_actions": 200, "no_action_advances": 0, "upload_heads": 262, "upload_proposals": 260}
+{"event": "ADVANCE_REGISTER", "ordinal": 263}
+{"environment_steps": 263, "event": "ADVANCE_COMPLETE", "learning_related_steps": 263, "location_actions": 200, "no_action_advances": 0, "upload_heads": 263, "upload_proposals": 261}
+{"event": "ADVANCE_REGISTER", "ordinal": 264}
+{"environment_steps": 264, "event": "ADVANCE_COMPLETE", "learning_related_steps": 264, "location_actions": 200, "no_action_advances": 0, "upload_heads": 264, "upload_proposals": 262}
+{"event": "ADVANCE_REGISTER", "ordinal": 265}
+{"environment_steps": 265, "event": "ADVANCE_COMPLETE", "learning_related_steps": 265, "location_actions": 200, "no_action_advances": 0, "upload_heads": 265, "upload_proposals": 263}
+{"event": "ADVANCE_REGISTER", "ordinal": 266}
+{"environment_steps": 266, "event": "ADVANCE_COMPLETE", "learning_related_steps": 266, "location_actions": 200, "no_action_advances": 0, "upload_heads": 266, "upload_proposals": 264}
+{"event": "ADVANCE_REGISTER", "ordinal": 267}
+{"environment_steps": 267, "event": "ADVANCE_COMPLETE", "learning_related_steps": 267, "location_actions": 200, "no_action_advances": 0, "upload_heads": 267, "upload_proposals": 265}
+{"event": "ADVANCE_REGISTER", "ordinal": 268}
+{"environment_steps": 268, "event": "ADVANCE_COMPLETE", "learning_related_steps": 268, "location_actions": 200, "no_action_advances": 0, "upload_heads": 268, "upload_proposals": 266}
+{"event": "ADVANCE_REGISTER", "ordinal": 269}
+{"environment_steps": 269, "event": "ADVANCE_COMPLETE", "learning_related_steps": 269, "location_actions": 200, "no_action_advances": 0, "upload_heads": 269, "upload_proposals": 267}
+{"event": "ADVANCE_REGISTER", "ordinal": 270}
+{"environment_steps": 270, "event": "ADVANCE_COMPLETE", "learning_related_steps": 270, "location_actions": 200, "no_action_advances": 0, "upload_heads": 270, "upload_proposals": 268}
+{"event": "ADVANCE_REGISTER", "ordinal": 271}
+{"environment_steps": 271, "event": "ADVANCE_COMPLETE", "learning_related_steps": 271, "location_actions": 200, "no_action_advances": 0, "upload_heads": 271, "upload_proposals": 269}
+{"event": "ADVANCE_REGISTER", "ordinal": 272}
+{"environment_steps": 272, "event": "ADVANCE_COMPLETE", "learning_related_steps": 272, "location_actions": 200, "no_action_advances": 0, "upload_heads": 272, "upload_proposals": 270}
+{"event": "ADVANCE_REGISTER", "ordinal": 273}
+{"environment_steps": 273, "event": "ADVANCE_COMPLETE", "learning_related_steps": 273, "location_actions": 200, "no_action_advances": 0, "upload_heads": 273, "upload_proposals": 271}
+{"event": "ADVANCE_REGISTER", "ordinal": 274}
+{"environment_steps": 274, "event": "ADVANCE_COMPLETE", "learning_related_steps": 274, "location_actions": 200, "no_action_advances": 0, "upload_heads": 274, "upload_proposals": 272}
+{"event": "ADVANCE_REGISTER", "ordinal": 275}
+{"environment_steps": 275, "event": "ADVANCE_COMPLETE", "learning_related_steps": 275, "location_actions": 200, "no_action_advances": 0, "upload_heads": 275, "upload_proposals": 273}
+{"event": "ADVANCE_REGISTER", "ordinal": 276}
+{"environment_steps": 276, "event": "ADVANCE_COMPLETE", "learning_related_steps": 276, "location_actions": 200, "no_action_advances": 0, "upload_heads": 276, "upload_proposals": 274}
+{"event": "ADVANCE_REGISTER", "ordinal": 277}
+{"environment_steps": 277, "event": "ADVANCE_COMPLETE", "learning_related_steps": 277, "location_actions": 200, "no_action_advances": 0, "upload_heads": 277, "upload_proposals": 275}
+{"event": "ADVANCE_REGISTER", "ordinal": 278}
+{"environment_steps": 278, "event": "ADVANCE_COMPLETE", "learning_related_steps": 278, "location_actions": 200, "no_action_advances": 0, "upload_heads": 278, "upload_proposals": 276}
+{"event": "ADVANCE_REGISTER", "ordinal": 279}
+{"environment_steps": 279, "event": "ADVANCE_COMPLETE", "learning_related_steps": 279, "location_actions": 200, "no_action_advances": 0, "upload_heads": 279, "upload_proposals": 277}
+{"event": "ADVANCE_REGISTER", "ordinal": 280}
+{"environment_steps": 280, "event": "ADVANCE_COMPLETE", "learning_related_steps": 280, "location_actions": 200, "no_action_advances": 0, "upload_heads": 280, "upload_proposals": 278}
+{"event": "ADVANCE_REGISTER", "ordinal": 281}
+{"environment_steps": 281, "event": "ADVANCE_COMPLETE", "learning_related_steps": 281, "location_actions": 200, "no_action_advances": 0, "upload_heads": 281, "upload_proposals": 279}
+{"event": "ADVANCE_REGISTER", "ordinal": 282}
+{"environment_steps": 282, "event": "ADVANCE_COMPLETE", "learning_related_steps": 282, "location_actions": 200, "no_action_advances": 0, "upload_heads": 282, "upload_proposals": 280}
+{"event": "ADVANCE_REGISTER", "ordinal": 283}
+{"environment_steps": 283, "event": "ADVANCE_COMPLETE", "learning_related_steps": 283, "location_actions": 200, "no_action_advances": 0, "upload_heads": 283, "upload_proposals": 281}
+{"event": "ADVANCE_REGISTER", "ordinal": 284}
+{"environment_steps": 284, "event": "ADVANCE_COMPLETE", "learning_related_steps": 284, "location_actions": 200, "no_action_advances": 0, "upload_heads": 284, "upload_proposals": 282}
+{"event": "ADVANCE_REGISTER", "ordinal": 285}
+{"environment_steps": 285, "event": "ADVANCE_COMPLETE", "learning_related_steps": 285, "location_actions": 200, "no_action_advances": 0, "upload_heads": 285, "upload_proposals": 283}
+{"event": "ADVANCE_REGISTER", "ordinal": 286}
+{"environment_steps": 286, "event": "ADVANCE_COMPLETE", "learning_related_steps": 286, "location_actions": 200, "no_action_advances": 0, "upload_heads": 286, "upload_proposals": 284}
+{"event": "ADVANCE_REGISTER", "ordinal": 287}
+{"environment_steps": 287, "event": "ADVANCE_COMPLETE", "learning_related_steps": 287, "location_actions": 200, "no_action_advances": 0, "upload_heads": 287, "upload_proposals": 285}
+{"event": "ADVANCE_REGISTER", "ordinal": 288}
+{"environment_steps": 288, "event": "ADVANCE_COMPLETE", "learning_related_steps": 288, "location_actions": 200, "no_action_advances": 0, "upload_heads": 288, "upload_proposals": 286}
+{"event": "ADVANCE_REGISTER", "ordinal": 289}
+{"environment_steps": 289, "event": "ADVANCE_COMPLETE", "learning_related_steps": 289, "location_actions": 200, "no_action_advances": 0, "upload_heads": 289, "upload_proposals": 287}
+{"event": "ADVANCE_REGISTER", "ordinal": 290}
+{"environment_steps": 290, "event": "ADVANCE_COMPLETE", "learning_related_steps": 290, "location_actions": 200, "no_action_advances": 0, "upload_heads": 290, "upload_proposals": 288}
+{"event": "ADVANCE_REGISTER", "ordinal": 291}
+{"environment_steps": 291, "event": "ADVANCE_COMPLETE", "learning_related_steps": 291, "location_actions": 200, "no_action_advances": 0, "upload_heads": 291, "upload_proposals": 289}
+{"event": "ADVANCE_REGISTER", "ordinal": 292}
+{"environment_steps": 292, "event": "ADVANCE_COMPLETE", "learning_related_steps": 292, "location_actions": 200, "no_action_advances": 0, "upload_heads": 292, "upload_proposals": 290}
+{"event": "ADVANCE_REGISTER", "ordinal": 293}
+{"environment_steps": 293, "event": "ADVANCE_COMPLETE", "learning_related_steps": 293, "location_actions": 200, "no_action_advances": 0, "upload_heads": 293, "upload_proposals": 291}
+{"event": "ADVANCE_REGISTER", "ordinal": 294}
+{"environment_steps": 294, "event": "ADVANCE_COMPLETE", "learning_related_steps": 294, "location_actions": 200, "no_action_advances": 0, "upload_heads": 294, "upload_proposals": 292}
+{"event": "ADVANCE_REGISTER", "ordinal": 295}
+{"environment_steps": 295, "event": "ADVANCE_COMPLETE", "learning_related_steps": 295, "location_actions": 200, "no_action_advances": 0, "upload_heads": 295, "upload_proposals": 293}
+{"event": "ADVANCE_REGISTER", "ordinal": 296}
+{"environment_steps": 296, "event": "ADVANCE_COMPLETE", "learning_related_steps": 296, "location_actions": 200, "no_action_advances": 0, "upload_heads": 296, "upload_proposals": 294}
+{"event": "ADVANCE_REGISTER", "ordinal": 297}
+{"environment_steps": 297, "event": "ADVANCE_COMPLETE", "learning_related_steps": 297, "location_actions": 200, "no_action_advances": 0, "upload_heads": 297, "upload_proposals": 295}
+{"event": "ADVANCE_REGISTER", "ordinal": 298}
+{"environment_steps": 298, "event": "ADVANCE_COMPLETE", "learning_related_steps": 298, "location_actions": 200, "no_action_advances": 0, "upload_heads": 298, "upload_proposals": 296}
+{"event": "ADVANCE_REGISTER", "ordinal": 299}
+{"environment_steps": 299, "event": "ADVANCE_COMPLETE", "learning_related_steps": 299, "location_actions": 200, "no_action_advances": 0, "upload_heads": 299, "upload_proposals": 297}
+{"event": "ADVANCE_REGISTER", "ordinal": 300}
+{"environment_steps": 300, "event": "ADVANCE_COMPLETE", "learning_related_steps": 300, "location_actions": 200, "no_action_advances": 0, "upload_heads": 300, "upload_proposals": 298}
+{"event": "ADVANCE_REGISTER", "ordinal": 301}
+{"environment_steps": 301, "event": "ADVANCE_COMPLETE", "learning_related_steps": 301, "location_actions": 200, "no_action_advances": 0, "upload_heads": 301, "upload_proposals": 299}
+{"event": "ADVANCE_REGISTER", "ordinal": 302}
+{"environment_steps": 302, "event": "ADVANCE_COMPLETE", "learning_related_steps": 302, "location_actions": 200, "no_action_advances": 0, "upload_heads": 302, "upload_proposals": 300}
+{"event": "ADVANCE_REGISTER", "ordinal": 303}
+{"environment_steps": 303, "event": "ADVANCE_COMPLETE", "learning_related_steps": 303, "location_actions": 200, "no_action_advances": 0, "upload_heads": 303, "upload_proposals": 301}
+{"event": "ADVANCE_REGISTER", "ordinal": 304}
+{"environment_steps": 304, "event": "ADVANCE_COMPLETE", "learning_related_steps": 304, "location_actions": 200, "no_action_advances": 0, "upload_heads": 304, "upload_proposals": 302}
+{"event": "ADVANCE_REGISTER", "ordinal": 305}
+{"environment_steps": 305, "event": "ADVANCE_COMPLETE", "learning_related_steps": 305, "location_actions": 200, "no_action_advances": 0, "upload_heads": 305, "upload_proposals": 303}
+{"event": "ADVANCE_REGISTER", "ordinal": 306}
+{"environment_steps": 306, "event": "ADVANCE_COMPLETE", "learning_related_steps": 306, "location_actions": 200, "no_action_advances": 0, "upload_heads": 306, "upload_proposals": 304}
+{"event": "ADVANCE_REGISTER", "ordinal": 307}
+{"environment_steps": 307, "event": "ADVANCE_COMPLETE", "learning_related_steps": 307, "location_actions": 200, "no_action_advances": 0, "upload_heads": 307, "upload_proposals": 305}
+{"event": "ADVANCE_REGISTER", "ordinal": 308}
+{"environment_steps": 308, "event": "ADVANCE_COMPLETE", "learning_related_steps": 308, "location_actions": 200, "no_action_advances": 0, "upload_heads": 308, "upload_proposals": 306}
+{"event": "ADVANCE_REGISTER", "ordinal": 309}
+{"environment_steps": 309, "event": "ADVANCE_COMPLETE", "learning_related_steps": 309, "location_actions": 200, "no_action_advances": 0, "upload_heads": 309, "upload_proposals": 307}
+{"event": "ADVANCE_REGISTER", "ordinal": 310}
+{"environment_steps": 310, "event": "ADVANCE_COMPLETE", "learning_related_steps": 310, "location_actions": 200, "no_action_advances": 0, "upload_heads": 310, "upload_proposals": 308}
+{"event": "ADVANCE_REGISTER", "ordinal": 311}
+{"environment_steps": 311, "event": "ADVANCE_COMPLETE", "learning_related_steps": 311, "location_actions": 200, "no_action_advances": 0, "upload_heads": 311, "upload_proposals": 309}
+{"event": "ADVANCE_REGISTER", "ordinal": 312}
+{"environment_steps": 312, "event": "ADVANCE_COMPLETE", "learning_related_steps": 312, "location_actions": 200, "no_action_advances": 0, "upload_heads": 312, "upload_proposals": 310}
+{"event": "ADVANCE_REGISTER", "ordinal": 313}
+{"environment_steps": 313, "event": "ADVANCE_COMPLETE", "learning_related_steps": 313, "location_actions": 200, "no_action_advances": 0, "upload_heads": 313, "upload_proposals": 311}
+{"event": "ADVANCE_REGISTER", "ordinal": 314}
+{"environment_steps": 314, "event": "ADVANCE_COMPLETE", "learning_related_steps": 314, "location_actions": 200, "no_action_advances": 0, "upload_heads": 314, "upload_proposals": 312}
+{"event": "ADVANCE_REGISTER", "ordinal": 315}
+{"environment_steps": 315, "event": "ADVANCE_COMPLETE", "learning_related_steps": 315, "location_actions": 200, "no_action_advances": 0, "upload_heads": 315, "upload_proposals": 313}
+{"event": "ADVANCE_REGISTER", "ordinal": 316}
+{"environment_steps": 316, "event": "ADVANCE_COMPLETE", "learning_related_steps": 316, "location_actions": 200, "no_action_advances": 0, "upload_heads": 316, "upload_proposals": 314}
+{"event": "ADVANCE_REGISTER", "ordinal": 317}
+{"environment_steps": 317, "event": "ADVANCE_COMPLETE", "learning_related_steps": 317, "location_actions": 200, "no_action_advances": 0, "upload_heads": 317, "upload_proposals": 315}
+{"event": "ADVANCE_REGISTER", "ordinal": 318}
+{"environment_steps": 318, "event": "ADVANCE_COMPLETE", "learning_related_steps": 318, "location_actions": 200, "no_action_advances": 0, "upload_heads": 318, "upload_proposals": 316}
+{"event": "ADVANCE_REGISTER", "ordinal": 319}
+{"environment_steps": 319, "event": "ADVANCE_COMPLETE", "learning_related_steps": 319, "location_actions": 200, "no_action_advances": 0, "upload_heads": 319, "upload_proposals": 317}
+{"event": "ADVANCE_REGISTER", "ordinal": 320}
+{"environment_steps": 320, "event": "ADVANCE_COMPLETE", "learning_related_steps": 320, "location_actions": 200, "no_action_advances": 0, "upload_heads": 320, "upload_proposals": 318}
+{"event": "ADVANCE_REGISTER", "ordinal": 321}
+{"environment_steps": 321, "event": "ADVANCE_COMPLETE", "learning_related_steps": 321, "location_actions": 200, "no_action_advances": 0, "upload_heads": 321, "upload_proposals": 319}
+{"event": "ADVANCE_REGISTER", "ordinal": 322}
+{"environment_steps": 322, "event": "ADVANCE_COMPLETE", "learning_related_steps": 322, "location_actions": 200, "no_action_advances": 0, "upload_heads": 322, "upload_proposals": 320}
+{"event": "ADVANCE_REGISTER", "ordinal": 323}
+{"environment_steps": 323, "event": "ADVANCE_COMPLETE", "learning_related_steps": 323, "location_actions": 200, "no_action_advances": 0, "upload_heads": 323, "upload_proposals": 321}
+{"event": "ADVANCE_REGISTER", "ordinal": 324}
+{"environment_steps": 324, "event": "ADVANCE_COMPLETE", "learning_related_steps": 324, "location_actions": 200, "no_action_advances": 0, "upload_heads": 324, "upload_proposals": 322}
+{"event": "ADVANCE_REGISTER", "ordinal": 325}
+{"environment_steps": 325, "event": "ADVANCE_COMPLETE", "learning_related_steps": 325, "location_actions": 200, "no_action_advances": 0, "upload_heads": 325, "upload_proposals": 323}
+{"event": "ADVANCE_REGISTER", "ordinal": 326}
+{"environment_steps": 326, "event": "ADVANCE_COMPLETE", "learning_related_steps": 326, "location_actions": 200, "no_action_advances": 0, "upload_heads": 326, "upload_proposals": 324}
+{"event": "ADVANCE_REGISTER", "ordinal": 327}
+{"environment_steps": 327, "event": "ADVANCE_COMPLETE", "learning_related_steps": 327, "location_actions": 200, "no_action_advances": 0, "upload_heads": 327, "upload_proposals": 325}
+{"event": "ADVANCE_REGISTER", "ordinal": 328}
+{"environment_steps": 328, "event": "ADVANCE_COMPLETE", "learning_related_steps": 328, "location_actions": 200, "no_action_advances": 0, "upload_heads": 328, "upload_proposals": 326}
+{"event": "ADVANCE_REGISTER", "ordinal": 329}
+{"environment_steps": 329, "event": "ADVANCE_COMPLETE", "learning_related_steps": 329, "location_actions": 200, "no_action_advances": 0, "upload_heads": 329, "upload_proposals": 327}
+{"event": "ADVANCE_REGISTER", "ordinal": 330}
+{"environment_steps": 330, "event": "ADVANCE_COMPLETE", "learning_related_steps": 330, "location_actions": 200, "no_action_advances": 0, "upload_heads": 330, "upload_proposals": 328}
+{"event": "ADVANCE_REGISTER", "ordinal": 331}
+{"environment_steps": 331, "event": "ADVANCE_COMPLETE", "learning_related_steps": 331, "location_actions": 200, "no_action_advances": 0, "upload_heads": 331, "upload_proposals": 329}
+{"event": "ADVANCE_REGISTER", "ordinal": 332}
+{"environment_steps": 332, "event": "ADVANCE_COMPLETE", "learning_related_steps": 332, "location_actions": 200, "no_action_advances": 0, "upload_heads": 332, "upload_proposals": 330}
+{"event": "ADVANCE_REGISTER", "ordinal": 333}
+{"environment_steps": 333, "event": "ADVANCE_COMPLETE", "learning_related_steps": 333, "location_actions": 200, "no_action_advances": 0, "upload_heads": 333, "upload_proposals": 331}
+{"event": "ADVANCE_REGISTER", "ordinal": 334}
+{"environment_steps": 334, "event": "ADVANCE_COMPLETE", "learning_related_steps": 334, "location_actions": 200, "no_action_advances": 0, "upload_heads": 334, "upload_proposals": 332}
+{"event": "ADVANCE_REGISTER", "ordinal": 335}
+{"environment_steps": 335, "event": "ADVANCE_COMPLETE", "learning_related_steps": 335, "location_actions": 200, "no_action_advances": 0, "upload_heads": 335, "upload_proposals": 333}
+{"event": "ADVANCE_REGISTER", "ordinal": 336}
+{"environment_steps": 336, "event": "ADVANCE_COMPLETE", "learning_related_steps": 336, "location_actions": 200, "no_action_advances": 0, "upload_heads": 336, "upload_proposals": 334}
+{"event": "ADVANCE_REGISTER", "ordinal": 337}
+{"environment_steps": 337, "event": "ADVANCE_COMPLETE", "learning_related_steps": 337, "location_actions": 200, "no_action_advances": 0, "upload_heads": 337, "upload_proposals": 335}
+{"event": "ADVANCE_REGISTER", "ordinal": 338}
+{"environment_steps": 338, "event": "ADVANCE_COMPLETE", "learning_related_steps": 338, "location_actions": 200, "no_action_advances": 0, "upload_heads": 338, "upload_proposals": 336}
+{"event": "ADVANCE_REGISTER", "ordinal": 339}
+{"environment_steps": 339, "event": "ADVANCE_COMPLETE", "learning_related_steps": 339, "location_actions": 200, "no_action_advances": 0, "upload_heads": 339, "upload_proposals": 337}
+{"event": "ADVANCE_REGISTER", "ordinal": 340}
+{"environment_steps": 340, "event": "ADVANCE_COMPLETE", "learning_related_steps": 340, "location_actions": 200, "no_action_advances": 0, "upload_heads": 340, "upload_proposals": 338}
+{"event": "ADVANCE_REGISTER", "ordinal": 341}
+{"environment_steps": 341, "event": "ADVANCE_COMPLETE", "learning_related_steps": 341, "location_actions": 200, "no_action_advances": 0, "upload_heads": 341, "upload_proposals": 339}
+{"event": "ADVANCE_REGISTER", "ordinal": 342}
+{"environment_steps": 342, "event": "ADVANCE_COMPLETE", "learning_related_steps": 342, "location_actions": 200, "no_action_advances": 0, "upload_heads": 342, "upload_proposals": 340}
+{"event": "ADVANCE_REGISTER", "ordinal": 343}
+{"environment_steps": 343, "event": "ADVANCE_COMPLETE", "learning_related_steps": 343, "location_actions": 200, "no_action_advances": 0, "upload_heads": 343, "upload_proposals": 341}
+{"event": "ADVANCE_REGISTER", "ordinal": 344}
+{"environment_steps": 344, "event": "ADVANCE_COMPLETE", "learning_related_steps": 344, "location_actions": 200, "no_action_advances": 0, "upload_heads": 344, "upload_proposals": 342}
+{"event": "ADVANCE_REGISTER", "ordinal": 345}
+{"environment_steps": 345, "event": "ADVANCE_COMPLETE", "learning_related_steps": 345, "location_actions": 200, "no_action_advances": 0, "upload_heads": 345, "upload_proposals": 343}
+{"event": "ADVANCE_REGISTER", "ordinal": 346}
+{"environment_steps": 346, "event": "ADVANCE_COMPLETE", "learning_related_steps": 346, "location_actions": 200, "no_action_advances": 0, "upload_heads": 346, "upload_proposals": 344}
+{"event": "ADVANCE_REGISTER", "ordinal": 347}
+{"environment_steps": 347, "event": "ADVANCE_COMPLETE", "learning_related_steps": 347, "location_actions": 200, "no_action_advances": 0, "upload_heads": 347, "upload_proposals": 345}
+{"event": "ADVANCE_REGISTER", "ordinal": 348}
+{"environment_steps": 348, "event": "ADVANCE_COMPLETE", "learning_related_steps": 348, "location_actions": 200, "no_action_advances": 0, "upload_heads": 348, "upload_proposals": 346}
+{"event": "ADVANCE_REGISTER", "ordinal": 349}
+{"environment_steps": 349, "event": "ADVANCE_COMPLETE", "learning_related_steps": 349, "location_actions": 200, "no_action_advances": 0, "upload_heads": 349, "upload_proposals": 347}
+{"event": "ADVANCE_REGISTER", "ordinal": 350}
+{"environment_steps": 350, "event": "ADVANCE_COMPLETE", "learning_related_steps": 350, "location_actions": 200, "no_action_advances": 0, "upload_heads": 350, "upload_proposals": 348}
+{"event": "ADVANCE_REGISTER", "ordinal": 351}
+{"environment_steps": 351, "event": "ADVANCE_COMPLETE", "learning_related_steps": 351, "location_actions": 200, "no_action_advances": 0, "upload_heads": 351, "upload_proposals": 349}
+{"event": "ADVANCE_REGISTER", "ordinal": 352}
+{"environment_steps": 352, "event": "ADVANCE_COMPLETE", "learning_related_steps": 352, "location_actions": 200, "no_action_advances": 0, "upload_heads": 352, "upload_proposals": 350}
+{"event": "ADVANCE_REGISTER", "ordinal": 353}
+{"environment_steps": 353, "event": "ADVANCE_COMPLETE", "learning_related_steps": 353, "location_actions": 200, "no_action_advances": 0, "upload_heads": 353, "upload_proposals": 351}
+{"event": "ADVANCE_REGISTER", "ordinal": 354}
+{"environment_steps": 354, "event": "ADVANCE_COMPLETE", "learning_related_steps": 354, "location_actions": 200, "no_action_advances": 0, "upload_heads": 354, "upload_proposals": 352}
+{"event": "ADVANCE_REGISTER", "ordinal": 355}
+{"environment_steps": 355, "event": "ADVANCE_COMPLETE", "learning_related_steps": 355, "location_actions": 200, "no_action_advances": 0, "upload_heads": 355, "upload_proposals": 353}
+{"event": "ADVANCE_REGISTER", "ordinal": 356}
+{"environment_steps": 356, "event": "ADVANCE_COMPLETE", "learning_related_steps": 356, "location_actions": 200, "no_action_advances": 0, "upload_heads": 356, "upload_proposals": 354}
+{"event": "ADVANCE_REGISTER", "ordinal": 357}
+{"environment_steps": 357, "event": "ADVANCE_COMPLETE", "learning_related_steps": 357, "location_actions": 200, "no_action_advances": 0, "upload_heads": 357, "upload_proposals": 355}
+{"event": "ADVANCE_REGISTER", "ordinal": 358}
+{"environment_steps": 358, "event": "ADVANCE_COMPLETE", "learning_related_steps": 358, "location_actions": 200, "no_action_advances": 0, "upload_heads": 358, "upload_proposals": 356}
+{"event": "ADVANCE_REGISTER", "ordinal": 359}
+{"environment_steps": 359, "event": "ADVANCE_COMPLETE", "learning_related_steps": 359, "location_actions": 200, "no_action_advances": 0, "upload_heads": 359, "upload_proposals": 357}
+{"event": "ADVANCE_REGISTER", "ordinal": 360}
+{"environment_steps": 360, "event": "ADVANCE_COMPLETE", "learning_related_steps": 360, "location_actions": 200, "no_action_advances": 0, "upload_heads": 360, "upload_proposals": 358}
+{"event": "ADVANCE_REGISTER", "ordinal": 361}
+{"environment_steps": 361, "event": "ADVANCE_COMPLETE", "learning_related_steps": 361, "location_actions": 200, "no_action_advances": 0, "upload_heads": 361, "upload_proposals": 359}
+{"event": "ADVANCE_REGISTER", "ordinal": 362}
+{"environment_steps": 362, "event": "ADVANCE_COMPLETE", "learning_related_steps": 362, "location_actions": 200, "no_action_advances": 0, "upload_heads": 362, "upload_proposals": 360}
+{"event": "ADVANCE_REGISTER", "ordinal": 363}
+{"environment_steps": 363, "event": "ADVANCE_COMPLETE", "learning_related_steps": 363, "location_actions": 200, "no_action_advances": 0, "upload_heads": 363, "upload_proposals": 361}
+{"event": "ADVANCE_REGISTER", "ordinal": 364}
+{"environment_steps": 364, "event": "ADVANCE_COMPLETE", "learning_related_steps": 364, "location_actions": 200, "no_action_advances": 0, "upload_heads": 364, "upload_proposals": 362}
+{"event": "ADVANCE_REGISTER", "ordinal": 365}
+{"environment_steps": 365, "event": "ADVANCE_COMPLETE", "learning_related_steps": 365, "location_actions": 200, "no_action_advances": 0, "upload_heads": 365, "upload_proposals": 363}
+{"event": "ADVANCE_REGISTER", "ordinal": 366}
+{"environment_steps": 366, "event": "ADVANCE_COMPLETE", "learning_related_steps": 366, "location_actions": 200, "no_action_advances": 0, "upload_heads": 366, "upload_proposals": 364}
+{"event": "ADVANCE_REGISTER", "ordinal": 367}
+{"environment_steps": 367, "event": "ADVANCE_COMPLETE", "learning_related_steps": 367, "location_actions": 200, "no_action_advances": 0, "upload_heads": 367, "upload_proposals": 365}
+{"event": "ADVANCE_REGISTER", "ordinal": 368}
+{"environment_steps": 368, "event": "ADVANCE_COMPLETE", "learning_related_steps": 368, "location_actions": 200, "no_action_advances": 0, "upload_heads": 368, "upload_proposals": 366}
+{"event": "ADVANCE_REGISTER", "ordinal": 369}
+{"environment_steps": 369, "event": "ADVANCE_COMPLETE", "learning_related_steps": 369, "location_actions": 200, "no_action_advances": 0, "upload_heads": 369, "upload_proposals": 367}
+{"event": "ADVANCE_REGISTER", "ordinal": 370}
+{"environment_steps": 370, "event": "ADVANCE_COMPLETE", "learning_related_steps": 370, "location_actions": 200, "no_action_advances": 0, "upload_heads": 370, "upload_proposals": 368}
+{"event": "ADVANCE_REGISTER", "ordinal": 371}
+{"environment_steps": 371, "event": "ADVANCE_COMPLETE", "learning_related_steps": 371, "location_actions": 200, "no_action_advances": 0, "upload_heads": 371, "upload_proposals": 369}
+{"event": "ADVANCE_REGISTER", "ordinal": 372}
+{"environment_steps": 372, "event": "ADVANCE_COMPLETE", "learning_related_steps": 372, "location_actions": 200, "no_action_advances": 0, "upload_heads": 372, "upload_proposals": 370}
+{"event": "ADVANCE_REGISTER", "ordinal": 373}
+{"environment_steps": 373, "event": "ADVANCE_COMPLETE", "learning_related_steps": 373, "location_actions": 200, "no_action_advances": 0, "upload_heads": 373, "upload_proposals": 371}
+{"event": "ADVANCE_REGISTER", "ordinal": 374}
+{"environment_steps": 374, "event": "ADVANCE_COMPLETE", "learning_related_steps": 374, "location_actions": 200, "no_action_advances": 0, "upload_heads": 374, "upload_proposals": 372}
+{"event": "ADVANCE_REGISTER", "ordinal": 375}
+{"environment_steps": 375, "event": "ADVANCE_COMPLETE", "learning_related_steps": 375, "location_actions": 200, "no_action_advances": 0, "upload_heads": 375, "upload_proposals": 373}
+{"event": "ADVANCE_REGISTER", "ordinal": 376}
+{"environment_steps": 376, "event": "ADVANCE_COMPLETE", "learning_related_steps": 376, "location_actions": 200, "no_action_advances": 0, "upload_heads": 376, "upload_proposals": 374}
+{"event": "ADVANCE_REGISTER", "ordinal": 377}
+{"environment_steps": 377, "event": "ADVANCE_COMPLETE", "learning_related_steps": 377, "location_actions": 200, "no_action_advances": 0, "upload_heads": 377, "upload_proposals": 375}
+{"event": "ADVANCE_REGISTER", "ordinal": 378}
+{"environment_steps": 378, "event": "ADVANCE_COMPLETE", "learning_related_steps": 378, "location_actions": 200, "no_action_advances": 0, "upload_heads": 378, "upload_proposals": 376}
+{"event": "ADVANCE_REGISTER", "ordinal": 379}
+{"environment_steps": 379, "event": "ADVANCE_COMPLETE", "learning_related_steps": 379, "location_actions": 200, "no_action_advances": 0, "upload_heads": 379, "upload_proposals": 377}
+{"event": "ADVANCE_REGISTER", "ordinal": 380}
+{"environment_steps": 380, "event": "ADVANCE_COMPLETE", "learning_related_steps": 380, "location_actions": 200, "no_action_advances": 0, "upload_heads": 380, "upload_proposals": 378}
+{"event": "ADVANCE_REGISTER", "ordinal": 381}
+{"environment_steps": 381, "event": "ADVANCE_COMPLETE", "learning_related_steps": 381, "location_actions": 200, "no_action_advances": 0, "upload_heads": 381, "upload_proposals": 379}
+{"event": "ADVANCE_REGISTER", "ordinal": 382}
+{"environment_steps": 382, "event": "ADVANCE_COMPLETE", "learning_related_steps": 382, "location_actions": 200, "no_action_advances": 0, "upload_heads": 382, "upload_proposals": 380}
+{"event": "ADVANCE_REGISTER", "ordinal": 383}
+{"environment_steps": 383, "event": "ADVANCE_COMPLETE", "learning_related_steps": 383, "location_actions": 200, "no_action_advances": 0, "upload_heads": 383, "upload_proposals": 381}
+{"event": "ADVANCE_REGISTER", "ordinal": 384}
+{"environment_steps": 384, "event": "ADVANCE_COMPLETE", "learning_related_steps": 384, "location_actions": 200, "no_action_advances": 0, "upload_heads": 384, "upload_proposals": 382}
+{"event": "ADVANCE_REGISTER", "ordinal": 385}
+{"environment_steps": 385, "event": "ADVANCE_COMPLETE", "learning_related_steps": 385, "location_actions": 200, "no_action_advances": 0, "upload_heads": 385, "upload_proposals": 383}
+{"event": "ADVANCE_REGISTER", "ordinal": 386}
+{"environment_steps": 386, "event": "ADVANCE_COMPLETE", "learning_related_steps": 386, "location_actions": 200, "no_action_advances": 0, "upload_heads": 386, "upload_proposals": 384}
+{"event": "ADVANCE_REGISTER", "ordinal": 387}
+{"environment_steps": 387, "event": "ADVANCE_COMPLETE", "learning_related_steps": 387, "location_actions": 200, "no_action_advances": 0, "upload_heads": 387, "upload_proposals": 385}
+{"event": "ADVANCE_REGISTER", "ordinal": 388}
+{"environment_steps": 388, "event": "ADVANCE_COMPLETE", "learning_related_steps": 388, "location_actions": 200, "no_action_advances": 0, "upload_heads": 388, "upload_proposals": 386}
+{"event": "ADVANCE_REGISTER", "ordinal": 389}
+{"environment_steps": 389, "event": "ADVANCE_COMPLETE", "learning_related_steps": 389, "location_actions": 200, "no_action_advances": 0, "upload_heads": 389, "upload_proposals": 387}
+{"event": "ADVANCE_REGISTER", "ordinal": 390}
+{"environment_steps": 390, "event": "ADVANCE_COMPLETE", "learning_related_steps": 390, "location_actions": 200, "no_action_advances": 0, "upload_heads": 390, "upload_proposals": 388}
+{"event": "ADVANCE_REGISTER", "ordinal": 391}
+{"environment_steps": 391, "event": "ADVANCE_COMPLETE", "learning_related_steps": 391, "location_actions": 200, "no_action_advances": 0, "upload_heads": 391, "upload_proposals": 389}
+{"event": "ADVANCE_REGISTER", "ordinal": 392}
+{"environment_steps": 392, "event": "ADVANCE_COMPLETE", "learning_related_steps": 392, "location_actions": 200, "no_action_advances": 0, "upload_heads": 392, "upload_proposals": 390}
+{"event": "ADVANCE_REGISTER", "ordinal": 393}
+{"environment_steps": 393, "event": "ADVANCE_COMPLETE", "learning_related_steps": 393, "location_actions": 200, "no_action_advances": 0, "upload_heads": 393, "upload_proposals": 391}
+{"event": "ADVANCE_REGISTER", "ordinal": 394}
+{"environment_steps": 394, "event": "ADVANCE_COMPLETE", "learning_related_steps": 394, "location_actions": 200, "no_action_advances": 0, "upload_heads": 394, "upload_proposals": 392}
+{"event": "ADVANCE_REGISTER", "ordinal": 395}
+{"environment_steps": 395, "event": "ADVANCE_COMPLETE", "learning_related_steps": 395, "location_actions": 200, "no_action_advances": 0, "upload_heads": 395, "upload_proposals": 393}
+{"event": "ADVANCE_REGISTER", "ordinal": 396}
+{"environment_steps": 396, "event": "ADVANCE_COMPLETE", "learning_related_steps": 396, "location_actions": 200, "no_action_advances": 0, "upload_heads": 396, "upload_proposals": 394}
+{"event": "ADVANCE_REGISTER", "ordinal": 397}
+{"environment_steps": 397, "event": "ADVANCE_COMPLETE", "learning_related_steps": 397, "location_actions": 200, "no_action_advances": 0, "upload_heads": 397, "upload_proposals": 395}
+{"event": "ADVANCE_REGISTER", "ordinal": 398}
+{"environment_steps": 398, "event": "ADVANCE_COMPLETE", "learning_related_steps": 398, "location_actions": 200, "no_action_advances": 0, "upload_heads": 398, "upload_proposals": 396}
+{"event": "ADVANCE_REGISTER", "ordinal": 399}
+{"environment_steps": 399, "event": "ADVANCE_COMPLETE", "learning_related_steps": 399, "location_actions": 200, "no_action_advances": 0, "upload_heads": 399, "upload_proposals": 397}
+{"event": "ADVANCE_REGISTER", "ordinal": 400}
+{"environment_steps": 400, "event": "ADVANCE_COMPLETE", "learning_related_steps": 400, "location_actions": 200, "no_action_advances": 0, "upload_heads": 400, "upload_proposals": 398}
+{"event": "ADVANCE_REGISTER", "ordinal": 401}
+{"environment_steps": 401, "event": "ADVANCE_COMPLETE", "learning_related_steps": 401, "location_actions": 200, "no_action_advances": 0, "upload_heads": 401, "upload_proposals": 399}
+{"event": "ADVANCE_REGISTER", "ordinal": 402}
+{"environment_steps": 402, "event": "ADVANCE_COMPLETE", "learning_related_steps": 402, "location_actions": 200, "no_action_advances": 0, "upload_heads": 402, "upload_proposals": 400}
+{"event": "ADVANCE_REGISTER", "ordinal": 403}
+{"environment_steps": 403, "event": "ADVANCE_COMPLETE", "learning_related_steps": 403, "location_actions": 200, "no_action_advances": 0, "upload_heads": 403, "upload_proposals": 401}
+{"event": "ADVANCE_REGISTER", "ordinal": 404}
+{"environment_steps": 404, "event": "ADVANCE_COMPLETE", "learning_related_steps": 404, "location_actions": 200, "no_action_advances": 0, "upload_heads": 404, "upload_proposals": 402}
+{"event": "ADVANCE_REGISTER", "ordinal": 405}
+{"environment_steps": 405, "event": "ADVANCE_COMPLETE", "learning_related_steps": 405, "location_actions": 200, "no_action_advances": 0, "upload_heads": 405, "upload_proposals": 403}
+{"event": "ADVANCE_REGISTER", "ordinal": 406}
+{"environment_steps": 406, "event": "ADVANCE_COMPLETE", "learning_related_steps": 406, "location_actions": 200, "no_action_advances": 0, "upload_heads": 406, "upload_proposals": 404}
+{"event": "ADVANCE_REGISTER", "ordinal": 407}
+{"environment_steps": 407, "event": "ADVANCE_COMPLETE", "learning_related_steps": 407, "location_actions": 200, "no_action_advances": 0, "upload_heads": 407, "upload_proposals": 405}
+{"event": "ADVANCE_REGISTER", "ordinal": 408}
+{"environment_steps": 408, "event": "ADVANCE_COMPLETE", "learning_related_steps": 408, "location_actions": 200, "no_action_advances": 0, "upload_heads": 408, "upload_proposals": 406}
+{"event": "ADVANCE_REGISTER", "ordinal": 409}
+{"environment_steps": 409, "event": "ADVANCE_COMPLETE", "learning_related_steps": 409, "location_actions": 200, "no_action_advances": 0, "upload_heads": 409, "upload_proposals": 407}
+{"event": "ADVANCE_REGISTER", "ordinal": 410}
+{"environment_steps": 410, "event": "ADVANCE_COMPLETE", "learning_related_steps": 410, "location_actions": 200, "no_action_advances": 0, "upload_heads": 410, "upload_proposals": 408}
+{"event": "ADVANCE_REGISTER", "ordinal": 411}
+{"environment_steps": 411, "event": "ADVANCE_COMPLETE", "learning_related_steps": 411, "location_actions": 200, "no_action_advances": 0, "upload_heads": 411, "upload_proposals": 409}
+{"event": "ADVANCE_REGISTER", "ordinal": 412}
+{"environment_steps": 412, "event": "ADVANCE_COMPLETE", "learning_related_steps": 412, "location_actions": 200, "no_action_advances": 0, "upload_heads": 412, "upload_proposals": 410}
+{"event": "ADVANCE_REGISTER", "ordinal": 413}
+{"environment_steps": 413, "event": "ADVANCE_COMPLETE", "learning_related_steps": 413, "location_actions": 200, "no_action_advances": 0, "upload_heads": 413, "upload_proposals": 411}
+{"event": "ADVANCE_REGISTER", "ordinal": 414}
+{"environment_steps": 414, "event": "ADVANCE_COMPLETE", "learning_related_steps": 414, "location_actions": 200, "no_action_advances": 0, "upload_heads": 414, "upload_proposals": 412}
+{"event": "ADVANCE_REGISTER", "ordinal": 415}
+{"environment_steps": 415, "event": "ADVANCE_COMPLETE", "learning_related_steps": 415, "location_actions": 200, "no_action_advances": 0, "upload_heads": 415, "upload_proposals": 413}
+{"event": "ADVANCE_REGISTER", "ordinal": 416}
+{"environment_steps": 416, "event": "ADVANCE_COMPLETE", "learning_related_steps": 416, "location_actions": 200, "no_action_advances": 0, "upload_heads": 416, "upload_proposals": 414}
+{"event": "ADVANCE_REGISTER", "ordinal": 417}
+{"environment_steps": 417, "event": "ADVANCE_COMPLETE", "learning_related_steps": 417, "location_actions": 200, "no_action_advances": 0, "upload_heads": 417, "upload_proposals": 415}
+{"event": "ADVANCE_REGISTER", "ordinal": 418}
+{"environment_steps": 418, "event": "ADVANCE_COMPLETE", "learning_related_steps": 418, "location_actions": 200, "no_action_advances": 0, "upload_heads": 418, "upload_proposals": 416}
+{"event": "ADVANCE_REGISTER", "ordinal": 419}
+{"environment_steps": 419, "event": "ADVANCE_COMPLETE", "learning_related_steps": 419, "location_actions": 200, "no_action_advances": 0, "upload_heads": 419, "upload_proposals": 417}
+{"event": "ADVANCE_REGISTER", "ordinal": 420}
+{"environment_steps": 420, "event": "ADVANCE_COMPLETE", "learning_related_steps": 420, "location_actions": 200, "no_action_advances": 0, "upload_heads": 420, "upload_proposals": 418}
+{"event": "ADVANCE_REGISTER", "ordinal": 421}
+{"environment_steps": 421, "event": "ADVANCE_COMPLETE", "learning_related_steps": 421, "location_actions": 200, "no_action_advances": 0, "upload_heads": 421, "upload_proposals": 419}
+{"event": "ADVANCE_REGISTER", "ordinal": 422}
+{"environment_steps": 422, "event": "ADVANCE_COMPLETE", "learning_related_steps": 422, "location_actions": 200, "no_action_advances": 0, "upload_heads": 422, "upload_proposals": 420}
+{"event": "ADVANCE_REGISTER", "ordinal": 423}
+{"environment_steps": 423, "event": "ADVANCE_COMPLETE", "learning_related_steps": 423, "location_actions": 200, "no_action_advances": 0, "upload_heads": 423, "upload_proposals": 421}
+{"event": "ADVANCE_REGISTER", "ordinal": 424}
+{"environment_steps": 424, "event": "ADVANCE_COMPLETE", "learning_related_steps": 424, "location_actions": 200, "no_action_advances": 0, "upload_heads": 424, "upload_proposals": 422}
+{"event": "ADVANCE_REGISTER", "ordinal": 425}
+{"environment_steps": 425, "event": "ADVANCE_COMPLETE", "learning_related_steps": 425, "location_actions": 200, "no_action_advances": 0, "upload_heads": 425, "upload_proposals": 423}
+{"event": "ADVANCE_REGISTER", "ordinal": 426}
+{"environment_steps": 426, "event": "ADVANCE_COMPLETE", "learning_related_steps": 426, "location_actions": 200, "no_action_advances": 0, "upload_heads": 426, "upload_proposals": 424}
+{"event": "ADVANCE_REGISTER", "ordinal": 427}
+{"environment_steps": 427, "event": "ADVANCE_COMPLETE", "learning_related_steps": 427, "location_actions": 200, "no_action_advances": 0, "upload_heads": 427, "upload_proposals": 425}
+{"event": "ADVANCE_REGISTER", "ordinal": 428}
+{"environment_steps": 428, "event": "ADVANCE_COMPLETE", "learning_related_steps": 428, "location_actions": 200, "no_action_advances": 0, "upload_heads": 428, "upload_proposals": 426}
+{"event": "ADVANCE_REGISTER", "ordinal": 429}
+{"environment_steps": 429, "event": "ADVANCE_COMPLETE", "learning_related_steps": 429, "location_actions": 200, "no_action_advances": 0, "upload_heads": 429, "upload_proposals": 427}
+{"event": "ADVANCE_REGISTER", "ordinal": 430}
+{"environment_steps": 430, "event": "ADVANCE_COMPLETE", "learning_related_steps": 430, "location_actions": 200, "no_action_advances": 0, "upload_heads": 430, "upload_proposals": 428}
+{"event": "ADVANCE_REGISTER", "ordinal": 431}
+{"environment_steps": 431, "event": "ADVANCE_COMPLETE", "learning_related_steps": 431, "location_actions": 200, "no_action_advances": 0, "upload_heads": 431, "upload_proposals": 429}
+{"event": "ADVANCE_REGISTER", "ordinal": 432}
+{"environment_steps": 432, "event": "ADVANCE_COMPLETE", "learning_related_steps": 432, "location_actions": 200, "no_action_advances": 0, "upload_heads": 432, "upload_proposals": 430}
+{"event": "ADVANCE_REGISTER", "ordinal": 433}
+{"environment_steps": 433, "event": "ADVANCE_COMPLETE", "learning_related_steps": 433, "location_actions": 200, "no_action_advances": 0, "upload_heads": 433, "upload_proposals": 431}
+{"event": "ADVANCE_REGISTER", "ordinal": 434}
+{"environment_steps": 434, "event": "ADVANCE_COMPLETE", "learning_related_steps": 434, "location_actions": 200, "no_action_advances": 0, "upload_heads": 434, "upload_proposals": 432}
+{"event": "ADVANCE_REGISTER", "ordinal": 435}
+{"environment_steps": 435, "event": "ADVANCE_COMPLETE", "learning_related_steps": 435, "location_actions": 200, "no_action_advances": 0, "upload_heads": 435, "upload_proposals": 433}
+{"event": "ADVANCE_REGISTER", "ordinal": 436}
+{"environment_steps": 436, "event": "ADVANCE_COMPLETE", "learning_related_steps": 436, "location_actions": 200, "no_action_advances": 0, "upload_heads": 436, "upload_proposals": 434}
+{"event": "ADVANCE_REGISTER", "ordinal": 437}
+{"environment_steps": 437, "event": "ADVANCE_COMPLETE", "learning_related_steps": 437, "location_actions": 200, "no_action_advances": 0, "upload_heads": 437, "upload_proposals": 435}
+{"event": "ADVANCE_REGISTER", "ordinal": 438}
+{"environment_steps": 438, "event": "ADVANCE_COMPLETE", "learning_related_steps": 438, "location_actions": 200, "no_action_advances": 0, "upload_heads": 438, "upload_proposals": 436}
+{"event": "ADVANCE_REGISTER", "ordinal": 439}
+{"environment_steps": 439, "event": "ADVANCE_COMPLETE", "learning_related_steps": 439, "location_actions": 200, "no_action_advances": 0, "upload_heads": 439, "upload_proposals": 437}
+{"event": "ADVANCE_REGISTER", "ordinal": 440}
+{"environment_steps": 440, "event": "ADVANCE_COMPLETE", "learning_related_steps": 440, "location_actions": 200, "no_action_advances": 0, "upload_heads": 440, "upload_proposals": 438}
+{"event": "ADVANCE_REGISTER", "ordinal": 441}
+{"environment_steps": 441, "event": "ADVANCE_COMPLETE", "learning_related_steps": 441, "location_actions": 200, "no_action_advances": 0, "upload_heads": 441, "upload_proposals": 439}
+{"event": "ADVANCE_REGISTER", "ordinal": 442}
+{"environment_steps": 442, "event": "ADVANCE_COMPLETE", "learning_related_steps": 442, "location_actions": 200, "no_action_advances": 0, "upload_heads": 442, "upload_proposals": 440}
+{"event": "ADVANCE_REGISTER", "ordinal": 443}
+{"environment_steps": 443, "event": "ADVANCE_COMPLETE", "learning_related_steps": 443, "location_actions": 200, "no_action_advances": 0, "upload_heads": 443, "upload_proposals": 441}
+{"event": "ADVANCE_REGISTER", "ordinal": 444}
+{"environment_steps": 444, "event": "ADVANCE_COMPLETE", "learning_related_steps": 444, "location_actions": 200, "no_action_advances": 0, "upload_heads": 444, "upload_proposals": 442}
+{"event": "ADVANCE_REGISTER", "ordinal": 445}
+{"environment_steps": 445, "event": "ADVANCE_COMPLETE", "learning_related_steps": 445, "location_actions": 200, "no_action_advances": 0, "upload_heads": 445, "upload_proposals": 443}
+{"event": "ADVANCE_REGISTER", "ordinal": 446}
+{"environment_steps": 446, "event": "ADVANCE_COMPLETE", "learning_related_steps": 446, "location_actions": 200, "no_action_advances": 0, "upload_heads": 446, "upload_proposals": 444}
+{"event": "ADVANCE_REGISTER", "ordinal": 447}
+{"environment_steps": 447, "event": "ADVANCE_COMPLETE", "learning_related_steps": 447, "location_actions": 200, "no_action_advances": 0, "upload_heads": 447, "upload_proposals": 445}
+{"event": "ADVANCE_REGISTER", "ordinal": 448}
+{"environment_steps": 448, "event": "ADVANCE_COMPLETE", "learning_related_steps": 448, "location_actions": 200, "no_action_advances": 0, "upload_heads": 448, "upload_proposals": 446}
+{"event": "ADVANCE_REGISTER", "ordinal": 449}
+{"environment_steps": 449, "event": "ADVANCE_COMPLETE", "learning_related_steps": 449, "location_actions": 200, "no_action_advances": 0, "upload_heads": 449, "upload_proposals": 447}
+{"event": "ADVANCE_REGISTER", "ordinal": 450}
+{"environment_steps": 450, "event": "ADVANCE_COMPLETE", "learning_related_steps": 450, "location_actions": 200, "no_action_advances": 0, "upload_heads": 450, "upload_proposals": 448}
+{"event": "ADVANCE_REGISTER", "ordinal": 451}
+{"environment_steps": 451, "event": "ADVANCE_COMPLETE", "learning_related_steps": 451, "location_actions": 200, "no_action_advances": 0, "upload_heads": 451, "upload_proposals": 449}
+{"event": "ADVANCE_REGISTER", "ordinal": 452}
+{"environment_steps": 452, "event": "ADVANCE_COMPLETE", "learning_related_steps": 452, "location_actions": 200, "no_action_advances": 0, "upload_heads": 452, "upload_proposals": 450}
+{"event": "ADVANCE_REGISTER", "ordinal": 453}
+{"environment_steps": 453, "event": "ADVANCE_COMPLETE", "learning_related_steps": 453, "location_actions": 200, "no_action_advances": 0, "upload_heads": 453, "upload_proposals": 451}
+{"event": "ADVANCE_REGISTER", "ordinal": 454}
+{"environment_steps": 454, "event": "ADVANCE_COMPLETE", "learning_related_steps": 454, "location_actions": 200, "no_action_advances": 0, "upload_heads": 454, "upload_proposals": 452}
+{"event": "ADVANCE_REGISTER", "ordinal": 455}
+{"environment_steps": 455, "event": "ADVANCE_COMPLETE", "learning_related_steps": 455, "location_actions": 200, "no_action_advances": 0, "upload_heads": 455, "upload_proposals": 453}
+{"event": "ADVANCE_REGISTER", "ordinal": 456}
+{"environment_steps": 456, "event": "ADVANCE_COMPLETE", "learning_related_steps": 456, "location_actions": 200, "no_action_advances": 0, "upload_heads": 456, "upload_proposals": 454}
+{"event": "ADVANCE_REGISTER", "ordinal": 457}
+{"environment_steps": 457, "event": "ADVANCE_COMPLETE", "learning_related_steps": 457, "location_actions": 200, "no_action_advances": 0, "upload_heads": 457, "upload_proposals": 455}
+{"event": "ADVANCE_REGISTER", "ordinal": 458}
+{"environment_steps": 458, "event": "ADVANCE_COMPLETE", "learning_related_steps": 458, "location_actions": 200, "no_action_advances": 0, "upload_heads": 458, "upload_proposals": 456}
+{"event": "ADVANCE_REGISTER", "ordinal": 459}
+{"environment_steps": 459, "event": "ADVANCE_COMPLETE", "learning_related_steps": 459, "location_actions": 200, "no_action_advances": 0, "upload_heads": 459, "upload_proposals": 457}
+{"event": "ADVANCE_REGISTER", "ordinal": 460}
+{"environment_steps": 460, "event": "ADVANCE_COMPLETE", "learning_related_steps": 460, "location_actions": 200, "no_action_advances": 0, "upload_heads": 460, "upload_proposals": 458}
+{"event": "ADVANCE_REGISTER", "ordinal": 461}
+{"environment_steps": 461, "event": "ADVANCE_COMPLETE", "learning_related_steps": 461, "location_actions": 200, "no_action_advances": 0, "upload_heads": 461, "upload_proposals": 459}
+{"event": "ADVANCE_REGISTER", "ordinal": 462}
+{"environment_steps": 462, "event": "ADVANCE_COMPLETE", "learning_related_steps": 462, "location_actions": 200, "no_action_advances": 0, "upload_heads": 462, "upload_proposals": 460}
+{"event": "ADVANCE_REGISTER", "ordinal": 463}
+{"environment_steps": 463, "event": "ADVANCE_COMPLETE", "learning_related_steps": 463, "location_actions": 200, "no_action_advances": 0, "upload_heads": 463, "upload_proposals": 461}
+{"event": "ADVANCE_REGISTER", "ordinal": 464}
+{"environment_steps": 464, "event": "ADVANCE_COMPLETE", "learning_related_steps": 464, "location_actions": 200, "no_action_advances": 0, "upload_heads": 464, "upload_proposals": 462}
+{"event": "ADVANCE_REGISTER", "ordinal": 465}
+{"environment_steps": 465, "event": "ADVANCE_COMPLETE", "learning_related_steps": 465, "location_actions": 200, "no_action_advances": 0, "upload_heads": 465, "upload_proposals": 463}
+{"event": "ADVANCE_REGISTER", "ordinal": 466}
+{"environment_steps": 466, "event": "ADVANCE_COMPLETE", "learning_related_steps": 466, "location_actions": 200, "no_action_advances": 0, "upload_heads": 466, "upload_proposals": 464}
+{"event": "ADVANCE_REGISTER", "ordinal": 467}
+{"environment_steps": 467, "event": "ADVANCE_COMPLETE", "learning_related_steps": 467, "location_actions": 200, "no_action_advances": 0, "upload_heads": 467, "upload_proposals": 465}
+{"event": "ADVANCE_REGISTER", "ordinal": 468}
+{"environment_steps": 468, "event": "ADVANCE_COMPLETE", "learning_related_steps": 468, "location_actions": 200, "no_action_advances": 0, "upload_heads": 468, "upload_proposals": 466}
+{"event": "ADVANCE_REGISTER", "ordinal": 469}
+{"environment_steps": 469, "event": "ADVANCE_COMPLETE", "learning_related_steps": 469, "location_actions": 200, "no_action_advances": 0, "upload_heads": 469, "upload_proposals": 467}
+{"event": "ADVANCE_REGISTER", "ordinal": 470}
+{"environment_steps": 470, "event": "ADVANCE_COMPLETE", "learning_related_steps": 470, "location_actions": 200, "no_action_advances": 0, "upload_heads": 470, "upload_proposals": 468}
+{"event": "ADVANCE_REGISTER", "ordinal": 471}
+{"environment_steps": 471, "event": "ADVANCE_COMPLETE", "learning_related_steps": 471, "location_actions": 200, "no_action_advances": 0, "upload_heads": 471, "upload_proposals": 469}
+{"event": "ADVANCE_REGISTER", "ordinal": 472}
+{"environment_steps": 472, "event": "ADVANCE_COMPLETE", "learning_related_steps": 472, "location_actions": 200, "no_action_advances": 0, "upload_heads": 472, "upload_proposals": 470}
+{"event": "ADVANCE_REGISTER", "ordinal": 473}
+{"environment_steps": 473, "event": "ADVANCE_COMPLETE", "learning_related_steps": 473, "location_actions": 200, "no_action_advances": 0, "upload_heads": 473, "upload_proposals": 471}
+{"event": "ADVANCE_REGISTER", "ordinal": 474}
+{"environment_steps": 474, "event": "ADVANCE_COMPLETE", "learning_related_steps": 474, "location_actions": 200, "no_action_advances": 0, "upload_heads": 474, "upload_proposals": 472}
+{"event": "ADVANCE_REGISTER", "ordinal": 475}
+{"environment_steps": 475, "event": "ADVANCE_COMPLETE", "learning_related_steps": 475, "location_actions": 200, "no_action_advances": 0, "upload_heads": 475, "upload_proposals": 473}
+{"event": "ADVANCE_REGISTER", "ordinal": 476}
+{"environment_steps": 476, "event": "ADVANCE_COMPLETE", "learning_related_steps": 476, "location_actions": 200, "no_action_advances": 0, "upload_heads": 476, "upload_proposals": 474}
+{"event": "ADVANCE_REGISTER", "ordinal": 477}
+{"environment_steps": 477, "event": "ADVANCE_COMPLETE", "learning_related_steps": 477, "location_actions": 200, "no_action_advances": 0, "upload_heads": 477, "upload_proposals": 475}
+{"event": "ADVANCE_REGISTER", "ordinal": 478}
+{"environment_steps": 478, "event": "ADVANCE_COMPLETE", "learning_related_steps": 478, "location_actions": 200, "no_action_advances": 0, "upload_heads": 478, "upload_proposals": 476}
+{"event": "ADVANCE_REGISTER", "ordinal": 479}
+{"environment_steps": 479, "event": "ADVANCE_COMPLETE", "learning_related_steps": 479, "location_actions": 200, "no_action_advances": 0, "upload_heads": 479, "upload_proposals": 477}
+{"event": "ADVANCE_REGISTER", "ordinal": 480}
+{"environment_steps": 480, "event": "ADVANCE_COMPLETE", "learning_related_steps": 480, "location_actions": 200, "no_action_advances": 0, "upload_heads": 480, "upload_proposals": 478}
+{"event": "ADVANCE_REGISTER", "ordinal": 481}
+{"environment_steps": 481, "event": "ADVANCE_COMPLETE", "learning_related_steps": 481, "location_actions": 200, "no_action_advances": 0, "upload_heads": 481, "upload_proposals": 479}
+{"event": "ADVANCE_REGISTER", "ordinal": 482}
+{"environment_steps": 482, "event": "ADVANCE_COMPLETE", "learning_related_steps": 482, "location_actions": 200, "no_action_advances": 0, "upload_heads": 482, "upload_proposals": 480}
+{"event": "ADVANCE_REGISTER", "ordinal": 483}
+{"environment_steps": 483, "event": "ADVANCE_COMPLETE", "learning_related_steps": 483, "location_actions": 200, "no_action_advances": 0, "upload_heads": 483, "upload_proposals": 481}
+{"event": "ADVANCE_REGISTER", "ordinal": 484}
+{"environment_steps": 484, "event": "ADVANCE_COMPLETE", "learning_related_steps": 484, "location_actions": 200, "no_action_advances": 0, "upload_heads": 484, "upload_proposals": 482}
+{"event": "ADVANCE_REGISTER", "ordinal": 485}
+{"environment_steps": 485, "event": "ADVANCE_COMPLETE", "learning_related_steps": 485, "location_actions": 200, "no_action_advances": 0, "upload_heads": 485, "upload_proposals": 483}
+{"event": "ADVANCE_REGISTER", "ordinal": 486}
+{"environment_steps": 486, "event": "ADVANCE_COMPLETE", "learning_related_steps": 486, "location_actions": 200, "no_action_advances": 0, "upload_heads": 486, "upload_proposals": 484}
+{"event": "ADVANCE_REGISTER", "ordinal": 487}
+{"environment_steps": 487, "event": "ADVANCE_COMPLETE", "learning_related_steps": 487, "location_actions": 200, "no_action_advances": 0, "upload_heads": 487, "upload_proposals": 485}
+{"event": "ADVANCE_REGISTER", "ordinal": 488}
+{"environment_steps": 488, "event": "ADVANCE_COMPLETE", "learning_related_steps": 488, "location_actions": 200, "no_action_advances": 0, "upload_heads": 488, "upload_proposals": 486}
+{"event": "ADVANCE_REGISTER", "ordinal": 489}
+{"environment_steps": 489, "event": "ADVANCE_COMPLETE", "learning_related_steps": 489, "location_actions": 200, "no_action_advances": 0, "upload_heads": 489, "upload_proposals": 487}
+{"event": "ADVANCE_REGISTER", "ordinal": 490}
+{"environment_steps": 490, "event": "ADVANCE_COMPLETE", "learning_related_steps": 490, "location_actions": 200, "no_action_advances": 0, "upload_heads": 490, "upload_proposals": 488}
+{"event": "ADVANCE_REGISTER", "ordinal": 491}
+{"environment_steps": 491, "event": "ADVANCE_COMPLETE", "learning_related_steps": 491, "location_actions": 200, "no_action_advances": 0, "upload_heads": 491, "upload_proposals": 489}
+{"event": "ADVANCE_REGISTER", "ordinal": 492}
+{"environment_steps": 492, "event": "ADVANCE_COMPLETE", "learning_related_steps": 492, "location_actions": 200, "no_action_advances": 0, "upload_heads": 492, "upload_proposals": 490}
+{"event": "ADVANCE_REGISTER", "ordinal": 493}
+{"environment_steps": 493, "event": "ADVANCE_COMPLETE", "learning_related_steps": 493, "location_actions": 200, "no_action_advances": 0, "upload_heads": 493, "upload_proposals": 491}
+{"event": "ADVANCE_REGISTER", "ordinal": 494}
+{"environment_steps": 494, "event": "ADVANCE_COMPLETE", "learning_related_steps": 494, "location_actions": 200, "no_action_advances": 0, "upload_heads": 494, "upload_proposals": 492}
+{"event": "ADVANCE_REGISTER", "ordinal": 495}
+{"environment_steps": 495, "event": "ADVANCE_COMPLETE", "learning_related_steps": 495, "location_actions": 200, "no_action_advances": 0, "upload_heads": 495, "upload_proposals": 493}
+{"event": "ADVANCE_REGISTER", "ordinal": 496}
+{"environment_steps": 496, "event": "ADVANCE_COMPLETE", "learning_related_steps": 496, "location_actions": 200, "no_action_advances": 0, "upload_heads": 496, "upload_proposals": 494}
+{"event": "ADVANCE_REGISTER", "ordinal": 497}
+{"environment_steps": 497, "event": "ADVANCE_COMPLETE", "learning_related_steps": 497, "location_actions": 200, "no_action_advances": 0, "upload_heads": 497, "upload_proposals": 495}
+{"event": "ADVANCE_REGISTER", "ordinal": 498}
+{"environment_steps": 498, "event": "ADVANCE_COMPLETE", "learning_related_steps": 498, "location_actions": 200, "no_action_advances": 0, "upload_heads": 498, "upload_proposals": 496}
+{"event": "ADVANCE_REGISTER", "ordinal": 499}
+{"environment_steps": 499, "event": "ADVANCE_COMPLETE", "learning_related_steps": 499, "location_actions": 200, "no_action_advances": 0, "upload_heads": 499, "upload_proposals": 497}
+{"event": "ADVANCE_REGISTER", "ordinal": 500}
+{"environment_steps": 500, "event": "ADVANCE_COMPLETE", "learning_related_steps": 500, "location_actions": 200, "no_action_advances": 0, "upload_heads": 500, "upload_proposals": 498}
+{"event": "ADVANCE_REGISTER", "ordinal": 501}
+{"environment_steps": 501, "event": "ADVANCE_COMPLETE", "learning_related_steps": 501, "location_actions": 200, "no_action_advances": 0, "upload_heads": 501, "upload_proposals": 499}
+{"event": "ADVANCE_REGISTER", "ordinal": 502}
+{"environment_steps": 502, "event": "ADVANCE_COMPLETE", "learning_related_steps": 502, "location_actions": 200, "no_action_advances": 0, "upload_heads": 502, "upload_proposals": 500}
+{"event": "ADVANCE_REGISTER", "ordinal": 503}
+{"environment_steps": 503, "event": "ADVANCE_COMPLETE", "learning_related_steps": 503, "location_actions": 200, "no_action_advances": 0, "upload_heads": 503, "upload_proposals": 501}
+{"event": "ADVANCE_REGISTER", "ordinal": 504}
+{"environment_steps": 504, "event": "ADVANCE_COMPLETE", "learning_related_steps": 504, "location_actions": 200, "no_action_advances": 0, "upload_heads": 504, "upload_proposals": 502}
+{"event": "ADVANCE_REGISTER", "ordinal": 505}
+{"environment_steps": 505, "event": "ADVANCE_COMPLETE", "learning_related_steps": 505, "location_actions": 200, "no_action_advances": 0, "upload_heads": 505, "upload_proposals": 503}
+{"event": "ADVANCE_REGISTER", "ordinal": 506}
+{"environment_steps": 506, "event": "ADVANCE_COMPLETE", "learning_related_steps": 506, "location_actions": 200, "no_action_advances": 0, "upload_heads": 506, "upload_proposals": 504}
+{"event": "ADVANCE_REGISTER", "ordinal": 507}
+{"environment_steps": 507, "event": "ADVANCE_COMPLETE", "learning_related_steps": 507, "location_actions": 200, "no_action_advances": 0, "upload_heads": 507, "upload_proposals": 505}
+{"event": "ADVANCE_REGISTER", "ordinal": 508}
+{"environment_steps": 508, "event": "ADVANCE_COMPLETE", "learning_related_steps": 508, "location_actions": 200, "no_action_advances": 0, "upload_heads": 508, "upload_proposals": 506}
+{"event": "ADVANCE_REGISTER", "ordinal": 509}
+{"environment_steps": 509, "event": "ADVANCE_COMPLETE", "learning_related_steps": 509, "location_actions": 200, "no_action_advances": 0, "upload_heads": 509, "upload_proposals": 507}
+{"event": "ADVANCE_REGISTER", "ordinal": 510}
+{"environment_steps": 510, "event": "ADVANCE_COMPLETE", "learning_related_steps": 510, "location_actions": 200, "no_action_advances": 0, "upload_heads": 510, "upload_proposals": 508}
+{"event": "ADVANCE_REGISTER", "ordinal": 511}
+{"environment_steps": 511, "event": "ADVANCE_COMPLETE", "learning_related_steps": 511, "location_actions": 200, "no_action_advances": 0, "upload_heads": 511, "upload_proposals": 509}
+{"event": "ADVANCE_REGISTER", "ordinal": 512}
+{"environment_steps": 512, "event": "ADVANCE_COMPLETE", "learning_related_steps": 512, "location_actions": 200, "no_action_advances": 0, "upload_heads": 512, "upload_proposals": 510}
+{"event": "ADVANCE_REGISTER", "ordinal": 513}
+{"environment_steps": 513, "event": "ADVANCE_COMPLETE", "learning_related_steps": 513, "location_actions": 200, "no_action_advances": 0, "upload_heads": 513, "upload_proposals": 511}
+{"event": "ADVANCE_REGISTER", "ordinal": 514}
+{"environment_steps": 514, "event": "ADVANCE_COMPLETE", "learning_related_steps": 514, "location_actions": 200, "no_action_advances": 0, "upload_heads": 514, "upload_proposals": 512}
+{"event": "ADVANCE_REGISTER", "ordinal": 515}
+{"environment_steps": 515, "event": "ADVANCE_COMPLETE", "learning_related_steps": 515, "location_actions": 200, "no_action_advances": 0, "upload_heads": 515, "upload_proposals": 513}
+{"event": "ADVANCE_REGISTER", "ordinal": 516}
+{"environment_steps": 516, "event": "ADVANCE_COMPLETE", "learning_related_steps": 516, "location_actions": 200, "no_action_advances": 0, "upload_heads": 516, "upload_proposals": 514}
+{"event": "ADVANCE_REGISTER", "ordinal": 517}
+{"environment_steps": 517, "event": "ADVANCE_COMPLETE", "learning_related_steps": 517, "location_actions": 200, "no_action_advances": 0, "upload_heads": 517, "upload_proposals": 515}
+{"event": "ADVANCE_REGISTER", "ordinal": 518}
+{"environment_steps": 518, "event": "ADVANCE_COMPLETE", "learning_related_steps": 518, "location_actions": 200, "no_action_advances": 0, "upload_heads": 518, "upload_proposals": 516}
+{"event": "ADVANCE_REGISTER", "ordinal": 519}
+{"environment_steps": 519, "event": "ADVANCE_COMPLETE", "learning_related_steps": 519, "location_actions": 200, "no_action_advances": 0, "upload_heads": 519, "upload_proposals": 517}
+{"event": "ADVANCE_REGISTER", "ordinal": 520}
+{"environment_steps": 520, "event": "ADVANCE_COMPLETE", "learning_related_steps": 520, "location_actions": 200, "no_action_advances": 0, "upload_heads": 520, "upload_proposals": 518}
+{"event": "ADVANCE_REGISTER", "ordinal": 521}
+{"environment_steps": 521, "event": "ADVANCE_COMPLETE", "learning_related_steps": 521, "location_actions": 200, "no_action_advances": 0, "upload_heads": 521, "upload_proposals": 519}
+{"event": "ADVANCE_REGISTER", "ordinal": 522}
+{"environment_steps": 522, "event": "ADVANCE_COMPLETE", "learning_related_steps": 522, "location_actions": 200, "no_action_advances": 0, "upload_heads": 522, "upload_proposals": 520}
+{"event": "ADVANCE_REGISTER", "ordinal": 523}
+{"environment_steps": 523, "event": "ADVANCE_COMPLETE", "learning_related_steps": 523, "location_actions": 200, "no_action_advances": 0, "upload_heads": 523, "upload_proposals": 521}
+{"event": "ADVANCE_REGISTER", "ordinal": 524}
+{"environment_steps": 524, "event": "ADVANCE_COMPLETE", "learning_related_steps": 524, "location_actions": 200, "no_action_advances": 0, "upload_heads": 524, "upload_proposals": 522}
+{"event": "ADVANCE_REGISTER", "ordinal": 525}
+{"environment_steps": 525, "event": "ADVANCE_COMPLETE", "learning_related_steps": 525, "location_actions": 200, "no_action_advances": 0, "upload_heads": 525, "upload_proposals": 523}
+{"event": "ADVANCE_REGISTER", "ordinal": 526}
+{"environment_steps": 526, "event": "ADVANCE_COMPLETE", "learning_related_steps": 526, "location_actions": 200, "no_action_advances": 0, "upload_heads": 526, "upload_proposals": 524}
+{"event": "ADVANCE_REGISTER", "ordinal": 527}
+{"environment_steps": 527, "event": "ADVANCE_COMPLETE", "learning_related_steps": 527, "location_actions": 200, "no_action_advances": 0, "upload_heads": 527, "upload_proposals": 525}
+{"event": "ADVANCE_REGISTER", "ordinal": 528}
+{"environment_steps": 528, "event": "ADVANCE_COMPLETE", "learning_related_steps": 528, "location_actions": 200, "no_action_advances": 0, "upload_heads": 528, "upload_proposals": 526}
+{"event": "ADVANCE_REGISTER", "ordinal": 529}
+{"environment_steps": 529, "event": "ADVANCE_COMPLETE", "learning_related_steps": 529, "location_actions": 200, "no_action_advances": 0, "upload_heads": 529, "upload_proposals": 527}
+{"event": "ADVANCE_REGISTER", "ordinal": 530}
+{"environment_steps": 530, "event": "ADVANCE_COMPLETE", "learning_related_steps": 530, "location_actions": 200, "no_action_advances": 0, "upload_heads": 530, "upload_proposals": 528}
+{"event": "ADVANCE_REGISTER", "ordinal": 531}
+{"environment_steps": 531, "event": "ADVANCE_COMPLETE", "learning_related_steps": 531, "location_actions": 200, "no_action_advances": 0, "upload_heads": 531, "upload_proposals": 529}
+{"event": "ADVANCE_REGISTER", "ordinal": 532}
+{"environment_steps": 532, "event": "ADVANCE_COMPLETE", "learning_related_steps": 532, "location_actions": 200, "no_action_advances": 0, "upload_heads": 532, "upload_proposals": 530}
+{"event": "ADVANCE_REGISTER", "ordinal": 533}
+{"environment_steps": 533, "event": "ADVANCE_COMPLETE", "learning_related_steps": 533, "location_actions": 200, "no_action_advances": 0, "upload_heads": 533, "upload_proposals": 531}
+{"event": "ADVANCE_REGISTER", "ordinal": 534}
+{"environment_steps": 534, "event": "ADVANCE_COMPLETE", "learning_related_steps": 534, "location_actions": 200, "no_action_advances": 0, "upload_heads": 534, "upload_proposals": 532}
+{"event": "ADVANCE_REGISTER", "ordinal": 535}
+{"environment_steps": 535, "event": "ADVANCE_COMPLETE", "learning_related_steps": 535, "location_actions": 200, "no_action_advances": 0, "upload_heads": 535, "upload_proposals": 533}
+{"event": "ADVANCE_REGISTER", "ordinal": 536}
+{"environment_steps": 536, "event": "ADVANCE_COMPLETE", "learning_related_steps": 536, "location_actions": 200, "no_action_advances": 0, "upload_heads": 536, "upload_proposals": 534}
+{"event": "ADVANCE_REGISTER", "ordinal": 537}
+{"environment_steps": 537, "event": "ADVANCE_COMPLETE", "learning_related_steps": 537, "location_actions": 200, "no_action_advances": 0, "upload_heads": 537, "upload_proposals": 535}
+{"event": "ADVANCE_REGISTER", "ordinal": 538}
+{"environment_steps": 538, "event": "ADVANCE_COMPLETE", "learning_related_steps": 538, "location_actions": 200, "no_action_advances": 0, "upload_heads": 538, "upload_proposals": 536}
+{"event": "ADVANCE_REGISTER", "ordinal": 539}
+{"environment_steps": 539, "event": "ADVANCE_COMPLETE", "learning_related_steps": 539, "location_actions": 200, "no_action_advances": 0, "upload_heads": 539, "upload_proposals": 537}
+{"event": "ADVANCE_REGISTER", "ordinal": 540}
+{"environment_steps": 540, "event": "ADVANCE_COMPLETE", "learning_related_steps": 540, "location_actions": 200, "no_action_advances": 0, "upload_heads": 540, "upload_proposals": 538}
+{"event": "ADVANCE_REGISTER", "ordinal": 541}
+{"environment_steps": 541, "event": "ADVANCE_COMPLETE", "learning_related_steps": 541, "location_actions": 200, "no_action_advances": 0, "upload_heads": 541, "upload_proposals": 539}
+{"event": "ADVANCE_REGISTER", "ordinal": 542}
+{"environment_steps": 542, "event": "ADVANCE_COMPLETE", "learning_related_steps": 542, "location_actions": 200, "no_action_advances": 0, "upload_heads": 542, "upload_proposals": 540}
+{"event": "ADVANCE_REGISTER", "ordinal": 543}
+{"environment_steps": 543, "event": "ADVANCE_COMPLETE", "learning_related_steps": 543, "location_actions": 200, "no_action_advances": 0, "upload_heads": 543, "upload_proposals": 541}
+{"event": "ADVANCE_REGISTER", "ordinal": 544}
+{"environment_steps": 544, "event": "ADVANCE_COMPLETE", "learning_related_steps": 544, "location_actions": 200, "no_action_advances": 0, "upload_heads": 544, "upload_proposals": 542}
+{"event": "ADVANCE_REGISTER", "ordinal": 545}
+{"environment_steps": 545, "event": "ADVANCE_COMPLETE", "learning_related_steps": 545, "location_actions": 200, "no_action_advances": 0, "upload_heads": 545, "upload_proposals": 543}
+{"event": "ADVANCE_REGISTER", "ordinal": 546}
+{"environment_steps": 546, "event": "ADVANCE_COMPLETE", "learning_related_steps": 546, "location_actions": 200, "no_action_advances": 0, "upload_heads": 546, "upload_proposals": 544}
+{"event": "ADVANCE_REGISTER", "ordinal": 547}
+{"environment_steps": 547, "event": "ADVANCE_COMPLETE", "learning_related_steps": 547, "location_actions": 200, "no_action_advances": 0, "upload_heads": 547, "upload_proposals": 545}
+{"event": "ADVANCE_REGISTER", "ordinal": 548}
+{"environment_steps": 548, "event": "ADVANCE_COMPLETE", "learning_related_steps": 548, "location_actions": 200, "no_action_advances": 0, "upload_heads": 548, "upload_proposals": 546}
+{"event": "ADVANCE_REGISTER", "ordinal": 549}
+{"environment_steps": 549, "event": "ADVANCE_COMPLETE", "learning_related_steps": 549, "location_actions": 200, "no_action_advances": 0, "upload_heads": 549, "upload_proposals": 547}
+{"event": "ADVANCE_REGISTER", "ordinal": 550}
+{"environment_steps": 550, "event": "ADVANCE_COMPLETE", "learning_related_steps": 550, "location_actions": 200, "no_action_advances": 0, "upload_heads": 550, "upload_proposals": 548}
+{"event": "ADVANCE_REGISTER", "ordinal": 551}
+{"environment_steps": 551, "event": "ADVANCE_COMPLETE", "learning_related_steps": 551, "location_actions": 200, "no_action_advances": 0, "upload_heads": 551, "upload_proposals": 549}
+{"event": "ADVANCE_REGISTER", "ordinal": 552}
+{"environment_steps": 552, "event": "ADVANCE_COMPLETE", "learning_related_steps": 552, "location_actions": 200, "no_action_advances": 0, "upload_heads": 552, "upload_proposals": 550}
+{"event": "ADVANCE_REGISTER", "ordinal": 553}
+{"environment_steps": 553, "event": "ADVANCE_COMPLETE", "learning_related_steps": 553, "location_actions": 200, "no_action_advances": 0, "upload_heads": 553, "upload_proposals": 551}
+{"event": "ADVANCE_REGISTER", "ordinal": 554}
+{"environment_steps": 554, "event": "ADVANCE_COMPLETE", "learning_related_steps": 554, "location_actions": 200, "no_action_advances": 0, "upload_heads": 554, "upload_proposals": 552}
+{"event": "ADVANCE_REGISTER", "ordinal": 555}
+{"environment_steps": 555, "event": "ADVANCE_COMPLETE", "learning_related_steps": 555, "location_actions": 200, "no_action_advances": 0, "upload_heads": 555, "upload_proposals": 553}
+{"event": "ADVANCE_REGISTER", "ordinal": 556}
+{"environment_steps": 556, "event": "ADVANCE_COMPLETE", "learning_related_steps": 556, "location_actions": 200, "no_action_advances": 0, "upload_heads": 556, "upload_proposals": 554}
+{"event": "ADVANCE_REGISTER", "ordinal": 557}
+{"environment_steps": 557, "event": "ADVANCE_COMPLETE", "learning_related_steps": 557, "location_actions": 200, "no_action_advances": 0, "upload_heads": 557, "upload_proposals": 555}
+{"event": "ADVANCE_REGISTER", "ordinal": 558}
+{"environment_steps": 558, "event": "ADVANCE_COMPLETE", "learning_related_steps": 558, "location_actions": 200, "no_action_advances": 0, "upload_heads": 558, "upload_proposals": 556}
+{"event": "ADVANCE_REGISTER", "ordinal": 559}
+{"environment_steps": 559, "event": "ADVANCE_COMPLETE", "learning_related_steps": 559, "location_actions": 200, "no_action_advances": 0, "upload_heads": 559, "upload_proposals": 557}
+{"event": "ADVANCE_REGISTER", "ordinal": 560}
+{"environment_steps": 560, "event": "ADVANCE_COMPLETE", "learning_related_steps": 560, "location_actions": 200, "no_action_advances": 0, "upload_heads": 560, "upload_proposals": 558}
+{"event": "ADVANCE_REGISTER", "ordinal": 561}
+{"environment_steps": 561, "event": "ADVANCE_COMPLETE", "learning_related_steps": 561, "location_actions": 200, "no_action_advances": 0, "upload_heads": 561, "upload_proposals": 559}
+{"event": "ADVANCE_REGISTER", "ordinal": 562}
+{"environment_steps": 562, "event": "ADVANCE_COMPLETE", "learning_related_steps": 562, "location_actions": 200, "no_action_advances": 0, "upload_heads": 562, "upload_proposals": 560}
+{"event": "ADVANCE_REGISTER", "ordinal": 563}
+{"environment_steps": 563, "event": "ADVANCE_COMPLETE", "learning_related_steps": 563, "location_actions": 200, "no_action_advances": 0, "upload_heads": 563, "upload_proposals": 561}
+{"event": "ADVANCE_REGISTER", "ordinal": 564}
+{"environment_steps": 564, "event": "ADVANCE_COMPLETE", "learning_related_steps": 564, "location_actions": 200, "no_action_advances": 0, "upload_heads": 564, "upload_proposals": 562}
+{"event": "ADVANCE_REGISTER", "ordinal": 565}
+{"environment_steps": 565, "event": "ADVANCE_COMPLETE", "learning_related_steps": 565, "location_actions": 200, "no_action_advances": 0, "upload_heads": 565, "upload_proposals": 563}
+{"event": "ADVANCE_REGISTER", "ordinal": 566}
+{"environment_steps": 566, "event": "ADVANCE_COMPLETE", "learning_related_steps": 566, "location_actions": 200, "no_action_advances": 0, "upload_heads": 566, "upload_proposals": 564}
+{"event": "ADVANCE_REGISTER", "ordinal": 567}
+{"environment_steps": 567, "event": "ADVANCE_COMPLETE", "learning_related_steps": 567, "location_actions": 200, "no_action_advances": 0, "upload_heads": 567, "upload_proposals": 565}
+{"event": "ADVANCE_REGISTER", "ordinal": 568}
+{"environment_steps": 568, "event": "ADVANCE_COMPLETE", "learning_related_steps": 568, "location_actions": 200, "no_action_advances": 0, "upload_heads": 568, "upload_proposals": 566}
+{"event": "ADVANCE_REGISTER", "ordinal": 569}
+{"environment_steps": 569, "event": "ADVANCE_COMPLETE", "learning_related_steps": 569, "location_actions": 200, "no_action_advances": 0, "upload_heads": 569, "upload_proposals": 567}
+{"event": "ADVANCE_REGISTER", "ordinal": 570}
+{"environment_steps": 570, "event": "ADVANCE_COMPLETE", "learning_related_steps": 570, "location_actions": 200, "no_action_advances": 0, "upload_heads": 570, "upload_proposals": 568}
+{"event": "ADVANCE_REGISTER", "ordinal": 571}
+{"environment_steps": 571, "event": "ADVANCE_COMPLETE", "learning_related_steps": 571, "location_actions": 200, "no_action_advances": 0, "upload_heads": 571, "upload_proposals": 569}
+{"event": "ADVANCE_REGISTER", "ordinal": 572}
+{"environment_steps": 572, "event": "ADVANCE_COMPLETE", "learning_related_steps": 572, "location_actions": 200, "no_action_advances": 0, "upload_heads": 572, "upload_proposals": 570}
+{"event": "ADVANCE_REGISTER", "ordinal": 573}
+{"environment_steps": 573, "event": "ADVANCE_COMPLETE", "learning_related_steps": 573, "location_actions": 200, "no_action_advances": 0, "upload_heads": 573, "upload_proposals": 571}
+{"event": "ADVANCE_REGISTER", "ordinal": 574}
+{"environment_steps": 574, "event": "ADVANCE_COMPLETE", "learning_related_steps": 574, "location_actions": 200, "no_action_advances": 0, "upload_heads": 574, "upload_proposals": 572}
+{"event": "ADVANCE_REGISTER", "ordinal": 575}
+{"environment_steps": 575, "event": "ADVANCE_COMPLETE", "learning_related_steps": 575, "location_actions": 200, "no_action_advances": 0, "upload_heads": 575, "upload_proposals": 573}
+{"event": "ADVANCE_REGISTER", "ordinal": 576}
+{"environment_steps": 576, "event": "ADVANCE_COMPLETE", "learning_related_steps": 576, "location_actions": 200, "no_action_advances": 0, "upload_heads": 576, "upload_proposals": 574}
+{"event": "ADVANCE_REGISTER", "ordinal": 577}
+{"environment_steps": 577, "event": "ADVANCE_COMPLETE", "learning_related_steps": 577, "location_actions": 200, "no_action_advances": 0, "upload_heads": 577, "upload_proposals": 575}
+{"event": "ADVANCE_REGISTER", "ordinal": 578}
+{"environment_steps": 578, "event": "ADVANCE_COMPLETE", "learning_related_steps": 578, "location_actions": 200, "no_action_advances": 0, "upload_heads": 578, "upload_proposals": 576}
+{"event": "ADVANCE_REGISTER", "ordinal": 579}
+{"environment_steps": 579, "event": "ADVANCE_COMPLETE", "learning_related_steps": 579, "location_actions": 200, "no_action_advances": 0, "upload_heads": 579, "upload_proposals": 577}
+{"event": "ADVANCE_REGISTER", "ordinal": 580}
+{"environment_steps": 580, "event": "ADVANCE_COMPLETE", "learning_related_steps": 580, "location_actions": 200, "no_action_advances": 0, "upload_heads": 580, "upload_proposals": 578}
+{"event": "ADVANCE_REGISTER", "ordinal": 581}
+{"environment_steps": 581, "event": "ADVANCE_COMPLETE", "learning_related_steps": 581, "location_actions": 200, "no_action_advances": 0, "upload_heads": 581, "upload_proposals": 579}
+{"event": "ADVANCE_REGISTER", "ordinal": 582}
+{"environment_steps": 582, "event": "ADVANCE_COMPLETE", "learning_related_steps": 582, "location_actions": 200, "no_action_advances": 0, "upload_heads": 582, "upload_proposals": 580}
+{"event": "ADVANCE_REGISTER", "ordinal": 583}
+{"environment_steps": 583, "event": "ADVANCE_COMPLETE", "learning_related_steps": 583, "location_actions": 200, "no_action_advances": 0, "upload_heads": 583, "upload_proposals": 581}
+{"event": "ADVANCE_REGISTER", "ordinal": 584}
+{"environment_steps": 584, "event": "ADVANCE_COMPLETE", "learning_related_steps": 584, "location_actions": 200, "no_action_advances": 0, "upload_heads": 584, "upload_proposals": 582}
+{"event": "ADVANCE_REGISTER", "ordinal": 585}
+{"environment_steps": 585, "event": "ADVANCE_COMPLETE", "learning_related_steps": 585, "location_actions": 200, "no_action_advances": 0, "upload_heads": 585, "upload_proposals": 583}
+{"event": "ADVANCE_REGISTER", "ordinal": 586}
+{"environment_steps": 586, "event": "ADVANCE_COMPLETE", "learning_related_steps": 586, "location_actions": 200, "no_action_advances": 0, "upload_heads": 586, "upload_proposals": 584}
+{"event": "ADVANCE_REGISTER", "ordinal": 587}
+{"environment_steps": 587, "event": "ADVANCE_COMPLETE", "learning_related_steps": 587, "location_actions": 200, "no_action_advances": 0, "upload_heads": 587, "upload_proposals": 585}
+{"event": "ADVANCE_REGISTER", "ordinal": 588}
+{"environment_steps": 588, "event": "ADVANCE_COMPLETE", "learning_related_steps": 588, "location_actions": 200, "no_action_advances": 0, "upload_heads": 588, "upload_proposals": 586}
+{"event": "ADVANCE_REGISTER", "ordinal": 589}
+{"environment_steps": 589, "event": "ADVANCE_COMPLETE", "learning_related_steps": 589, "location_actions": 200, "no_action_advances": 0, "upload_heads": 589, "upload_proposals": 587}
+{"event": "ADVANCE_REGISTER", "ordinal": 590}
+{"environment_steps": 590, "event": "ADVANCE_COMPLETE", "learning_related_steps": 590, "location_actions": 200, "no_action_advances": 0, "upload_heads": 590, "upload_proposals": 588}
+{"event": "ADVANCE_REGISTER", "ordinal": 591}
+{"environment_steps": 591, "event": "ADVANCE_COMPLETE", "learning_related_steps": 591, "location_actions": 200, "no_action_advances": 0, "upload_heads": 591, "upload_proposals": 588}
+{"event": "ADVANCE_REGISTER", "ordinal": 592}
+{"environment_steps": 592, "event": "ADVANCE_COMPLETE", "learning_related_steps": 592, "location_actions": 200, "no_action_advances": 0, "upload_heads": 592, "upload_proposals": 588}
+{"event": "ADVANCE_REGISTER", "ordinal": 593}
+{"environment_steps": 593, "event": "ADVANCE_COMPLETE", "learning_related_steps": 593, "location_actions": 200, "no_action_advances": 0, "upload_heads": 593, "upload_proposals": 588}
+{"event": "ADVANCE_REGISTER", "ordinal": 594}
+{"environment_steps": 594, "event": "ADVANCE_COMPLETE", "learning_related_steps": 594, "location_actions": 200, "no_action_advances": 0, "upload_heads": 594, "upload_proposals": 588}
+{"event": "FINAL", "incomplete_advance_accounting": false, "learning_related_steps": 594, "status": "COMPLETE"}

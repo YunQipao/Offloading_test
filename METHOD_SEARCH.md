@@ -39,3 +39,8 @@ Budget now157/200,43remaining including16reserved confirmation; measured control
 One topic round(3topics) and one independent Optimization/Learning/Hybrid design round complete.5controls*2streams*2clocks=20physical exploration cells; no original route/claim passed mechanism/confirmation evidence. Actual principal fails, fixed gain0/0 with exact mature-control schedule equality. One bounded implementation repair, no scientific tuning after seeds. Supplemental rounds0; no further automatic search.
 
 Earlier entries above are preserved history; old launch plans do not authorize new calls.
+
+
+## V7 actual finite-screen checkpoint
+
+V7 full67physical14role plan frozen; exact66firstqueue stopped at9 attempts (8SUCC/RidgeCPUcapFAIL), sharedSEPARATE reserved forCpair. Preserve allACTUALroles even fixedloss/censoring; no bestcheckpoint/seed selection. At378ordinary current oneFAILEDJunknown;57UNRUN not declaredfailed. Exactfrozen methods/caps/source remain, noautomaticretry. Independent terminalbound accounting keeps5000charged max versus4281knownattempt/4280complete;719capacitynotactual.

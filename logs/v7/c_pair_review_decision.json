@@ -1,0 +1,37 @@
+{
+  "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "admin_source_sha256": "4fdccd558c32021bbb6442c58e024c724bfeb5755b420da670401e90ec080cae",
+  "reviews": {
+    "A": {
+      "path": "research/v7/c_pair_exact_value_a.md",
+      "sha256": "73aecfce4ccdee2c571f6fb7932ef887a46e00ecacf832b6097d3678f2c93b7b"
+    },
+    "B": {
+      "path": "research/v7/c_pair_exact_reliability_b.md",
+      "sha256": "53747a762fcd3d9098d3a91160319dab6faaa2eddddc8b4c6a81d6482dd2decb"
+    }
+  },
+  "binding_hashes": {
+    "research/v7/c_affected_actual_disposition_a.json": "bd66413739b4350756794c6266be1da0ee7d80279d6ed966c7302d56ff059974",
+    "research/v7/c_affected_actual_disposition_b.json": "8780cca8ef43f41e6525eeade05c98be04dd5a08d4d476dd8bd84dfdc1cc50a4",
+    "research/v7/c_sole_revision_director_adoption.md": "7a48560e00d210b08e28ff2ca40513efd3f6cb4aecf38bd22c73491c0a8bcb75",
+    "research/v7/shared_C_calendar_control_role.json": "2ee50e041f51d80a4f63eaf64d80560464c3b1298f6fee23673726fc3917071a",
+    "research/v7/shared_C_calendar_control_review.md": "ae74099be4363c00f8cb5cc1055df63aa14b9a4bc46828bfbcab7fb8bedfbcb3",
+    "research/v7/matrix_resource_release_assessment_b.md": "aad0c446f91bcf4b928d848a2174e81f26437a3b5bc6a5f99d89d8ea97b2930f",
+    "research/v7/reserve150_director_decision.md": "b5f771258da3c2a1fd30c3d21ef749314030c2bfc4758a4b7d0cf4c5e2b0fb64"
+  },
+  "provenance_sha256": "9742b2530c602c09a22be2d1d4bb636226e675ea5b10eb2101e7660bfe488c17",
+  "held_rows": {
+    "V7_C_SUPPORT_MN06_ACTUAL": {
+      "inner_sha256": "94f90a83eabd7600807b7dfd83167d15b7c74454b35ec4459cab07a45d8259db",
+      "outer_sha256": "99512a8454707214f4dd23fee40c72a7aba187752e0d46a951d11da9932f5398"
+    },
+    "V7_SHARED_SEPARATE_MN06_ACTUAL": {
+      "inner_sha256": "112a332f1c9a64df7f9a9a0d24f46436a80cf438c509a2a075116347e2d94664",
+      "outer_sha256": "c72476e0b5e9df64213ba4006c4f389e5105d0ab011bad00bea97ddeaae89f14"
+    }
+  },
+  "main_shared_inner_path": "work/v7_learning_proposals/matrix_release/final66_actual_artifacts_drafts/V7_SHARED_SEPARATE_MN06_ACTUAL/inner.RELEASE_DRAFT.json",
+  "main_shared_inner_sha256": "2bb5da592912d61c1e2f191ce35692b4e497a958147f6ea1ea048927d4c39cb9",
+  "scope": "DRAFT_METADATA_ONLY_AFTER_AUTHORITATIVE_TERMINAL_SYNC; no permission until fresh finalbyteAB+Rootlivepermit"
+}

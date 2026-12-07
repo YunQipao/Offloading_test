@@ -1,0 +1,130 @@
+"""SOURCE-ONLY PROPOSAL. Do not invoke before Root's downloaded-raw analysis gate.
+No project imports, model loads, physics, SSH, fits, state or raw writes.
+"""
+import argparse
+import collections
+import hashlib
+import json
+import math
+from pathlib import Path
+import time
+
+SOURCE = '550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256'
+REQ = 'work/v7_learning_proposals/development_matrix/full14_actual_artifacts_initial/matrix_requirements.json'
+MATURE = ('ALL_LOCAL','AVG_M0','AVG_M1','CPU_M0','SEP_M0','SEP_M1','DEV_PRIOR','B_CELL')
+
+def sha(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+def read(p):
+    return json.loads(p.read_text())
+
+def quantiles(values):
+    a=sorted(values)
+    if not a:return None
+    # Empirical nearest-rank quantiles; descriptive only, never task-based CI.
+    return {str(q):a[max(0,math.ceil(q*len(a))-1)] for q in (.5,.9,.95,.99,1.)}
+
+def row(root, requirement):
+    rid=requirement['run_id']; folder=root/'results/v7/raw'/rid
+    paths={k:folder/v for k,v in {'receipt':'receipt.json','spec':'target/spec.json',
+        'result':'target/result.json','physical':'target/physical_result.json',
+        'recipe':'target/physical_config_recipe.json','log':'target.log',
+        'progress':'target/registration_progress.jsonl'}.items()}
+    data={k:read(p) if p.exists() and k not in ('log','progress') else None for k,p in paths.items()}
+    r,s,t,p=data['receipt'],data['spec'],data['result'],data['physical']
+    out={**requirement,'evidence_sha256':{k:sha(v) for k,v in paths.items() if v.exists()},
+         'issues':[], 'observation':'PHYSICAL', 'J_ms':None, 'censored':True}
+    if not r:
+        out['issues'].append('Missing receipt: incomplete/download missing, never impute');return out
+    out['receipt_status']=r.get('status');out['timed_out']=r.get('timed_out')
+    out['cost']={k:r.get(k) for k in ('measured_target_cpu_seconds','measured_runner_cpu_seconds',
+        'wall_seconds','peak_rss_bytes','disk_bytes','cpu_scope')}
+    out['caps']={k:r.get('config',{}).get(k) for k in ('cpu_limit_seconds','wall_limit_seconds',
+        'memory_mib','logical_cpus','max_learning_related_steps')}
+    out['source_sha256']=r.get('source_sha256')
+    if r.get('source_sha256')!=SOURCE:out['issues'].append('Runtime source mismatch')
+    if not s or not t:
+        out['issues'].append('Missing target spec/result: preserve failure/censoring');return out
+    out['identity']={k:s.get(k) for k in ('application','rho','seed','clock','split','policy','upload_rule',
+        'b_variant','b_zero_scope','artifact_path','artifact_sha256','training_source_hash',
+        'training_config_hash','training_model_seed','generator_source_sha256','max_learning_related_steps')}
+    expected={'MN06':('MOBILENET',.6,783974200425960),'MN09':('MOBILENET',.9,960675681931159),
+        'GRAY09':('GRAY',.9,8714264879169262)}[requirement['cell']]
+    if (s.get('application'),s.get('rho'),s.get('seed'))!=expected or s.get('clock')!=requirement['clock']:
+        out['issues'].append('World/clock mismatch')
+    if (s.get('users'),s.get('jobs_per_user'),s.get('split'))!=(20,10,'validation'):
+        out['issues'].append('Enrollment/dimensions mismatch')
+    out['target_status']=t.get('status');out['error']=t.get('error')
+    out['steps']={k:t.get(k) for k in ('attempted_environment_steps','environment_steps','location_actions',
+        'upload_heads','upload_proposals','no_action_advances','incomplete_advance_accounting')}
+    out['unfinished_job_ids']=t.get('unfinished_job_ids')
+    if r.get('status')!='SUCCEEDED' or t.get('status')!='COMPLETE' or not p:
+        out['issues'].append('Failure/censored: no completed-flow imputation');return out
+    jobs=p.get('per_job',[])
+    if (p.get('required_jobs'),len(jobs),len({j['job_id'] for j in jobs}))!=(200,200,200):
+        out['issues'].append('All-required200 identity mismatch')
+    if p.get('unfinished_job_ids') or p.get('status')!='COMPLETE':out['issues'].append('Physical incomplete')
+    flows=[j['flow_ms'] for j in jobs if j.get('flow_ms') is not None]
+    if len(flows)!=200:out['issues'].append('Missing required flow')
+    else:
+        j=sum(flows)/200
+        if not all(math.isclose(j,x,abs_tol=1e-8) for x in (p['mean_flow_ms'],t['mean_flow_ms'],p['holding_job_ms']/200)):
+            out['issues'].append('Holding/flow identity mismatch')
+        if not out['issues']:out.update(J_ms=j,censored=False)
+    decisions=p.get('decisions',[])
+    out['physical']={k:p.get(k) for k in ('mean_flow_ms','holding_job_ms','end_ms','restricted_mean_lower_bound_ms',
+        'resource_airtime_ms','bytes_created','bytes_serialized','public_opportunities',
+        'skipped_public_opportunities','timing_definition','invariants','execution_contract')}
+    out['destinations']=dict(collections.Counter(str(j.get('destination')) for j in jobs))
+    out['upload']={'uploaded_bytes':sum(j.get('uploaded_bytes',0) for j in jobs),
+        'payload_positive_slots':sum(j.get('payload_positive_slots',0) for j in jobs)}
+    out['latency_ms']=quantiles(flows)
+    out['decisions']={'count':len(decisions),'committed':sum(bool(d.get('committed')) for d in decisions),
+        'proposed_validated_different':sum(d.get('proposed_action')!=d.get('validated_action') for d in decisions)}
+    out['inclusive_timing']={k:{'sum':sum(d[k] for d in decisions if d.get(k) is not None),
+        'quantiles':quantiles([d[k] for d in decisions if d.get(k) is not None]),
+        'missing':sum(d.get(k) is None for d in decisions)} for k in
+        ('wall_ns','cpu_ns','late_validation_wall_ns','late_validation_cpu_ns','applied_delay_ms')}
+    # Preserve original independent timing fields: do not subtract or relabel stages.
+    return out
+
+def compare(rows):
+    idx={(r['cell'],r['clock'],r['role']):r for r in rows}
+    pairs=[]
+    targets={'B_RIDGE':('B_SUPPORT_ZERO','B_CELL'), 'B_MLP31001':('B_SUPPORT_ZERO','B_CELL'),
+        'B_CELL':('B_COMPONENT_ZERO',),'D_PPO240':('D_BC',)}
+    for (cell,clock,role),a in idx.items():
+        controls=tuple(dict.fromkeys(targets.get(role,())+MATURE)) if role in targets else ()
+        for control in controls:
+            if control==role:continue
+            b=idx.get((cell,clock,control));ok=b and a['J_ms'] is not None and b['J_ms'] is not None
+            pairs.append(dict(cell=cell,clock=clock,role=role,control=control,
+                available=bool(ok),delta_J_ms=a['J_ms']-b['J_ms'] if ok else None,
+                relative_gain_percent=100*(b['J_ms']-a['J_ms'])/b['J_ms'] if ok and b['J_ms'] else None,
+                interpretation='negative delta favors role; one world descriptive only'))
+    return pairs
+
+def main():
+    parser=argparse.ArgumentParser();parser.add_argument('--root',required=True)
+    parser.add_argument('--root-analysis-gate',required=True);parser.add_argument('--output',required=True)
+    args=parser.parse_args();start=time.process_time();root=Path(args.root).resolve()
+    gate=read(Path(args.root_analysis_gate));assert gate['analysis_authorized'] is True
+    assert gate['scope']=='V7_DOWNLOADED_FINITE_MATRIX_READONLY_ANALYSIS'
+    requirements=read(root/REQ);physical=[x for x in requirements['rows'] if not x['derived_requirement']]
+    assert len(physical)==67 and len(requirements['prior_derivations'])==3
+    rows=[row(root,x) for x in physical]
+    report={'status':'DESCRIPTIVE_ANALYSIS_NOT_SCIENTIFIC_GO','rows':rows,'contrasts':compare(rows),
+        'prior_projection_proposals':requirements['prior_derivations'],
+        'prior_projection_status':'PENDING_INDEPENDENT_CONSTITUENT_IDENTITY_REVIEW_NO_MATERIALIZATION',
+        'actual_world_count':2,'gray_actual':'NOT_RUN',
+        'limits':['No task-level CI','No single-world robustness','No training-to-performance GO',
+            'Missing shared-C baseline keeps MN06 ACTUAL SEP_M0 comparison incomplete',
+            'Derived fixed priors remain pending and have no measured resources/timings'],
+        'partial_analysis_process_cpu_seconds':time.process_time()-start,
+        'tool_provider_and_session_cpu':'UNMETERED'}
+    destination=Path(args.output).resolve();owned=root/'work/v7_learning_proposals/matrix_analysis'
+    assert destination.is_relative_to(owned) and not destination.exists()
+    with destination.open('x') as f:json.dump(report,f,indent=2,allow_nan=False);f.write('\n')
+
+if __name__=='__main__':main()

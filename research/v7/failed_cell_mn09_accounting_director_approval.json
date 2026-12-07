@@ -1,0 +1,6 @@
+{
+  "decision": "APPROVE_TERMINAL_BOUND_CLOSURE",
+  "run_id": "V7_DEV_B_CELL_MN09_FIXED",
+  "proposal_sha256": "e7ffcaa293856eea38b0ee52040bb02f05788f76b12aa37b9959bc15174508c1",
+  "scope": "Only third knownterminal688unobservedcharge;priorhistories and allactualcountersunchanged; holdtrue/no retries/capraises/experiments"
+}

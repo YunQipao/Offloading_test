@@ -1,0 +1,6 @@
+{
+  "decision": "APPROVE_TERMINAL_BOUND_CLOSURE",
+  "run_id": "V7_DEV_B_RIDGE_MN09_FIXED",
+  "proposal_sha256": "c6cbc3a1e4a20a290ea70a1548706c40657836e33dec07810d73d5d0a279a059",
+  "scope": "Only second terminal814unobservedcapacity charge; prior719history unchanged; holdtrue, no retry/capraise/run"
+}

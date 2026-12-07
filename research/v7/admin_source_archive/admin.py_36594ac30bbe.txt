@@ -1,0 +1,367 @@
+"""UNRUN final16 amendment. Exact immutable remaining matrix, NEVER RETRY.
+Only strict B terminal conservative closure or fully settled B step-cap censor.
+Fresh independent A/B and Root actual-prefix manifest/permit required. No science change.
+"""
+import argparse, copy, math, uuid, datetime, fcntl, hashlib, json, os, pathlib, resource, subprocess, sys
+
+MF = '550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256'
+SHARED = 'V7_SHARED_SEPARATE_MN06_ACTUAL'
+OWN = 'work/v7_learning_proposals/matrix_release/'
+EVIDENCE = ('research/v7/b_shared_zero_artifact_proof.json',
+            'research/v7/b_full20_actual_fit_value.md','research/v7/b_full20_actual_fit_reliability.md',
+            'research/v7/frozen_D1_principal240.json','research/v7/c3_principal240_value.md',
+            'research/v7/c3_principal240_reliability.md')
+ROLES = ('ALL_LOCAL','AVG_M0','AVG_M1','CPU_M0','SEP_M0','SEP_M1','DEV_PRIOR',
+         'D_BC','D_PPO240','B_RIDGE','B_MLP31001','B_CELL','B_SUPPORT_ZERO','B_COMPONENT_ZERO')
+
+def need(ok, why):
+    if not ok: raise RuntimeError(why)
+
+def digest(v):
+    return hashlib.sha256(json.dumps(v,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
+
+def path(root, rel):
+    p=pathlib.Path(rel)
+    need(not p.is_absolute() and '..' not in p.parts, 'relative project path required')
+    need(not any('sealed' in x.lower() or 'reserved_confirmation' in x.lower() for x in p.parts), 'forbidden payload')
+    p=(root/p).resolve(); need(p.is_relative_to(root), 'outside project'); return p
+
+def sha(p):
+    h=hashlib.sha256()
+    with p.open('rb') as f:
+        for b in iter(lambda:f.read(1048576),b''): h.update(b)
+    return h.hexdigest()
+
+def read(root,rel): return json.loads(path(root,rel).read_text())
+
+def save(p,v,replace=False):
+    q=p.with_name(p.name+'.matrix.tmp') if replace else p
+    with q.open('x') as f:
+        json.dump(v,f,sort_keys=True,indent=2,allow_nan=False); f.write('\n'); f.flush(); os.fsync(f.fileno())
+    if replace: os.replace(q,p)
+    fd=os.open(p.parent,os.O_RDONLY)
+    try: os.fsync(fd)
+    finally: os.close(fd)
+
+def source(root):
+    m={str(p.relative_to(root)):sha(p) for d in ('simulator','baselines','methods','scripts')
+       for p in sorted((root/d).rglob('*.py')) if not p.name.startswith('._')}
+    m['requirements-v6-lock.txt']=sha(root/'requirements-v6-lock.txt')
+    need(digest(m)==MF,'actual full MF550b required'); return m
+
+def expected():
+    ids=[]
+    for clock in ('FIXED','ACTUAL'):
+        for cell in (('MN06','MN09','GRAY09') if clock=='FIXED' else ('MN06','MN09')):
+            for role in ROLES:
+                if role=='DEV_PRIOR' and clock=='FIXED': continue
+                ids.append(SHARED if (role,cell,clock)==('SEP_M0','MN06','ACTUAL')
+                           else 'V7_DEV_'+role+'_'+cell+'_'+clock)
+    return ids
+
+def hashes(root,bindings):
+    for rel,h in bindings.items(): need(sha(path(root,rel))==h,'changed input: '+rel)
+
+def reviews(root,decision):
+    need(decision['source_sha256']==MF,'review source')
+    need(sha(pathlib.Path(__file__).resolve())==decision['admin_source_sha256'],'exact reviewed administration source')
+    need(set(decision['artifact_evidence'])==set(EVIDENCE),'actual artifact/BC/seed/ZERO review evidence required')
+    hashes(root,decision['artifact_evidence'])
+    rr=decision['reviews']; need(set(rr)=={'A','B'},'two exact independent reviews required')
+    need(rr['A']['path']!=rr['B']['path'],'distinct reviews required')
+    for r in rr.values(): need(sha(path(root,r['path']))==r['sha256'],'review changed')
+    # Semantic scope/independence/admission remain Root and reviewer duties.
+    return dict(decision['artifact_evidence'],**{r['path']:r['sha256'] for r in rr.values()})
+
+def unattempted(root,ids):
+    attempted={json.loads(x).get('run_id') for x in path(root,'experiments/v7/REGISTRY.jsonl').read_text().splitlines() if x}
+    for rid in ids:
+        need(rid not in attempted and not path(root,'results/v7/raw/'+rid).exists(),'attempted ID; inspect, never retry: '+rid)
+
+def budget_check(root,remaining,other):
+    b=read(root,'TRAINING_BUDGET_V7.json'); u=b['usage']; e=b['execution']; r=b['confirmation_reserve']; l=b['limits']
+    need(b['phase']=='V7' and datetime.datetime.now(datetime.timezone.utc)<datetime.datetime.fromisoformat(b['deadline_utc']),'phase/deadline')
+    need(not u['active_run_ids'] and not u.get('blocking_records') and not e['run_approvals'],'active/unresolved/foreign approvals')
+    need(not u.get('learning_steps_reserved') and not u.get('counterfactual_reserved_branches'),'open interaction reservation')
+    need(r['ordinary_evaluations']==150 and r['cpu_seconds']==43200 and r['training_environment_steps']==750000,'Root must separately authorize reserve150; never lower it here')
+    # other is independently reviewed remaining-work ledger, INCLUDING shared baseline
+    # and C actor, boundary/curve obligations, and their caps, excluding these66.
+    need(set(other)=={'ordinary','guarded_cpu_seconds','advances'},'remaining work schema')
+    need(all(type(x) is int and x>=0 for x in other.values()) and other['ordinary']>=2 and other['guarded_cpu_seconds']>=720 and other['advances']>=10000,'shared+C obligation missing')
+    measured=sum(u[k] for k in ('measured_experiment_cpu_seconds','measured_runner_cpu_seconds','measured_administration_cpu_seconds'))
+    need(u['ordinary_evaluations']+remaining+other['ordinary']<=l['ordinary_evaluations']-r['ordinary_evaluations'],'whole remaining fair ordinary envelope')
+    need(measured+u['cpu_reserved_seconds']+remaining*360+other['guarded_cpu_seconds']<=l['cpu_seconds']-r['cpu_seconds'],'whole remaining fair CPU envelope')
+    need(u['learning_related_environment_steps']+remaining*5000+other['advances']<=l['training_environment_steps']-r['training_environment_steps'],'whole remaining fair steps envelope')
+    hashes(root,b['legacy_hashes']); return b
+
+
+
+
+
+ORIGINAL='logs/v7/matrix66_root_final_permit.json'
+ORIGINAL_SHA='e1802bcf9b7495ecd859c721972aa8eb8f67318fe40b7c918343fcc649bc9ec0'
+FIELDS=('environment_steps','location_actions','upload_heads','upload_proposals','no_action_advances')
+B_ROLES=('B_RIDGE','B_MLP31001','B_CELL','B_SUPPORT_ZERO','B_COMPONENT_ZERO')
+KNOWN_PREFIX_STEP_CAP='V7_DEV_B_CELL_MN06_ACTUAL'
+
+def journal(root,rid,settled_step_cap=False):
+    """Strict frozen candidate schema, tighter than the existing permissive parser."""
+    rows=path(root,'results/v7/raw/'+rid+'/target/registration_progress.jsonl').read_text().splitlines()
+    need(rows and json.loads(rows[0])==dict(event='REGISTER',kind='ordinary',id=rid+'/parent'),'one exact REGISTER')
+    attempts=completed=0; counts=dict.fromkeys(FIELDS,0); final=False
+    for line in rows[1:]:
+        row=json.loads(line)
+        need(not final,'no event after FINAL')
+        if row.get('event')=='ADVANCE_REGISTER':
+            need(set(row)=={'event','ordinal'} and type(row['ordinal']) is int and attempts==completed and row['ordinal']==attempts+1<=5000,'single monotonic registered advance')
+            attempts+=1
+        elif row.get('event')=='ADVANCE_COMPLETE':
+            need(set(row)==set(FIELDS)|{'event','learning_related_steps'} and attempts==completed+1,'one complete per outstanding registration')
+            completed+=1
+            need(type(row['learning_related_steps']) is int and row['environment_steps']==row['learning_related_steps']==completed and all(type(row[k]) is int and row[k]>=counts[k] for k in FIELDS),'monotonic exact integer counters')
+            counts={k:row[k] for k in FIELDS}
+        elif row.get('event')=='FINAL' and settled_step_cap:
+            need(row==dict(event='FINAL',incomplete_advance_accounting=False,learning_related_steps=5000,status='FAILED') and row['incomplete_advance_accounting'] is False and type(row['learning_related_steps']) is int and attempts==completed==5000,'one exact settled step-cap FINAL')
+            final=True
+        else: raise RuntimeError('unknown/FINAL/extra journal event: no automatic settlement')
+    if settled_step_cap: need(attempts==completed==5000 and final,'complete max-step journal with exact FINAL')
+    else: need(0<attempts<=5000 and attempts==completed+1 and not final,'exactly one unknown in-flight advance required')
+    return dict(attempts=attempts,completed=completed,counts=counts,final=final,error=None)
+
+def registry(root): return [json.loads(x) for x in path(root,'experiments/v7/REGISTRY.jsonl').read_text().splitlines() if x]
+
+def frozen_rows(root,old,ids):
+    for rid in ids:
+        outer=read(root,'configs/v7/'+rid+'.json'); inner=read(root,outer['target_spec']); row=old['rows'][rid]
+        need(sha(path(root,'configs/v7/'+rid+'.json'))==row['config_sha256'] and sha(path(root,outer['target_spec']))==row['inner_sha256'],'original canonical bytes unchanged')
+        need(inner['run_id']==outer['run_id']==rid and inner['operation']==outer['operation']=='candidate_eval' and outer['target_module']=='scripts.v7_candidate_entry','frozen candidate only')
+        need(inner['launch_authorized'] is True and outer['launch_authorized'] is True,'original true flags')
+        need((outer['cpu_limit_seconds'],outer['wall_limit_seconds'],outer['logical_cpus'],outer['memory_mib'])==(300,900,1,2048),'unchanged finite caps')
+        for obj in (inner,outer): need((obj['ordinary_units'],obj['training_starts'],obj['counterfactual_branches'],obj['max_learning_related_steps'])==(1,0,0,5000),'unchanged charges')
+        need(outer['source_review_A']==old['reviews']['A']['path'] and outer['source_review_B']==old['reviews']['B']['path'],'original sealed A/B paths')
+        hashes(root,outer['inputs_sha256']); hashes(root,inner['source_inputs']); need(digest(inner['source_inputs'])==inner['source_sha256'],'inner dependency digest')
+
+def initial(root,p):
+    need(sha(path(root,ORIGINAL))==ORIGINAL_SHA,'immutable original66 permit')
+    old=read(root,ORIGINAL); ids=[x for x in expected() if x!=SHARED]
+    need(old['ordered_run_ids']==ids and p['reviews']==old['reviews'] and p['artifact_evidence']==old['artifact_evidence'],'original finite order and sealed review bindings')
+    hashes(root,p['binding_hashes']); rr=registry(root); prefix=[]; gap=False
+    for rid in ids:
+        records=[x for x in rr if x.get('run_id')==rid]
+        if records:
+            need(not gap and len(records)==2 and records[0]['status']=='STARTED' and records[1]['status'] in ('SUCCEEDED','FAILED'),'actual contiguous terminal prefix; no active/duplicate/gaps')
+            receipt=read(root,'results/v7/raw/'+rid+'/receipt.json'); rel='results/v7/raw/'+rid+'/receipt.json'
+            need(receipt==records[1] and p['prefix_receipt_sha256'].get(rel)==sha(path(root,rel)),'actual frozen prefix receipt')
+            need(receipt['source_sha256']==MF and receipt['config_sha256']==old['rows'][rid]['config_sha256'],'prefix original code/config identity')
+            no_processes(receipt['pid'],receipt['runner_pid'])
+            prefix.append(rid)
+        else: gap=True
+    need(set(p['prefix_receipt_sha256'])=={'results/v7/raw/'+x+'/receipt.json' for x in prefix},'exact actual prefix manifest, no arbitrary count')
+    need(sum(read(root,'results/v7/raw/'+rid+'/receipt.json')['status']=='FAILED' for rid in prefix)==4,'actual prefix46 successes/four preserved failures')
+    remaining=ids[len(prefix):]; need(len(prefix)==50 and len(remaining)==16 and p['ordered_run_ids']==remaining and p['rows']=={x:old['rows'][x] for x in remaining},'exact actual prefix50 and final16 unattempted suffix')
+    whitelist=[rid for rid in remaining if any(rid.startswith('V7_DEV_'+role+'_') for role in B_ROLES)]
+    need(p['automatic_settlement_ids']==whitelist,'explicit exact B-only preapproved IDs; never past attempted ID')
+    unattempted(root,remaining); frozen_rows(root,old,remaining); source(root)
+    b=budget_check(root,len(remaining),p['remaining_work']); need(b['execution']['hold'] is True,'initial closed hold')
+    need((b['usage']['ordinary_evaluations'],b['usage']['learning_related_environment_steps'],b['usage']['learning_completed_environment_steps'],b['usage']['learning_conservative_unobserved_capacity_charged'])==(419,379004,376780,2221),'exact current clean initial accounting, no fourth closure needed')
+    need(sha(path(root,'TRAINING_BUDGET_V7.json'))==p['initial_budget_sha256'] and sha(path(root,'experiments/v7/REGISTRY.jsonl'))==p['initial_registry_sha256'],'new exact actual initial ledger/registry')
+    need(b['usage'].get('closed_controlled_limitation_history',[])==p['initial_histories'],'all prior literal histories unchanged')
+    need(len(p['initial_histories'])==3,'three prior conservative histories unchanged; no fourth closure for settled step cap')
+    for item in p['initial_histories']:
+        directory=item['history_directory']; need(directory.startswith('research/v7/terminal_failure_history/'),'history namespace')
+        need({directory+'/'+name for name in ('budget_before.json','budget_after.json','closed_controlled_limitation.json','PREPARED.json','COMMITTED.json')}.issubset(p['binding_hashes']),'all original history files sealed')
+        h=read(root,directory+'/closed_controlled_limitation.json'); commit=read(root,directory+'/COMMITTED.json')
+        need(item==dict(h,history_directory=directory) and commit['budget_sha256']==sha(path(root,directory+'/budget_after.json')) and commit['hold'] is True,'committed literal history')
+    need(p['settled_step_cap_prefix_ids']==[KNOWN_PREFIX_STEP_CAP],'exact already-settled initial censor case only')
+    for rid in prefix:
+        receipt=read(root,'results/v7/raw/'+rid+'/receipt.json')
+        if receipt['status']=='FAILED':
+            if rid==KNOWN_PREFIX_STEP_CAP:
+                raw='results/v7/raw/'+rid
+                need({raw+'/'+x for x in ('receipt.json','registration.json','pid.json','target/result.json','target/registration_progress.jsonl')}.issubset(p['binding_hashes']),'known settled step-cap evidence frozen independently')
+                validate_step_cap(root,old,rid)
+            else: need(any(h['run_id']==rid and h['no_retry'] is True and h['no_result_or_J_imputed'] is True for h in p['initial_histories']),'other three failed prefix rows have approved committed histories')
+    return old,remaining,b
+
+def no_processes(*pids):
+    need(all(type(pid) is int and pid>0 and not pathlib.Path('/proc/'+str(pid)).exists() for pid in pids),'named target/runner still present or PID reused; stop without kill')
+
+def validate_step_cap(root,old,rid):
+    """An exact known-settled B censor, never generic ValueError/fallback handling."""
+    frozen_rows(root,old,[rid]); outer=read(root,'configs/v7/'+rid+'.json'); inner=read(root,outer['target_spec'])
+    need(any(rid.startswith('V7_DEV_'+role+'_') for role in B_ROLES) and inner['policy']=='ROUTE_B' and inner['b_variant'] in ('RIDGE','MLP','CELL','SUPPORT_ZERO'),'frozen B step-cap only')
+    raw='results/v7/raw/'+rid; r=read(root,raw+'/receipt.json'); pid=read(root,raw+'/pid.json'); reg=read(root,raw+'/registration.json'); result=read(root,raw+'/target/result.json')
+    need(r['status']=='FAILED' and r['exit_code']==1 and r['timed_out'] is False and r['parent_error'] is None and r['result_error']=="RuntimeError('target did not finish its declared stage')",'exact failed declared-stage result shape')
+    need(pid['pid']==r['pid'] and pid['runner_pid']==r['runner_pid']==reg['runner_pid'],'registered target/runner lineage')
+    no_processes(r['pid'],r['runner_pid'])
+    need(r['source_sha256']==MF and r['source_manifest']==source(root) and r['config']==outer and r['config_sha256']==old['rows'][rid]['config_sha256'],'actual unchanged source/config')
+    need([x for x in registry(root) if x.get('run_id')==rid]==[reg,r],'one exact terminal registry receipt')
+    need(r['cpu_scope']=='wait4 target including waited descendants once; own runner process_time afterimports only; finalwrite/startup/tool/provider unmetered','known wait4 contract')
+    for key,maximum in (('measured_target_cpu_seconds',301),('measured_runner_cpu_seconds',50)):
+        need(type(r[key]) in (int,float) and math.isfinite(r[key]) and 0<=r[key]<maximum,'finite fully known target/runner CPU')
+    acc=journal(root,rid,True)
+    need(r['interaction_accounting']==acc and r['partial_counter_unknown'] is False and r['unresolved_step_capacity']==0,'complete settled5000 journal, no unknown step capacity')
+    need(result['status']=='FAILED' and result['error']==dict(type='RuntimeError',message='step cap') and result['mean_flow_ms'] is None and result['incomplete_advance_accounting'] is False,'exact step-cap error and unknown J, no arbitrary exception acceptance')
+    need(result['attempted_environment_steps']==result['learning_related_steps']==result['environment_steps']==5000 and all(result[k]==acc['counts'][k] for k in FIELDS),'result/journal actual counters identical')
+    unfinished=result['unfinished_job_ids']; need(result['required_jobs']==200 and type(unfinished) is list and unfinished and all(type(j) is int and 0<=j<200 for j in unfinished) and len(set(unfinished))==len(unfinished),'actual unfinished required jobs retained')
+    need(not path(root,raw+'/target/physical_result.json').exists(),'no complete physical outcome')
+    return r,acc
+
+def record_step_cap(root,p,old,rid,launch_budget,child,rc):
+    need(child.returncode==rc==1 and rid in p['automatic_settlement_ids'],'own preapproved B runner reaped')
+    r,acc=validate_step_cap(root,old,rid); need(r['runner_pid']==child.pid,'own just-launched runner, never a past ID')
+    lock=path(root,'experiments/v7/COST_RUNNER.lock').open('a'); fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    try:
+        after=read(root,'TRAINING_BUDGET_V7.json'); u=after['usage']; e=after['execution']; prev=launch_budget['usage']
+        need(e['hold'] is True and not e['run_approvals'] and not u['active_run_ids'] and not u.get('blocking_records') and not u.get('learning_steps_reserved') and not u.get('counterfactual_reserved_branches'),'already clean settled ledger; no closure required')
+        expected_usage=copy.deepcopy(prev); expected_usage['ordinary_evaluations']+=1
+        expected_usage['learning_related_environment_steps']+=5000; expected_usage['learning_evaluation_environment_steps']+=5000
+        for k,v in acc['counts'].items(): expected_usage['learning_completed_'+k]=expected_usage.get('learning_completed_'+k,0)+v
+        expected_usage['learning_steps_reserved']=0; expected_usage['active_run_ids']=[]
+        expected_usage['measured_experiment_cpu_seconds']+=r['measured_target_cpu_seconds']; expected_usage['measured_runner_cpu_seconds']+=r['measured_runner_cpu_seconds']; expected_usage['cpu_reserved_seconds']+=10
+        expected_usage.setdefault('runner_tail_reservations',[]).append(dict(run_id=rid,seconds=10,measurement='UNMEASURED_UPPER_BOUND_NOT_ACTUAL'))
+        expected_budget=copy.deepcopy(launch_budget); expected_budget['usage']=expected_usage; expected_budget['execution']['run_approvals']={}; expected_budget['execution']['hold']=True
+        need(after==expected_budget,'exact complete5000 actual/CPU before-after proof; no conservative addition/history mutation')
+        before_sha=sha(path(root,'TRAINING_BUDGET_V7.json')); no_processes(r['pid'],child.pid); hashes(root,p['binding_hashes'])
+        raw='results/v7/raw/'+rid; rawseals={str(q.relative_to(root)):sha(q) for q in sorted(path(root,raw).rglob('*')) if q.is_file()}
+        relative='logs/v7/'+rid+'.bounded_step_cap_censor.json'
+        save(path(root,relative),dict(schema='v7-known-settled-B-step-cap-censor-1',run_id=rid,status='FAILED_STEP_CAP_CENSOR_NOT_RESULT',
+            observed_attempts=5000,observed_completed=5000,observed_counts=acc['counts'],J=None,no_retry=True,no_budget_mutation=True,no_new_closure=True,
+            raw_sha256=rawseals,budget_sha256=before_sha,launch_usage=prev,settled_usage=u,source_sha256=MF,admin_source_sha256=p['admin_source_sha256']))
+        need(sha(path(root,'TRAINING_BUDGET_V7.json'))==before_sha,'censor recording must not change budget')
+        return relative
+    finally: lock.close()
+
+def settle(root,p,old,rid,launch_budget,child,rc):
+    """Only own just-finished strict B failure; all other conditions STOP.
+    Caller owns dispatcher mutex; transaction owns COST_RUNNER ledger lock.
+    """
+    need(child.returncode==rc==1,'own runner reaped with ordinary failure exit')
+    frozen_rows(root,old,[rid]); outer=read(root,'configs/v7/'+rid+'.json'); inner=read(root,outer['target_spec'])
+    role=next((role for role in B_ROLES if rid.startswith('V7_DEV_'+role+'_')),None)
+    need(rid in p['automatic_settlement_ids'] and role is not None and inner['policy']=='ROUTE_B' and inner['b_variant'] in ('RIDGE','MLP','CELL','SUPPORT_ZERO'),'whitelisted frozen B role only')
+    # Causal reason for SIGKILL is not inferred. This requires a fully billed,
+    # reaped bounded B process and cap-compatible CPU in addition to every proof.
+    raw='results/v7/raw/'+rid; receipt=read(root,raw+'/receipt.json'); pid=read(root,raw+'/pid.json'); reg=read(root,raw+'/registration.json')
+    need(pid['runner_pid']==reg['runner_pid']==child.pid and pid['pid']==receipt['pid'],'own registered target/runner lineage')
+    no_processes(child.pid,pid['pid'])
+    need(receipt['status']=='FAILED' and receipt['exit_code']==-9 and receipt['timed_out'] is False and receipt['parent_error'] is None,'strict terminal failure shape')
+    cpu=receipt['measured_target_cpu_seconds']; runnercpu=receipt['measured_runner_cpu_seconds']
+    need(type(cpu) in (int,float) and math.isfinite(cpu) and 299<=cpu<=301 and type(runnercpu) in (int,float) and math.isfinite(runnercpu) and 0<=runnercpu<50,'known finite wait4 CPU and runner CPU')
+    need(receipt['cpu_scope']=='wait4 target including waited descendants once; own runner process_time afterimports only; finalwrite/startup/tool/provider unmetered','frozen wait4 receipt contract')
+    need(receipt['source_sha256']==MF and receipt['source_manifest']==source(root) and receipt['config']==outer and receipt['config_sha256']==old['rows'][rid]['config_sha256'],'exact actual approved source/config')
+    rows=[x for x in registry(root) if x.get('run_id')==rid]; need(rows==[reg,receipt],'exact STARTED/terminal registry equality')
+    need(not path(root,raw+'/target/result.json').exists() and not path(root,raw+'/target/physical_result.json').exists(),'no result reconstruction/ambiguous target result')
+    acc=journal(root,rid); reserved=5000-acc['attempts']
+    need(receipt['interaction_accounting']==acc and receipt['partial_counter_unknown'] is True and receipt['unresolved_step_capacity']==reserved,'independent journal equals exact receipt')
+    lock=path(root,'experiments/v7/COST_RUNNER.lock').open('a'); fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    try:
+        before=read(root,'TRAINING_BUDGET_V7.json'); u=before['usage']; e=before['execution']; prev=launch_budget['usage']
+        need(e['hold'] is True and not e['run_approvals'] and not u['active_run_ids'] and not u.get('counterfactual_reserved_branches'),'closed no-active/foreign approval gate')
+        blockers=[dict(run_id=rid,reason='unresolved step journal',reserved_steps=reserved,accounting=acc),dict(run_id=rid,reason='in-flight attempted interaction has incomplete action/physical counters',reserved_steps=0,attempted=acc['attempts'],completed=acc['completed'])]
+        # Reproduce EVERY usage mutation in the frozen runner, including CPU/tail.
+        expected_usage=copy.deepcopy(prev); expected_usage['ordinary_evaluations']+=1
+        expected_usage['learning_related_environment_steps']+=acc['attempts']; expected_usage['learning_evaluation_environment_steps']+=acc['attempts']
+        for k,v in acc['counts'].items(): expected_usage['learning_completed_'+k]=expected_usage.get('learning_completed_'+k,0)+v
+        expected_usage['learning_steps_reserved']=reserved; expected_usage['blocking_records']=blockers; expected_usage['active_run_ids']=[]
+        expected_usage['measured_experiment_cpu_seconds']+=cpu; expected_usage['measured_runner_cpu_seconds']+=runnercpu
+        expected_usage['cpu_reserved_seconds']+=10
+        expected_usage.setdefault('runner_tail_reservations',[]).append(dict(run_id=rid,seconds=10,measurement='UNMEASURED_UPPER_BOUND_NOT_ACTUAL'))
+        need(u==expected_usage,'entire before/after usage exactly matches runner; CPU already fully charged once')
+        expected_budget=copy.deepcopy(launch_budget); expected_budget['usage']=expected_usage
+        expected_budget['execution']['run_approvals']={}; expected_budget['execution']['hold']=True
+        need(before==expected_budget,'no other ledger changes/history mutation')
+        no_processes(child.pid,pid['pid']); hashes(root,p['binding_hashes'])
+        before_sha=sha(path(root,'TRAINING_BUDGET_V7.json')); registry_sha=sha(path(root,'experiments/v7/REGISTRY.jsonl'))
+        rawseals={str(q.relative_to(root)):sha(q) for q in sorted(path(root,raw).rglob('*')) if q.is_file()}
+        tx=datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S')+'-'+uuid.uuid4().hex
+        directory='research/v7/terminal_failure_history/'+tx; dest=path(root,directory); dest.mkdir(exist_ok=False)
+        fd=os.open(dest.parent,os.O_RDONLY)
+        try: os.fsync(fd)
+        finally: os.close(fd)
+        history=dict(schema='v7-bounded-terminal-capacity-1',run_id=rid,status='CLOSED_CONTROLLED_LIMITATION',transaction=tx,
+            observed_attempts=acc['attempts'],observed_completed=acc['completed'],unsettled_attempts=1,observed_counts=acc['counts'],
+            conservative_unobserved_capacity_charged=reserved,total_attempts_plus_capacity_charge=5000,
+            missing_action_and_physical_counters_remain_unknown=True,no_result_or_J_imputed=True,no_retry=True,no_launch_authorization=True,
+            original_blocking_records=copy.deepcopy(blockers),raw_sha256=rawseals,registry_sha256=registry_sha,
+            previous_histories_sha256=digest(prev.get('closed_controlled_limitation_history',[])),source_sha256=MF,
+            config_sha256=old['rows'][rid]['config_sha256'],admin_source_sha256=p['admin_source_sha256'],
+            wait4_proof=dict(pid=pid['pid'],runner_pid=child.pid,exit_code=-9,target_cpu_seconds=cpu,runner_cpu_seconds=runnercpu),
+            cause='CAP_COMPATIBLE_TERMINAL_FAILURE_NOT_CAUSAL_CPU_KILL_PROOF')
+        after=copy.deepcopy(before); au=after['usage']; au['learning_related_environment_steps']+=reserved
+        au['learning_conservative_unobserved_capacity_charged']=au.get('learning_conservative_unobserved_capacity_charged',0)+reserved
+        au['learning_steps_reserved']=0; au['blocking_records']=[]; au.setdefault('closed_controlled_limitation_history',[]).append(dict(history,history_directory=directory))
+        need(au['learning_related_environment_steps']==u['learning_related_environment_steps']+u['learning_steps_reserved'],'capacity conserved, not fabricated actual work')
+        save(dest/'launch_budget.json',launch_budget); save(dest/'budget_before.json',before); save(dest/'budget_after.json',after); save(dest/'closed_controlled_limitation.json',history)
+        after_sha=sha(dest/'budget_after.json'); save(dest/'PREPARED.json',dict(before_sha256=before_sha,after_sha256=after_sha,hold=True))
+        need(sha(path(root,'TRAINING_BUDGET_V7.json'))==before_sha and sha(path(root,'experiments/v7/REGISTRY.jsonl'))==registry_sha,'stable locked transaction')
+        no_processes(child.pid,pid['pid']); hashes(root,rawseals)
+        save(root/'TRAINING_BUDGET_V7.json',after,True)
+        save(dest/'COMMITTED.json',dict(budget_sha256=after_sha,hold=True))
+        return after,directory
+    finally: lock.close()
+
+def dispatch(root,p):
+    need(__debug__ and sys.platform=='linux' and p['root_authorized'] is True and p['scope']=='FINAL16_STRICT_B_TERMINAL_CAPACITY_AND_SETTLED_STEP_CAP','exact final16 Root administrative amendment')
+    rr=reviews(root,p); need(p['remaining_work']['ordinary']==15 and p['remaining_work']['guarded_cpu_seconds']>=5400 and p['remaining_work']['advances']>=75000,'other15 protected; spare not a run')
+    newreviews=p['amendment_reviews']; need(set(newreviews)=={'A','B'} and newreviews['A']['path']!=newreviews['B']['path'],'fresh independent amendment A/B')
+    for r in newreviews.values(): need(p['binding_hashes'].get(r['path'])==r['sha256'] and r['path'] not in {v['path'] for v in p['reviews'].values()},'fresh amendment review sealed, original runner reviews retained')
+    proof=p['single_process_target_proof']; need(p['binding_hashes'].get(proof['path'])==proof['sha256'] and proof['source_sha256']==MF and proof['certified'] is True,'independently reviewed exact B single-process call-graph proof; not just named PID absence')
+    mutex=path(root,'experiments/v7/MATRIX_RELEASE_DISPATCH.lock').open('a'); fcntl.flock(mutex,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    old,ids,b=initial(root,p); original_prefix_size=66-len(ids); startordinary=b['usage']['ordinary_evaluations']; histories=copy.deepcopy(b['usage'].get('closed_controlled_limitation_history',[]))
+    statepath=path(root,p['state_path']); need(p['state_path'].startswith('logs/v7/'),'fresh state log')
+    state=dict(status='ACTIVE',ordered_run_ids=ids,completed=[],current=None,pid=os.getpid(),actual_initial_prefix_count=original_prefix_size); save(statepath,state)
+    env=os.environ.copy()
+    for k in ('PYTHONPATH','PYTHONOPTIMIZE'): env.pop(k,None)
+    for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS','VECLIB_MAXIMUM_THREADS','TORCH_NUM_THREADS'): env[k]='1'
+    env['CUDA_VISIBLE_DEVICES']=''; child=None; generated_history_seals={}
+    try:
+        for index,rid in enumerate(ids):
+            lock=path(root,'experiments/v7/COST_RUNNER.lock').open('a'); fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+            try:
+                b=budget_check(root,len(ids)-index,p['remaining_work']); need(b['execution']['hold'] is True and b['usage']['ordinary_evaluations']==startordinary+index,'serial exact ordinary accounting')
+                need(b['usage'].get('closed_controlled_limitation_history',[])==histories,'all prior histories literal unchanged')
+                source_manifest=source(root); hashes(root,p['binding_hashes']); hashes(root,generated_history_seals); hashes(root,rr); frozen_rows(root,old,[rid]); unattempted(root,[rid])
+                row=old['rows'][rid]; e=b['execution']; e['run_approvals']={rid:dict(config_sha256=row['config_sha256'],source_sha256=MF,source_manifest=source_manifest,source_review_A=old['reviews']['A']['path'],source_review_B=old['reviews']['B']['path'])}; e['hold']=False
+                if row['config_sha256'] not in e['approved_config_hashes']: e['approved_config_hashes'].append(row['config_sha256'])
+                need(MF in e['approved_code_hashes'],'original code approval retained'); launch_budget=copy.deepcopy(b); save(root/'TRAINING_BUDGET_V7.json',b,True)
+            finally: lock.close()
+            state['current']=rid; save(statepath,state,True)
+            with path(root,'logs/v7/'+rid+'.runner.log').open('xb') as log:
+                child=subprocess.Popen([str(root/'.venv_v7/bin/python'),'-m','scripts.v7_learning_runner','--run',rid],cwd=root,env=env,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
+                state['runner_pid']=child.pid; save(statepath,state,True); rc=child.wait()
+            receipt=read(root,'results/v7/raw/'+rid+'/receipt.json')
+            record=dict(run_id=rid,exit_code=rc,status=receipt['status']); state['completed'].append(record)
+            rows=[x for x in registry(root) if x.get('run_id')==rid]
+            need(len(rows)==2 and rows[-1]==receipt and rows[0]['status']=='STARTED','one exact terminal registration per new row')
+            if rc==0 and receipt['status']=='SUCCEEDED' and receipt['exit_code']==0 and not receipt.get('partial_counter_unknown') and not receipt.get('unresolved_step_capacity'):
+                record['accounting']='SETTLED_SUCCESS'
+            elif rc==1 and receipt['exit_code']==1:
+                censor=record_step_cap(root,p,old,rid,launch_budget,child,rc)
+                record.update(accounting='KNOWN_SETTLED_STEP_CAP_CENSOR_NOT_RESULT',censor_record=censor)
+                generated_history_seals[censor]=sha(path(root,censor)); state['generated_history_sha256']=dict(generated_history_seals)
+            else:
+                after,directory=settle(root,p,old,rid,launch_budget,child,rc)
+                histories=copy.deepcopy(after['usage']['closed_controlled_limitation_history']); record.update(accounting='COMMITTED_CONSERVATIVE_FAILED_NOT_RESULT',history_directory=directory)
+                generated_history_seals.update({str(q.relative_to(root)):sha(q) for q in sorted(path(root,directory).iterdir()) if q.is_file()})
+                state['generated_history_sha256']=dict(generated_history_seals)
+            save(statepath,state,True)
+        state['status']='FINITE_ATTEMPTS_COMPLETE_WITH_PRESERVED_OUTCOMES'; state['current']=None
+    except BaseException as ex:
+        state['status']='RUNNER_STILL_ACTIVE' if child is not None and child.poll() is None else 'STOPPED'; state['error']=type(ex).__name__+': '+str(ex)
+        state['recovery']='No retry, cap change, source change, automatic crash recovery or predicate weakening. Inspect process/raw/journal/ledger/transaction before fresh approval.'; raise
+    finally:
+        if child is None or child.poll() is not None:
+            lock=path(root,'experiments/v7/COST_RUNNER.lock').open('a')
+            try:
+                fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB); b=read(root,'TRAINING_BUDGET_V7.json')
+                if not b['usage']['active_run_ids']: b['execution']['hold']=True; save(root/'TRAINING_BUDGET_V7.json',b,True)
+            except BlockingIOError: state['gate_close']='lock busy; no forced mutation'
+            finally: lock.close()
+        ru=resource.getrusage(resource.RUSAGE_SELF); state['partial_dispatch_self_cpu_seconds']=ru.ru_utime+ru.ru_stime; state['cpu_scope']='partial self only; children billed once by runner; startup/finalwrite/tool/provider unmetered'
+        save(statepath,state,True); mutex.close()
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__); parser.add_argument('--root',required=True); parser.add_argument('--permit',required=True)
+    a=parser.parse_args(); root=pathlib.Path(a.root).resolve(); dispatch(root,read(root,a.permit))
+if __name__=='__main__': main()

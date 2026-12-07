@@ -1,0 +1,192 @@
+{
+  "censored_prefix_ids": [
+    "V7_DEV_B_RIDGE_MN06_FIXED",
+    "V7_DEV_B_RIDGE_MN09_FIXED",
+    "V7_DEV_B_CELL_MN09_FIXED"
+  ],
+  "completed": [
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_SUPPORT_ZERO_MN09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_COMPONENT_ZERO_MN09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_ALL_LOCAL_GRAY09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_AVG_M0_GRAY09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_AVG_M1_GRAY09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_CPU_M0_GRAY09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_SEP_M0_GRAY09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_SEP_M1_GRAY09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_D_BC_GRAY09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_D_PPO240_GRAY09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_RIDGE_GRAY09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_MLP31001_GRAY09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_CELL_GRAY09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_SUPPORT_ZERO_GRAY09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_COMPONENT_ZERO_GRAY09_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_ALL_LOCAL_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_AVG_M0_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_AVG_M1_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_CPU_M0_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_SEP_M1_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_DEV_PRIOR_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_D_BC_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_D_PPO240_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_RIDGE_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_B_MLP31001_MN06_ACTUAL",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 1,
+      "run_id": "V7_DEV_B_CELL_MN06_ACTUAL",
+      "status": "FAILED"
+    }
+  ],
+  "cpu_scope": "partial self only; child costs already billed by runner; startup/imports/finalwrite/tool/provider unmetered",
+  "current": "V7_DEV_B_CELL_MN06_ACTUAL",
+  "error": "RuntimeError: first new failure; preserve bounded/unknown evidence and stop, no automatic closure/retry",
+  "ordered_run_ids": [
+    "V7_DEV_B_SUPPORT_ZERO_MN09_FIXED",
+    "V7_DEV_B_COMPONENT_ZERO_MN09_FIXED",
+    "V7_DEV_ALL_LOCAL_GRAY09_FIXED",
+    "V7_DEV_AVG_M0_GRAY09_FIXED",
+    "V7_DEV_AVG_M1_GRAY09_FIXED",
+    "V7_DEV_CPU_M0_GRAY09_FIXED",
+    "V7_DEV_SEP_M0_GRAY09_FIXED",
+    "V7_DEV_SEP_M1_GRAY09_FIXED",
+    "V7_DEV_D_BC_GRAY09_FIXED",
+    "V7_DEV_D_PPO240_GRAY09_FIXED",
+    "V7_DEV_B_RIDGE_GRAY09_FIXED",
+    "V7_DEV_B_MLP31001_GRAY09_FIXED",
+    "V7_DEV_B_CELL_GRAY09_FIXED",
+    "V7_DEV_B_SUPPORT_ZERO_GRAY09_FIXED",
+    "V7_DEV_B_COMPONENT_ZERO_GRAY09_FIXED",
+    "V7_DEV_ALL_LOCAL_MN06_ACTUAL",
+    "V7_DEV_AVG_M0_MN06_ACTUAL",
+    "V7_DEV_AVG_M1_MN06_ACTUAL",
+    "V7_DEV_CPU_M0_MN06_ACTUAL",
+    "V7_DEV_SEP_M1_MN06_ACTUAL",
+    "V7_DEV_DEV_PRIOR_MN06_ACTUAL",
+    "V7_DEV_D_BC_MN06_ACTUAL",
+    "V7_DEV_D_PPO240_MN06_ACTUAL",
+    "V7_DEV_B_RIDGE_MN06_ACTUAL",
+    "V7_DEV_B_MLP31001_MN06_ACTUAL",
+    "V7_DEV_B_CELL_MN06_ACTUAL",
+    "V7_DEV_B_SUPPORT_ZERO_MN06_ACTUAL",
+    "V7_DEV_B_COMPONENT_ZERO_MN06_ACTUAL",
+    "V7_DEV_ALL_LOCAL_MN09_ACTUAL",
+    "V7_DEV_AVG_M0_MN09_ACTUAL",
+    "V7_DEV_AVG_M1_MN09_ACTUAL",
+    "V7_DEV_CPU_M0_MN09_ACTUAL",
+    "V7_DEV_SEP_M0_MN09_ACTUAL",
+    "V7_DEV_SEP_M1_MN09_ACTUAL",
+    "V7_DEV_DEV_PRIOR_MN09_ACTUAL",
+    "V7_DEV_D_BC_MN09_ACTUAL",
+    "V7_DEV_D_PPO240_MN09_ACTUAL",
+    "V7_DEV_B_RIDGE_MN09_ACTUAL",
+    "V7_DEV_B_MLP31001_MN09_ACTUAL",
+    "V7_DEV_B_CELL_MN09_ACTUAL",
+    "V7_DEV_B_SUPPORT_ZERO_MN09_ACTUAL",
+    "V7_DEV_B_COMPONENT_ZERO_MN09_ACTUAL"
+  ],
+  "partial_dispatch_self_cpu_seconds": 9.2448,
+  "pid": 290107,
+  "prefix_count": 24,
+  "recovery": "Inspect named process/raw/journal/ledger. No retry, cap change, unknown-counter imputation or automatic blocker clearance. Any suffix continuation needs fresh exact review.",
+  "runner_pid": 290185,
+  "status": "STOPPED"
+}
