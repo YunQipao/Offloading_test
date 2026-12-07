@@ -2056,19 +2056,207 @@
       "ordinary_evaluations": 0,
       "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
       "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.11874200000000001,
+      "evidence": "logs/v7/postD_promotion_538_to_550b/receipt.json",
+      "id": "V7_POSTD_LOCAL_PROMOTION_PARTIAL",
+      "measured_partial_cpu_seconds": 0.11874200000000001,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.8623167300000001,
+      "evidence": "logs/v7/postD_promotion_remote_receipt.json",
+      "id": "V7_POSTD_REMOTE_PROMOTION_PARTIAL",
+      "measured_partial_cpu_seconds": 0.8623167300000001,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.088936,
+      "evidence": "logs/v7/postD_source_packet_sync.json",
+      "id": "V7_POSTD_SOURCE_PACKET_SYNC_PARTIAL",
+      "measured_partial_cpu_seconds": 0.088936,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.151128,
+      "evidence": "logs/v7/b_full20_fit_packet_sync.json",
+      "id": "V7_B_FIT_PACKET_SYNC_PARTIAL",
+      "measured_partial_cpu_seconds": 0.151128,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.002777,
+      "evidence": "research/v7/c_finite_packet_plan.md",
+      "id": "V7_C_GENERATOR_RESERVED_CPU_FIX_SOURCE_PARTIAL",
+      "measured_partial_cpu_seconds": 0.002777,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.105693,
+      "evidence": "logs/v7/postD_actual_source_archive_receipt.json",
+      "id": "V7_POSTD_ACTUAL_SOURCE_ARCHIVE_PARTIAL",
+      "measured_partial_cpu_seconds": 0.105693,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.505081,
+      "evidence": "logs/v7/postD_source_private_git_receipt.json",
+      "id": "V7_POSTD_SOURCE_PRIVATE_GIT_PARTIAL",
+      "measured_partial_cpu_seconds": 0.505081,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.06320799999999999,
+      "evidence": "logs/v7/b_full20_fit_promoted_seals.json",
+      "id": "V7_B_FULL20_FIT_CONFIG_PROMOTION_PARTIAL",
+      "measured_partial_cpu_seconds": 0.06320799999999999,
+      "ordinary_evaluations": 0,
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered",
+      "training_starts": 0
+    },
+    {
+      "id": "V7_AFTERpostD_source_RECONCILIATION_SELF_PARTIAL",
+      "measured_partial_cpu_seconds": 0.08601099999999999,
+      "ordinary_evaluations": 0,
+      "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 3.696035,
+      "id": "V7_B_FIT_DISPATCH_SELF",
+      "measured_partial_cpu_seconds": 3.696035,
+      "ordinary_evaluations": 0,
+      "scope": "actual dispatcher self only, excludes target/runner",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.292999,
+      "id": "V7_B_FIT_RAW_ARCHIVE",
+      "measured_partial_cpu_seconds": 0.292999,
+      "ordinary_evaluations": 0,
+      "scope": "remote archive measured partial self",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.073164,
+      "id": "V7_B_FIT_SAFE_EXTRACT",
+      "measured_partial_cpu_seconds": 0.073164,
+      "ordinary_evaluations": 0,
+      "scope": "local hash/extract partial self",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.074895,
+      "id": "V7_B_FIT_STATUS_READ_1",
+      "measured_partial_cpu_seconds": 0.074895,
+      "ordinary_evaluations": 0,
+      "scope": "readonly remote metadata partial self",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.077763,
+      "id": "V7_B_FIT_STATUS_READ_2",
+      "measured_partial_cpu_seconds": 0.077763,
+      "ordinary_evaluations": 0,
+      "scope": "readonly remote metadata partial self",
+      "training_starts": 0
+    },
+    {
+      "id": "V7_AFTERB_fit_gate_RECONCILIATION_SELF_PARTIAL",
+      "measured_partial_cpu_seconds": 0.087167,
+      "ordinary_evaluations": 0,
+      "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
+      "training_starts": 0
+    },
+    {
+      "id": "V7_ROOT_RESERVE150_RELEASE_SELF",
+      "measured_partial_cpu_seconds": 0.08305699999999999,
+      "ordinary_evaluations": 0,
+      "scope": "self throughprewrite; finalserialization/exit/SSH unmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.469166,
+      "id": "V7_C_AUDIT_PACKET_ARCHIVE",
+      "measured_partial_cpu_seconds": 0.469166,
+      "ordinary_evaluations": 0,
+      "scope": "local archive partialself throughpreprint",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.257396,
+      "id": "V7_C_AUDIT_PACKET_SYNC",
+      "measured_partial_cpu_seconds": 0.257396,
+      "ordinary_evaluations": 0,
+      "scope": "remote safehash/extract partialself",
+      "training_starts": 0
+    },
+    {
+      "id": "V7_AFTERC_gate_RECONCILIATION_SELF_PARTIAL",
+      "measured_partial_cpu_seconds": 0.087487,
+      "ordinary_evaluations": 0,
+      "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.142854,
+      "id": "V7_C_AUDIT_DISPATCH_SELF",
+      "measured_partial_cpu_seconds": 0.142854,
+      "ordinary_evaluations": 0,
+      "scope": "actual dispatcher self excludes target/runner",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.18274,
+      "id": "V7_MATRIX_PACKET_ARCHIVE",
+      "measured_partial_cpu_seconds": 0.18274,
+      "ordinary_evaluations": 0,
+      "scope": "partial self measured metadata archive/sync; no target",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.23985,
+      "id": "V7_MATRIX_PACKET_SAFE_SYNC",
+      "measured_partial_cpu_seconds": 0.23985,
+      "ordinary_evaluations": 0,
+      "scope": "partial self measured metadata archive/sync; no target",
+      "training_starts": 0
+    },
+    {
+      "id": "V7_AFTERmatrix_release_RECONCILIATION_SELF_PARTIAL",
+      "measured_partial_cpu_seconds": 0.091025,
+      "ordinary_evaluations": 0,
+      "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
+      "training_starts": 0
     }
   ],
   "authorization": "Explicit V7 user directive",
   "confirmation_reserve": {
     "cpu_seconds": 43200,
-    "ordinary_evaluations": 180,
+    "ordinary_evaluations": 150,
     "training_environment_steps": 750000
   },
   "deadline_utc": "2026-12-09T07:02:01+00:00",
   "execution": {
     "approved_code_hashes": [
       "e0915e29d9438c1660d17146d720c34ae735060ef167f1d311b84d618cfd77a8",
-      "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081"
+      "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
+      "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256"
     ],
     "approved_config_hashes": [
       "1294ed1cbbcd7b8f52f5bf26cce32e16e2903ad4c8ac5511483a4107f7b541aa",
@@ -2103,14 +2291,29 @@
       "f4cbe1c0e003a12d858859f884593ed63eb4840db2a280d8d2c88ec54da679eb",
       "d483997c18d5af5b9140075d96db9c5c65d84407dd33b5414d8bafd4b6b8148e",
       "8fb20f68579ea6c4dfb2b467e3001995119544f7fe964f979d02aceb90f6f773",
-      "b14c762df04fb4eba9a25ffbd9b369fcc5a2f1c1930fa504b87dbe0331d7be23"
+      "b14c762df04fb4eba9a25ffbd9b369fcc5a2f1c1930fa504b87dbe0331d7be23",
+      "e73e258cbf468352df76c042f3a212f1937a0f003d46517b52b4098473f492a4",
+      "7d2304840f473d2fd3c90dced51cad2ef4b3993f0e0149b3760f71d7d1e8cc6a",
+      "2975567ca914f023afd23f048a14b0e5efeba3ef18ba7f6b1ea2af39964861aa",
+      "1692096e326838848a9e9c265ab571706d6c6fa2a0bbc188852fcae6a1a01dc4",
+      "8ac3a7fe0ce0ec6b86972dd95d521c0940dd145d541884ee4cef871de8517f8c",
+      "be37008bcfba1dae3bb184e6f3c8040c6806cc6921376e1147893227319cd866",
+      "e573fbcb0bca843bb8dc761d715fd0269c811d3edb0d017fc07782bbd0b55f8e",
+      "9e5c527c89ea9c2d851dfae0b2d73230aeb171f168e5319a4f78c949330c771f",
+      "2642716d6fc74b1ee7f9d36fd537c17ac368edb1b08098f8c6aaf8747ef3d027",
+      "6544793da692a286a7fefadf762f1b620eb55812d8877b4e1747aa9e46fda950",
+      "22754e2181358afc63c7605da3c0b667d09b5b737acb1f0c22cafce18f2696ad",
+      "1218a6e4d836c19f54e641416b5e37d9a3f95bf39937cd587896f9d513755130",
+      "971b9af91ad87148b90f4a9508b53e010cf9bf6cbbdd3ff4eb547bba85ce1159"
     ],
+    "audit_ready_scope": "Exactly C_SUPPORT_AUDIT_FIT02 data-only audit; no C physical pair, model training, deployment or confirmation",
     "confirmation_open": false,
     "hold": true,
     "learning_ready": true,
-    "learning_ready_scope": "Exact curve200 x3 and same-source clean200 to absolute240 only; no B/C/confirmation",
+    "learning_ready_scope": "Historical D complete; no new D train permission. Exact B fit approvals only.",
     "publication_allowed": false,
-    "residual_learning_ready": false,
+    "residual_learning_ready": true,
+    "residual_learning_ready_scope": "Exact three full20 fits RIDGE/CELL/MLP seed31001 only; no deploy, other seed, C or confirmation",
     "route_B_cf_gate_passed": true,
     "route_B_cf_gate_review_A": "research/v7/cf_dependency_actual_value.md",
     "route_B_cf_gate_review_B": "research/v7/cf_dependency_actual_reliability.md",
@@ -2118,7 +2321,8 @@
   },
   "gates": {
     "BENCHMARK-READY": "SCOPED_84_COMPLETE_PAIR_EVALS_VALID_BOUNDS_AND_TINY_M1_CERTIFICATE; no200task causaloptimum",
-    "LEARNING-READY": "SCOPED_EXACT_CURVE200_X3_AND_C3_TO240_ONLY",
+    "C-AFFECTED-EXACT": "ONE_DATA_ONLY_AUDIT_NOT_SCIENTIFIC_PASS",
+    "LEARNING-READY": "SCOPED_EXACT_B_FULL20_THREE_FITS_ONLY",
     "MODEL-READY": "SCOPED_E2_APP20x10_EDGES3_RHO.2/.6/.9; referencehost CPU calibrated; synthetic network/ideal cap, not Linux service guarantee"
   },
   "inherited_commit": "08efe553e4ebdb2b8ddc9913c8eb6e438f1cfbf0",
@@ -2198,11 +2402,82 @@
         "seconds": 10
       }
     ],
+    "blocking_records": [],
+    "closed_controlled_limitation_history": [
+      {
+        "conservative_unobserved_capacity_charged": 719,
+        "history_directory": "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385",
+        "missing_action_and_physical_counters_remain_unknown": true,
+        "no_launch_authorization": true,
+        "no_result_or_J_imputed": true,
+        "no_retry": true,
+        "observed_attempts": 4281,
+        "observed_completed": 4280,
+        "original_blocking_records": [
+          {
+            "accounting": {
+              "attempts": 4281,
+              "completed": 4280,
+              "counts": {
+                "environment_steps": 4280,
+                "location_actions": 200,
+                "no_action_advances": 0,
+                "upload_heads": 4280,
+                "upload_proposals": 20
+              },
+              "error": null,
+              "final": false
+            },
+            "reason": "unresolved step journal",
+            "reserved_steps": 719,
+            "run_id": "V7_DEV_B_RIDGE_MN06_FIXED"
+          },
+          {
+            "attempted": 4281,
+            "completed": 4280,
+            "reason": "in-flight attempted interaction has incomplete action/physical counters",
+            "reserved_steps": 0,
+            "run_id": "V7_DEV_B_RIDGE_MN06_FIXED"
+          }
+        ],
+        "raw_sha256": {
+          "EXPERIMENT_REGISTRY.jsonl": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
+          "TRAINING_BUDGET.json": "359c71aeb59cef9fe3e0b21e261584f52b403299688226a045ec8de171686f61",
+          "TRAINING_BUDGET_V7.json": "f4c89ed8d9d9ccb2af3180912bd6e1bb31e87cf9a177e86d4f19bf89b99d384a",
+          "configs/v7/V7_DEV_B_RIDGE_MN06_FIXED.json": "971b9af91ad87148b90f4a9508b53e010cf9bf6cbbdd3ff4eb547bba85ce1159",
+          "experiments/v6/REGISTRY.jsonl": "33501b57365e937d3dcb5ec5787af4a98c99418186d99f2896c419f2d04386b0",
+          "experiments/v7/REGISTRY.jsonl": "3b29a2207a0e10c63aa196add4ef2547f9040c401ae9ba9bba03789a1360ea92",
+          "logs/v7/budget_after_matrix_first9.json": "f4c89ed8d9d9ccb2af3180912bd6e1bb31e87cf9a177e86d4f19bf89b99d384a",
+          "logs/v7/matrix66_dispatch_state.json": "eb1ed7979232a0a3271a7f88fce136a2b98d514dc830dce82f1759ac52f05998",
+          "logs/v7/registry_after_matrix_first9.jsonl": "3b29a2207a0e10c63aa196add4ef2547f9040c401ae9ba9bba03789a1360ea92",
+          "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/pid.json": "335b9fc8f42231beffde093cb8c17d9b0ece8ddd8d9cba7247f9afe5ab394871",
+          "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/receipt.json": "1ae1a4e234332cd1c8f89fc07bde162a5fadf35db8be6eef85dfa33913cbfa2b",
+          "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/registration.json": "1f93d0151792fefb1cecb6720508c3282dcb06d0246377e82b08bcf5bbf71ebb",
+          "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/runner_permit.json": "66819168976e9e7d805f278f3c77e9fe9fdb4f8a4662083db1d975dca54964fe",
+          "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/target.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/target/physical_config_recipe.json": "3eab675e5ddbc848b0a60f3a337dea9ad93989935379c244ae59b867139d44dd",
+          "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/target/registration_progress.jsonl": "273fa823eb6b89fe407d74889a00eb3228fc4e06b6b91817e519a009aa0777ac",
+          "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/target/spec.json": "0b2f71ee5921e1467624821bc2be0115887ee5c04fd80dcc40c1fde4b136bf86"
+        },
+        "run_id": "V7_DEV_B_RIDGE_MN06_FIXED",
+        "schema": "v7-terminal-bound-closure-1",
+        "status": "CLOSED_CONTROLLED_LIMITATION",
+        "total_attempts_plus_capacity_charge": 5000,
+        "transaction": "20261206T235903-616032ad23e544bf8c3bd38aaf27b385",
+        "unsettled_attempts": 1,
+        "wait4_proof": {
+          "exit_code": -9,
+          "pid": 289075,
+          "receipt": "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/receipt.json",
+          "target_cpu_seconds": 299.61409499999996
+        }
+      }
+    ],
     "counterfactual_branch_environment_steps": 93836,
     "counterfactual_branches": 1214,
     "counterfactual_parent_environment_steps": 2969,
     "counterfactual_reserved_branches": 0,
-    "cpu_reserved_seconds": 4587.0,
+    "cpu_reserved_seconds": 4717.0,
     "data_generation_environment_steps": 2374,
     "evaluation_environment_steps": 30083,
     "evaluation_location_actions": 21513,
@@ -2210,22 +2485,26 @@
     "evaluation_upload_proposals": 14368,
     "gpu_seconds": 0,
     "learning_completed_actualphysicalticks": 961708,
-    "learning_completed_environment_steps": 353667,
-    "learning_completed_location_actions": 172322,
+    "learning_completed_environment_steps": 359151,
+    "learning_completed_location_actions": 174122,
     "learning_completed_no_action_advances": 309,
-    "learning_completed_upload_heads": 353358,
-    "learning_completed_upload_proposals": 308647,
-    "learning_evaluation_environment_steps": 1695,
-    "learning_related_environment_steps": 353667,
+    "learning_completed_upload_heads": 358842,
+    "learning_completed_upload_proposals": 309382,
+    "learning_conservative_unobserved_capacity_charged": 719,
+    "learning_evaluation_environment_steps": 7180,
+    "learning_related_environment_steps": 359871,
     "learning_steps_reserved": 0,
     "logical_training_config_hashes": [
       "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a",
-      "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc"
+      "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc",
+      "2036c6218c728442574ac51c514627e00bbd727e1e49baa5d844f2c80f282365",
+      "bd585d0d41aca33ae8c8848ebadf0703b446424c8a24039da01bf58dc20ff3b1",
+      "1b09614f62225c923de3a189a516252ad7693c6eff8a8b97097c817c220a961c"
     ],
-    "measured_administration_cpu_seconds": 292.01940170300026,
-    "measured_experiment_cpu_seconds": 26986.401796000006,
-    "measured_runner_cpu_seconds": 32.23715844,
-    "ordinary_evaluations": 368,
+    "measured_administration_cpu_seconds": 299.8588924330003,
+    "measured_experiment_cpu_seconds": 27614.787222000006,
+    "measured_runner_cpu_seconds": 37.865794607,
+    "ordinary_evaluations": 378,
     "route_B_cf_reserved_branches": 0,
     "route_B_counterfactual_branches": 1047,
     "route_B_dependency_cf_attempts": 7,
@@ -4096,10 +4375,75 @@
         "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
         "run_id": "V7_D_C3_TO240_SEED1",
         "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_B_FULL20_RIDGE_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_B_FULL20_CELL_1",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_B_FULL20_MLP_SEED31001",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_C_SUPPORT_AUDIT_FIT02",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_DEV_ALL_LOCAL_MN06_FIXED",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_DEV_AVG_M0_MN06_FIXED",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_DEV_AVG_M1_MN06_FIXED",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_DEV_CPU_M0_MN06_FIXED",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_DEV_SEP_M0_MN06_FIXED",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_DEV_SEP_M1_MN06_FIXED",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_DEV_D_BC_MN06_FIXED",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_DEV_D_PPO240_MN06_FIXED",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_DEV_B_RIDGE_MN06_FIXED",
+        "seconds": 10
       }
     ],
-    "training_configurations": 2,
+    "training_configurations": 5,
     "training_environment_steps": 252793,
-    "training_starts": 8
+    "training_starts": 11
   }
 }

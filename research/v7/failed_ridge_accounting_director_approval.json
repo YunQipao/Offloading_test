@@ -1,0 +1,6 @@
+{
+  "decision": "APPROVE_TERMINAL_BOUND_CLOSURE",
+  "run_id": "V7_DEV_B_RIDGE_MN06_FIXED",
+  "proposal_sha256": "427e77b5b396974fa3c809511a64558d18084102ec4a2f8dc91ba11941198a85",
+  "scope": "Only conservatively charge719unobservedcapacity; retainactualcounts/FAIL/raw/unknowns; holdtrue; no retry/newrun/capraise"
+}

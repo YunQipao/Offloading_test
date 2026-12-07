@@ -1,0 +1,55 @@
+# First nine matrix attempts: eight complete, Ridge CPU-cap censored
+
+Read actual local raw receipts/specs/recipes and all available physical results before analysis; no server poll, model/NN call, replay, target or physics. Scope is the first nine MN/.6 FIXED attempts only. Eight completed; Ridge failed. The other57 main attempts and separately gated shared Separate/C pair remain UNRUN. No ACTUAL result, Gray matrix outcome, completed fair14-role matrix or derived prior result is claimed.
+
+## Completed eight: objective and measured resource costs
+
+All eight complete physical results contain200 unique required task IDs, no unfinished jobs, and matching per-task mean/holding integral/target J. Their canonical installed inner byte seals and outer config seals match actual metadata; target/spec.json is structurally equal to the sealed inner (its output JSON serialization differs in whitespace). All nine receipt source manifests match current file bytes and exact runtime550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256. Actor artifact/training identity is preserved in processed JSON; no model was deserialized.
+
+| Role | J ms, all200 required | Target CPU s | Wall s | Local / remote task destinations |
+|---|---:|---:|---:|---:|
+|ALL_LOCAL|95.515|5.951295|6.419|200 / 0|
+|AVG/M0|89.410|6.422704|7.020|142 / 58|
+|AVG/M1|89.270|6.478807|7.120|142 / 58|
+|CPU/M0|129.485|10.002023|10.521|168 / 32|
+|Separate/M0|91.000|6.540085|7.020|134 / 66|
+|Separate/M1|90.680|6.530796|7.018|136 / 64|
+|D own BC|95.515|8.390896|10.023|200 / 0|
+|D PPO240|95.515|8.010244|8.921|200 / 0|
+|B Ridge|UNKNOWN: censored|299.614095|308.245|UNKNOWN|
+
+Within this single known fixed world, PPO240 ties its original BC and cheap ALL_LOCAL at95.515ms; all three choose200 local destinations and upload no payload. The best completed mature comparator AVG/M1 is89.270ms: PPO240 is6.245ms (6.996%, denominator89.270) worse. AVG/M0 and both Separate policies are also better than D; CPU/M0 is worse. This is a descriptive development comparison, not a robustness/generalization result or a fresh confirmation decision. Equal destination/J does not prove equality of every actor probability or runtime artifact. D carries measured inference/runner costs despite no objective gain here. No inference about Ridge's completed J is possible from its cap failure; own ZERO/CELL/MLP arms are not run.
+
+## Failed Ridge: actual durable evidence and its boundary
+
+Receipt reports FAILED, exit-9, timed_out=false, targetCPU299.614095s, runnerCPU0.239824587s, wall308.244514774s, peakRSS512319488bytes. The configured CPU cap is300s, wall900s, advance cap5000. scripts/v7_learning_runner.py:265 applies equal soft/hard RLIMIT_CPU. CPU near300 and SIGKILL with wall timeout false is consistent with the enforced CPU cap, not the900s wall ceiling or a5000-advance cap. No target Python exception or final complete result was persisted. This supports resource-cap censoring, not proof of bad final objective or a completed algorithmic failure.
+
+Surviving registration stream has8562 rows: REGISTER,4281 ADVANCE_REGISTER and4280 ADVANCE_COMPLETE. Last durable counters:4280 environment steps,200 cumulative proposed location choices,4280 upload heads,20 non-null upload proposals,0 no-action advances. It ends on ADVANCE_REGISTER4281 without its completion. Receipt preserves partial_counter_unknown=true and unresolved_step_capacity719; do not relabel that reserve as719 known physical steps, erase the outstanding attempt or settle the blocking record here.
+
+All20 increases of the non-null upload counter occur by advance45. Afterwards4235 completed advances add no non-null upload proposal. Location proposal count reaches200 at advance136 and does not increase again;4144 completed advances thereafter add neither location proposals nor non-null upload proposals. Thus the counters imply repeated empty-action callback outputs during that tail, but not their selected candidate name, public eligible mask, active payload state, actual unique assignments or remaining job IDs. Counts of proposed location choices are not a substitute for a persisted unique physical task trace.
+
+The failed directory contains no target/result.json, no target/physical_result.json, no decision/public-observation stream, and an empty target.log. The config recipe preserves the input world, not the realized trajectory. Therefore the requested last20 upload job IDs, decision scores, validated actions, public feedback and per-task completion timeline cannot be recovered. No retrospective reconstruction or rerun was performed. The target writes physical_result only after COMPLETE (scripts/v7_candidate_entry.py:169); SIGKILL bypasses the final write. Its main durable progression logger records counters only. Successful rows retain full decisions, latency, report and physical trace, summarized separately in the processed JSON.
+
+## Exact API semantics: None, active service, no-action and feedback
+
+simulator/v7_platform/stepping.py:43–54 counts assignments and non-null uploads from newly appended proposed_action records. no_action_advances increments only when an advance yields no decisions. Consequently0 no_action_advances does not mean the policy always requests useful work. Its internal pauses counter also groups every None callback, including an empty eligible set; the registration log does not persist that finer state. There are4260 None upload heads among4280 completed heads, with4235 consecutive after the last non-null proposal.
+
+simulator/v7_public_api.py:60–65 explicitly defines None as pause/idle without erasing retained bytes or canceling a task. The exact active-payload state is evaluator-private. Public upload_choices consists of None plus remotely assigned, delivered-command-ACKed tasks lacking delivered completion/full-progress evidence (:118–134). Stale incomplete evidence can admit a now-completed upload; the public contract explicitly allows this and paid late validation can remove it. A proposed non-null upload is therefore not proof that payload bytes were served.
+
+simulator/v5_kernel.py:540 commits active_payload to the action's uplink_job_id. None clears the active payload choice at commit; it does not mean “keep the previous upload.” Positive payload service can still occur under the old active choice during the action delay before replacement. The inherited network serializer (:399–414) creates payload feedback only when amount>0. Thus one None proposal cannot prove zero radio activity for its entire interval, and source alone provides no support for “phantom feedback.” The late repeated None proposals could eventually leave payload unserved if remote incomplete work exists, but that work/eligibility state was not durably saved. An empty eligible set while local/remote CPU or downstream transfers continue is another possible explanation. Neither branch is identified by this raw.
+
+methods/v7_route_b.py:40–76 always includes a PAUSE/None nomination when distinct/allowed, along with M0/SRPT/DOWNSTREAM and up to four route batches. Deduplication can name an anchor's None M0 rather than PAUSE, so even None does not identify its nomination label. The learned ranker (:325–347) support-filters nonanchors, retains anchor, and ranks nominal difference plus frozen residual, falling back on specified numerical exceptions. A learned PAUSE preference is possible but unobserved: no scores/support/fallback telemetry survived. Missing actual support-only ZERO and CELL controls prevent attributing the behavior to the learned residual rather than the candidate/nominal structure or shared state handling.
+
+The nominal model (:126–143) applies the candidate for one interval, then assumes a release/id FCFS continuation for remaining uploads. Actual closed-loop control redecides each interval. Repeatedly selecting a one-interval pause can therefore defer the hypothetical future service again and again. This is a source-grounded potential receding-horizon procrastination mechanism, not evidence that this failure took that branch. Static inspection cannot certify an infinite stall or an eventual completion time.
+
+## Why the cost grew, and whether to raise the cap
+
+Observed cost combines many more callbacks (4280 versus144 for most completed rows,196 for CPU/M0) with B's repeated candidate construction, nominal rollouts over visible task/queue state, feature reconstruction and Ridge dot products. No actual callback timings were persisted for failed Ridge, so this analysis cannot assign CPU shares to these stages, claim a measured complexity law or assert each later call becomes slower. Its mean target cost per completed advance is approximately0.0700s, including startup, artifact loading and the unfinished attempt; it is not a measured callback mean. The300s cap is about30 times the maximum completed target cost in these eight, yet the observed trajectory still exhausts it.
+
+An automatic cap raise is not scientifically warranted. Raising CPU alone would not fix a potential repeatedly deferred upload and still encounters the unchanged5000-step ceiling;719 unclosed advance capacity is not a measured completion forecast. Conversely, censoring alone is not grounds for an efficacy NO-GO or abandoning all B variants. Preserve this first failed attempt and unknown J, keep57 main/shared-C unrun, and require independent source/raw review before any repair, retry, cap change or continuation. The cheapest resolving evidence is a reviewed prospective plan to persist chosen/validated action, public eligibility, score/support/fallback and causal service/feedback status if a separately authorized attempt ever becomes justified. This report grants no new logging/source changes, model calls, budget changes or runs. OwnZERO/CELL challenges remain necessary; none may be silently omitted to favor a conclusion.
+
+## Reproducible administrative artifacts and accounting
+
+Owned stdlib script: work/v7_learning_proposals/matrix_analysis/analyze_first9_admin.py; processed evidence: FIRST9_CENSORED_ANALYSIS.json in the same directory. It processes precisely the first9 IDs, retaining raw hashes, canonical seal checks, source-file hash agreement, eight complete per-task/route/upload/action/timing summaries, exact failed upload-counter increment timeline, all costs/caps and missingness. It does not run the67-row whole-matrix entry point or materialize any DERIVED prior.
+
+Successful first9 read/summarization interval measured0.301835partial selfCPU seconds; a metadata-label correction and repeat measured0.300847seconds. Both exclude interpreter/import startup, final JSON serialization/write, source reads outside those intervals, tool/provider and other session work. An earlier hash assertion correctly stopped because output spec whitespace differs from canonical input; exact structural identity plus canonical original byte seal resolves it, and its administration CPU was unmetered. Nine receipt targetCPU sum357.940945seconds is inherited measured evaluation cost, not newly consumed administration. No whole-session zero or experiment-cost removal is claimed.

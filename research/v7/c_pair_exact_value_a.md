@@ -1,0 +1,52 @@
+# Exact C physical pair — independent value/admission A
+
+**CONDITIONAL ADMIT for the exact bounded two-attempt development exploration; HELD for execution.** The literal HELD pair has scientific value as a narrow information-adaptation probe against mature SEPARATE. It establishes neither C benefit nor GO-CONFIRM/SCALE. Main66 is reported ACTIVE by Root: wait for its terminal completion, closed hold and resolved accounting, then use the shared dispatch mutex. Final promoted bytes, Root's sole C-revision adoption, authoritative capacity/resources/deadline and exact permit require their separate final gates. This report does not authorize a call or release a reserve.
+
+## Separately checked: evidence, independence and scope
+
+Reviewed actual C_SUPPORT_AUDIT_FIT02 raw receipt/public evidence/call accounting/offline evidence/runner summary/resource evidence first, then current actor C and C0 source, the conditional proof/extraction review, actual A/B dispositions, HELD pair/provenance, shared main draft and role proof, preregistration/contract, finite plan and the new administration proposal/source. This native reviewer did not author C, its audit, or the administration helper. Independence is procedural, not OS isolation.
+
+Read/hash/JSON inspection used only standard-library administration. No project/model/filter/scorer import or call, forward, physics, fixture, tests, generator, helper execution, sealed/reserved payload parsing, source/canonical/raw/budget/registry/Root-state change or adoption occurred. Only this assigned report was written. Review CPU/tool/startup cost is unmetered, not zero. Local byte verification is not a fresh server preflight.
+
+## Separately checked: actual affected disposition remains conditional
+
+Actual receipt SUCCEEDED and summary COMPLETE/error null agree; summary evidence equals offline evidence. Both independent dispositions' seven raw-evidence hash maps independently match the actual files. Actual audit targetCPU3.439669s, runnerCPU0.152857874s and wall3.6171028604730964s are audit resources, never physical C latency. The nested helperCPU3.270177718s is not charged again.
+
+The actual audit processed145 paid FIXED rows,87 distinct IDs and522 intervals. It reports522 static-phase checks,508 wire-bounded credit containments and14 AMBIGUOUS credit-wire overlaps. These fourteen remain empirical unknowns; the accepted disposition is exactly CONDITIONAL_THEORY_NO_DEMONSTRATED_COUNTEREXAMPLE / ACCEPTED_WITHIN_EXACT_PROOF_SCOPE_NOT_EMPIRICAL_PASS. No empirical all-credit containment or posterior claim follows. Runtime scientific_status=INCONCLUSIVE, efficacy=false and affected_gate_closed=false remain unchanged.
+
+The unpatched synthetic ACTUAL-law prefix reaches genuine partial support at ordinal22 (100/100/95), fallback=false,22 whole C forwards. It creates no physical world. Full-support comparisons and reported non-tie margins do not supply the absent partial-support ranking/action witness. Declared unimplemented fault variants and unknown internal scalar instrumentation remain accepted only within PREAPPROVED_SCOPE_ACCEPTED_NO_EXTRA_CHECKS; no broad14/84 PASS or extra checks are authorized.
+
+Current C preserves the C0 Fraction transition and static-offset keys, using original project_credit/current_projection and a local scoring facade. Full support delegates directly to original temporal_eft with original weights/order; partial support uses equal weights over surviving static offsets. Equal weights are a chosen approximation, not a posterior or conditional expectation. Conditional outer coverage requires full-quota origin, host1, ideal single-worker caps, correct quantized counter wire, pre-reset [a,b) snapshot semantics and callback now-reset semantics. Arbitrary idling is an outer relaxation, not reconstructed queues or a Linux service guarantee. Coverage and support contraction do not imply improved J.
+
+## Separately checked: literal pair and shared main identity
+
+Independently enumerated80 runtime source entries and obtained actual source digest `550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256`.
+
+| Run order / ID | HELD inner SHA256 | HELD outer SHA256 |
+|---|---|---|
+| 1 V7_SHARED_SEPARATE_MN06_ACTUAL | 112a332f1c9a64df7f9a9a0d24f46436a80cf438c509a2a075116347e2d94664 | c72476e0b5e9df64213ba4006c4f389e5105d0ab011bad00bea97ddeaae89f14 |
+| 2 V7_C_SUPPORT_MN06_ACTUAL | 94f90a83eabd7600807b7dfd83167d15b7c74454b35ec4459cab07a45d8259db | 99512a8454707214f4dd23fee40c72a7aba187752e0d46a951d11da9932f5398 |
+
+HELD provenance SHA256 is `9742b2530c602c09a22be2d1d4bb636226e675ea5b10eb2101e7660bfe488c17`. Each inner has121 matching current input seals and correct input-map digest; each outer has122 input seals, with its literal held-inner binding correct and every other input matching. Both launch flags remain false and outer source reviews null.
+
+Both are candidate_eval, MOBILENET/rho.6, public validation seed783974200425960, ACTUAL_WALL, M0_COMMON,20users×10jobs=200 required jobs,1ordinary/1physical episode/0starts/0CF,5000advances,300targetCPU/900wall/1CPU/2048MiB. Excluding input provenance/digest/launch flag, their only differing inner fields are run_id and policy (SEPARATE versus ROUTE_C). Generator lineage dcd9f9 is not the application file hash db597b2; both remain separately sealed.
+
+Compared the literal main false shared draft at `work/v7_learning_proposals/matrix_release/final66_actual_artifacts_drafts/V7_SHARED_SEPARATE_MN06_ACTUAL/inner.RELEASE_DRAFT.json`: every field equals the pair baseline after excluding only source_inputs/source_sha256/launch_authorized, and all80 runtime source bindings match550b in both. The shared role proof binds the same public world and untouched ActorOnlyBaseline(SEPARATE,M0_COMMON); candidate_entry actually dispatches that direct actor. Administrative dependency differences are explicit, not policy or physical changes.
+
+The baseline occupies one existing main67 role exactly once. Main66+pair2 is68 combined physical episodes while the main matrix remains67. Both tables must cite the same baseline raw/config/receipt; no second baseline registration, timing observation, retry, transplant or hidden independent observation. Main66 can precede or follow the entire pair, never interpose between baseline and C.
+
+## Separately checked: scientific criteria fixed before outcomes
+
+The preregistration hash is `8fa996e63e533775c179727b6272cde84856c0d574ab2fc3d21ffcb9b8c59024`; its public-order seed selection, maximum2 attempts, baseline-first order, no retry/replacement/shadow actor and ACTUAL/M0 contract are literal. The current contract hash is `2f4364aab4105b4ea9224e2ffb10931b7c0cce9698b1eabbab4f41571a7b5e2a`. It declares primary outputs: all200 required-job completion, complete all-job J, actual callback/applied delay distributions, effective route/upload behavior, support exclusion and fallback/terminal status. The world is seen development, not independent confirmation.
+
+Apply that existing stopping rule without changing it after observing the pair: no phase exclusion/decision witness, no complete-J improvement or overhead that offsets benefit stops automatic expansion. Compare complete physical/accounting outputs and ACTUAL costs, with no timer subtraction or unmeasured filter latency claim. A lower J alone is insufficient mechanism attribution: different closed-loop trajectories are not same-state counterfactuals, and a tiny tick difference or order/OS noise remains INCONCLUSIVE. Existing telemetry reports support/status snapshots and callback ordinals, not same-publicstate alternative rankings. The missing actual ranking attribution must remain stated; it does not license an extra replay/forward/fixture.
+
+Require result.json, mechanism.jsonl and mechanism_final.json, complete advances and error status. Repeated advance snapshots without new_callback_invocation are not independent callbacks. Missing/logging-error evidence leaves mechanism validity UNKNOWN. Complete telemetry with fallback_latched or terminal_fault invalidates a C mechanism gain, even when the physical outer receipt succeeds and fallback improves flow. Any demonstrated containment defect also invalidates the mechanism interpretation. Favorable valid evidence supports only bounded mechanism clues, never a new general algorithm claim, superiority over EWMA/PBQ/prior/ALL_LOCAL, or GO-CONFIRM/SCALE.
+
+## Separately checked: administration proposal and remaining release gates
+
+Read the exact new stdlib source SHA256 `4fdccd558c32021bbb6442c58e024c724bfeb5755b420da670401e90ec080cae` as text. It proposes fresh exclusive work drafts, followed by a separately Root-permitted dispatch; it does not itself supply final-byte approval. Its shared MATRIX_RELEASE_DISPATCH.lock spans both arms, source/config/evidence checks precede each, and same authorized singleton core is inherited. It checks idle/closed hold/reserve and registration continuity, stops on first failure and preserves charges. External load equality is not guaranteed: retain actual preflight/resource receipts; load or epoch drift makes the comparison conditional/inconclusive without retry.
+
+The proposal report's369→371 illustration is historical, not current spend authority. Root's stated expected post-main usage435 plus2pair+optional12+fixture1 totals450 and preserves150 ordinary of600; optional work and fixture are not authorized here. Preserve43200CPU seconds and750000steps as well. Pair prospective capacity is2ordinary,600targetCPU+120runner-guard capacity,10000advances and1800 summed wall ceilings; actual measured cost remains authoritative. Reserve equality must already be legitimately authorized; this helper/report cannot lower or reset it. Fresh authoritative ledger/deadline/unknown-reservation checks govern even if arithmetic fits.
+
+No scientific or exact-held-byte blocker was demonstrated within this scope. Execution remains HELD until main66 is terminal, hold closed and active/unresolved accounting reconciled; shared mutex acquired; sole C revision adoption documented; fresh independent A/B final promoted inner/outer/input/source attestation complete; current Linux resource/affinity/rlimit/thread/queue/deadline/reserve gates pass; and Root issues the exact adjacent shared-then-C permit. This frozen report is an input to that later gate, not its substitute. No extra experiment, fixture, forward, confirmation, expansion or publication is approved.

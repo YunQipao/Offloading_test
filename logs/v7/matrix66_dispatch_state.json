@@ -1,0 +1,57 @@
+{
+  "completed": [
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_ALL_LOCAL_MN06_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_AVG_M0_MN06_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_AVG_M1_MN06_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_CPU_M0_MN06_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_SEP_M0_MN06_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_SEP_M1_MN06_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_D_BC_MN06_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_DEV_D_PPO240_MN06_FIXED",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 1,
+      "run_id": "V7_DEV_B_RIDGE_MN06_FIXED",
+      "status": "FAILED"
+    }
+  ],
+  "current": "V7_DEV_B_RIDGE_MN06_FIXED",
+  "error": "RuntimeError: first failure; stop, no retry",
+  "measurement_scope": "self after process startup; imports/startup/finalwrite/tool/provider unmetered; child costs already in runner, never counted twice",
+  "partial_dispatch_self_cpu_seconds": 1.397502,
+  "pid": 289030,
+  "recovery": "Inspect named PID/raw/ledger/approvals before new permission. Never automatically kill, replay, clear blocking records or undo billing.",
+  "runner_pid": 289074,
+  "status": "STOPPED"
+}

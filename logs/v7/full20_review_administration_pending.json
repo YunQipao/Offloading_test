@@ -1,5 +1,5 @@
 {
-  "status": "PENDING_PRE_SOURCE_PROMOTION_GIT_SETTLEMENT",
+  "status": "PENDING_POSTD_SOURCE_SETTLEMENT_BEFORE_B_FITS",
   "measurement": "PARTIAL_MEASURED_ADMINISTRATION_NOT_TARGET_CPU",
   "no_target_or_physical_steps": true,
   "entries": [
@@ -1181,6 +1181,179 @@
       "cpu_seconds": 1.478945,
       "evidence": "logs/v7/d1_private_freeze_git_receipt.json",
       "scope": "localselfthroughprewrite +waitedGit once; server experiment CPU excluded, finalwrite/tool/providerunmetered"
+    },
+    {
+      "id": "V7_POSTD_LOCAL_PROMOTION_PARTIAL",
+      "cpu_seconds": 0.11874200000000001,
+      "evidence": "logs/v7/postD_promotion_538_to_550b/receipt.json",
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered"
+    },
+    {
+      "id": "V7_POSTD_REMOTE_PROMOTION_PARTIAL",
+      "cpu_seconds": 0.8623167300000001,
+      "evidence": "logs/v7/postD_promotion_remote_receipt.json",
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered"
+    },
+    {
+      "id": "V7_POSTD_SOURCE_PACKET_SYNC_PARTIAL",
+      "cpu_seconds": 0.088936,
+      "evidence": "logs/v7/postD_source_packet_sync.json",
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered"
+    },
+    {
+      "id": "V7_B_FIT_PACKET_SYNC_PARTIAL",
+      "cpu_seconds": 0.151128,
+      "evidence": "logs/v7/b_full20_fit_packet_sync.json",
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered"
+    },
+    {
+      "id": "V7_C_GENERATOR_RESERVED_CPU_FIX_SOURCE_PARTIAL",
+      "cpu_seconds": 0.002777,
+      "evidence": "research/v7/c_finite_packet_plan.md",
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered"
+    },
+    {
+      "id": "V7_POSTD_ACTUAL_SOURCE_ARCHIVE_PARTIAL",
+      "cpu_seconds": 0.105693,
+      "evidence": "logs/v7/postD_actual_source_archive_receipt.json",
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered"
+    },
+    {
+      "id": "V7_POSTD_SOURCE_PRIVATE_GIT_PARTIAL",
+      "cpu_seconds": 0.505081,
+      "evidence": "logs/v7/postD_source_private_git_receipt.json",
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered"
+    },
+    {
+      "id": "V7_B_FULL20_FIT_CONFIG_PROMOTION_PARTIAL",
+      "cpu_seconds": 0.06320799999999999,
+      "evidence": "logs/v7/b_full20_fit_promoted_seals.json",
+      "scope": "explicit measuredpartial ownadministration only; no target/runner doublecount; otherworkunmetered"
+    },
+    {
+      "id": "V7_B_FIT_DISPATCH_SELF",
+      "cpu_seconds": 3.696035,
+      "scope": "actual dispatcher self only, excludes target/runner"
+    },
+    {
+      "id": "V7_B_FIT_RAW_ARCHIVE",
+      "cpu_seconds": 0.292999,
+      "scope": "remote archive measured partial self"
+    },
+    {
+      "id": "V7_B_FIT_SAFE_EXTRACT",
+      "cpu_seconds": 0.073164,
+      "scope": "local hash/extract partial self"
+    },
+    {
+      "id": "V7_B_FIT_STATUS_READ_1",
+      "cpu_seconds": 0.074895,
+      "scope": "readonly remote metadata partial self"
+    },
+    {
+      "id": "V7_B_FIT_STATUS_READ_2",
+      "cpu_seconds": 0.077763,
+      "scope": "readonly remote metadata partial self"
+    },
+    {
+      "id": "V7_C_AUDIT_PACKET_ARCHIVE",
+      "cpu_seconds": 0.469166,
+      "scope": "local archive partialself throughpreprint"
+    },
+    {
+      "id": "V7_C_AUDIT_PACKET_SYNC",
+      "cpu_seconds": 0.257396,
+      "scope": "remote safehash/extract partialself"
+    },
+    {
+      "id": "V7_C_AUDIT_DISPATCH_SELF",
+      "cpu_seconds": 0.142854,
+      "scope": "actual dispatcher self excludes target/runner"
+    },
+    {
+      "id": "V7_MATRIX_PACKET_ARCHIVE",
+      "cpu_seconds": 0.18274,
+      "scope": "partial self measured metadata archive/sync; no target"
+    },
+    {
+      "id": "V7_MATRIX_PACKET_SAFE_SYNC",
+      "cpu_seconds": 0.23985,
+      "scope": "partial self measured metadata archive/sync; no target"
+    },
+    {
+      "id": "V7_MATRIX_LAUNCH_SELF",
+      "cpu_seconds": 0.081542,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_MATRIX_STATUS1",
+      "cpu_seconds": 0.080904,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_MATRIX_STATUS2",
+      "cpu_seconds": 0.073829,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_MATRIX_STATUS3",
+      "cpu_seconds": 0.076415,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_MATRIX_PROGRESS1",
+      "cpu_seconds": 0.075418,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_MATRIX_PROGRESS2",
+      "cpu_seconds": 0.074546,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_MATRIX_STOP_STATUS",
+      "cpu_seconds": 0.072779,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_MATRIX_FAILED_RECEIPT_READ",
+      "cpu_seconds": 0.087142,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_MATRIX_RAW_FIRST9_ARCHIVE",
+      "cpu_seconds": 2.677546,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_MATRIX_RAW_FIRST9_EXTRACT",
+      "cpu_seconds": 0.092466,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_RIDGE_TERMINAL_CLOSURE_SELF",
+      "cpu_seconds": 0.303755,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_D240_CURVES_ADMIN_1",
+      "cpu_seconds": 0.313935,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_D240_CURVES_ADMIN_2",
+      "cpu_seconds": 0.317367,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_MATRIX_FIRST9_ANALYSIS_1",
+      "cpu_seconds": 0.301835,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
+    },
+    {
+      "id": "V7_MATRIX_FIRST9_ANALYSIS_2",
+      "cpu_seconds": 0.300847,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged"
     }
   ],
   "note": "Do not merge into live server budget while learning runner owns an in-memory budget snapshot; reconcile each unique ID once after terminal receipt. Reviewer measured portions added only from finalized reports.",
@@ -1208,6 +1381,13 @@
   "unmetered_administration_notes": [
     "actual120 independent value report/amendment/final byteverification: successful CPU subtotal unavailable, not zero.",
     "actual200 independent reliability review and final seals: ownCPU/RSS unmetered, not zero.",
-    "First curve200 packet sync assertion failed on mistyped expected constant BEFORE any unpack/target; metadata-only failed call CPU unmetered, not zero. Evidence logs/v7/curve200_packet_sync_failed_constant.json."
+    "First curve200 packet sync assertion failed on mistyped expected constant BEFORE any unpack/target; metadata-only failed call CPU unmetered, not zero. Evidence logs/v7/curve200_packet_sync_failed_constant.json.",
+    "Bfull20 exactvalue/reliability/finalbyte verification administration unmetered except any explicit later receipts, never zero.",
+    "First C source-only packet generator blocked on erroneous CPU-reservation-zero check before target/config creation. Historical reservedCPU retained, guard corrected/peerreviewed, no experiment bill.",
+    "Actual B offline value/artifact reviews, stdlib array/source/lineage comparisons: reviewer administration CPU/RSS unmetered, not zero; no project imports/forwards/physics.",
+    "C reserve150 promoter metadata execution, source-only generator and reserve/matrix document preparation administration unmetered except explicit receipts; no target calls.",
+    "Successful C raw receipt metadata read then absent target/result.json raised FileNotFoundError: actual target uses runner_summary.json. Pure metadata administrative mistake, no target repeated; CPU unmetered not zero.",
+    "Initial matrix archive dependency check started before SCP completed and found no file; no unpack/target/config writes. Retried metadata check ONLY after successful transfer. Failed-check CPU unmetered; no experiment replay. Matrix final draft/canonical promotion and independent final reviews metadata CPU unmetered.",
+    "Failure accounting two independent audits/source preparation/approval metadata: unmetered administration except closure wrapper actualpartial.719 are conservatively charged UNOBSERVED capacity, not actual steps or recovered physical/action counts."
   ]
 }

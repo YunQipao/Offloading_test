@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE_PRIVATE_BACKUP_ONLY",
+  "path": "logs/v7/transfers/b_full20_fit_raw.tar.gz",
+  "sha256": "43c4bd6366b152aae1bc29d0fd847ccac4826bbcf8d10c31642888521b755af2",
+  "bytes": 1518797,
+  "measured_partial_self_cpu_seconds": 0.292999,
+  "scope": "stdlibhash/archive selfthroughprewrite, no target/runner/model/children CPU recounted, otheradminunmetered"
+}

@@ -1,0 +1,20 @@
+{
+  "review_hashes": {
+    "research/v7/b_full20_actual_fit_reliability.md": "7481a0af3e37281a95a347dea67ec44fa4f689bdefc5f3d2da1ed4f97510cfbb",
+    "research/v7/b_full20_actual_fit_value.md": "f5bc2c4046f217fafcb8887502acfca7238b47d3a9de0a8b38a1fe74965e4ecc",
+    "research/v7/c_affected_exact_reliability.md": "7b2acb107b34ab7480fa6ef13de8c88daeddd8b97776ee4f26cb6e45061b1017",
+    "research/v7/c_affected_exact_value.md": "caac1109c5f5f2d8bd588d9f1d9fbaa1f9cb319eda96827f9a9ce5c9f6576597"
+  },
+  "rows": [
+    {
+      "config_sha256": "1692096e326838848a9e9c265ab571706d6c6fa2a0bbc188852fcae6a1a01dc4",
+      "run_id": "V7_C_SUPPORT_AUDIT_FIT02",
+      "source_review_A": "research/v7/c_affected_exact_value.md",
+      "source_review_B": "research/v7/c_affected_exact_reliability.md",
+      "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+      "target_spec_sha256": "640da3799598b9ffeb868d837bb67fab2d8340258236f4cf00184f8a31f50d5b"
+    }
+  ],
+  "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "status": "PROMOTED_NOT_LIVE_APPROVAL"
+}

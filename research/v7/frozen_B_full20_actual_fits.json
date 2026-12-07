@@ -1,0 +1,67 @@
+{
+  "schema": "V7_ACTUAL_B_OFFLINE_FITS_FREEZE_V1",
+  "at_utc": "2026-12-06T23:34:41.903949+00:00",
+  "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "not_closed_loop_efficacy": true,
+  "runs": {
+    "V7_B_FULL20_RIDGE_1": {
+      "hashes": {
+        "results/v7/raw/V7_B_FULL20_RIDGE_1/pid.json": "2f7061ba7ebbc69c23f6df442b46fe0d4b5fe9abc309f4f9368bc1accc694130",
+        "results/v7/raw/V7_B_FULL20_RIDGE_1/receipt.json": "e2e4a4449ce84d10a9ac5eb79fa28c2d6cebf7939cc40b75dc17691ef640d4d1",
+        "results/v7/raw/V7_B_FULL20_RIDGE_1/registration.json": "af263732a6f8b6d3244ae8a74b43185df576e553d1c47dc9295546fca0f97d2d",
+        "results/v7/raw/V7_B_FULL20_RIDGE_1/runner_permit.json": "cf2ea70bd05d0c6d52a6e073a00946af2ac927c4eda00fe20b0e5ab7fe4783dd",
+        "results/v7/raw/V7_B_FULL20_RIDGE_1/target/called_fit_spec.json": "f149d296f69e75f3e28b8b8704e3214a9d793d64ca81ff877a2db1e20308ed52",
+        "results/v7/raw/V7_B_FULL20_RIDGE_1/target/fit/artifact.json": "1b9e8dcf85d543b351805b6f58692f03c308ab7e3f44e7a9c0e73c46110555c3",
+        "results/v7/raw/V7_B_FULL20_RIDGE_1/target/fit/coverage.json": "8cbec54b2bff6b5c1584839eebda1bff5ba506bc5b664a6c12cfe5002ba0fd9d",
+        "results/v7/raw/V7_B_FULL20_RIDGE_1/target/fit/result.json": "45cfca4eae2dbdcf31976550c564ea612f92db19efe9a2a68bbd2cb6de3b904b",
+        "results/v7/raw/V7_B_FULL20_RIDGE_1/target/fit/training_curve.jsonl": "62fc951a723465e4d417572796e0ee175d8cf98497fc5811509fb02490bf0dc1",
+        "results/v7/raw/V7_B_FULL20_RIDGE_1/target/registration_progress.jsonl": "2816d0a10b102697112ddfc590c11b60e68254b6b71ee252e9752f5b9ddcfd32",
+        "results/v7/raw/V7_B_FULL20_RIDGE_1/target/runner_summary.json": "f2cbed521af1781f8b450d364c5300ef4e56a0e35ef7825aa5b030775973c879",
+        "results/v7/raw/V7_B_FULL20_RIDGE_1/target.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cpu_seconds": 81.827025,
+      "peak_rss_bytes": 211636224
+    },
+    "V7_B_FULL20_CELL_1": {
+      "hashes": {
+        "results/v7/raw/V7_B_FULL20_CELL_1/pid.json": "e0169779bfc505022b5853780951cc713a77c5caf8b025c4ca09f0f1fb944ab5",
+        "results/v7/raw/V7_B_FULL20_CELL_1/receipt.json": "e4014e26deb0d190794f1c7f9ab695689be736a8cb93ac86b9a2aad950c78930",
+        "results/v7/raw/V7_B_FULL20_CELL_1/registration.json": "b334007e6e224998826dc76547e790d5c15587ed8de437f4eb6ea42109bcf147",
+        "results/v7/raw/V7_B_FULL20_CELL_1/runner_permit.json": "f19da7c0a75de9b9e7d2cad47fa2b9cea5d06242c85a988b4b160041843352d8",
+        "results/v7/raw/V7_B_FULL20_CELL_1/target/called_fit_spec.json": "1f6d63425aa993b1ab064877cd20332cc545c0459a008cbe2bf1f2cecfd54804",
+        "results/v7/raw/V7_B_FULL20_CELL_1/target/fit/artifact.json": "f09e1bc07492bf8e7a4d24ccad5ba4fa0c36e7b8b238fba5320c8b2125942203",
+        "results/v7/raw/V7_B_FULL20_CELL_1/target/fit/coverage.json": "8cbec54b2bff6b5c1584839eebda1bff5ba506bc5b664a6c12cfe5002ba0fd9d",
+        "results/v7/raw/V7_B_FULL20_CELL_1/target/fit/result.json": "6dd48ba8dc4ea9bbbdeb62491d77041fcfb422967ae59dc0a2678337c38b9c47",
+        "results/v7/raw/V7_B_FULL20_CELL_1/target/fit/training_curve.jsonl": "289020ecae3336b5382b3233f157764d083d2fc4b71bcc3bb163d66ee0f9c5cc",
+        "results/v7/raw/V7_B_FULL20_CELL_1/target/registration_progress.jsonl": "2816d0a10b102697112ddfc590c11b60e68254b6b71ee252e9752f5b9ddcfd32",
+        "results/v7/raw/V7_B_FULL20_CELL_1/target/runner_summary.json": "f2cbed521af1781f8b450d364c5300ef4e56a0e35ef7825aa5b030775973c879",
+        "results/v7/raw/V7_B_FULL20_CELL_1/target.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cpu_seconds": 80.120362,
+      "peak_rss_bytes": 217976832
+    },
+    "V7_B_FULL20_MLP_SEED31001": {
+      "hashes": {
+        "results/v7/raw/V7_B_FULL20_MLP_SEED31001/pid.json": "08663743b1ca31b2e9bf0091fcc0dd1d67442ba12768f847f85842233e71695e",
+        "results/v7/raw/V7_B_FULL20_MLP_SEED31001/receipt.json": "ac55326a61a89124e44e057afc31cc8967421bd101f75e2f9e5f91b2c9d29af5",
+        "results/v7/raw/V7_B_FULL20_MLP_SEED31001/registration.json": "951137ea8745b6f20d3f075970b0185ed08520b578a7e040533927043641c0ee",
+        "results/v7/raw/V7_B_FULL20_MLP_SEED31001/runner_permit.json": "f85fbe284275616dfdf71e91b67823719fc5ec263f170af84cabdabf96f58013",
+        "results/v7/raw/V7_B_FULL20_MLP_SEED31001/target/called_fit_spec.json": "1873bec43f73b64325c58aac7be982ad0809aa9a2afd9d1a382a37893137ed51",
+        "results/v7/raw/V7_B_FULL20_MLP_SEED31001/target/fit/artifact.json": "94a969e3bbd6c8ef16db1bf65179f07fcb090680a029f282bbbdadf4456f55f3",
+        "results/v7/raw/V7_B_FULL20_MLP_SEED31001/target/fit/coverage.json": "8cbec54b2bff6b5c1584839eebda1bff5ba506bc5b664a6c12cfe5002ba0fd9d",
+        "results/v7/raw/V7_B_FULL20_MLP_SEED31001/target/fit/result.json": "ab6ee37c12396e6a4014c43eea4fa3f6987c5c27ac113c16c29904a3dedd8acd",
+        "results/v7/raw/V7_B_FULL20_MLP_SEED31001/target/fit/training_curve.jsonl": "89b78bb6af61b3978b08f7ed6fbc343d243219ff785c769a9d54bef369512e73",
+        "results/v7/raw/V7_B_FULL20_MLP_SEED31001/target/registration_progress.jsonl": "2816d0a10b102697112ddfc590c11b60e68254b6b71ee252e9752f5b9ddcfd32",
+        "results/v7/raw/V7_B_FULL20_MLP_SEED31001/target/runner_summary.json": "d4eccae238b02c16d7f11897a8c3bb678acb62c77c14b7696f0f35255e4a6f31",
+        "results/v7/raw/V7_B_FULL20_MLP_SEED31001/target.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "cpu_seconds": 105.057425,
+      "peak_rss_bytes": 342749184
+    }
+  },
+  "reviews": {
+    "research/v7/b_full20_actual_fit_value.md": "f5bc2c4046f217fafcb8887502acfca7238b47d3a9de0a8b38a1fe74965e4ecc",
+    "research/v7/b_full20_actual_fit_reliability.md": "7481a0af3e37281a95a347dea67ec44fa4f689bdefc5f3d2da1ed4f97510cfbb",
+    "research/v7/b_shared_zero_artifact_proof.json": "934e4b0899ffd60f6c828fc8c99560588ec58337acb431d3bbe0ed13e42b69cc"
+  }
+}

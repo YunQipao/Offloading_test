@@ -1,0 +1,9 @@
+{
+  "decision": "APPROVE_TERMINAL_BOUND_CLOSURE",
+  "proposal_sha256": "427e77b5b396974fa3c809511a64558d18084102ec4a2f8dc91ba11941198a85",
+  "review_path": "research/v7/failed_ridge_accounting_review_a.md",
+  "review_sha256": "bd518d93d4dc73dda5bbab3ac74ae33ee611e2f482803d67e16d072ef9f309d8",
+  "reviewer": "independent_native_administrative_A",
+  "run_id": "V7_DEV_B_RIDGE_MN06_FIXED",
+  "scope": "Single conservative terminal-bound accounting transaction only; hold remains true; no experiment/retry/capraise/GO permission; fresh exact server gates required."
+}

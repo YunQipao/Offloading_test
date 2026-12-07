@@ -1,0 +1,8 @@
+{
+  "status": "VERIFIED_SAFE_EXTRACTED",
+  "archive_sha256": "43c4bd6366b152aae1bc29d0fd847ccac4826bbcf8d10c31642888521b755af2",
+  "members": 45,
+  "measured_partial_self_cpu_seconds": 0.07316399999999999,
+  "wall_afterimports_seconds": 0.022360290999999997,
+  "scope": "localDarwin selfhash+extract throughprewrite only; no target/NN/children, otheradminunmetered"
+}

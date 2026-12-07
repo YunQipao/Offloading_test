@@ -1,0 +1,10 @@
+{
+  "id": "V7_POSTD_SOURCE_PRIVATE_GIT_PARTIAL",
+  "status": "PRIVATE_COMMIT_NO_PUSH",
+  "commit": "3650828a55d350f71490e08e8dc59579e6207409",
+  "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "old_D_freeze_commit": "b44cbe46dc17c6496c47750083736dc7d66d714b",
+  "measured_partial_self_and_waited_git_cpu_seconds": 0.505081,
+  "wall_afterimports_seconds": 0.321807292,
+  "scope": "local self throughprewrite+waitedGitonce; no server experiment CPU recounted; finalwrite/tool/providerunmetered"
+}

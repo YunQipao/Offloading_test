@@ -1,0 +1,2 @@
+{"event": "REGISTER", "kind": "offline_fit_start", "physical_worlds_created": 0, "training_starts": 1}
+{"event": "FINAL", "learning_related_steps": 0, "status": "COMPLETE"}

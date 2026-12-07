@@ -1,0 +1,31 @@
+{
+  "completed": [
+    {
+      "exit_code": 0,
+      "run_id": "V7_B_FULL20_RIDGE_1",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_B_FULL20_CELL_1",
+      "status": "SUCCEEDED"
+    },
+    {
+      "exit_code": 0,
+      "run_id": "V7_B_FULL20_MLP_SEED31001",
+      "status": "SUCCEEDED"
+    }
+  ],
+  "current": null,
+  "measured_partial_dispatch_self_cpu_seconds": 3.696035,
+  "measurement_scope": "self only; waited runner/target CPU not counted again; finalwrite/exit/SSH unmetered",
+  "ordered_run_ids": [
+    "V7_B_FULL20_RIDGE_1",
+    "V7_B_FULL20_CELL_1",
+    "V7_B_FULL20_MLP_SEED31001"
+  ],
+  "pid": 288238,
+  "runner_pid": 288270,
+  "started_at_utc": "2026-12-06T23:10:23.459803+00:00",
+  "status": "SUCCEEDED"
+}

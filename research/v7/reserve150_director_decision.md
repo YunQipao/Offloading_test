@@ -1,0 +1,3 @@
+# V7 prospective ordinary-reserve decision
+
+Root explicitly adopted180→150 ordinary reserve at2026-12-06T23:28:01UTC, after frozen protocol A/B and actual B/D artifact and shared ZERO checks. CPU43200seconds and750000advances confirmation reserves remain unchanged. Historical CPU4617reserved capacity is retained. Current368used permits82development maximum: C audit1+main67+extraC1+optional boundary12+optional concretefixture1. Optional attempts are not permits; omit them unless actual primary/concrete defect warrants them. No spare if all consumed. No confirmation opened and no candidate evaluation yet under this release. Server durable receipt logs/v7/reserve150_root_decision.json is authoritative. All exact source/config/resource gates and hold remain.

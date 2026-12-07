@@ -1,0 +1,1 @@
+{"measurement_scope": "whole helper including public fixtures and evaluator; runner wait4 remains authoritative, do not double count", "peak_rss": 102868, "peak_rss_units": "KiB on required Linux runtime", "process_cpu_seconds": 3.2701777180000002, "status": "COMPLETE", "wall_seconds": 3.298120968043804}

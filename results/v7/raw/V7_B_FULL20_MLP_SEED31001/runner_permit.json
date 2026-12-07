@@ -1,0 +1,15 @@
+{
+  "cpu_seconds_available": 1800,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "learning_ready": true,
+  "logical_configuration_sha256": "1b09614f62225c923de3a189a516252ad7693c6eff8a8b97097c817c220a961c",
+  "operation": "b_fit",
+  "residual_learning_ready": true,
+  "resource_receipt": "results/v7/raw/V7_B_FULL20_MLP_SEED31001/registration.json",
+  "run_id": "V7_B_FULL20_MLP_SEED31001",
+  "source_review_A": "research/v7/b_full20_fit_exact_value.md",
+  "source_review_B": "research/v7/b_full20_fit_admin_static_b.md",
+  "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "steps_available": 0,
+  "target_spec_sha256": "4865d454e982945b87287bcd29b646d6c7521d1a0e71a8c9c9192b5ed6f2d31c"
+}

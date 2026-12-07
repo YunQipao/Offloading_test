@@ -1,0 +1,62 @@
+{
+  "artifacts": {
+    "CELL_1": {
+      "logical_configuration_sha256": "bd585d0d41aca33ae8c8848ebadf0703b446424c8a24039da01bf58dc20ff3b1",
+      "model_seed": null,
+      "path": "results/v7/raw/V7_B_FULL20_CELL_1/target/fit/artifact.json",
+      "sha256": "f09e1bc07492bf8e7a4d24ccad5ba4fa0c36e7b8b238fba5320c8b2125942203"
+    },
+    "MLP_SEED31001": {
+      "logical_configuration_sha256": "1b09614f62225c923de3a189a516252ad7693c6eff8a8b97097c817c220a961c",
+      "model_seed": 31001,
+      "path": "results/v7/raw/V7_B_FULL20_MLP_SEED31001/target/fit/artifact.json",
+      "sha256": "94a969e3bbd6c8ef16db1bf65179f07fcb090680a029f282bbbdadf4456f55f3"
+    },
+    "RIDGE_1": {
+      "logical_configuration_sha256": "2036c6218c728442574ac51c514627e00bbd727e1e49baa5d844f2c80f282365",
+      "model_seed": null,
+      "path": "results/v7/raw/V7_B_FULL20_RIDGE_1/target/fit/artifact.json",
+      "sha256": "1b9e8dcf85d543b351805b6f58692f03c308ab7e3f44e7a9c0e73c46110555c3"
+    }
+  },
+  "cell": "Separate CELL_COMPONENT_AND_SUPPORT_ZERO required; CELL calls cell_actor with zeroed lookup preserving 15 TRAIN pairgraph components and support mask; not interchangeable with SUPPORT_ONLY_ZERO",
+  "code_sha256": {
+    "methods/v7_route_b.py": "b4b7df0485279a0d7d80eb7c9096fd94a6addba288fc243bd057de8fe5a36a14",
+    "scripts/v7_b_fit.py": "e5f86386be6289a0a454deb6c85481749bbfe2d9e4f51bbc7aa7845073cc2d62",
+    "scripts/v7_b_fit_entry.py": "0b1f192a1e4d53a0d290d316e2c8c7cdd6b87376a512b6dc499511b1205b4ff7",
+    "scripts/v7_candidate_entry.py": "35ff44be2d6569c70a6ea36338ee88134476bf0aa4166c6d459d56d2372934c6",
+    "scripts/v7_learning_runner.py": "9dbbccd9e59bb3851f4c500a1cce8aee67059090ec4e55eaf5a8ee508ccc71f2",
+    "simulator/v7_platform/actor_only_baseline.py": "15a485edc6c71ea85e8a5d7f9e7632d48f25012e53951c5436dcc4053a382b16"
+  },
+  "dataset_actual_counts": {
+    "fitting_parents": 12,
+    "labeled_actions_or_cf_branches": 1040,
+    "pairs": 1134,
+    "signal_parents": 8,
+    "states": 389
+  },
+  "evidence_kind": "stdlib actual JSON/hash/shape comparisons and source branch inspection; no model imports/predict/forward/physics/tests",
+  "future_matrix_interpretation": "One explicit shared SUPPORT_ONLY_ZERO physical role is a matched common counterfactual for RIDGE and MLP; no fake second row/independent observation or borrowed MLP timing. ACTUAL must be a fresh physical run per admitted world; no FIXED timing subtraction.",
+  "normalization_dimensions": 85,
+  "not_permission": "No deployment, target execution, confirmation, scale or future result is authorized by this proof.",
+  "ridge_mlp_actual_equal_fields": {
+    "dataset_manifest_sha256": true,
+    "feature_schema": true,
+    "mean": true,
+    "std": true,
+    "support": true,
+    "training_source_manifest": true
+  },
+  "schema": "v7-B-shared-support-zero-artifact-source-proof-v1",
+  "source_proof": {
+    "cold_setup": "artifact file/JSON decoding and guard work may differ; CPU/RSS/wall difference unmeasured, not claimed equal",
+    "entire_callback": "identical constructor state, common AVG_EFT/M0 actor, history, candidates/anchor, support >=3 mask, nominal parent ranking, deterministic tie break, exception fallback; state induction on same public callback sequence",
+    "pre_service_guards": "artifact hash, config hash/content, training source, schema, fixed family, strict per-artifact seed checks occur before ZERO branch; guards must remain mandatory for both artifacts",
+    "weights_normalization_method_seed": "parameters and mean/std are never read after non-CELL ZERO branch; method/seed affect pre-service authentication only",
+    "zero_constructor": "scripts/v7_b_fit.py:419 returns Actor(residual=None,support=support) for both RIDGE and MLP"
+  },
+  "status": "PROVED_OPERATIVE_CALLBACK_IDENTITY_CONDITIONAL_ON_SAME_PUBLIC_STREAM",
+  "support_records": 79,
+  "train_only_recomputed_normalization_and_support_exact": true,
+  "training_source_manifest_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256"
+}

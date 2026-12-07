@@ -1,0 +1,15 @@
+{
+  "cpu_seconds_available": 300,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "learning_ready": true,
+  "logical_configuration_sha256": null,
+  "operation": "public_replay",
+  "residual_learning_ready": true,
+  "resource_receipt": "results/v7/raw/V7_C_SUPPORT_AUDIT_FIT02/registration.json",
+  "run_id": "V7_C_SUPPORT_AUDIT_FIT02",
+  "source_review_A": "research/v7/c_affected_exact_value.md",
+  "source_review_B": "research/v7/c_affected_exact_reliability.md",
+  "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "steps_available": 0,
+  "target_spec_sha256": "74680ce7c791de1a75d88e06da91e6f3ac93f482b153d9906a0e875e68898144"
+}

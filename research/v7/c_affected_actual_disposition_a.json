@@ -1,0 +1,24 @@
+{
+  "audit_evidence_sha256": {
+    "results/v7/raw/V7_C_SUPPORT_AUDIT_FIT02/receipt.json": "7130a70a34f85644b5757633688a1c3aba0faf58c101e7b641f2e4e1437a6930",
+    "results/v7/raw/V7_C_SUPPORT_AUDIT_FIT02/target/c_support_audit_resources.json": "7535d6857023c66c607e306b375d958fda405ac3d54acf1764abfeea03dd13b9",
+    "results/v7/raw/V7_C_SUPPORT_AUDIT_FIT02/target/c_support_call_accounting.json": "2c18aa4299c75b0998da109f43744014e0bfe72a03d408292061c628f5391422",
+    "results/v7/raw/V7_C_SUPPORT_AUDIT_FIT02/target/c_support_public_evidence.json": "d9a3634223d99d2615cb867309c868ab2807e5c13fadb12a2f2f045e51f07307",
+    "results/v7/raw/V7_C_SUPPORT_AUDIT_FIT02/target/offline_evidence.json": "2e94e2715e56dd19aced2487e27849bb3ddffdcb9eddfa394a485704469f38ae",
+    "results/v7/raw/V7_C_SUPPORT_AUDIT_FIT02/target/registration_progress.jsonl": "c906b17a5874162cfea9359a3b5dab8f81d73e3ab2c9f1dd52b534212dfc8bb2",
+    "results/v7/raw/V7_C_SUPPORT_AUDIT_FIT02/target/runner_summary.json": "fa4bc84839312310fe38aee8c873adc40d8c1bceebd6533008b610f68171ed7c"
+  },
+  "canonical_publichash_audit_reference": {
+    "path": "research/v7/b_full20_reliability.md",
+    "sha256": "5e5c0935f964a7c440523604c928f44f6782d3eaf6f6afc2c9a4f55b590e75c3"
+  },
+  "containment": "CONDITIONAL_THEORY_NO_DEMONSTRATED_COUNTEREXAMPLE",
+  "decision": "PASS",
+  "independent_reviewer_id": "v7_c_actual_value_a_native_20261207",
+  "missing_fixture_disposition": "PREAPPROVED_SCOPE_ACCEPTED_NO_EXTRA_CHECKS",
+  "run_id": "V7_C_SUPPORT_AUDIT_FIT02",
+  "schema": "C_AFFECTED_ACTUAL_DISPOSITION_V1",
+  "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "wire_ambiguity_count": 14,
+  "wire_ambiguity_disposition": "ACCEPTED_WITHIN_EXACT_PROOF_SCOPE_NOT_EMPIRICAL_PASS"
+}
