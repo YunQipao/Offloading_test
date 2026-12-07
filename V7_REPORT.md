@@ -1,5 +1,7 @@
 # V7 最终研究报告
 
+> 后续公开状态：用户明确授权后，已将完成的V7成果推送并核验至[research/v7-framework](https://github.com/YunQipao/Offloading_test/tree/research/v7-framework)，首个公开提交`0ff9c7d2d03897bd472ec441046c4b409659f436`。下文“私有/未推送”为研究结束时历史，不改变否定结论、账本及停止状态。
+
 两位全新独立审稿者已签结：当前冻结方法不获 GO-CONFIRM 或 GO-SCALE，停止本轮方法探索；广义 A-QN1 为 INCONCLUSIVE，暂时归档。四条路线已实际执行，既未仅停留在方法设计，也未因为标准学习算法不原创而拒绝训练。全部新增证据只作本地和指定服务器私有保存。
 
 ## 已完成的基础重构

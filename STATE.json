@@ -1098,7 +1098,7 @@
     "verification": "Git push succeeded; git ls-remote exact branch SHA equals localHEAD; publication status metadata may fast-forward; final delivery receipt records finalverifiedhead."
   },
   "experiments_allowed_scope": "NONE",
-  "github_push_permission_scope": "CompletedV7 checkpoint4f2d8f7 and publication metadata only",
+  "github_push_permission_scope": "Completed V7 and publication metadata only; future unpublished work requires new authorization",
   "usage_scope": "Top-level usage/budgets preserve legacy177/200; V6 separate authoritative TRAINING_BUDGET and experiments/v6/REGISTRY",
   "completed_v6_runtime_publication": {
     "authorized": true,
@@ -1121,7 +1121,7 @@
       "LEARNING-READY": "SCOPED_EXACT_B_FULL20_THREE_FITS_ONLY",
       "MODEL-READY": "SCOPED_E2_APP20x10_EDGES3_RHO.2/.6/.9; referencehost CPU calibrated; synthetic network/ideal cap, not Linux service guarantee"
     },
-    "publication": "AUTHORIZED_PREPARED_NOT_YET_PUSHED",
+    "publication": "PUSHED_AND_REMOTE_VERIFIED_COMPLETED_V7_ONLY",
     "legacy_hashes": {
       "EXPERIMENT_REGISTRY.jsonl": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
       "TRAINING_BUDGET.json": "359c71aeb59cef9fe3e0b21e261584f52b403299688226a045ec8de171686f61",
@@ -3817,13 +3817,16 @@
   "v7_execution_scope": "NONE",
   "execution_hold_scope": "ALL_V7_TARGETS_TRAINING_CONFIRMATION_SCALING",
   "github_v7_publication": {
-    "status": "AUTHORIZED_PREPARED_NOT_YET_PUSHED",
+    "status": "PUSHED_AND_REMOTE_VERIFIED",
     "authorized_at_utc": "2026-12-07T02:27:05.234754+00:00",
     "repository": "YunQipao/Offloading_test",
     "branch": "research/v7-framework",
     "completed_research_checkpoint": "4f2d8f754394431fdb23bc0255cef14e9052ec4f",
     "scope": "Completed V7 results and publication metadata only; future unpublished work excluded",
     "excluded": "Credentials/licensed PDFs/unused sealed confirmation payloads/temporary transfer archives",
-    "research_reopened": false
+    "research_reopened": false,
+    "first_verified_commit": "0ff9c7d2d03897bd472ec441046c4b409659f436",
+    "verified_at_utc": "2026-12-07T02:30:30.663871+00:00",
+    "branch_url": "https://github.com/YunQipao/Offloading_test/tree/research/v7-framework"
   }
 }

@@ -153,3 +153,8 @@ FinalA/B reports research/v7/final_independent_value_a.md and final_independent_
 ## Explicit user authorization to publish completed V7
 
 User now explicitly instructs “推送到github”. This authorizes publication of completedV7 checkpoint4f2d8f754394431fdb23bc0255cef14e9052ec4f and publication metadata to YunQipao/Offloading_test branch research/v7-framework, superseding the preceding private restriction for this checkpoint only. Preserve source/model/raw/negative evidence; exclude credentials, licensed papers, temporary backups and unused sealed confirmation payloads. No force-push/otherbranch/visibility changes. Research stays STOPPED,438ordinary,all execution/confirmation/scale gates closed. Authorization does not extend to future unpublished research; actual push must be remotely verified.
+
+
+## Completed V7 publication verified
+
+Explicit authorized completedV7 is PUSHED_AND_REMOTE_VERIFIED on research/v7-framework. First public commit0ff9c7d2d03897bd472ec441046c4b409659f436 verified by git ls-remote at2026-12-07T02:30:30.663871+00:00; follow-up publication-status metadata may fast-forward this branch. Earlier private language is historical for this published checkpoint only. No forcepush, otherbranch or researchgate/budget change. Future unpublished work remains private.

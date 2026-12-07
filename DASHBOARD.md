@@ -1,4 +1,4 @@
-> V7公开状态更新：用户已明确授权将已完成成果推送至GitHub的research/v7-framework分支；正在推送和核验。下文“私有/未推送”为研究结束时的历史状态，科研停止裁决不变。
+> V7公开备份已完成并用git ls-remote核验：[research/v7-framework](https://github.com/YunQipao/Offloading_test/tree/research/v7-framework)。首个已核验公开提交`0ff9c7d2d03897bd472ec441046c4b409659f436`；后续发布状态元数据随分支快进。下文私有状态为历史；无GO-CONFIRM/GO-SCALE，科研仍停止。
 
 # V7 最终科研总览
 

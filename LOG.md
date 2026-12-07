@@ -221,3 +221,7 @@ All66+adjacentCpair actualterminal:68physicalattempt/64complete/4censored,ordina
 
 ## V7最终私有归档 — 2026-12-07T02:18:33.847208+00:00
 实际完成四路线有限研究和两位fresh独立raw-first审查；当前方法无GO-CONFIRM/SCALE，广义A-QN1 INCONCLUSIVE。主比较68尝试64完整4截断，唯一300步诊断未重试且保持FAILED/Jnull，278 public-eligible None不推出死锁/残差因果。438普通、1214CF、11starts、5configs、381689保守推进；管理CPU按final唯一标签去重结算，legacy字节不变。保留150普通/12CPUh/750000推进确认预算且未启封。关闭执行门、无active/lease/blocker，不自动V8。仅本地Git和授权服务器私有保存，不公开push。
+
+
+## V7用户授权公开备份 — 2026-12-07T02:30:30.663871+00:00
+用户明确“推送到github”。新增提交历史7401blob凭据模式扫描无命中，未包括新封存payload/受限论文/临时备份；所有原始失败保留。新建research/v7-framework成功，首个公开提交0ff9c7d2d03897bd472ec441046c4b409659f436经git ls-remote核验。只发布已完成V7及状态元数据，不改变科研停止/438账本/确认封存，未来新成果需单独公开授权。
