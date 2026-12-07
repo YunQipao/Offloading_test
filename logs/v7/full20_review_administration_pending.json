@@ -1549,6 +1549,69 @@
       "id": "V7_DIAG_GITPORTABILITY_WRITER",
       "cpu_seconds": 0.001316,
       "scope": "measured partial administration only; no target/runner CPU doublecharge"
+    },
+    {
+      "id": "V7_PRIVATE_MAIN68_GIT_FREEZE",
+      "cpu_seconds": 2.907688,
+      "scope": "measured private local Git freeze self plus waited children; no target CPU"
+    },
+    {
+      "id": "V7_PRIVATE_MAIN68_GIT_BUNDLE",
+      "cpu_seconds": 35.204778,
+      "scope": "measured private Git bundle creation self plus waited children; no target CPU"
+    },
+    {
+      "cpu_seconds": 18.070962,
+      "id": "v7_prefix_private_bare_import",
+      "receipt_path": "logs/v7/main68_private_bare_import_receipt.json",
+      "receipt_sha256": "e4446127c53afcb19982d4b59b320d3872bfaf5e88c39b6bfbe86abf0c40e0e2",
+      "scope": "PRIVATE_BARE_IMPORTED_NO_WORKTREE_MUTATION"
+    },
+    {
+      "cpu_seconds": 0.132475,
+      "id": "v7_prefix_initial_packet_extract",
+      "receipt_path": "logs/v7/failure_trace_packet_extract_receipt.json",
+      "receipt_sha256": "e25143ddd2b0f34e67bb2cb780eafa7759c50b1b5651daa64ead569d2977288f",
+      "scope": "IDENTICAL_OR_NEW_ONLY"
+    },
+    {
+      "cpu_seconds": 0.5830789999999998,
+      "id": "v7_prefix_local_source_promotion",
+      "receipt_path": "logs/v7/failure_trace_local_promotion_admin_receipt.json",
+      "receipt_sha256": "674f72abe2facc822537028a70359e36bb05969403a6cf8df9cce5cb07beadcb",
+      "scope": "SOURCE_PROMOTED_STILL_HELD"
+    },
+    {
+      "cpu_seconds": 2.0638349999999996,
+      "id": "v7_prefix_remote_supplement_and_promotion",
+      "receipt_path": "logs/v7/failure_trace_remote_promotion_admin_receipt.json",
+      "receipt_sha256": "c4eadefbf73eed7f6b089aa943601701daf486bc6470037479e05101d0e90c37",
+      "scope": "SOURCE_PROMOTED_STILL_HELD"
+    },
+    {
+      "cpu_seconds": 0.007665000000000002,
+      "id": "v7_prefix_canonical_activation_prep",
+      "scope": "stdlib final configuration construction and input hashing only"
+    },
+    {
+      "cpu_seconds": 0.224791,
+      "id": "v7_final_prefix_dispatch_self",
+      "scope": "own Root-authorized exact single-run activation/dispatcher partial self CPU; target+runner excluded"
+    },
+    {
+      "cpu_seconds": 1.9796069999999995,
+      "id": "v7_final_prefix_terminal_transport_archive",
+      "scope": "actual remote stdlib terminal raw/budget/registry archive creation partial self CPU, observed tool result chunk5863fd; hashing after timing/startup/finalprint/SSH unmetered"
+    },
+    {
+      "cpu_seconds": 0.040042999999999995,
+      "id": "v7_final_prefix_local_extract",
+      "scope": "local samebytes raw import plus authorized TB/registry synchronization only"
+    },
+    {
+      "cpu_seconds": 0.11513700000000002,
+      "id": "v7_final_prefix_engineering_stream_audit",
+      "scope": "read-only JSON public-return/journal/result/old300 reconstruction; no model/target/physics execution"
     }
   ],
   "note": "Do not merge into live server budget while learning runner owns an in-memory budget snapshot; reconcile each unique ID once after terminal receipt. Reviewer measured portions added only from finalized reports.",

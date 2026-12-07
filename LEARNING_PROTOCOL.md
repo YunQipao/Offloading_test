@@ -1,3 +1,12 @@
+<!-- V7-FINITE-EVIDENCE-SUMMARY -->
+# V7 已执行证据更新（最终独立审查已签结）
+
+真实执行：B的Ridge/CELL/MLP三次拟合；D首个训练seed累计240完整episode、234001推进，100/200/240固定检查点均没有优于自身BC/全本地。未因标准算法成熟而拒绝训练。未出现值得追加seed确认的积极信号，因此未训练到预算上限，未读封存条件。以下按时序保留旧协议与修订。
+
+以下为保留的历史提案、协议及证据。
+
+---
+
 # Current V7 actual execution status
 
 The preserved chronological sections below include historical PROPOSED/HELD states. Current actual state: D firstC3rev1 replica finished240episodes; B RIDGE/CELL/MLP31001 reallyfitted,5logicalconfigurations/11starts cumulative. Full14-role FIXED/ACTUAL finite screen is in progress; resource-censored Ridge raw remains FAILED withunknownJ. One terminal-bound accounting closure retains719unobservedcapacity as conservative budget charge, never observedsteps. No new hyperparameters/seed/checkpoint selection or confirmation has occurred. Currentprotectedreserve150ordinary/43200CPU/750000advances. See authoritativeTRAINING_BUDGET_V7,STATE,DASHBOARD, frozen actual reports and TRAINING_CURVES.

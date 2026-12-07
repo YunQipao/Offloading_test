@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "cpu_seconds": 18.070962,
+      "id": "v7_prefix_private_bare_import",
+      "receipt_path": "logs/v7/main68_private_bare_import_receipt.json",
+      "receipt_sha256": "e4446127c53afcb19982d4b59b320d3872bfaf5e88c39b6bfbe86abf0c40e0e2",
+      "scope": "PRIVATE_BARE_IMPORTED_NO_WORKTREE_MUTATION"
+    },
+    {
+      "cpu_seconds": 0.132475,
+      "id": "v7_prefix_initial_packet_extract",
+      "receipt_path": "logs/v7/failure_trace_packet_extract_receipt.json",
+      "receipt_sha256": "e25143ddd2b0f34e67bb2cb780eafa7759c50b1b5651daa64ead569d2977288f",
+      "scope": "IDENTICAL_OR_NEW_ONLY"
+    },
+    {
+      "cpu_seconds": 0.5830789999999998,
+      "id": "v7_prefix_local_source_promotion",
+      "receipt_path": "logs/v7/failure_trace_local_promotion_admin_receipt.json",
+      "receipt_sha256": "674f72abe2facc822537028a70359e36bb05969403a6cf8df9cce5cb07beadcb",
+      "scope": "SOURCE_PROMOTED_STILL_HELD"
+    },
+    {
+      "cpu_seconds": 2.0638349999999996,
+      "id": "v7_prefix_remote_supplement_and_promotion",
+      "receipt_path": "logs/v7/failure_trace_remote_promotion_admin_receipt.json",
+      "receipt_sha256": "c4eadefbf73eed7f6b089aa943601701daf486bc6470037479e05101d0e90c37",
+      "scope": "SOURCE_PROMOTED_STILL_HELD"
+    },
+    {
+      "cpu_seconds": 0.007665000000000002,
+      "id": "v7_prefix_canonical_activation_prep",
+      "scope": "stdlib final configuration construction and input hashing only"
+    }
+  ],
+  "measured_cpu_seconds_sum": 20.858016000000003,
+  "unmetered": [
+    "SSH/SCP and tool/provider CPU",
+    "one preliminary read-only SSH hash/Git discovery check",
+    "one failed helper-file path lookup before helper executed",
+    "supplement transport archive generation not instrumented"
+  ]
+}

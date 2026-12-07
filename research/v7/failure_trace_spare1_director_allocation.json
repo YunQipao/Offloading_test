@@ -1,0 +1,20 @@
+{
+  "decision": "ALLOCATE_EXACTLY_ONE_OBSERVATIONAL_PREFIX_UNIT",
+  "run_id": "V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1",
+  "ordinary_units": 1,
+  "physical_prefixes": 1,
+  "max_environment_steps": 300,
+  "cpu_seconds": 60,
+  "wall_seconds": 180,
+  "training_starts": 0,
+  "counterfactual_branches": 0,
+  "purpose": "New public-input/output observation only; no full performance score, old failed result replacement, method repair or positive-outcome retry",
+  "source_old": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "source_proposed": "073fbac99e9517449be8b5736ab8b03fba32a8dca34b9e8d89a71504c921b461",
+  "budget_ordinary_before": 437,
+  "maximum_after": 438,
+  "protected_confirmation_ordinary": 150,
+  "optional_boundary12_not_authorized": true,
+  "launch_authorized": false,
+  "no_second_probe_or_automatic_repair": true
+}

@@ -1,3 +1,15 @@
+<!-- V7-CURRENT-CLOSURE-BOUNDARY -->
+## V7 数学结论与边界（当前证据）
+
+没有新原创定理或通用稳定性/最优性保证。完整轨迹满足样本路径恒等式J=N⁻¹∫n(t)dt=N⁻¹Σ(C_i−r_i)。截断时累计积分只给出保留该必需任务历史的完成扩展下界；CELL ACTUAL MN/.6的176685 job-ms/200=883.425模型ms不是最终J、成功任务均值或惩罚分。三个CPU截断没有足够奖励数据，不虚构同类下界。
+
+小型3任务合法M1锚点达到物理下界J=27，只对该实例有证书。200任务完整同信息因果最优未解；受限策略类、全知Oracle与可部署因果策略严格区分。反事实B标签来自一个配对外生实现及固定后续策略，不是条件期望最优Q。经典PPO、BC、残差回归及成对比较不是新理论贡献。
+
+C可行支持在允许主机闲置的必要条件下成立，不是后验概率、精确剩余quota或Linux服务保证。已测71回调三个节点均完整相位支持，源码全支持路径回到普通SEPARATE评分；不同ACTUAL时刻的动作差异不能被直接归因为历史推断。具体静态推导及独立复核保留在research/v7/，不把经验结果推广为定理。
+
+
+---
+
 # V6最终裁决
 
 实际MLP与3个PPO80训练及110普通评价已完成；当前方法NO-GO晋级，广义A-QN1 INCONCLUSIVE/非活动归档。无GO-CONFIRM/GO-SCALE，封存确认未打开。详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。

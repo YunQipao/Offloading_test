@@ -1,0 +1,15 @@
+{
+  "cpu_seconds_available": 60,
+  "deadline_utc": "2026-12-09T07:02:01+00:00",
+  "learning_ready": true,
+  "logical_configuration_sha256": null,
+  "operation": "candidate_eval",
+  "residual_learning_ready": true,
+  "resource_receipt": "results/v7/raw/V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1/registration.json",
+  "run_id": "V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1",
+  "source_review_A": "research/v7/failure_trace_probe_exact_value_a.md",
+  "source_review_B": "research/v7/failure_trace_probe_exact_reliability_b.md",
+  "source_sha256": "073fbac99e9517449be8b5736ab8b03fba32a8dca34b9e8d89a71504c921b461",
+  "steps_available": 300,
+  "target_spec_sha256": "2449428d42dcf6358665c3e07358f4022b8fd6efd01a70c525014bbb27408b46"
+}

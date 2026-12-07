@@ -1,3 +1,13 @@
+# V7 最终独立裁决
+
+两位fresh native独立Reviewer先审source/config/raw/papers再读分析，均签结当前冻结A/B/C/D方法NO-GO晋级，**无GO-CONFIRM/GO-SCALE**；广义A-QN1为INCONCLUSIVE/非活动归档。原审查、否定数据与历史状态不覆盖。
+
+[A完整报告](research/v7/final_independent_value_a.md)关注实质近邻、机制及研究价值；[B完整报告](research/v7/final_independent_reliability_b.md)关注模型/数值/时钟/数据/计费可靠性。68物理主结果、3条派生及唯一300步诊断均经独立raw审查。没有新的硬实现bug被证明；有明确模型外部有效性、有限覆盖/训练seed及具体方法净值不足。没有把数据不足视为广义问题已证伪，也没有降低门槛包装学习工具为创新。
+
+Root接受证据支持的否定裁决，停止有限探索，不开确认/规模或自动V8。剩余预算不是继续搜参的理由。完整边界见V7_REPORT.md。
+
+---
+
 # V6最终运行状态：非活动诊断归档
 
 两位新的原生独立Reviewer先读代码和全部原始数据，再交叉查阅分析；没有修改被审查方法/原始结果，没有通过自己的方案。ReviewerA新增近邻正文核查，ReviewerB独立核验来源/守恒/奖励/计量/可见性；native同文件系统独立性为流程约束，非OS权限隔离。

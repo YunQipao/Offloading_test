@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "cpu_seconds": 0.224791,
+      "id": "v7_final_prefix_dispatch_self",
+      "scope": "own Root-authorized exact single-run activation/dispatcher partial self CPU; target+runner excluded"
+    },
+    {
+      "cpu_seconds": 1.9796069999999995,
+      "id": "v7_final_prefix_terminal_transport_archive",
+      "scope": "actual remote stdlib terminal raw/budget/registry archive creation partial self CPU, observed tool result chunk5863fd; hashing after timing/startup/finalprint/SSH unmetered"
+    },
+    {
+      "cpu_seconds": 0.040042999999999995,
+      "id": "v7_final_prefix_local_extract",
+      "scope": "local samebytes raw import plus authorized TB/registry synchronization only"
+    },
+    {
+      "cpu_seconds": 0.11513700000000002,
+      "id": "v7_final_prefix_engineering_stream_audit",
+      "scope": "read-only JSON public-return/journal/result/old300 reconstruction; no model/target/physics execution"
+    }
+  ],
+  "exclude_already_billed_runner_cpu_seconds": 0.129794126,
+  "exclude_already_billed_target_cpu_seconds": 19.316374,
+  "measured_cpu_seconds_sum": 2.359577999999999,
+  "unmetered": [
+    "writing/transferring activation script",
+    "SSH/SCP/tool/provider costs",
+    "administrative status reads outside explicitly timed intervals",
+    "final report/addendum serialization"
+  ]
+}

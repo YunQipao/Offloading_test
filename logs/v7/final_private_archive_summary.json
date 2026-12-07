@@ -1,0 +1,17 @@
+{
+  "at_utc": "2026-12-07T02:18:33.847208+00:00",
+  "reviews_sha256": {
+    "research/v7/final_independent_value_a.md": "3bf90ba7630ae4f741da74723fa384df190958bd22377b64fcc3a602ec7c3467",
+    "research/v7/final_independent_reliability_b.md": "8e95c40a9ba096f389cc475980a67e7b53d64427c1022870028a71e7c755ce9e"
+  },
+  "measured_cpu_seconds": 29301.29264030401,
+  "reserved_capacity_seconds": 5317.0,
+  "conservative_remaining_cpu_seconds": 138181.70735969598,
+  "elapsed_wall_seconds": 69392.847208,
+  "ordinary_evaluations": 438,
+  "counterfactual_branches": 1214,
+  "training_starts": 11,
+  "logical_configs": 5,
+  "conservative_learning_steps": 381689,
+  "public_push": false
+}

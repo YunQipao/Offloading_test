@@ -1,3 +1,12 @@
+<!-- V7-FINITE-EVIDENCE-SUMMARY -->
+# V7 已执行证据更新（最终独立审查已签结）
+
+真实任务参考主机CPU测量已提供锚点；未获得安全委派的容器/cgroup控制能力，未做真实Linux quota/祖先竞争实验。官方只读机制和公开论文支持cap非服务保证；合成周期消费桶是E2抽象，不能称真实CFS服务轨迹。此限制未被伪装为已解决。
+
+以下为保留的历史提案、协议及证据。
+
+---
+
 # V7 system evidence — independent first pass
 
 2026-12-06; author: independent System Modeling Agent. Status: evidence and contract draft, NOT MODEL-READY. No simulation, training, container creation, cgroup write or CPU-load experiment was performed. No remote login by this agent.

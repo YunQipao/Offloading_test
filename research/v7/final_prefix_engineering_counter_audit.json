@@ -1,0 +1,164 @@
+{
+  "counter_reconstruction": {
+    "environment_steps": 300,
+    "location_actions": 200,
+    "no_action_advances": 0,
+    "upload_heads": 300,
+    "upload_proposals": 20
+  },
+  "final_result": {
+    "attempted_environment_steps": 300,
+    "clock": "FIXED_5MS",
+    "diagnostic_cap": 300,
+    "diagnostic_prefix": true,
+    "environment_steps": 300,
+    "error": {
+      "message": "CENSORED intentional diagnostic prefix; required tasks remain",
+      "type": "RuntimeError"
+    },
+    "incomplete_advance_accounting": false,
+    "learning_related_steps": 300,
+    "location_actions": 200,
+    "mean_flow_ms": null,
+    "no_action_advances": 0,
+    "observer_calls": 300,
+    "observer_returns": 300,
+    "required_jobs": 200,
+    "reward_denominator": 200,
+    "reward_numerator": -24091,
+    "status": "FAILED",
+    "unfinished_job_ids": [
+      151,
+      183
+    ],
+    "upload_heads": 300,
+    "upload_proposals": 20
+  },
+  "first_public_eligible_none_witnesses": [
+    {
+      "E": [
+        30
+      ],
+      "advance": 4,
+      "last_fallback": null,
+      "time_ms": 30,
+      "upload_reasons": {
+        "10": "LOCAL",
+        "120": "LOCAL",
+        "140": "LOCAL",
+        "160": "UNBOUND",
+        "180": "UNBOUND",
+        "30": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+        "60": "UNBOUND"
+      }
+    },
+    {
+      "E": [
+        160
+      ],
+      "advance": 5,
+      "last_fallback": null,
+      "time_ms": 40,
+      "upload_reasons": {
+        "10": "LOCAL",
+        "120": "LOCAL",
+        "140": "LOCAL",
+        "160": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+        "180": "LOCAL",
+        "30": "DELIVERED_POSITIVE_COMPLETION",
+        "60": "LOCAL",
+        "70": "UNBOUND"
+      }
+    },
+    {
+      "E": [
+        70,
+        160
+      ],
+      "advance": 6,
+      "last_fallback": null,
+      "time_ms": 50,
+      "upload_reasons": {
+        "10": "LOCAL",
+        "120": "LOCAL",
+        "140": "LOCAL",
+        "160": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+        "180": "LOCAL",
+        "30": "DELIVERED_POSITIVE_COMPLETION",
+        "60": "LOCAL",
+        "70": "ACKED_INCOMPLETE_PUBLIC_VIEW"
+      }
+    },
+    {
+      "E": [
+        40,
+        50,
+        160
+      ],
+      "advance": 9,
+      "last_fallback": null,
+      "time_ms": 80,
+      "upload_reasons": {
+        "10": "LOCAL",
+        "120": "LOCAL",
+        "130": "DELIVERED_POSITIVE_COMPLETION",
+        "140": "LOCAL",
+        "160": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+        "170": "LOCAL",
+        "180": "LOCAL",
+        "30": "DELIVERED_POSITIVE_COMPLETION",
+        "40": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+        "50": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+        "60": "LOCAL",
+        "70": "DELIVERED_POSITIVE_COMPLETION"
+      }
+    },
+    {
+      "E": [
+        40,
+        50,
+        160
+      ],
+      "advance": 11,
+      "last_fallback": null,
+      "time_ms": 100,
+      "upload_reasons": {
+        "10": "LOCAL",
+        "100": "UNBOUND",
+        "110": "LOCAL",
+        "120": "LOCAL",
+        "130": "DELIVERED_POSITIVE_COMPLETION",
+        "140": "LOCAL",
+        "160": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+        "170": "LOCAL",
+        "180": "LOCAL",
+        "30": "DELIVERED_POSITIVE_COMPLETION",
+        "40": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+        "50": "ACKED_INCOMPLETE_PUBLIC_VIEW",
+        "60": "LOCAL",
+        "70": "DELIVERED_POSITIVE_COMPLETION",
+        "80": "LOCAL"
+      }
+    }
+  ],
+  "limits": [
+    "Counter equality does not recover original missing input/action identities",
+    "A new public-eligible None is not residual causality or infinite physical deadlock proof",
+    "Prefix has no final all-task objective or improved performance result"
+  ],
+  "measured_partial_analysis_cpu_seconds": 0.11513700000000002,
+  "new_stream_pairs": 300,
+  "original_counter_rows_equal": 300,
+  "runner_cpu_seconds": 0.129794126,
+  "stats": {
+    "fallback_nonnull": 0,
+    "non_none": 20,
+    "none": 280,
+    "none_emptyE": 2,
+    "none_nonemptyE": 278,
+    "sent": 20
+  },
+  "status": "ENGINEERING_COUNTER_AND_PAIRING_VERIFIED_NOT_SCIENTIFIC_APPROVAL",
+  "target_cpu_seconds": 19.316374,
+  "wall_seconds": 0.118352209
+}

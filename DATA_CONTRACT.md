@@ -1,3 +1,12 @@
+<!-- V7-FINITE-EVIDENCE-SUMMARY -->
+# V7 已执行证据更新（最终独立审查已签结）
+
+B实际生成20父世界、389状态、1040分支与1134配对标签；12FIT/8开发信号按世界划分。原始随机实现+固定后续策略的标签不是条件期望最优Q。D另有2400唯一路线、885非强制上传教师标签，重复曝光不是新增独立样本。新数据确实使用，但没有形成跨条件稳定部署优势；封存确认未使用。
+
+以下为保留的历史提案、协议及证据。
+
+---
+
 # V7 data contract — prospective, learning held
 
 No counterfactual sample generated, no training approval. Existing V6 selected-route data remain historical only. Public input: delivered facts/history and own actions; actor receives neither latent evaluator state nor retrospective reward/labels. Teacher labels are controlled continuation values, never unrestricted oracle optima by assertion.

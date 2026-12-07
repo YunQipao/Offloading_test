@@ -1,0 +1,15 @@
+{
+  "scope": "SOURCE_PROMOTION_ONLY_AFTER_ALL68_BACKUP_NO_LAUNCH",
+  "run_id": "V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1",
+  "source_promotion_authorized": true,
+  "launch_authorized": false,
+  "spare_allocation_path": "research/v7/failure_trace_spare1_director_allocation.json",
+  "spare_allocation_sha256": "b316964bfc7c7a47e76e4c9cfad2ec368f2c3bbf6f7d7ce4d8876814f7847a2f",
+  "private_git_freeze_receipt": "logs/v7/main68_private_git_freeze_receipt.json",
+  "private_git_checkpoint": "942deb7c622e5e3b3bd4014801c945093f25b2d9",
+  "old_MF": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "new_MF": "073fbac99e9517449be8b5736ab8b03fba32a8dca34b9e8d89a71504c921b461",
+  "only_file": "scripts/v7_candidate_entry.py",
+  "all_method_numeric_and_physics_files_unchanged": true,
+  "actual_launch_requires_final_config_AB_and_live_permit": true
+}

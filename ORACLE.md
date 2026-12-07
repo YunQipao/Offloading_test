@@ -1,3 +1,12 @@
+<!-- V7-FINITE-EVIDENCE-SUMMARY -->
+# V7 已执行证据更新（最终独立审查已签结）
+
+小型3任务完整M1已获J=27模型ms证书；物理乐观下界有效。此前受限策略类/场景树不能冒充200任务完整同信息最优。没有把全知未来交给在线候选；Oracle差距与原创性/在线可用收益严格分开。正式因果最优仍是CONTROLLED_LIMITATION，不据此宣称成熟方法接近一般最优。
+
+以下为保留的历史提案、协议及证据。
+
+---
+
 # V7 reference hierarchy — prospective draft
 
 Status: DESIGN ONLY, independent v7_oracle, 2026-12-06. No computed optimum or measured gap. Source evidence research/v7/oracle_initial.md. Only reviewers/Director may approve benchmark execution.

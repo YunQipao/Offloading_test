@@ -1,3 +1,26 @@
+<!-- V7-CURRENT-CLOSURE-BOUNDARY -->
+## 最新有限评价后的关闭边界
+
+此表更新当前范围，不删除早期发现。FIXED_VERIFIED仅覆盖已检查接口和实际证据，不是普遍证明。
+
+|问题|当前状态|证据与边界|
+|---|---|---|
+|任务/数据/资源、因果与全任务目标|FIXED_VERIFIED|主矩阵64完整轨迹各200唯一必需任务，J/holding一致；4截断保持未知，不删失败|
+|公开信息、M1合法动作与训练评价接口|FIXED_VERIFIED|受影响平台14项、数值/序列化/模型identity审计及实际训练部署；不声称形式化全路径安全|
+|固定与实际时钟混用|FIXED_VERIFIED|固定4+1训练/结构评价，ACTUAL重新运行actor所需推理、合法性与公共控制；不同时间轴不直接扣差|
+|反事实标签及覆盖|FIXED_VERIFIED|20父世界/389状态/1040分支实际生成；条件实现值而非期望最优Q作为CONTROLLED_LIMITATION|
+|保存加载、计数、梯度与续训|FIXED_VERIFIED|C3受影响审计+实际同源240episode续训；训练成功不等于有效学习|
+|Linux quota服务真实性|CONTROLLED_LIMITATION|无安全委派测量权限，只读证据+E2理想消费上限；cap非服务保证|
+|持续本地竞争|CONTROLLED_LIMITATION|名义rho已重建，有限到达的实际本地等待仍弱；不为结果修改负载|
+|200任务完整同信息因果最优|CONTROLLED_LIMITATION|小型完整M1证书可查，大规模仍未解；不声称简单法近一般最优|
+|统计与确认|CONTROLLED_LIMITATION|仅少量公开世界/1个D训练seed；未打开确认，无GO-CONFIRM/SCALE|
+|C支持推断有效性|CONTROLLED_LIMITATION|71回调全支持，未出现评分使用的收缩；不能宣称历史信息普遍无用|
+|失败状态可解释性|CONTROLLED_LIMITATION|唯一300步新公开观察完成且计数匹配；新前缀有278次非空公开可选集却返回None。原CPU截断丢失动作流无法恢复，不证明旧后续/无限死锁；不据此继续修法|
+|资源计量|FIXED_VERIFIED|独立V7账本、wait4、失败容量保守计费；未测管理/推理成本保留未测，非零|
+
+
+---
+
 # V7 issue closure — auditable initial register
 
 2026-12-06. Design is not verification. MODEL has scoped E2 admission; BENCHMARK/LEARNING gates remain pending. V6 evidence is inherited only within its old scope. No confirmation payload opened. New failure evidence or an approved scientific contract change is required to reopen a FIXED_VERIFIED item.

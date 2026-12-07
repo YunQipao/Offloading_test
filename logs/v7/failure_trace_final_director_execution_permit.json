@@ -1,0 +1,25 @@
+{
+  "at_utc": "2026-12-07T02:10:17.343794+00:00",
+  "authorized_by": "Research Director /root after independent final exact-byte A/B PASS",
+  "scope": "EXACTLY_ONE_PUBLIC_OBSERVATIONAL_PREFIX_NO_SCIENTIFIC_REPAIR",
+  "run_id": "V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1",
+  "source_manifest": "073fbac99e9517449be8b5736ab8b03fba32a8dca34b9e8d89a71504c921b461",
+  "files_sha256": {
+    "research/v7/final_prefix_activated_value_a.md": "847970abc937413026d34e71124aea3797bf6b62f438f0767558f3fbebee6eec",
+    "research/v7/final_prefix_activated_reliability_b.md": "d9def74639ce806f262d6eb2099251966154a54f024f4cb69262b184c34c2823",
+    "configs/v7/learning_target_V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1.json": "4049393d9b97eeacd609da71aa5ab54bc1b0a83706434fa840eb10d256f3ca0c",
+    "configs/v7/V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1.json": "26a7db585d91acc8750aba286b0d5253514875f75c727f615b3a94725d94d04a",
+    "logs/v7/final_prefix_engineering_administration.json": "b4bfdee4522b1452ee87accfd2ce4b2cafc05384041b80e99f9a1cf729343122"
+  },
+  "launch_authorized": true,
+  "conditions": [
+    "fresh remote resource/affinity/memory/disk/thread/deadline/legacy/input/source/config/book preflight",
+    "budget ordinary exactly437/idle hold/emptyapprovals/no blockers or leases before exact run release",
+    "preserve150ordinary43200CPU750000stepsconfirmation",
+    "exact existing runner single candidate_eval,1ordinary300adv0CF0starts60CPU180wall",
+    "separately copy receipts raw budget registry after terminal; no second diagnostic, retry, new method or scientific revision",
+    "intentional stepcap FAILED/Jnull is expected censored observational outcome; independently audit actual counters",
+    "reset hold/empty per-run approvals on terminal without changing history"
+  ],
+  "public_push_authorized": false
+}

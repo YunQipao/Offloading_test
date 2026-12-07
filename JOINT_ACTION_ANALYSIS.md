@@ -1,3 +1,12 @@
+<!-- V7-FINITE-EVIDENCE-SUMMARY -->
+# V7 已执行证据更新（最终独立审查已签结）
+
+M1位置与上传控制已在共用信息、动作、物理及成本契约下实际运行。MN/.6固定时钟AVG M0→M1为89.410→89.270，Separate为91.000→90.680模型ms；MN/.9并非一致改善。它说明特定动作权限有条件性价值，不证明候选算法原创或一般收益。ACTUAL需要重新评价，不能从固定时钟提升直接扣计算成本推导。
+
+以下为保留的历史提案、协议及证据。
+
+---
+
 # V7 joint action contract — prospective draft
 
 Status DESIGN ONLY; no optimization-space result or platform approval.

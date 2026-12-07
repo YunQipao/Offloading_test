@@ -1,0 +1,9 @@
+{
+  "status": "PRIVATE_BUNDLE_CREATED_NO_PUSH",
+  "commit": "942deb7c622e5e3b3bd4014801c945093f25b2d9",
+  "archive_path": "logs/v7/transfers/main68_private.bundle",
+  "sha256": "3bc09dd7aa725684d67cf4dfdf2fc56562d8f8abf3379527c5e864d361da1f34",
+  "bytes": 534422164,
+  "partial_self_and_waited_git_cpu_seconds": 35.204778000000005,
+  "scope": "own+waited Git; throughprewrite, imports/finalwrite/tools/provider unmetered"
+}

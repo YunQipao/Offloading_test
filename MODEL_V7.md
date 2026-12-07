@@ -1,3 +1,12 @@
+<!-- V7-FINITE-EVIDENCE-SUMMARY -->
+# V7 已执行证据更新（最终独立审查已签结）
+
+已完成限定E2模型审查和实际运行：20用户×10任务、3边缘节点、两种CPU任务及三档名义负载。不是Linux真实quota服务校准或真实移动部署。M1共用位置与合法可暂停上传动作，M2未开放。完整200任务最优未解。下文早期pending为历史，实际范围以TRAINING_BUDGET_V7.json gates和独立报告为准。
+
+以下为保留的历史提案、协议及证据。
+
+---
+
 # V7 shared model — independent proposed contract (not frozen)
 
 Status: scoped E2 MODEL-READY granted by independent A/B for S20×10/L3×2; application-grounded extension is pending review. BENCHMARK-READY/LEARNING-READY remain pending. Earlier draft gaps below are preserved with explicit current corrections. Old M0/source/results remain immutable. New code must be V7-specific. No algorithm or training may adopt this draft silently.

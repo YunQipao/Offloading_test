@@ -2243,6 +2243,541 @@
       "ordinary_evaluations": 0,
       "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
       "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.081542,
+      "id": "V7_MATRIX_LAUNCH_SELF",
+      "measured_partial_cpu_seconds": 0.081542,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.080904,
+      "id": "V7_MATRIX_STATUS1",
+      "measured_partial_cpu_seconds": 0.080904,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.073829,
+      "id": "V7_MATRIX_STATUS2",
+      "measured_partial_cpu_seconds": 0.073829,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.076415,
+      "id": "V7_MATRIX_STATUS3",
+      "measured_partial_cpu_seconds": 0.076415,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.075418,
+      "id": "V7_MATRIX_PROGRESS1",
+      "measured_partial_cpu_seconds": 0.075418,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.074546,
+      "id": "V7_MATRIX_PROGRESS2",
+      "measured_partial_cpu_seconds": 0.074546,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.072779,
+      "id": "V7_MATRIX_STOP_STATUS",
+      "measured_partial_cpu_seconds": 0.072779,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.087142,
+      "id": "V7_MATRIX_FAILED_RECEIPT_READ",
+      "measured_partial_cpu_seconds": 0.087142,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 2.677546,
+      "id": "V7_MATRIX_RAW_FIRST9_ARCHIVE",
+      "measured_partial_cpu_seconds": 2.677546,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.092466,
+      "id": "V7_MATRIX_RAW_FIRST9_EXTRACT",
+      "measured_partial_cpu_seconds": 0.092466,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.303755,
+      "id": "V7_RIDGE_TERMINAL_CLOSURE_SELF",
+      "measured_partial_cpu_seconds": 0.303755,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.313935,
+      "id": "V7_D240_CURVES_ADMIN_1",
+      "measured_partial_cpu_seconds": 0.313935,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.317367,
+      "id": "V7_D240_CURVES_ADMIN_2",
+      "measured_partial_cpu_seconds": 0.317367,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.301835,
+      "id": "V7_MATRIX_FIRST9_ANALYSIS_1",
+      "measured_partial_cpu_seconds": 0.301835,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.300847,
+      "id": "V7_MATRIX_FIRST9_ANALYSIS_2",
+      "measured_partial_cpu_seconds": 0.300847,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial self administration only, target/runner/sampleCPU never doublecharged",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.142711,
+      "id": "V7_MATRIX57_LAUNCH_SYNC",
+      "measured_partial_cpu_seconds": 0.142711,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.075912,
+      "id": "V7_MATRIX57_STATUS1",
+      "measured_partial_cpu_seconds": 0.075912,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.074651,
+      "id": "V7_MATRIX57_STATUS2",
+      "measured_partial_cpu_seconds": 0.074651,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.075308,
+      "id": "V7_MATRIX57_STATUS3",
+      "measured_partial_cpu_seconds": 0.075308,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.073918,
+      "id": "V7_MATRIX57_STATUS4",
+      "measured_partial_cpu_seconds": 0.073918,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.078054,
+      "id": "V7_MATRIX57_STOP_READ",
+      "measured_partial_cpu_seconds": 0.078054,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 3.998011,
+      "id": "V7_MATRIX_NEXT13_ARCHIVE",
+      "measured_partial_cpu_seconds": 3.998011,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.116516,
+      "id": "V7_MATRIX_NEXT13_EXTRACT",
+      "measured_partial_cpu_seconds": 0.116516,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial own administration; no target/runnerCPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.829783,
+      "id": "V7_MATRIX_FIRST22_ANALYSIS",
+      "measured_partial_cpu_seconds": 0.829783,
+      "ordinary_evaluations": 0,
+      "scope": "analyst own partial stdlib read/hash/arithmetic; no physics/model/targets",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.320556,
+      "id": "V7_RIDGE_MN09_TERMINAL_CLOSURE_SELF",
+      "measured_partial_cpu_seconds": 0.320556,
+      "ordinary_evaluations": 0,
+      "scope": "partial measured self administration only; no target/runner doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.20189,
+      "id": "V7_MATRIX44_SYNC_LAUNCH",
+      "measured_partial_cpu_seconds": 0.20189,
+      "ordinary_evaluations": 0,
+      "scope": "partial measured self administration only; no target/runner doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.076565,
+      "id": "V7_MATRIX44_STATUS1",
+      "measured_partial_cpu_seconds": 0.076565,
+      "ordinary_evaluations": 0,
+      "scope": "partial measured self administration only; no target/runner doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.074353,
+      "id": "V7_MATRIX44_STATUS2",
+      "measured_partial_cpu_seconds": 0.074353,
+      "ordinary_evaluations": 0,
+      "scope": "partial own measured administration only",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.573518,
+      "id": "V7_MATRIX_NEXT2_ARCHIVE",
+      "measured_partial_cpu_seconds": 0.573518,
+      "ordinary_evaluations": 0,
+      "scope": "partial own measured administration only",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.069877,
+      "id": "V7_MATRIX_NEXT2_EXTRACT",
+      "measured_partial_cpu_seconds": 0.069877,
+      "ordinary_evaluations": 0,
+      "scope": "partial own measured administration only",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.357261,
+      "id": "V7_CELL_MN09_TERMINAL_CLOSURE_SELF",
+      "measured_partial_cpu_seconds": 0.357261,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial own administration only, no target/runner doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.332524,
+      "id": "V7_MATRIX42_SYNC_LAUNCH",
+      "measured_partial_cpu_seconds": 0.332524,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial own administration only, no target/runner doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.07561,
+      "id": "V7_MATRIX42_STATUS1",
+      "measured_partial_cpu_seconds": 0.07561,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial own administration only, no target/runner doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.080158,
+      "id": "V7_MATRIX42_STATUS2",
+      "measured_partial_cpu_seconds": 0.080158,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial own administration only, no target/runner doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 1.397502,
+      "id": "V7_MAIN66_DISPATCH_SELF",
+      "measured_partial_cpu_seconds": 1.397502,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 4.656809,
+      "id": "V7_MAIN57_DISPATCH_SELF",
+      "measured_partial_cpu_seconds": 4.656809,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 2.151402,
+      "id": "V7_MAIN44_DISPATCH_SELF",
+      "measured_partial_cpu_seconds": 2.151402,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 9.2448,
+      "id": "V7_MAIN42_DISPATCH_SELF",
+      "measured_partial_cpu_seconds": 9.2448,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 4.981595,
+      "id": "V7_FINAL16_DISPATCH_SELF",
+      "measured_partial_cpu_seconds": 4.981595,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 5.454676,
+      "id": "V7_MAIN66_ARCHIVE_LAST16",
+      "measured_partial_cpu_seconds": 5.454676,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.132871,
+      "id": "V7_MAIN66_EXTRACT_LAST16",
+      "measured_partial_cpu_seconds": 0.132871,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.078357,
+      "id": "V7_MAIN66_TARGET_STATUSFINAL",
+      "measured_partial_cpu_seconds": 0.078357,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.28541,
+      "id": "V7_C_PAIR_SYNC_LAUNCH",
+      "measured_partial_cpu_seconds": 0.28541,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.082288,
+      "id": "V7_C_PAIR_STATUS",
+      "measured_partial_cpu_seconds": 0.082288,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 1.082389,
+      "id": "V7_C_PAIR_ARCHIVE",
+      "measured_partial_cpu_seconds": 1.082389,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.086689,
+      "id": "V7_C_PAIR_EXTRACT",
+      "measured_partial_cpu_seconds": 0.086689,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 2.29561,
+      "id": "V7_MAIN66_ANALYSIS_ADMIN1",
+      "measured_partial_cpu_seconds": 2.29561,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.006664,
+      "id": "V7_MAIN66_ANALYSIS_ADMIN2",
+      "measured_partial_cpu_seconds": 0.006664,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.667812,
+      "id": "V7_C_INTEGRATION_ADMIN",
+      "measured_partial_cpu_seconds": 0.667812,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.09923,
+      "id": "V7_FIXED_PRIOR_ACTUAL_AUDIT",
+      "measured_partial_cpu_seconds": 0.09923,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.088274,
+      "id": "V7_FIXED_PRIOR_MATERIALIZATION",
+      "measured_partial_cpu_seconds": 0.088274,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 8.172203,
+      "id": "V7_FULL68_BACKUP_ARCHIVE",
+      "measured_partial_cpu_seconds": 8.172203,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.189125,
+      "id": "V7_DIAG_PACKET_SOURCEONLY_WRITER",
+      "measured_partial_cpu_seconds": 0.189125,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.001316,
+      "id": "V7_DIAG_GITPORTABILITY_WRITER",
+      "measured_partial_cpu_seconds": 0.001316,
+      "ordinary_evaluations": 0,
+      "scope": "measured partial administration only; no target/runner CPU doublecharge",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 2.907688,
+      "id": "V7_PRIVATE_MAIN68_GIT_FREEZE",
+      "measured_partial_cpu_seconds": 2.907688,
+      "ordinary_evaluations": 0,
+      "scope": "measured private local Git freeze self plus waited children; no target CPU",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 35.204778,
+      "id": "V7_PRIVATE_MAIN68_GIT_BUNDLE",
+      "measured_partial_cpu_seconds": 35.204778,
+      "ordinary_evaluations": 0,
+      "scope": "measured private Git bundle creation self plus waited children; no target CPU",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 18.070962,
+      "id": "v7_prefix_private_bare_import",
+      "measured_partial_cpu_seconds": 18.070962,
+      "ordinary_evaluations": 0,
+      "receipt_path": "logs/v7/main68_private_bare_import_receipt.json",
+      "receipt_sha256": "e4446127c53afcb19982d4b59b320d3872bfaf5e88c39b6bfbe86abf0c40e0e2",
+      "scope": "PRIVATE_BARE_IMPORTED_NO_WORKTREE_MUTATION",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.132475,
+      "id": "v7_prefix_initial_packet_extract",
+      "measured_partial_cpu_seconds": 0.132475,
+      "ordinary_evaluations": 0,
+      "receipt_path": "logs/v7/failure_trace_packet_extract_receipt.json",
+      "receipt_sha256": "e25143ddd2b0f34e67bb2cb780eafa7759c50b1b5651daa64ead569d2977288f",
+      "scope": "IDENTICAL_OR_NEW_ONLY",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.5830789999999998,
+      "id": "v7_prefix_local_source_promotion",
+      "measured_partial_cpu_seconds": 0.5830789999999998,
+      "ordinary_evaluations": 0,
+      "receipt_path": "logs/v7/failure_trace_local_promotion_admin_receipt.json",
+      "receipt_sha256": "674f72abe2facc822537028a70359e36bb05969403a6cf8df9cce5cb07beadcb",
+      "scope": "SOURCE_PROMOTED_STILL_HELD",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 2.0638349999999996,
+      "id": "v7_prefix_remote_supplement_and_promotion",
+      "measured_partial_cpu_seconds": 2.0638349999999996,
+      "ordinary_evaluations": 0,
+      "receipt_path": "logs/v7/failure_trace_remote_promotion_admin_receipt.json",
+      "receipt_sha256": "c4eadefbf73eed7f6b089aa943601701daf486bc6470037479e05101d0e90c37",
+      "scope": "SOURCE_PROMOTED_STILL_HELD",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.007665000000000002,
+      "id": "v7_prefix_canonical_activation_prep",
+      "measured_partial_cpu_seconds": 0.007665000000000002,
+      "ordinary_evaluations": 0,
+      "scope": "stdlib final configuration construction and input hashing only",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.224791,
+      "id": "v7_final_prefix_dispatch_self",
+      "measured_partial_cpu_seconds": 0.224791,
+      "ordinary_evaluations": 0,
+      "scope": "own Root-authorized exact single-run activation/dispatcher partial self CPU; target+runner excluded",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 1.9796069999999995,
+      "id": "v7_final_prefix_terminal_transport_archive",
+      "measured_partial_cpu_seconds": 1.9796069999999995,
+      "ordinary_evaluations": 0,
+      "scope": "actual remote stdlib terminal raw/budget/registry archive creation partial self CPU, observed tool result chunk5863fd; hashing after timing/startup/finalprint/SSH unmetered",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.040042999999999995,
+      "id": "v7_final_prefix_local_extract",
+      "measured_partial_cpu_seconds": 0.040042999999999995,
+      "ordinary_evaluations": 0,
+      "scope": "local samebytes raw import plus authorized TB/registry synchronization only",
+      "training_starts": 0
+    },
+    {
+      "cpu_seconds": 0.11513700000000002,
+      "id": "v7_final_prefix_engineering_stream_audit",
+      "measured_partial_cpu_seconds": 0.11513700000000002,
+      "ordinary_evaluations": 0,
+      "scope": "read-only JSON public-return/journal/result/old300 reconstruction; no model/target/physics execution",
+      "training_starts": 0
+    },
+    {
+      "id": "V7_AFTERfinal_RECONCILIATION_SELF_PARTIAL",
+      "measured_partial_cpu_seconds": 0.092824,
+      "ordinary_evaluations": 0,
+      "scope": "selfrusage through prewrite; final serialization/write/exit/SSH unmetered",
+      "training_starts": 0
     }
   ],
   "authorization": "Explicit V7 user directive",
@@ -2256,7 +2791,8 @@
     "approved_code_hashes": [
       "e0915e29d9438c1660d17146d720c34ae735060ef167f1d311b84d618cfd77a8",
       "538157a477bdf8f1a025b2e3d73578625ea07a7295f0de465518efc74461a081",
-      "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256"
+      "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+      "073fbac99e9517449be8b5736ab8b03fba32a8dca34b9e8d89a71504c921b461"
     ],
     "approved_config_hashes": [
       "1294ed1cbbcd7b8f52f5bf26cce32e16e2903ad4c8ac5511483a4107f7b541aa",
@@ -2363,7 +2899,8 @@
       "793b24d25f2e5af7e25c8a083ad66c67acb40ce3169c3d8fde930fb10a99c3dd",
       "971f115023e2e7d48c42b989cc80dd987e9efde487fad5ed555ca5bc0c67d932",
       "35b7b49916f353fd6e59afb4124a65ef401d4869fd75b379f957b108a806dee3",
-      "db9cff30a19ba5d959848d5bf5b64b1dfa8f19573ccfc39f445524a62d67e82f"
+      "db9cff30a19ba5d959848d5bf5b64b1dfa8f19573ccfc39f445524a62d67e82f",
+      "26a7db585d91acc8750aba286b0d5253514875f75c727f615b3a94725d94d04a"
     ],
     "audit_ready_scope": "Exactly C_SUPPORT_AUDIT_FIT02 data-only audit; no C physical pair, model training, deployment or confirmation",
     "confirmation_open": false,
@@ -2693,7 +3230,7 @@
     "counterfactual_branches": 1214,
     "counterfactual_parent_environment_steps": 2969,
     "counterfactual_reserved_branches": 0,
-    "cpu_reserved_seconds": 5307.0,
+    "cpu_reserved_seconds": 5317.0,
     "data_generation_environment_steps": 2374,
     "evaluation_environment_steps": 30083,
     "evaluation_location_actions": 21513,
@@ -2701,14 +3238,14 @@
     "evaluation_upload_proposals": 14368,
     "gpu_seconds": 0,
     "learning_completed_actualphysicalticks": 961708,
-    "learning_completed_environment_steps": 379165,
-    "learning_completed_location_actions": 185922,
+    "learning_completed_environment_steps": 379465,
+    "learning_completed_location_actions": 186122,
     "learning_completed_no_action_advances": 5643,
-    "learning_completed_upload_heads": 373522,
-    "learning_completed_upload_proposals": 312823,
+    "learning_completed_upload_heads": 373822,
+    "learning_completed_upload_proposals": 312843,
     "learning_conservative_unobserved_capacity_charged": 2221,
-    "learning_evaluation_environment_steps": 27196,
-    "learning_related_environment_steps": 381389,
+    "learning_evaluation_environment_steps": 27496,
+    "learning_related_environment_steps": 381689,
     "learning_steps_reserved": 0,
     "logical_training_config_hashes": [
       "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a",
@@ -2717,10 +3254,10 @@
       "bd585d0d41aca33ae8c8848ebadf0703b446424c8a24039da01bf58dc20ff3b1",
       "1b09614f62225c923de3a189a516252ad7693c6eff8a8b97097c817c220a961c"
     ],
-    "measured_administration_cpu_seconds": 299.8588924330003,
-    "measured_experiment_cpu_seconds": 28821.29571800001,
-    "measured_runner_cpu_seconds": 45.556453744999985,
-    "ordinary_evaluations": 437,
+    "measured_administration_cpu_seconds": 414.99430043300026,
+    "measured_experiment_cpu_seconds": 28840.61209200001,
+    "measured_runner_cpu_seconds": 45.686247870999985,
+    "ordinary_evaluations": 438,
     "route_B_cf_reserved_branches": 0,
     "route_B_counterfactual_branches": 1047,
     "route_B_dependency_cf_attempts": 7,
@@ -4950,6 +5487,11 @@
       {
         "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
         "run_id": "V7_C_SUPPORT_MN06_ACTUAL",
+        "seconds": 10
+      },
+      {
+        "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+        "run_id": "V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1",
         "seconds": 10
       }
     ],

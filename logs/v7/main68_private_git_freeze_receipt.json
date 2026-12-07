@@ -1,0 +1,15 @@
+{
+  "status": "PRIVATE_GIT_COMMITTED_ALL755_BLOBS_VERIFIED",
+  "commit": "942deb7c622e5e3b3bd4014801c945093f25b2d9",
+  "tag": "v7-main68-mf550b-private",
+  "tree_prefix": "",
+  "at_utc": "2026-12-07T01:51:22.458836+00:00",
+  "source_sha256": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+  "source_blob_count": 80,
+  "raw_blob_count": 675,
+  "manifest": "research/v7/frozen_main68_mf550b.json",
+  "manifest_sha256": "42754f837e54868320206dde0cddb775eebe778aacf72860fb272d6b33f8836e",
+  "partial_self_plus_waited_git_cpu_seconds": 2.9076880000000003,
+  "scope": "own stdlib+waited git only throughprewrite; imports/finalwrite/tools/provider unmetered; no targets/physics",
+  "public_push": false
+}

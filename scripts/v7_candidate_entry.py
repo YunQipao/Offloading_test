@@ -23,6 +23,48 @@ def finite_evidence(x):
     if isinstance(x,(list,tuple)):return [finite_evidence(v) for v in x]
     return x
 
+# SOURCE-ONLY OPTIONAL OBSERVER PROPOSAL; not launch permission.
+FAILURE_TRACE_RUN_ID = 'V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1'
+
+def failure_trace_guard(spec):
+    enabled = spec.get('failure_trace_probe', False)
+    if type(enabled) is not bool: raise ValueError('diagnostic flag must be bool')
+    if not enabled: return False
+    expected = dict(run_id=FAILURE_TRACE_RUN_ID, policy='ROUTE_B', b_variant='RIDGE',
+        application='MOBILENET', rho=.6, clock='FIXED_5MS', seed=783974200425960,
+        split='validation', public_pool_path='research/v7/train_validation_seed_pools.json',
+        artifact_path='results/v7/raw/V7_B_FULL20_RIDGE_1/target/fit/artifact.json',
+        artifact_sha256='1b9e8dcf85d543b351805b6f58692f03c308ab7e3f44e7a9c0e73c46110555c3',
+        training_config_hash='2036c6218c728442574ac51c514627e00bbd727e1e49baa5d844f2c80f282365',
+        training_source_hash='550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256',
+        training_model_seed=None, max_learning_related_steps=300,
+        physical_episodes=1, ordinary_units=1, counterfactual_branches=0, training_starts=0,
+        generator_source_sha256='dcd9f9f312627738b878b6ceaaec173741d38ce96358e37b9cc03848cf9906a8')
+    if any(k not in spec or type(spec[k]) is not type(v) or spec[k] != v for k,v in expected.items()):
+        raise ValueError('unreviewed diagnostic identity')
+    return True
+
+class PublicFailureTrace:
+    """One unchanged actor call; only the actual public argument and return.
+
+    No actor input reconstruction, replay, predictor call or physics access.
+    Errors propagate; failed telemetry is not silently complete evidence.
+    """
+    def __init__(self, actor, output):
+        self.actor=actor; self.path=output/'public_failure_trace.jsonl'
+        self.advance=0; self.calls=0; self.returned=0
+    def __call__(self, public):
+        if not 1 <= self.advance <= 300: raise RuntimeError('diagnostic prefix guard')
+        self.calls+=1
+        # Synchronously serialize before actor can mutate its own detached view.
+        append(self.path,dict(event='PUBLIC_INPUT',advance=self.advance,
+            callback=self.calls,public=public))
+        action=self.actor(public)
+        append(self.path,dict(event='ACTOR_RETURN',advance=self.advance,
+            callback=self.calls,action=action,last_fallback=self.actor.last_fallback))
+        self.returned+=1
+        return action  # exact object returned once to the unchanged SharedGuard
+
 class MinimalLocal:
     """Constant all-local control without unused predictor/history construction."""
     def __call__(self,public):
@@ -95,6 +137,7 @@ def run_one(*,root,spec,output,permit):
     if (spec['phase'],spec['operation'],spec['ordinary_units'],spec['training_starts'],spec['counterfactual_branches'])!=('V7','candidate_eval',1,0,0):raise ValueError('one ordinary only')
     if (spec['users'],spec['jobs_per_user'])!=(20,10):raise ValueError('frozen dimensions')
     if spec['clock'] not in ('FIXED_5MS','ACTUAL_WALL'):raise ValueError('clock')
+    failure_trace_enabled=failure_trace_guard(spec)
     pool=spec['public_pool_path']
     if pool not in ('research/v7/train_validation_seed_pools.json','research/v7/train_validation_gray_amendment.json'):raise ValueError('public pool only')
     data=json.loads((root/pool).read_text())
@@ -110,15 +153,19 @@ def run_one(*,root,spec,output,permit):
     if spec['clock']=='ACTUAL_WALL':config=with_clock(config,'ACTUAL_WALL')
     exclusive(output/'physical_config_recipe.json',private_config_to_wire(config,generator_source_sha256=spec['generator_source_sha256']))
     actor=actor_from_spec(root,spec);episode=JointEpisode(config)
+    trace_actor=PublicFailureTrace(actor,output) if failure_trace_enabled else None
     total=Fraction();attempts=completed=0;status='FAILED';error=None
     last_c_logged_invocations=0  # C telemetry only; no actor state update
     c_logging_errors=[]  # diagnostic failures never replace physical outcome
     try:
         while not (episode._env.terminated or episode._env.truncated):
-            if attempts>=spec['max_learning_related_steps']:raise RuntimeError('step cap')
+            if attempts>=spec['max_learning_related_steps']:
+                if failure_trace_enabled:raise RuntimeError('CENSORED intentional diagnostic prefix; required tasks remain')
+                raise RuntimeError('step cap')
             attempts+=1
             append(output/'registration_progress.jsonl',dict(event='ADVANCE_REGISTER',ordinal=attempts))
-            reward,done,truncated,info=episode.step(actor);completed+=1;total+=reward
+            if failure_trace_enabled:trace_actor.advance=attempts
+            reward,done,truncated,info=episode.step(trace_actor if failure_trace_enabled else actor);completed+=1;total+=reward
             if spec['policy']=='ROUTE_C':
                 # Public bookkeeping read after step; no rescore/filter replay.
                 # JSON supports these bool/str/int/None/dict/tuple values and
@@ -172,6 +219,9 @@ def run_one(*,root,spec,output,permit):
             required_jobs=len(env.jobs),unfinished_job_ids=[j for j,v in env.jobs.items() if v['usable_ms'] is None],
             mean_flow_ms=float(env.holding/len(env.jobs)) if status=='COMPLETE' else None,clock=spec['clock'],
             incomplete_advance_accounting=attempts!=completed,
+            **(dict(diagnostic_prefix=True,observer_calls=trace_actor.calls,
+                observer_returns=trace_actor.returned,diagnostic_cap=300)
+                if failure_trace_enabled else {}),
             **(dict(mechanism_logging_errors=c_logging_errors,
                 mechanism_evidence_complete=not c_logging_errors,
                 mechanism_valid=c_final['mechanism_valid'] if not c_logging_errors else None)

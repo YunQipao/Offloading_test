@@ -1,3 +1,12 @@
+<!-- V7-FINAL-NEIGHBOR-SCOPE -->
+# V7 有限探索后的具体近邻边界
+
+预测后卸载、模仿初始化PPO、动作价值回归、历史滤波与队列/上传联合规则均已有成熟基础，不能作为工具名称创新。B的配对固定后续策略标签与AggreVaTe类动作价值教师有明显近邻，不能声称新监督范式；D无新PPO保证；C是可行支持而非校准后验。共享可暂停输入、付费延迟报告与消费型cap的窄问题组合可能有研究空间，但本轮没有证成具有稳定净收益的新机制。不能仅把参数组合或剩余最优差距当原创性。
+
+最终新独立A直接访问并标明PARTIAL_FULL_TEXT的Hybrid Online–Offline、TMC2024 Resource-Constrained MEC、SMEC、CoSMO及Predictive Load Awareness比较见research/v7/final_independent_value_a.md。TC2026访问限制保留；未读正文不能通过关键词缺失证明差异。以下原查新矩阵、作者报告及历史状态完整保留。
+
+---
+
 # V6最终裁决
 
 实际MLP与3个PPO80训练及110普通评价已完成；当前方法NO-GO晋级，广义A-QN1 INCONCLUSIVE/非活动归档。无GO-CONFIRM/GO-SCALE，封存确认未打开。详细完整矩阵、原始证据路径与局限见[V6_REPORT.md](V6_REPORT.md)和research/v6/{learned_results_analysis,final_value_review_a,final_reliability_review_b}.md。

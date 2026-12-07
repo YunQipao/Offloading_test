@@ -1,0 +1,62 @@
+{
+  "run_id": "V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1",
+  "source_promotion_authorized": true,
+  "launch_authorized": false,
+  "spare1_allocated": true,
+  "budget_sha256": "c94b064fa6d9a0b6edb8c33f3e25c077b25cefbd63de7aa2ce035a198b7b36f8",
+  "private_git_checkpoint": "942deb7c622e5e3b3bd4014801c945093f25b2d9",
+  "private_git_repository": "logs/v7/private_main68_backup.git",
+  "private_git_tree_prefix": "",
+  "promotion_helper_sha256": "87faeebbe64a746da354ab022b8f5b4f260aa26062e0ec5fdc132c66e1f8abfe",
+  "packet_file_hashes": {
+    "gate_requirements.HELD.json": "91591d21f0cd4baa6e22f3b4910a4944c5b0297decdcfe1126134ed20bd3b4b4",
+    "inner.HELD.json": "e9cebd5832417b52be2f26ac48c21b7dee7be67a6f2c1d55b9dd25071a8783ec",
+    "old_source_manifest.json": "01b7e47f95cc27798065e0a743e8a9cee4a25258fdc5ff8211a07ec3075dd2be",
+    "original_failed_raw_inventory.json": "bde47cca55496b8b8cf9169b5cbd4b06642e7bd44801e9435a7c9d16499fe921",
+    "outer.HELD.json": "46effe1cba539ecf97bdc7ad89f3ef421f72f728b36e94a26f0378d6eb9d9368",
+    "prospective_source_manifest.json": "d5d08bd265fe2276f54000dd0192440284ea829af1f60b13ea91dcb3598cf90b",
+    "provenance.HELD.json": "6823e0040f13b188ea7b9d3ad38008b5a20e46ea990a5611eadfb78c8749e903",
+    "terminal68_raw_inventory.json": "715ca068cb0623bcfe1556c098dccd4a3a92a67819fcb49c80f3a89518db6c85",
+    "terminal68_receipts.json": "f12f77f72187b110079c1462b5a0fe5200a973f97ab3d81727c6e345dcd4a474"
+  },
+  "science_review_A": {
+    "path": "research/v7/failure_trace_probe_value_a.md",
+    "sha256": "f7645de72d26b943021f545e70bf9fb63b806bb6c7cc5b923f9629ea37ab44fa"
+  },
+  "science_review_B": {
+    "path": "research/v7/failure_trace_probe_source_reliability_b.md",
+    "sha256": "6274140622018afec748858b1ad573c1b53dcedf57bb66a90f1061cd593948fc"
+  },
+  "source_review_A": {
+    "path": "research/v7/failure_trace_probe_exact_value_a.md",
+    "sha256": "9ac408397c7001b1d189718b207397c9b9effd54ecd6366e0a621c6264e8b7ed"
+  },
+  "source_review_B": {
+    "path": "research/v7/failure_trace_probe_exact_reliability_b.md",
+    "sha256": "b70290bec29f6c6e4a85677dae9a0a17984234f5fc8e50cabb13df7405108693"
+  },
+  "config_review_A": {
+    "path": "research/v7/failure_trace_probe_exact_value_a.md",
+    "sha256": "9ac408397c7001b1d189718b207397c9b9effd54ecd6366e0a621c6264e8b7ed"
+  },
+  "config_review_B": {
+    "path": "research/v7/failure_trace_probe_exact_reliability_b.md",
+    "sha256": "b70290bec29f6c6e4a85677dae9a0a17984234f5fc8e50cabb13df7405108693"
+  },
+  "c_integration_review": {
+    "path": "research/v7/final_matrix_and_c_analysis.md",
+    "sha256": "1a81d5fa5b00a32f7bea9f7a9c646557869c0a22e2b3d318528f022c6b1bff26"
+  },
+  "full68_backup_receipt": {
+    "path": "logs/v7/main68_source55_backup_receipt.json",
+    "sha256": "3e1284d15607435f18754a00dd54d97d7bcdffcc97a49216a7e4936d2f395082"
+  },
+  "full68_backup_archive": {
+    "path": "logs/v7/transfers/main68_source55_raw_backup.tar.gz",
+    "sha256": "afa3ec330a2b93c886c42989e23605fc088309189bf7b70284be84a03953b375"
+  },
+  "root_final_permit": {
+    "path": "logs/v7/failure_trace_source_promotion_root_permit.json",
+    "sha256": "b3537a004a76c6f69cc07624540721e65674f9565fd75cbf5b73e09ad0fbf4ac"
+  }
+}

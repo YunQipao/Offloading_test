@@ -1,0 +1,10 @@
+{
+  "commit": "942deb7c622e5e3b3bd4014801c945093f25b2d9",
+  "core": 0,
+  "cpu_seconds": 18.070962,
+  "repository": "logs/v7/private_main68_backup.git",
+  "source_bundle_sha256": "3bc09dd7aa725684d67cf4dfdf2fc56562d8f8abf3379527c5e864d361da1f34",
+  "status": "PRIVATE_BARE_IMPORTED_NO_WORKTREE_MUTATION",
+  "stderr": "Cloning into bare repository '/luot/luotao/Offloading_TMC_Research/logs/v7/private_main68_backup.git'...\n",
+  "wall_seconds": 21.01734047010541
+}

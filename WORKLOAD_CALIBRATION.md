@@ -1,3 +1,12 @@
+<!-- V7-FINITE-EVIDENCE-SUMMARY -->
+# V7 已执行证据更新（最终独立审查已签结）
+
+实际采用文献驱动合成20×10/3边缘，名义rho .2/.6/.9与MobileNet/Gray参考主机任务。测得有限到达下本地队列仍偏轻，名义负载不等于持续竞争；未事后制造突发/削弱本地来帮助候选。参考主机CPU不代表真实手机或无线部署，全部泛化受此限制。
+
+以下为保留的历史提案、协议及证据。
+
+---
+
 # V7 workload calibration — first-pass draft
 
 No calibrated workload has been frozen or benchmarked. Values below are arithmetic diagnostics and prospective design, not deployment data or simulator results.

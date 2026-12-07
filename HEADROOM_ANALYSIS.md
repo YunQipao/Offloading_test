@@ -1,3 +1,12 @@
+<!-- V7-FINITE-EVIDENCE-SUMMARY -->
+# V7 已执行证据更新（最终独立审查已签结）
+
+已实际完成84次基础配对、乐观下界与3任务完整M1最优证书；200任务完整同信息最优仍未求出。主方法68次有限物理比较已完成；零残差在单个固定世界有小幅信号，但没有由此证明普遍可用净收益。数值与解释见V7_REPORT.md和research/v7/final_matrix_and_c_analysis.md。早期预登记保留，未执行计划不能当成结果。
+
+以下为保留的历史提案、协议及证据。
+
+---
+
 # V7 headroom analysis — preregistration proposal, NOT results
 
 No V7 numerical gap has been measured by this author. V6 result is scoped: current learned M0 policies did not improve flow time, mature temporal rules had conditional benefit. It does not establish M1 headroom or necessity of complex learning.

@@ -1,0 +1,22 @@
+{
+  "administration": [
+    {
+      "cpu_seconds": 0.007665000000000002,
+      "id": "v7_prefix_canonical_activation_prep",
+      "scope": "stdlib final configuration construction and input hashing only"
+    }
+  ],
+  "changes_from_held": [
+    "inner/outer launch_authorized true",
+    "source A/B exact-held-review paths and hashes bound",
+    "inner dependency and outer target hash resealed"
+  ],
+  "inner_path": "configs/v7/learning_target_V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1.json",
+  "inner_sha256": "4049393d9b97eeacd609da71aa5ab54bc1b0a83706434fa840eb10d256f3ca0c",
+  "outer_path": "configs/v7/V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1.json",
+  "outer_sha256": "26a7db585d91acc8750aba286b0d5253514875f75c727f615b3a94725d94d04a",
+  "source_manifest": "073fbac99e9517449be8b5736ab8b03fba32a8dca34b9e8d89a71504c921b461",
+  "status": "CANONICAL_FINAL_BYTES_PREPARED_BUDGET_HELD",
+  "target_run": false,
+  "wall_seconds": 0.02598425
+}

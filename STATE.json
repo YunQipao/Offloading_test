@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Offloading_TMC_Research",
-  "status": "V7_FINITE_METHOD_EVALUATION_COMPLETE_OBSERVATIONAL_DIAGNOSTIC_PENDING",
-  "stage": "V7_B_DATA_REVIEWED_D_C3_TO100_RUNNING",
+  "status": "STOPPED_V7_FINITE_ROUTES_NO_CONFIRMED_NET_VALUE",
+  "stage": "V7_FINAL_PRIVATE_ARCHIVE",
   "started_at_utc": "2026-12-03T13:07:16Z",
   "deadline_utc": "2026-12-06T13:07:16Z",
   "timezone": "Asia/Shanghai",
@@ -164,24 +164,20 @@
   "worktree_tool_status": "created and registered; source commit1d76df7",
   "implementation_worktree": "/Users/palma/.codex/worktrees/offloading-simulator/Offloading_TMC_Research",
   "approved_config_hashes": [],
-  "agents_active": [
-    "v7_literature",
-    "v7_model",
-    "v7_oracle"
-  ],
+  "agents_active": [],
   "batch2_status": "Historicaloriginalscreening8/8 withoutGO; recovery B2-B2 revision2 nowconditionalGO-RESEARCH; no batch3",
   "approved_code_hashes": [],
-  "last_run_id": "V6_LEARNED_PPO_INIT_2_V6_DEV_1_C",
-  "last_run_status": "SUCCEEDED",
-  "stopped_at_utc": null,
+  "last_run_id": "V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1",
+  "last_run_status": "FAILED_INTENTIONAL_300_STEP_DIAGNOSTIC_CENSORING",
+  "stopped_at_utc": "2026-12-07T02:18:33.847208+00:00",
   "elapsed_wall_seconds": 90142.766722,
-  "stop_reason": "Finite V6 diagnostic+actual MLP/PPO training+43evaluation complete. No retained gain beyond mature controls; current methods NO-GO promotion, broad A-QN1 INCONCLUSIVE. Six logical configs used; no seventh config or confirmation/scale/newtopic automatic. CPU/time not exhausted.",
+  "stop_reason": "Finite four-route search and independent reviews complete; no frozen method meets GO-CONFIRM; broad A-QN1 inconclusive. Not budget exhaustion.",
   "scientific_mainlines_approved": 0,
   "submission_ready": false,
   "implementation_worktree_status": "ARCHIVED and registered; implementation commits preserved in main and recoverable archive",
   "cpu_reconciliation_approved": true,
   "archive_consistency_review": "CLOSED by fresh final Reviewer B; caveats retained",
-  "last_verified_at_utc": "2026-12-04T14:08:23.546937+00:00",
+  "last_verified_at_utc": "2026-12-07T02:18:33.847208+00:00",
   "delivery_prepared_at_utc": "2026-12-03T16:26:21.476973+00:00",
   "total_session_wall_seconds_at_archive": 3412.621384,
   "active_experiment_tasks": [],
@@ -243,7 +239,7 @@
     }
   ],
   "pending_configs": [],
-  "current_stop_reason": null,
+  "current_stop_reason": "Finite four-route search and independent reviews complete; no frozen method meets GO-CONFIRM; broad A-QN1 inconclusive. Not budget exhaustion.",
   "unmetered_analysis_scopes": [
     "Brev2 read-onlyaudit scripts; editor/tool/shell overheadnotfullyretained; providerinferenceunobservable",
     "V3 native inference, browsing/tools, director/admin and read-only reviews/analysis not comprehensively metered; two author utility portions recorded separately",
@@ -899,9 +895,9 @@
     "future_unpublished_results_private_only": true
   },
   "active_agents": [],
-  "updated_at_utc": "2026-12-07T01:49:19.227342+00:00",
-  "phase": "V6 independent diagnosis, learning environment and new-budget gate",
-  "next_action": "Read V6_REPORT and final A/B. Read-only model/information/application contract triage only; no automatic training, confirmation, scale, topic switch or public push.",
+  "updated_at_utc": "2026-12-07T02:18:33.847208+00:00",
+  "phase": "V7 finite framework reconstruction and four-route evaluation COMPLETE",
+  "next_action": "No automatic V8, new methods, tuning, confirmation, scaling or public push. Reopen only on new evidence and scoped independent admission.",
   "github_v5_publication": {
     "status": "PUSHED_AND_REMOTE_VERIFIED",
     "user_instruction": "推送到github",
@@ -1101,8 +1097,8 @@
     "commit_url": "https://github.com/YunQipao/Offloading_test/commit/075b6498714f9fb190421f81a0ce58b34053b6a5",
     "verification": "Git push succeeded; git ls-remote exact branch SHA equals localHEAD; publication status metadata may fast-forward; final delivery receipt records finalverifiedhead."
   },
-  "experiments_allowed_scope": "No blanket approval; only exact named V7 run under authoritative server runner gates. Legacy top-level budgets/usage preserved.",
-  "github_push_permission_scope": "Current V6 runtime unpublished/private; old completed source publication remains historical only",
+  "experiments_allowed_scope": "NONE",
+  "github_push_permission_scope": "V7 unpublished findings PRIVATE; no new public authorization",
   "usage_scope": "Top-level usage/budgets preserve legacy177/200; V6 separate authoritative TRAINING_BUDGET and experiments/v6/REGISTRY",
   "completed_v6_runtime_publication": {
     "authorized": true,
@@ -1121,10 +1117,11 @@
     "history": "research/history/v7_start_20261206",
     "gates": {
       "BENCHMARK-READY": "SCOPED_84_COMPLETE_PAIR_EVALS_VALID_BOUNDS_AND_TINY_M1_CERTIFICATE; no200task causaloptimum",
-      "LEARNING-READY": "SCOPED_EXACT_CURVE200_X3_AND_C3_TO240_ONLY",
+      "C-AFFECTED-EXACT": "ONE_DATA_ONLY_AUDIT_NOT_SCIENTIFIC_PASS",
+      "LEARNING-READY": "SCOPED_EXACT_B_FULL20_THREE_FITS_ONLY",
       "MODEL-READY": "SCOPED_E2_APP20x10_EDGES3_RHO.2/.6/.9; referencehost CPU calibrated; synthetic network/ideal cap, not Linux service guarantee"
     },
-    "publication": "PRIVATE",
+    "publication": "PRIVATE_LOCAL_GIT_AND_AUTHORIZED_SERVER_ONLY",
     "legacy_hashes": {
       "EXPERIMENT_REGISTRY.jsonl": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
       "TRAINING_BUDGET.json": "359c71aeb59cef9fe3e0b21e261584f52b403299688226a045ec8de171686f61",
@@ -1156,11 +1153,239 @@
           "seconds": 10
         }
       ],
+      "blocking_records": [],
+      "closed_controlled_limitation_history": [
+        {
+          "conservative_unobserved_capacity_charged": 719,
+          "history_directory": "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385",
+          "missing_action_and_physical_counters_remain_unknown": true,
+          "no_launch_authorization": true,
+          "no_result_or_J_imputed": true,
+          "no_retry": true,
+          "observed_attempts": 4281,
+          "observed_completed": 4280,
+          "original_blocking_records": [
+            {
+              "accounting": {
+                "attempts": 4281,
+                "completed": 4280,
+                "counts": {
+                  "environment_steps": 4280,
+                  "location_actions": 200,
+                  "no_action_advances": 0,
+                  "upload_heads": 4280,
+                  "upload_proposals": 20
+                },
+                "error": null,
+                "final": false
+              },
+              "reason": "unresolved step journal",
+              "reserved_steps": 719,
+              "run_id": "V7_DEV_B_RIDGE_MN06_FIXED"
+            },
+            {
+              "attempted": 4281,
+              "completed": 4280,
+              "reason": "in-flight attempted interaction has incomplete action/physical counters",
+              "reserved_steps": 0,
+              "run_id": "V7_DEV_B_RIDGE_MN06_FIXED"
+            }
+          ],
+          "raw_sha256": {
+            "EXPERIMENT_REGISTRY.jsonl": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
+            "TRAINING_BUDGET.json": "359c71aeb59cef9fe3e0b21e261584f52b403299688226a045ec8de171686f61",
+            "TRAINING_BUDGET_V7.json": "f4c89ed8d9d9ccb2af3180912bd6e1bb31e87cf9a177e86d4f19bf89b99d384a",
+            "configs/v7/V7_DEV_B_RIDGE_MN06_FIXED.json": "971b9af91ad87148b90f4a9508b53e010cf9bf6cbbdd3ff4eb547bba85ce1159",
+            "experiments/v6/REGISTRY.jsonl": "33501b57365e937d3dcb5ec5787af4a98c99418186d99f2896c419f2d04386b0",
+            "experiments/v7/REGISTRY.jsonl": "3b29a2207a0e10c63aa196add4ef2547f9040c401ae9ba9bba03789a1360ea92",
+            "logs/v7/budget_after_matrix_first9.json": "f4c89ed8d9d9ccb2af3180912bd6e1bb31e87cf9a177e86d4f19bf89b99d384a",
+            "logs/v7/matrix66_dispatch_state.json": "eb1ed7979232a0a3271a7f88fce136a2b98d514dc830dce82f1759ac52f05998",
+            "logs/v7/registry_after_matrix_first9.jsonl": "3b29a2207a0e10c63aa196add4ef2547f9040c401ae9ba9bba03789a1360ea92",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/pid.json": "335b9fc8f42231beffde093cb8c17d9b0ece8ddd8d9cba7247f9afe5ab394871",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/receipt.json": "1ae1a4e234332cd1c8f89fc07bde162a5fadf35db8be6eef85dfa33913cbfa2b",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/registration.json": "1f93d0151792fefb1cecb6720508c3282dcb06d0246377e82b08bcf5bbf71ebb",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/runner_permit.json": "66819168976e9e7d805f278f3c77e9fe9fdb4f8a4662083db1d975dca54964fe",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/target.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/target/physical_config_recipe.json": "3eab675e5ddbc848b0a60f3a337dea9ad93989935379c244ae59b867139d44dd",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/target/registration_progress.jsonl": "273fa823eb6b89fe407d74889a00eb3228fc4e06b6b91817e519a009aa0777ac",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/target/spec.json": "0b2f71ee5921e1467624821bc2be0115887ee5c04fd80dcc40c1fde4b136bf86"
+          },
+          "run_id": "V7_DEV_B_RIDGE_MN06_FIXED",
+          "schema": "v7-terminal-bound-closure-1",
+          "status": "CLOSED_CONTROLLED_LIMITATION",
+          "total_attempts_plus_capacity_charge": 5000,
+          "transaction": "20261206T235903-616032ad23e544bf8c3bd38aaf27b385",
+          "unsettled_attempts": 1,
+          "wait4_proof": {
+            "exit_code": -9,
+            "pid": 289075,
+            "receipt": "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/receipt.json",
+            "target_cpu_seconds": 299.61409499999996
+          }
+        },
+        {
+          "conservative_unobserved_capacity_charged": 814,
+          "history_directory": "research/v7/terminal_failure_history/20261207T002100-55006b07be35450f94dc4d1be23e3394",
+          "missing_action_and_physical_counters_remain_unknown": true,
+          "no_launch_authorization": true,
+          "no_result_or_J_imputed": true,
+          "no_retry": true,
+          "observed_attempts": 4186,
+          "observed_completed": 4185,
+          "original_blocking_records": [
+            {
+              "accounting": {
+                "attempts": 4186,
+                "completed": 4185,
+                "counts": {
+                  "environment_steps": 4185,
+                  "location_actions": 200,
+                  "no_action_advances": 0,
+                  "upload_heads": 4185,
+                  "upload_proposals": 58
+                },
+                "error": null,
+                "final": false
+              },
+              "reason": "unresolved step journal",
+              "reserved_steps": 814,
+              "run_id": "V7_DEV_B_RIDGE_MN09_FIXED"
+            },
+            {
+              "attempted": 4186,
+              "completed": 4185,
+              "reason": "in-flight attempted interaction has incomplete action/physical counters",
+              "reserved_steps": 0,
+              "run_id": "V7_DEV_B_RIDGE_MN09_FIXED"
+            }
+          ],
+          "raw_sha256": {
+            "EXPERIMENT_REGISTRY.jsonl": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
+            "TRAINING_BUDGET.json": "359c71aeb59cef9fe3e0b21e261584f52b403299688226a045ec8de171686f61",
+            "TRAINING_BUDGET_V7.json": "33394f76722c0fe7efc2d911fffc179a0623dd7f16031cfd4fa002a986dd1eb9",
+            "configs/v7/V7_DEV_B_RIDGE_MN09_FIXED.json": "0bfc5391fdc107ff7a49c57a57b499e86ad7848066f6f26afdcfdb2695807028",
+            "experiments/v6/REGISTRY.jsonl": "33501b57365e937d3dcb5ec5787af4a98c99418186d99f2896c419f2d04386b0",
+            "experiments/v7/REGISTRY.jsonl": "55d21f22fb9244541f74eec62329b103dc64bc9258f04ad38a1dede8ea21bb11",
+            "logs/v7/budget_after_matrix_next13.json": "33394f76722c0fe7efc2d911fffc179a0623dd7f16031cfd4fa002a986dd1eb9",
+            "logs/v7/matrix57_dispatch_state.json": "f774c9b086cbe2c4cde82ff73991c8388165f254f70a9ba29ed316dd1713cd2a",
+            "logs/v7/registry_after_matrix_next13.jsonl": "55d21f22fb9244541f74eec62329b103dc64bc9258f04ad38a1dede8ea21bb11",
+            "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/COMMITTED.json": "2bf1fe4df40beed8171ee3d46b7802fa86f206d2183a694c6d4a356f4cd9c3e0",
+            "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/PREPARED.json": "495bf20abd84c2f1dde5ca576b48dab76af0f73b2fe55de971de9a94282b764a",
+            "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/budget_after.json": "fc73ec9cc3b9731715e966ef3b97eb9e5ee483da9b8cf63b545ebd02d6f4e979",
+            "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/budget_before.json": "f4c89ed8d9d9ccb2af3180912bd6e1bb31e87cf9a177e86d4f19bf89b99d384a",
+            "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/closed_controlled_limitation.json": "a0bf0b2cb738533d0862bf139ed49260e868732787fef2a3d96e013bd14c1336",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/receipt.json": "1ae1a4e234332cd1c8f89fc07bde162a5fadf35db8be6eef85dfa33913cbfa2b",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/pid.json": "6dcd68c73e344dc62e9d7a8f357de478bcf7c0469982369336462b63e0804a79",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/receipt.json": "5f3b5ee0ac0e3636c6d8cb4d89d2e4f59b7e8d6bf7b730a175602f248a99fca2",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/registration.json": "7f344f34bdd458143e98d2ad5baaad8053ba485cf1aa0c09bd7a372d63a34bcf",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/runner_permit.json": "4bd1fb79b60a3dcc97fb7d3a6264a2d4d27611c1aa4901e45f276842d9c5625a",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/target.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/target/physical_config_recipe.json": "697f12b2f118d5a641f27e26e277d0d55e599ae9b69e8bdcf1ca0cfe44e31cab",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/target/registration_progress.jsonl": "dfaeb06cdf83f2fe09150134660066a0b790e5badc2e6ac139913746ced65e30",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/target/spec.json": "674fe8b5c34897a281bbaf75478608ffa8d8cb807b5cb23d417a335d03e2e916",
+            "work/v7_learning_proposals/failure_accounting/reconcile_terminal_bound.py.txt": "427e77b5b396974fa3c809511a64558d18084102ec4a2f8dc91ba11941198a85"
+          },
+          "run_id": "V7_DEV_B_RIDGE_MN09_FIXED",
+          "schema": "v7-terminal-bound-closure-1",
+          "status": "CLOSED_CONTROLLED_LIMITATION",
+          "total_attempts_plus_capacity_charge": 5000,
+          "transaction": "20261207T002100-55006b07be35450f94dc4d1be23e3394",
+          "unsettled_attempts": 1,
+          "wait4_proof": {
+            "exit_code": -9,
+            "pid": 289507,
+            "receipt": "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/receipt.json",
+            "target_cpu_seconds": 299.567163
+          }
+        },
+        {
+          "conservative_unobserved_capacity_charged": 688,
+          "history_directory": "research/v7/terminal_failure_history/20261207T003652-491576a5bbea42259818577ad103f98a",
+          "missing_action_and_physical_counters_remain_unknown": true,
+          "no_launch_authorization": true,
+          "no_result_or_J_imputed": true,
+          "no_retry": true,
+          "observed_attempts": 4312,
+          "observed_completed": 4311,
+          "original_blocking_records": [
+            {
+              "accounting": {
+                "attempts": 4312,
+                "completed": 4311,
+                "counts": {
+                  "environment_steps": 4311,
+                  "location_actions": 200,
+                  "no_action_advances": 0,
+                  "upload_heads": 4311,
+                  "upload_proposals": 26
+                },
+                "error": null,
+                "final": false
+              },
+              "reason": "unresolved step journal",
+              "reserved_steps": 688,
+              "run_id": "V7_DEV_B_CELL_MN09_FIXED"
+            },
+            {
+              "attempted": 4312,
+              "completed": 4311,
+              "reason": "in-flight attempted interaction has incomplete action/physical counters",
+              "reserved_steps": 0,
+              "run_id": "V7_DEV_B_CELL_MN09_FIXED"
+            }
+          ],
+          "raw_sha256": {
+            "EXPERIMENT_REGISTRY.jsonl": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
+            "TRAINING_BUDGET.json": "359c71aeb59cef9fe3e0b21e261584f52b403299688226a045ec8de171686f61",
+            "TRAINING_BUDGET_V7.json": "a4f5ad76996da24bf44e1376c02f554d555fef03ca43d1bfedd9895242409516",
+            "configs/v7/V7_DEV_B_CELL_MN09_FIXED.json": "42a0ccd68bf26e0ef5164889814b4915c16061f475b90c07c09241716fab5bdf",
+            "experiments/v6/REGISTRY.jsonl": "33501b57365e937d3dcb5ec5787af4a98c99418186d99f2896c419f2d04386b0",
+            "experiments/v7/REGISTRY.jsonl": "3867471afa37921523fb03d885cff21f14298f9461d160bcb319b698c6f067c8",
+            "logs/v7/budget_after_matrix_next2.json": "a4f5ad76996da24bf44e1376c02f554d555fef03ca43d1bfedd9895242409516",
+            "logs/v7/matrix44_dispatch_state.json": "c4f0f44c217f7b6bfb90bed559fa6e511e7baa35694b35e7693f6a5892eb5a3f",
+            "logs/v7/registry_after_matrix_next2.jsonl": "3867471afa37921523fb03d885cff21f14298f9461d160bcb319b698c6f067c8",
+            "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/COMMITTED.json": "2bf1fe4df40beed8171ee3d46b7802fa86f206d2183a694c6d4a356f4cd9c3e0",
+            "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/PREPARED.json": "495bf20abd84c2f1dde5ca576b48dab76af0f73b2fe55de971de9a94282b764a",
+            "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/budget_after.json": "fc73ec9cc3b9731715e966ef3b97eb9e5ee483da9b8cf63b545ebd02d6f4e979",
+            "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/budget_before.json": "f4c89ed8d9d9ccb2af3180912bd6e1bb31e87cf9a177e86d4f19bf89b99d384a",
+            "research/v7/terminal_failure_history/20261206T235903-616032ad23e544bf8c3bd38aaf27b385/closed_controlled_limitation.json": "a0bf0b2cb738533d0862bf139ed49260e868732787fef2a3d96e013bd14c1336",
+            "research/v7/terminal_failure_history/20261207T002100-55006b07be35450f94dc4d1be23e3394/COMMITTED.json": "fc41a3e9b6605ae16655539d86a9840927cb6d0b787874876778d4f1e4991b21",
+            "research/v7/terminal_failure_history/20261207T002100-55006b07be35450f94dc4d1be23e3394/PREPARED.json": "3cbe5b7c0c7091d41a83296f589c8e1715caaa876f9bbe41d07fa730a3445997",
+            "research/v7/terminal_failure_history/20261207T002100-55006b07be35450f94dc4d1be23e3394/budget_after.json": "890c209767b6c2f6cfbe5031fce23a412a4e46b63c359d4314d90cae9079dce7",
+            "research/v7/terminal_failure_history/20261207T002100-55006b07be35450f94dc4d1be23e3394/budget_before.json": "33394f76722c0fe7efc2d911fffc179a0623dd7f16031cfd4fa002a986dd1eb9",
+            "research/v7/terminal_failure_history/20261207T002100-55006b07be35450f94dc4d1be23e3394/closed_controlled_limitation.json": "12f6f347c1221fc9299770b527d581bb467aa1d516e6e3cb9bccadf810dd3bcf",
+            "results/v7/raw/V7_DEV_B_CELL_MN09_FIXED/pid.json": "b23bc1422469b267ee1b951d386c171e2ef47d71d11b300087df6641bb3902b5",
+            "results/v7/raw/V7_DEV_B_CELL_MN09_FIXED/receipt.json": "a56e6c7522081245181954cc77306831f7c5bc3b1f594e589a0829e178a4f0a8",
+            "results/v7/raw/V7_DEV_B_CELL_MN09_FIXED/registration.json": "78f93fc72033d3723780dfe60ddbf1dfa8297be985f816ae8540dc12682c19eb",
+            "results/v7/raw/V7_DEV_B_CELL_MN09_FIXED/runner_permit.json": "0a69cffd3de9e6f67b7d3178ed739d905557556c83a8bface25f9ca3b6a3017f",
+            "results/v7/raw/V7_DEV_B_CELL_MN09_FIXED/target.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "results/v7/raw/V7_DEV_B_CELL_MN09_FIXED/target/physical_config_recipe.json": "697f12b2f118d5a641f27e26e277d0d55e599ae9b69e8bdcf1ca0cfe44e31cab",
+            "results/v7/raw/V7_DEV_B_CELL_MN09_FIXED/target/registration_progress.jsonl": "6be8409608743e4459e3f0ee3fbb92809bc59d9ab6a3d7c8c12a384bf7ab6ad7",
+            "results/v7/raw/V7_DEV_B_CELL_MN09_FIXED/target/spec.json": "e92211c5df73a671f934323f06c0003b0dea811764e0863fafe5e0f3da7d83d7",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN06_FIXED/receipt.json": "1ae1a4e234332cd1c8f89fc07bde162a5fadf35db8be6eef85dfa33913cbfa2b",
+            "results/v7/raw/V7_DEV_B_RIDGE_MN09_FIXED/receipt.json": "5f3b5ee0ac0e3636c6d8cb4d89d2e4f59b7e8d6bf7b730a175602f248a99fca2",
+            "work/v7_learning_proposals/failure_accounting/reconcile_terminal_bound.py.txt": "427e77b5b396974fa3c809511a64558d18084102ec4a2f8dc91ba11941198a85",
+            "work/v7_learning_proposals/failure_accounting_mn09/reconcile_terminal_bound.py.txt": "c6cbc3a1e4a20a290ea70a1548706c40657836e33dec07810d73d5d0a279a059"
+          },
+          "run_id": "V7_DEV_B_CELL_MN09_FIXED",
+          "schema": "v7-terminal-bound-closure-1",
+          "status": "CLOSED_CONTROLLED_LIMITATION",
+          "total_attempts_plus_capacity_charge": 5000,
+          "transaction": "20261207T003652-491576a5bbea42259818577ad103f98a",
+          "unsettled_attempts": 1,
+          "wait4_proof": {
+            "exit_code": -9,
+            "pid": 289836,
+            "receipt": "results/v7/raw/V7_DEV_B_CELL_MN09_FIXED/receipt.json",
+            "target_cpu_seconds": 299.774819
+          }
+        }
+      ],
       "counterfactual_branch_environment_steps": 93836,
       "counterfactual_branches": 1214,
       "counterfactual_parent_environment_steps": 2969,
       "counterfactual_reserved_branches": 0,
-      "cpu_reserved_seconds": 4587.0,
+      "cpu_reserved_seconds": 5317.0,
       "data_generation_environment_steps": 2374,
       "evaluation_environment_steps": 30083,
       "evaluation_location_actions": 21513,
@@ -1168,22 +1393,26 @@
       "evaluation_upload_proposals": 14368,
       "gpu_seconds": 0,
       "learning_completed_actualphysicalticks": 961708,
-      "learning_completed_environment_steps": 353667,
-      "learning_completed_location_actions": 172322,
-      "learning_completed_no_action_advances": 309,
-      "learning_completed_upload_heads": 353358,
-      "learning_completed_upload_proposals": 308647,
-      "learning_evaluation_environment_steps": 1695,
-      "learning_related_environment_steps": 353667,
+      "learning_completed_environment_steps": 379465,
+      "learning_completed_location_actions": 186122,
+      "learning_completed_no_action_advances": 5643,
+      "learning_completed_upload_heads": 373822,
+      "learning_completed_upload_proposals": 312843,
+      "learning_conservative_unobserved_capacity_charged": 2221,
+      "learning_evaluation_environment_steps": 27496,
+      "learning_related_environment_steps": 381689,
       "learning_steps_reserved": 0,
       "logical_training_config_hashes": [
         "8c74d305b1c352535b998374bf5198706302907ba5f4e530778f6b429f06626a",
-        "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc"
+        "346d46f39c03f7e16aa68f9d763e4bfb41cce8c837cfa4c9cba1c57ea4ae19dc",
+        "2036c6218c728442574ac51c514627e00bbd727e1e49baa5d844f2c80f282365",
+        "bd585d0d41aca33ae8c8848ebadf0703b446424c8a24039da01bf58dc20ff3b1",
+        "1b09614f62225c923de3a189a516252ad7693c6eff8a8b97097c817c220a961c"
       ],
-      "measured_administration_cpu_seconds": 292.01940170300026,
-      "measured_experiment_cpu_seconds": 26986.401796000006,
-      "measured_runner_cpu_seconds": 32.23715844,
-      "ordinary_evaluations": 368,
+      "measured_administration_cpu_seconds": 414.99430043300026,
+      "measured_experiment_cpu_seconds": 28840.61209200001,
+      "measured_runner_cpu_seconds": 45.686247870999985,
+      "ordinary_evaluations": 438,
       "route_B_cf_reserved_branches": 0,
       "route_B_counterfactual_branches": 1047,
       "route_B_dependency_cf_attempts": 7,
@@ -3054,11 +3283,376 @@
           "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
           "run_id": "V7_D_C3_TO240_SEED1",
           "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_FULL20_RIDGE_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_FULL20_CELL_1",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_B_FULL20_MLP_SEED31001",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_C_SUPPORT_AUDIT_FIT02",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_ALL_LOCAL_MN06_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_AVG_M0_MN06_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_AVG_M1_MN06_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_CPU_M0_MN06_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_SEP_M0_MN06_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_SEP_M1_MN06_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_D_BC_MN06_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_D_PPO240_MN06_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_RIDGE_MN06_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_MLP31001_MN06_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_CELL_MN06_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_SUPPORT_ZERO_MN06_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_COMPONENT_ZERO_MN06_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_ALL_LOCAL_MN09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_AVG_M0_MN09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_AVG_M1_MN09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_CPU_M0_MN09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_SEP_M0_MN09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_SEP_M1_MN09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_D_BC_MN09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_D_PPO240_MN09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_RIDGE_MN09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_MLP31001_MN09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_CELL_MN09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_SUPPORT_ZERO_MN09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_COMPONENT_ZERO_MN09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_ALL_LOCAL_GRAY09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_AVG_M0_GRAY09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_AVG_M1_GRAY09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_CPU_M0_GRAY09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_SEP_M0_GRAY09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_SEP_M1_GRAY09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_D_BC_GRAY09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_D_PPO240_GRAY09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_RIDGE_GRAY09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_MLP31001_GRAY09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_CELL_GRAY09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_SUPPORT_ZERO_GRAY09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_COMPONENT_ZERO_GRAY09_FIXED",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_ALL_LOCAL_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_AVG_M0_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_AVG_M1_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_CPU_M0_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_SEP_M1_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_DEV_PRIOR_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_D_BC_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_D_PPO240_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_RIDGE_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_MLP31001_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_CELL_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_SUPPORT_ZERO_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_COMPONENT_ZERO_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_ALL_LOCAL_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_AVG_M0_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_AVG_M1_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_CPU_M0_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_SEP_M0_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_SEP_M1_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_DEV_PRIOR_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_D_BC_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_D_PPO240_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_RIDGE_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_MLP31001_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_CELL_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_SUPPORT_ZERO_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DEV_B_COMPONENT_ZERO_MN09_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_SHARED_SEPARATE_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_C_SUPPORT_MN06_ACTUAL",
+          "seconds": 10
+        },
+        {
+          "measurement": "UNMEASURED_UPPER_BOUND_NOT_ACTUAL",
+          "run_id": "V7_DIAG_B_RIDGE_MN06_FIXED_PUBLIC_PREFIX300_1",
+          "seconds": 10
         }
       ],
-      "training_configurations": 2,
+      "training_configurations": 5,
       "training_environment_steps": 252793,
-      "training_starts": 8
+      "training_starts": 11
     },
     "first_probe": "V7_COST_LOCAL_MEDIUM_1 SUCCEEDED cost-only",
     "interface_audits": {
@@ -3132,28 +3726,72 @@
       "confirmation_open": false,
       "publication_allowed": false,
       "snapshot_note": "active200snapshot, terminalreceiptpending; not blanket240/B/C authorization"
+    },
+    "final_archive_history": [
+      {
+        "at_utc": "2026-12-07T02:18:33.847208+00:00",
+        "previous_current_metadata": {
+          "status": "V7_FINITE_METHOD_EVALUATION_COMPLETE_OBSERVATIONAL_DIAGNOSTIC_PENDING",
+          "stage": "V7_B_DATA_REVIEWED_D_C3_TO100_RUNNING",
+          "phase": "V6 independent diagnosis, learning environment and new-budget gate",
+          "last_run_id": "V6_LEARNED_PPO_INIT_2_V6_DEV_1_C",
+          "last_run_status": "SUCCEEDED",
+          "v7_next_action": "Private freeze MF550b/source80/raw675 and actual437closedbook; exact A/B one-prefix packet and one-file observation promotion gate, thenatmost1paidprefix. No more methods/tuning/confirmation without evidence; no publicpush."
+        }
+      }
+    ],
+    "final_decision": {
+      "at_utc": "2026-12-07T02:18:33.847208+00:00",
+      "current_methods": "NO-GO promotion / stop frozen A,B,C,D",
+      "broad_A_QN1": "INCONCLUSIVE_INACTIVE_ARCHIVE",
+      "review_files_sha256": {
+        "research/v7/final_independent_value_a.md": "3bf90ba7630ae4f741da74723fa384df190958bd22377b64fcc3a602ec7c3467",
+        "research/v7/final_independent_reliability_b.md": "8e95c40a9ba096f389cc475980a67e7b53d64427c1022870028a71e7c755ce9e"
+      },
+      "main_physical_attempts": 68,
+      "main_complete": 64,
+      "main_censored": 4,
+      "extra_observational_prefix_attempts": 1,
+      "prefix_completed_advances": 300,
+      "prefix_final_J": null,
+      "sealed_confirmation_opened": false,
+      "auto_V8": false,
+      "reason_category": [
+        "current-method net-value not supported",
+        "model external-validity limitations",
+        "finite coverage and one principal training seed",
+        "full200 causal optimum unsolved"
+      ],
+      "source_main68": "550b9bf2473b151a56dadb3b0d33f5bc1bc3682a2e2248e0c384a01bf6e17256",
+      "source_observer_prefix": "073fbac99e9517449be8b5736ab8b03fba32a8dca34b9e8d89a71504c921b461",
+      "measured_cpu_seconds": 29301.29264030401,
+      "reserved_cpu_seconds_not_actual": 5317.0,
+      "conservatively_remaining_cpu_seconds": 138181.70735969598,
+      "elapsed_wall_seconds": 69392.847208,
+      "unmetered": "tool/provider/reasoning, uninstrumented administration and final report/Git/transport work not fabricated as zero"
     }
   },
   "active_budget": "TRAINING_BUDGET_V7.json",
   "active_deadline_utc": "2026-12-09T07:02:01+00:00",
   "historical_top_level_budget_scope": "V1-V5 preserved; active V7 ledger supersedes for new work",
   "v7_runtime_snapshot": {
-    "ordinary_evaluations": 437,
+    "ordinary_evaluations": 438,
     "counterfactual_branches": 1214,
     "training_starts": 11,
     "training_configurations": 5,
-    "learning_related_environment_steps": 381389,
-    "learning_completed_environment_steps": 379165,
+    "learning_related_environment_steps": 381689,
+    "learning_completed_environment_steps": 379465,
     "learning_conservative_unobserved_capacity_charged": 2221,
     "learning_steps_reserved": 0,
     "active_run_ids": [],
-    "measured_experiment_cpu_seconds": 28821.29571800001,
-    "measured_runner_cpu_seconds": 45.556453744999985,
-    "measured_administration_cpu_seconds": 299.8588924330003,
-    "cpu_reserved_seconds": 5307.0
+    "measured_experiment_cpu_seconds": 28840.61209200001,
+    "measured_runner_cpu_seconds": 45.686247870999985,
+    "measured_administration_cpu_seconds": 414.99430043300026,
+    "cpu_reserved_seconds": 5317.0,
+    "final_budget_sha256": "de19f0713fbbdd06ecb347f496f4bbff73afafe5dee0ff8916ef722dc889373a"
   },
-  "v7_next_action": "Private freeze MF550b/source80/raw675 and actual437closedbook; exact A/B one-prefix packet and one-file observation promotion gate, thenatmost1paidprefix. No more methods/tuning/confirmation without evidence; no publicpush.",
-  "v7_current_queue": "ALL68_TERMINAL_64COMPLETE_4CENSORED; PROPOSED_SINGLE_OBSERVATIONAL_PREFIX_HELD",
+  "v7_next_action": "PRIVATE_ARCHIVE; preserve failures and unopened confirmation; no automatic continuation.",
+  "v7_current_queue": "NONE_STOPPED",
   "v7_confirmation_metadata": {
     "manifest": "research/v7/confirmation_manifest.json",
     "status": "UNUSED_SEALED_BEFORE_METHOD_DESIGN",
@@ -3176,6 +3814,6 @@
     "C_current_revision": "Adopt exact f02support-calendar source only for separatelygated2ACTUALprobe; no futureCscience revision or outcome claim"
   },
   "v7_execution_hold": true,
-  "v7_execution_scope": "NONE; one prefix source/config/backup/Root gates pending",
-  "execution_hold_scope": "legacy/general gate; live V7 scoped gate is authoritative in TRAINING_BUDGET_V7 on server"
+  "v7_execution_scope": "NONE",
+  "execution_hold_scope": "ALL_V7_TARGETS_TRAINING_CONFIRMATION_SCALING"
 }
