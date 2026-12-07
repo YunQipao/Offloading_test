@@ -151,7 +151,7 @@
   ],
   "remote_used_for_experiments": true,
   "github_visibility": "public",
-  "github_push_permitted": false,
+  "github_push_permitted": true,
   "resume_next": "L20 cost envelope review; mature V7 baseline source review, small comparison panel; no formal learning until BENCHMARK-READY and LEARNING-READY.",
   "continuation_guarantee": "All project experiment queues closed; no ongoing experiment or promised unattended Agent continuation.",
   "infrastructure_validation": "GO v3 for reviewed nonforking stdlib synthetic tasks only; four v3 regression probes verified",
@@ -1098,7 +1098,7 @@
     "verification": "Git push succeeded; git ls-remote exact branch SHA equals localHEAD; publication status metadata may fast-forward; final delivery receipt records finalverifiedhead."
   },
   "experiments_allowed_scope": "NONE",
-  "github_push_permission_scope": "V7 unpublished findings PRIVATE; no new public authorization",
+  "github_push_permission_scope": "CompletedV7 checkpoint4f2d8f7 and publication metadata only",
   "usage_scope": "Top-level usage/budgets preserve legacy177/200; V6 separate authoritative TRAINING_BUDGET and experiments/v6/REGISTRY",
   "completed_v6_runtime_publication": {
     "authorized": true,
@@ -1121,7 +1121,7 @@
       "LEARNING-READY": "SCOPED_EXACT_B_FULL20_THREE_FITS_ONLY",
       "MODEL-READY": "SCOPED_E2_APP20x10_EDGES3_RHO.2/.6/.9; referencehost CPU calibrated; synthetic network/ideal cap, not Linux service guarantee"
     },
-    "publication": "PRIVATE_LOCAL_GIT_AND_AUTHORIZED_SERVER_ONLY",
+    "publication": "AUTHORIZED_PREPARED_NOT_YET_PUSHED",
     "legacy_hashes": {
       "EXPERIMENT_REGISTRY.jsonl": "6a2af11faf25290c71647b60115177731614dc71211fe7a71090a21484abd3a5",
       "TRAINING_BUDGET.json": "359c71aeb59cef9fe3e0b21e261584f52b403299688226a045ec8de171686f61",
@@ -3815,5 +3815,15 @@
   },
   "v7_execution_hold": true,
   "v7_execution_scope": "NONE",
-  "execution_hold_scope": "ALL_V7_TARGETS_TRAINING_CONFIRMATION_SCALING"
+  "execution_hold_scope": "ALL_V7_TARGETS_TRAINING_CONFIRMATION_SCALING",
+  "github_v7_publication": {
+    "status": "AUTHORIZED_PREPARED_NOT_YET_PUSHED",
+    "authorized_at_utc": "2026-12-07T02:27:05.234754+00:00",
+    "repository": "YunQipao/Offloading_test",
+    "branch": "research/v7-framework",
+    "completed_research_checkpoint": "4f2d8f754394431fdb23bc0255cef14e9052ec4f",
+    "scope": "Completed V7 results and publication metadata only; future unpublished work excluded",
+    "excluded": "Credentials/licensed PDFs/unused sealed confirmation payloads/temporary transfer archives",
+    "research_reopened": false
+  }
 }
